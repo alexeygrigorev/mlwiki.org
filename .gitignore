@@ -5,4 +5,5 @@ _site
 vendor
 .venv
 tag
+category
 _site_jekyll

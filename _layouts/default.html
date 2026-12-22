@@ -78,7 +78,49 @@
             <div class="content">
                 {{ content }}
             </div>
-            
+
+            {% if page.path contains 'index.php/' and page.path contains '.md' and page.url != '/index.php/' %}
+            {% assign included = "|" %}
+            {% assign related_links = "" %}
+            {% assign related_count = 0 %}
+            {% if page.tags and page.tags.size > 0 %}
+            {% for threshold in (1..2) reversed %}
+              {% for candidate in site.pages %}
+                {% if related_count >= 8 %}{% break %}{% endif %}
+                {% if candidate.path contains 'index.php/' and candidate.path contains '.md' and candidate.url != page.url and candidate.title and candidate.title != "" %}
+                  {% assign shared = 0 %}
+                  {% for t in candidate.tags %}
+                    {% if page.tags contains t %}{% assign shared = shared | plus: 1 %}{% endif %}
+                  {% endfor %}
+                  {% if shared >= threshold %}
+                    {% assign marker = candidate.url | prepend: "|" | append: "|" %}
+                    {% unless included contains marker %}
+                      {% assign included = included | append: candidate.url | append: "|" %}
+                      {% capture link_html %}<li><a href="{{ candidate.url | relative_url }}">{{ candidate.title }}</a></li>{% endcapture %}
+                      {% assign related_links = related_links | append: link_html %}
+                      {% assign related_count = related_count | plus: 1 %}
+                    {% endunless %}
+                  {% endif %}
+                {% endif %}
+              {% endfor %}
+            {% endfor %}
+            {% endif %}
+            {% if related_count > 0 %}
+            <div class="related-articles">
+                <h2>Related Articles</h2>
+                <ul>{{ related_links }}</ul>
+            </div>
+            {% else %}
+            <div class="related-articles">
+                <h2>Browse the Wiki</h2>
+                <ul>
+                    <li><a href="{{ '/categories/' | relative_url }}">Browse by category</a></li>
+                    <li><a href="{{ '/index.php/' | relative_url }}">All articles</a></li>
+                </ul>
+            </div>
+            {% endif %}
+            {% endif %}
+
             {% if page.path and page.path != "index.md" and page.layout != "tag" %}
             <div class="edit-link">
                 <a href="{{ site.github_repository }}/blob/main/{{ page.path }}" target="_blank">✏️ Edit on GitHub</a>

@@ -20,40 +20,32 @@ This is a comprehensive wiki covering machine learning concepts, algorithms, and
 
 ## Browse by Category
 
+Every article in the wiki belongs to one of these categories. Each
+category page lists all of its articles, grouped by topic.
+
 <div class="category-grid">
+{% for pair in site.data.categories %}
+  {% assign slug = pair[0] %}
+  {% assign category = pair[1] %}
+  {% assign article_count = 0 %}
+  {% for post in site.pages %}
+    {% if post.path contains 'index.php/' and post.path contains '.md' and post.title and post.title != "" %}
+      {% assign in_category = false %}
+      {% for t in post.tags %}
+        {% if category.tags contains t %}{% assign in_category = true %}{% break %}{% endif %}
+      {% endfor %}
+      {% if in_category %}{% assign article_count = article_count | plus: 1 %}{% endif %}
+    {% endif %}
+  {% endfor %}
   <div class="category-card">
-    <h3>Statistics</h3>
-    <p>Fundamental statistical concepts and methods</p>
-    <ul>
-      <li><a href="{{ '/Central_Limit_Theorem' | relative_url }}">Central Limit Theorem</a></li>
-      <li><a href="{{ '/Binomial_Distribution' | relative_url }}">Binomial Distribution</a></li>
-      <li><a href="{{ '/Standard_Error' | relative_url }}">Standard Error</a></li>
-      <li><a href="{{ '/Hypothesis_Testing' | relative_url }}">Hypothesis Testing</a></li>
-    </ul>
+    <h3><a href="{{ '/category/' | append: slug | append: '.html' | relative_url }}">{{ category.title }}</a></h3>
+    <p>{{ category.description }}</p>
+    <p><a href="{{ '/category/' | append: slug | append: '.html' | relative_url }}">{{ article_count }} articles &rarr;</a></p>
   </div>
-
-  <div class="category-card">
-    <h3>Machine Learning</h3>
-    <p>Core ML algorithms and techniques</p>
-    <ul>
-      <li><a href="{{ '/Agglomerative_Clustering' | relative_url }}">Agglomerative Clustering</a></li>
-      <li><a href="{{ '/DBSCAN' | relative_url }}">DBSCAN</a></li>
-      <li><a href="{{ '/Linear_Regression' | relative_url }}">Linear Regression</a></li>
-      <li><a href="{{ '/Support_Vector_Machines' | relative_url }}">Support Vector Machines</a></li>
-    </ul>
-  </div>
-
-  <div class="category-card">
-    <h3>Data Mining</h3>
-    <p>Advanced data analysis methods</p>
-    <ul>
-      <li><a href="{{ '/Sequential_Pattern_Mining' | relative_url }}">Sequential Pattern Mining</a></li>
-      <li><a href="{{ '/Association_Rule_Mining' | relative_url }}">Association Rule Mining</a></li>
-      <li><a href="{{ '/TF-IDF' | relative_url }}">TF-IDF</a></li>
-      <li><a href="{{ '/Apriori' | relative_url }}">Apriori Algorithm</a></li>
-    </ul>
-  </div>
+{% endfor %}
 </div>
+
+See also the **[Categories overview]({{ '/categories/' | relative_url }})**.
 
 ## All Articles
 

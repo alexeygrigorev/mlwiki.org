@@ -394,6 +394,72 @@ footer a:hover {
     font-size: 0.95rem;
 }
 
+/* Category hub pages */
+.category-description {
+    color: #555;
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+}
+
+.category-meta {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.category-topic {
+    margin-top: 1.75rem;
+}
+
+.category-topic a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.category-topic a:hover {
+    text-decoration: underline;
+}
+
+.category-topic-count {
+    color: #777;
+    font-size: 0.85em;
+    font-weight: 400;
+}
+
+/* Related articles block on article pages */
+.related-articles {
+    background-color: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    padding: 1.25rem 1.5rem;
+    border-radius: 6px;
+    margin: 1.5rem 0;
+}
+
+.related-articles h2 {
+    color: #2c3e50 !important;
+    margin-top: 0 !important;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    border: none !important;
+}
+
+.related-articles ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    columns: 2;
+    column-gap: 2rem;
+}
+
+.related-articles li {
+    padding: 0.2rem 0;
+    break-inside: avoid;
+}
+
+.related-articles a {
+    color: #0366d6 !important;
+}
+
 /* Article list styling */
 .article-list {
     list-style: none;
