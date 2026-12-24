@@ -21,7 +21,7 @@ SVD is a decomposition of rectangular $m \times n$ [matrix](Matrix) $A$ as
 But it's not only a decomposition, but a way of finding the bases for the [Four Fundamental Subspaces](Four_Fundamental_Subspaces) of $A$:
 
 
-<img width="50%" src="<img src="http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram3-svd.svg" alt="Image">" />
+<img width="50%" src="http://web.archive.org/web/20210316070803/http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram3-svd.svg" alt="Image">
 
 
 - Singular vectors $\mathbf v_1, \ ... \ , \mathbf v_r$ are in the [row space](Row_Space) of $A$ 

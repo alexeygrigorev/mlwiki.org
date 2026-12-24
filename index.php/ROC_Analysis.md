@@ -235,7 +235,7 @@ Now draw the curves:
 
 
 ### Other ROC Curve Examples
-Taken from [link](http://www.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf)
+Taken from [link](http://people.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf)
 
 <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-curves.png" alt="Image">
 
@@ -377,7 +377,7 @@ abline(v=th, col='grey', lty=2)
 
 ## ROC in Java
 ### AUC Calculation
-(This code uses LambdaJ [link](https://code.google.com/p/lambdaj/)  for grouping and soring)
+(This code uses LambdaJ [link](https://central.sonatype.com/artifact/com.googlecode.lambdaj/lambdaj)  for grouping and soring)
 
 ```
 private static final int NEGATIVE = 0;
@@ -410,12 +410,11 @@ public static double auc(List<TrainingInstance> list) {
 - [Cumulative Gain Chart](Cumulative_Gain_Chart)
 
 ## Links
-- http://www.walkerbioscience.com/pdfs/ROC%20tutorial.pdf
-- Flash applet to build ROC Curves - http://www.saedsayad.com/flash/RocGainKS.html
+- http://web.archive.org/web/20220615165841/http://www.walkerbioscience.com/pdfs/ROC%20tutorial.pdf
 - http://stats.stackexchange.com/questions/132777/what-does-auc-stand-for-and-what-is-it
 - http://stats.stackexchange.com/a/105577/49130 answer on CV about drawing ROC Curves
 
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
-- http://www.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf
+- http://people.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf
 - http://www.medcalc.org/manual/roc-curves.php

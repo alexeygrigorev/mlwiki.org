@@ -265,13 +265,13 @@ For example, consider LSA:
 Don't assume that words are independent
 
 Reference:
-- Wong, SK Michael, Wojciech Ziarko, and Patrick CN Wong. "Generalized [vector spaces](Vector_Spaces) model in information retrieval." 1985. [link](http://dl.acm.org/citation.cfm?id=253506))
+- Wong, SK Michael, Wojciech Ziarko, and Patrick CN Wong. "Generalized [vector spaces](Vector_Spaces) model in information retrieval." 1985. [link](https://doi.org/10.1145/253495.253506))
 
 
 
 ## Sources
-- Salton, Gerard, Anita Wong, and Chung-Shu Yang. "A vector space model for automatic indexing." (1975). [link](http://cgis.cs.umd.edu/class/fall2009/cmsc828r/PAPERS/VSM_salton-2.pdf)
-- Jing, Liping. "Survey of text clustering." 2008. [link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.112.3476&rep=rep1&type=pdf)
+- Salton, Gerard, Anita Wong, and Chung-Shu Yang. "A vector space model for automatic indexing." (1975). [link](https://doi.org/10.1145/361219.361220)
+- Jing, Liping. "Survey of text clustering." 2008. [link](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.112.3476)
 - Semantic Domains in Computational Linguistics (book)
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.
