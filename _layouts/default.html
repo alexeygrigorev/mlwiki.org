@@ -5,6 +5,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+{% if site.google_analytics %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.google_analytics }}');
+</script>
+{% endif %}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page.title %}{{ page.title | escape }} - {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
@@ -143,5 +152,19 @@
         btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
         hljs.highlightAll();
     </script>
+{% if site.google_analytics %}
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a || !a.href) return;
+    try {
+      var u = new URL(a.href, window.location.href);
+      if (u.hostname === 'datatalks.club' || u.hostname.slice(-16) === '.datatalks.club') {
+        gtag('event', 'course_click', { target_url: a.href });
+      }
+    } catch (err) {}
+  });
+</script>
+{% endif %}
 </body>
 </html>
