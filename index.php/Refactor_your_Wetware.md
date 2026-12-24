@@ -1,6 +1,10 @@
 ---
 layout: default
 permalink: /Refactor_your_Wetware
+tags:
+- books
+- productivity
+- notes
 title: Refactor your Wetware
 ---
 Pragmatic Thinking and Learning: Refactor Your Wetware, Andy Hunt

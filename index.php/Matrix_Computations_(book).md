@@ -1,6 +1,9 @@
 ---
 layout: default
 permalink: /Matrix_Computations_(book)
+tags:
+- linear-algebra
+- books
 title: Matrix Computations (book)
 ---
 ## Matrix Computations

@@ -1,6 +1,9 @@
 ---
 layout: default
 permalink: /Polynomial_Functions
+tags:
+- functions
+- calculus
 title: Polynomial Functions
 ---
 

@@ -1,6 +1,8 @@
 ---
 layout: default
 permalink: /Sublime_Tricks
+tags:
+- snippets
 title: Sublime Tricks
 ---
 ## New keyboard shortcuts

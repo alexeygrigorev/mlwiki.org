@@ -1,6 +1,9 @@
 ---
 layout: default
 permalink: /KNN
+tags:
+- machine-learning
+- statistics
 title: KNN
 ---
 

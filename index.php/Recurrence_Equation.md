@@ -1,6 +1,9 @@
 ---
 layout: default
 permalink: /Recurrence_Equation
+tags:
+- discrete-mathematics
+- algorithms
 title: Recurrence Equation
 ---
 

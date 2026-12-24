@@ -1,6 +1,9 @@
 ---
 layout: default
 permalink: /Decision_Tree
+tags:
+- data-mining
+- decision-engineering
 title: Decision Tree
 ---
 There are two types of Decision Trees:
