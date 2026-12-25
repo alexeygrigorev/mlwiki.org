@@ -18,16 +18,18 @@ last_updated: 2026-12-25
 | **Mean** | $E[X] = \lambda \, \Gamma\left(1 + \dfrac{1}{k}\right)$ |
 | **Variance** | $\text{Var}(X) = \lambda^2 \left[\Gamma\left(1 + \dfrac{2}{k}\right) - \left(\Gamma\left(1 + \dfrac{1}{k}\right)\right)^2\right]$ |
 
-The Weibull distribution is a continuous distribution on positive values. It is used for lifetimes: the time until a part fails, until a material breaks, and similar waiting times. The scale $\lambda$ sets the typical size of the values.
-
-The shape $k$ controls the failure rate. For $k < 1$ the failure rate falls with time, for $k = 1$ it is constant, and for $k > 1$ it grows with time, as with aging parts.
+- $X \sim \text{Weibull}(\lambda, k)$
+- lifetimes: the time until a part fails, until a material breaks
+- $\lambda$ sets the typical size of the values
+- $k$ controls the failure rate:
+  - $k < 1$: the failure rate falls with time
+  - $k = 1$: it is constant -- the [exponential distribution](Exponential_Distribution)
+  - $k > 1$: it grows with time, as with aging parts
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{k}{\lambda} \left(\dfrac{x}{\lambda}\right)^{k - 1} e^{-(x / \lambda)^k}$ for $x \geqslant 0$
 - $f(x) = 0$ for $x < 0$
 - the failure rate (hazard) is $h(x) = \dfrac{k}{\lambda} \left(\dfrac{x}{\lambda}\right)^{k - 1}$
-
-- a [random variable](Random_Variable) with this distribution is written as $X \sim \text{Weibull}(\lambda, k)$
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
 - $F(x) = 1 - e^{-(x / \lambda)^k}$ for $x \geqslant 0$
@@ -40,10 +42,18 @@ The shape $k$ controls the failure rate. For $k < 1$ the failure rate falls with
 - $\text{Var}(X) = \lambda^2 \left[\Gamma\left(1 + \dfrac{2}{k}\right) - \left(\Gamma\left(1 + \dfrac{1}{k}\right)\right)^2\right]$
 - in general $E[X^n] = \lambda^n \Gamma\left(1 + \dfrac{n}{k}\right)$
 
-<!-- CALCULATOR SLOT -->
+*Proof* for the moments:
+- $E[X^n] = \int_0^\infty x^n \dfrac{k}{\lambda} \left(\dfrac{x}{\lambda}\right)^{k - 1} e^{-(x / \lambda)^k} dx$
+- substitute $t = (x / \lambda)^k$: the integral becomes $\lambda^n \int_0^\infty t^{n / k} e^{-t} dt = \lambda^n \Gamma\left(1 + \dfrac{n}{k}\right)$
+- $n = 1$ gives the mean, $n = 2$ together with the mean gives the variance
+
+In R:
+- `rweibull(n, shape = k, scale = lambda)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
+
+<!-- calculator pending component: type=weibull is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
-Take scale $\lambda = 2$ and shape $k = 1.5$. Then:
+Take $\lambda = 2$ and $k = 1.5$. Then:
 - $E[X] = 2 \, \Gamma\left(1 + \dfrac{1}{1.5}\right) \approx 1.805$
 - $\text{Var}(X) \approx 1.503$
 - $f(1) = \dfrac{1.5}{2} \left(\dfrac{1}{2}\right)^{0.5} e^{-(1 / 2)^{1.5}} \approx 0.372$

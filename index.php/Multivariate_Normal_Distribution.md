@@ -18,14 +18,17 @@ last_updated: 2026-12-25
 | **Mean** | $E[\mathbf{X}] = \boldsymbol{\mu}$ |
 | **Variance** | $\text{Var}(\mathbf{X}) = \Sigma$, the covariance matrix |
 
-The multivariate normal distribution is the [Normal Distribution](Normal_Distribution) for a vector instead of a single value. Each component $X_i$ is normal on its own, and the components can be correlated. The mean vector $\boldsymbol{\mu}$ gives the center, and the covariance matrix $\Sigma$ gives the variances on the diagonal and the covariances outside it.
-
-We write $\mathbf{X} \sim \mathcal{N}(\boldsymbol{\mu}, \Sigma)$. The density exists when $\Sigma$ is positive definite. Points with the same density form ellipses for $k = 2$, and ellipsoids for larger $k$.
+- the [Normal Distribution](Normal_Distribution) for a vector instead of a single value
+- $\mathbf{X} \sim \mathcal{N}(\boldsymbol{\mu}, \Sigma)$
+- each component $X_i$ is normal on its own, and the components can be correlated
+- $\boldsymbol{\mu}$ is the center, $\Sigma$ has the variances on the diagonal and the covariances outside it
+- the density exists when $\Sigma$ is positive definite
+- points with the same density form ellipses for $k = 2$, ellipsoids for larger $k$
 
 [Probability density function](Distribution_Function):
 - $f(\mathbf{x}) = \dfrac{1}{(2 \pi)^{k / 2} (\det \Sigma)^{1 / 2}} \exp\left(-\dfrac{1}{2} (\mathbf{x} - \boldsymbol{\mu})^T \Sigma^{-1} (\mathbf{x} - \boldsymbol{\mu})\right)$
 - for $k = 1$ this is the density of the [Normal Distribution](Normal_Distribution) with mean $\mu$ and variance $\sigma^2$
-- for $k = 2$ (the bivariate case), with correlation $\rho$ and $\sigma_X = \sigma_Y = 1$: $f(x, y) = \dfrac{1}{2 \pi \sqrt{1 - \rho^2}} \exp\left(-\dfrac{x^2 - 2 \rho x y + y^2}{2 (1 - \rho^2)}\right)$ when the means are $0$
+- for $k = 2$, with correlation $\rho$ and $\sigma_X = \sigma_Y = 1$ and means $0$: $f(x, y) = \dfrac{1}{2 \pi \sqrt{1 - \rho^2}} \exp\left(-\dfrac{x^2 - 2 \rho x y + y^2}{2 (1 - \rho^2)}\right)$
 - if the components are uncorrelated, then they are independent, and the density is the product of the one-dimensional densities
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
@@ -38,14 +41,16 @@ We write $\mathbf{X} \sim \mathcal{N}(\boldsymbol{\mu}, \Sigma)$. The density ex
 - $\text{Var}(\mathbf{X}) = \Sigma$, that is $\Sigma_{ij} = \text{Cov}(X_i, X_j)$
 - every linear combination $\mathbf{a}^T \mathbf{X}$ is normal with mean $\mathbf{a}^T \boldsymbol{\mu}$ and variance $\mathbf{a}^T \Sigma \mathbf{a}$
 
-<!-- CALCULATOR SLOT -->
+<!-- calculator pending component: type=multivariateNormal is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
-Take the bivariate case with $\boldsymbol{\mu} = (0, 0)$ and $\Sigma = \begin{pmatrix} 1 & 0.5 \\ 0.5 & 1 \end{pmatrix}$, so the correlation is $\rho = 0.5$. Then:
-- the mean vector is $\boldsymbol{\mu} = (0, 0)$
-- the covariance matrix is $\Sigma$, with variances $1$ and covariance $0.5$
-- $f(0, 0) = \dfrac{1}{2 \pi \sqrt{1 - 0.5^2}} \approx 0.184$
-- $f(1, 1) \approx 0.0944$
+The bivariate case, $\boldsymbol{\mu} = (0, 0)$ and $\Sigma = \begin{pmatrix} 1 & 0.5 \\ 0.5 & 1 \end{pmatrix}$, so $\rho = 0.5$.
+
+Compute $f(0, 0)$ step by step:
+- $\det \Sigma = 1 - 0.5^2 = 0.75$
+- at $(0, 0)$ the exponent is $0$, so only the constant remains
+- $f(0, 0) = \dfrac{1}{2 \pi \sqrt{0.75}} \approx \dfrac{1}{5.44} \approx 0.184$
+- and $f(1, 1) \approx 0.0944$: the point $(1, 1)$ is further from the center, along the direction of the correlation
 - each component on its own is standard normal
 
 ## Relations

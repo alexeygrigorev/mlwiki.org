@@ -18,17 +18,20 @@ last_updated: 2026-12-25
 | **Mean** | $E[X] = \dfrac{\alpha x_m}{\alpha - 1}$ for $\alpha > 1$, does not exist for $\alpha \leqslant 1$ |
 | **Variance** | $\text{Var}(X) = \dfrac{\alpha x_m^2}{(\alpha - 1)^2 (\alpha - 2)}$ for $\alpha > 2$, infinite for $\alpha \leqslant 2$ |
 
-The Pareto distribution describes values with a heavy right tail: incomes, city sizes, file sizes. Most values are close to the minimum $x_m$, but very large values still occur with a probability that is not small. It is the distribution behind the 80/20 rule.
+Note: this is the Pareto distribution, not Pareto dominance from decision theory.
 
-The shape $\alpha$ controls the tail. Small $\alpha$ means a heavier tail. For small $\alpha$ even the mean does not exist.
+- $X \sim \text{Pareto}(x_m, \alpha)$
+- values with a heavy right tail: incomes, city sizes, file sizes
+- most values are close to the minimum $x_m$, but very large values still occur
+- it is the distribution behind the 80/20 rule
+- $\alpha$ controls the tail: small $\alpha$ -- a heavier tail
+- for small $\alpha$ even the mean does not exist
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{\alpha x_m^{\alpha}}{x^{\alpha + 1}}$ for $x \geqslant x_m$
 - $f(x) = 0$ for $x < x_m$
 - the largest density is at $x = x_m$, and it falls as a power of $x$
 - the tail probability is $P(X > x) = \left(\dfrac{x_m}{x}\right)^{\alpha}$ for $x \geqslant x_m$
-
-- a [random variable](Random_Variable) with this distribution is written as $X \sim \text{Pareto}(x_m, \alpha)$
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
 - $F(x) = 1 - \left(\dfrac{x_m}{x}\right)^{\alpha}$ for $x \geqslant x_m$
@@ -40,7 +43,12 @@ The shape $\alpha$ controls the tail. Small $\alpha$ means a heavier tail. For s
 - $\text{Var}(X) = \dfrac{\alpha x_m^2}{(\alpha - 1)^2 (\alpha - 2)}$ for $\alpha > 2$, and infinite for $\alpha \leqslant 2$
 - in general $E[X^n]$ is finite only for $n < \alpha$
 
-<!-- CALCULATOR SLOT -->
+*Proof* for the expected value:
+- $E[X] = \int_{x_m}^{\infty} x \dfrac{\alpha x_m^{\alpha}}{x^{\alpha + 1}} dx = \alpha x_m^{\alpha} \int_{x_m}^{\infty} x^{- \alpha} dx$
+- the integral converges only for $\alpha > 1$, and then it is $\dfrac{x_m^{1 - \alpha}}{\alpha - 1}$
+- thus $E[X] = \alpha x_m^{\alpha} \cdot \dfrac{x_m^{1 - \alpha}}{\alpha - 1} = \dfrac{\alpha x_m}{\alpha - 1}$
+
+<!-- calculator pending component: type=pareto is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
 Take $x_m = 1$ and $\alpha = 2$. Then:

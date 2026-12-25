@@ -18,28 +18,38 @@ last_updated: 2026-12-25
 | **Mean** | $E[X] = \exp\left(\mu + \dfrac{\sigma^2}{2}\right)$ |
 | **Variance** | $\text{Var}(X) = \left[\exp(\sigma^2) - 1\right] \exp\left(2 \mu + \sigma^2\right)$ |
 
-A [random variable](Random_Variable) $X$ has the log-normal distribution when $\ln X$ has the [Normal Distribution](Normal_Distribution). So $X$ is always positive. The parameters $\mu$ and $\sigma$ are the mean and the standard deviation of $\ln X$, not of $X$ itself.
-
-The distribution is right-skewed, with a long right tail. It appears when a value is the product of many small positive factors, for example incomes, prices and sizes of particles.
+- $X$ has the log-normal distribution when $\ln X$ has the [Normal Distribution](Normal_Distribution)
+- so $X$ is always positive
+- $\mu$ and $\sigma$ are the mean and the standard deviation of $\ln X$, not of $X$ itself
+- right-skewed, with a long right tail
+- appears when a value is a product of many small positive factors: incomes, prices, sizes of particles
+- $X \sim \text{Lognormal}(\mu, \sigma^2)$
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{1}{x \sigma \sqrt{2 \pi}} \exp\left(-\dfrac{(\ln x - \mu)^2}{2 \sigma^2}\right)$ for $x > 0$
 - $f(x) = 0$ for $x \leqslant 0$
 - the median is $e^{\mu}$, the mode is $\exp(\mu - \sigma^2)$
 
-- a [random variable](Random_Variable) with this distribution is written as $X \sim \text{Lognormal}(\mu, \sigma^2)$
-
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
 - $F(x) = \Phi\left(\dfrac{\ln x - \mu}{\sigma}\right)$ for $x > 0$, where $\Phi$ is the CDF of the standard [Normal Distribution](Normal_Distribution)
 - also $F(x) = \dfrac{1}{2}\left[1 + \text{erf}\left(\dfrac{\ln x - \mu}{\sigma \sqrt{2}}\right)\right]$
 - $F(x) = 0$ for $x \leqslant 0$
+- it is just the normal CDF applied to $\ln x$: $F(x) = P(X \leqslant x) = P(\ln X \leqslant \ln x)$
 
 ### Moments
 - $E[X] = \exp\left(\mu + \dfrac{\sigma^2}{2}\right)$
 - $\text{Var}(X) = \left[\exp(\sigma^2) - 1\right] \exp\left(2 \mu + \sigma^2\right)$
 - $E[X]$ is larger than the median $e^{\mu}$ because of the right tail
 
-<!-- CALCULATOR SLOT -->
+*Proof* for the expected value:
+- $E[X] = E[e^{Y}]$, where $Y$ is normal with mean $\mu$ and variance $\sigma^2$
+- $E[e^{Y}]$ is the moment generating function of $Y$ at $1$
+- for a normal variable it is $\exp\left(\mu + \dfrac{\sigma^2}{2}\right)$, thus $E[X] = \exp\left(\mu + \dfrac{\sigma^2}{2}\right)$
+
+In R:
+- `rlnorm(n, meanlog = mu, sdlog = sigma)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
+
+<!-- calculator pending component: type=lognormal is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
 Take $\mu = 0$ and $\sigma = 1$. Then:
