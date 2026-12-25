@@ -7,8 +7,14 @@ tags:
 title: Decision Tree (Data Mining)
 ---
 ## Decision Tree
-This is a classification method used in [Machine Learning](Machine_Learning) and [Data Mining](Data_Mining) that is based on [Tree](Tree)s
-- not to confuse with [Decision trees](Decision_Tree) in [Decision Analysis](Decision_Analysis): [Decision Tree (Decision Theory)](Decision_Tree_%28Decision_Theory%29)
+A decision tree is a [Machine Learning](Machine_Learning) model that predicts the class (or the value) of an instance by following a sequence of simple tests on its attributes, arranged as a [Tree](Tree):
+- internal nodes are tests on one attribute (e.g. "age < 5")
+- edges are the outcomes of the test
+- leaves are the predictions
+
+The tree is learned from training data by recursive splitting: at each node, the algorithm tries the candidate splits and keeps the one that makes the resulting subsets the most "pure" -- usually the split with the highest [Information Gain](Information_Gain), i.e. the largest drop in entropy or in the Gini index. Splitting continues until a stopping rule fires; a fully grown tree typically [overfits](Overfitting), so in practice the tree is pruned (see the [Overfitting](Overfitting) section below).
+
+- not to confuse with decision trees in [Decision Analysis](Decision_Analysis), where a tree represents decisions rather than data: [Decision Tree (Decision Theory)](Decision_Tree_%28Decision_Theory%29)
 
 
 ### [Rule-Based Classifier](Rule-Based_Classifier)s
