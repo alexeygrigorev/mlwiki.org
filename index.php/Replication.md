@@ -79,5 +79,24 @@ THEN INSERT INTO PosDelta (SELECT * FROM INSERTED);
 - eventually apply them to the secondary copies
 
 
+## Properties / guarantees
+Reasons for doing replication:
+- reliability
+- scaling
+- load balancing
+
+
+## Trade-offs
+- sync (commit waits for $S$): no lost commits; $S$ down => commit blocked; latency = network round trip
+- async ($S$ gets updates later, from the log): commit is local and fast; lag window => stale reads on $S$; $P$ dies in the window => committed updates never reach $S$
+- $k$ copies: $k$ x storage, update is sent $k-1$ times
+
+
+## See also
+- [Distributed Databases](Distributed_Databases)
+- [Eventual Consistency](Eventual_Consistency)
+- [Consistency (databases)](Consistency_%28databases%29)
+
+
 ## Sources
 - [Advanced Databases (ULB)](Advanced_Databases_%28ULB%29)

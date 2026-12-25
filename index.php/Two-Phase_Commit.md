@@ -32,6 +32,16 @@ A way to ensure [consistency](Consistency_(databases)) in a [distributed system]
 1. Coordinator: commit
 
 
+## Properties / guarantees
+- atomicity: either all subordinates commit the transaction, or none of them
+  - because "commit" is sent only when everybody answered "ready", and "ready" means: the update is already in the [log](Database_Transaction_Log), commit is possible at any moment later
+- durability of the decision is via the logs, not via memory
+
+## Trade-offs
+- the protocol is blocking: coordinator crashes in the middle => subordinates with "ready" votes wait with locks taken, they cannot abort or commit on their own
+- latency: prepare round + decision round for each transaction
+
+
 ## See also
 - [ACID](ACID): [Consistency (databases)](Consistency_%28databases%29) and [Durability (databases)](Durability_%28databases%29)
 

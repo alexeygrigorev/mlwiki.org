@@ -50,5 +50,18 @@ Main challenge: distinguish between full stop dot and dot in abbreviations
 - etc
 
 
+## Applications
+Applications
+- first step of indexing documents in a search engine
+- training and applying language models
+- counting word frequencies
+- and of basically every later step that works on words or sentences
+
+
+## See also
+- [Text Normalization](Text_Normalization)
+- [Stop Words](Stop_Words)
+
+
 ## Sources
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)

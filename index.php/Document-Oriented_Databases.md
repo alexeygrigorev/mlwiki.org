@@ -45,6 +45,18 @@ Categorizing
 Most XML databases are Document-Oriented 
 
 
+## Worked example
+Example: one document per order
+- {order number, customer, items: [{name, price, quantity}, ...]}
+- next order: extra field "discount code", no address field (pickup) -- same collection
+- one lookup = whole order; no orders x items join
+
+## Properties / guarantees
+document read / written as one unit; same fields for all documents of a collection are usually not enforced
+## Trade-offs
+data repeated in many documents (customer address in every order) = many updates on change; totals over all documents need aggregation / scan, not joins
+
+
 ## Sources
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)
 - [Document-oriented database (wikipedia)](http://en.wikipedia.org/wiki/Document-oriented_database)

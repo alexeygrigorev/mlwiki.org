@@ -219,6 +219,23 @@ Explorer: put in counts, set α. Get the smoothed probability of each word and t
 
 {% include tfidf-explorer.html mode="smoothing" title="Smoothing Explorer" %}
 
+## Worked example
+- document "cat cat dog": $c(\text{cat}) = 2$, $c(\text{dog}) = 1$, 3 tokens in total
+- $V$ = {cat, dog, bird, fish}, $|V| = 4$
+- ML: $P(\text{bird}) = 0/3 = 0$ => $P(Q \mid D) = 0$ for any $Q$ with "bird"
+- add-one: $P(w) = \cfrac{c(w) + 1}{3 + |V|} = \cfrac{c(w)+1}{7}$
+  - cat $3/7 \approx 0.43$; dog $2/7 \approx 0.29$; bird, fish $1/7 \approx 0.14$
+- order preserved, zeros gone
+
+## Applications
+- LM for IR: rank by $P(Q \mid D)$
+- classification: unseen word in a class $\ne$ class impossible
+
+
+## See also
+- [Statistical Language Models](Statistical_Language_Models)
+- [TF-IDF](TF-IDF)
+
 
 ## References
 - Chen, Stanley F., and Joshua Goodman. "An empirical study of smoothing techniques for language modeling." 1996 [and 1999 [link](http://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf)(http://arxiv.org/pdf/cmp-lg/9606011.pdf]).

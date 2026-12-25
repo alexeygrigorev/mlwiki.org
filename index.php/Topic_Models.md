@@ -34,5 +34,21 @@ There are two types of Topic Modeling techniques:
 - Latent Dirichlet Allocation
 
 
+## Worked example
+- $P(T_1 \mid D) = 0.8$, $P(T_2 \mid D) = 0.2$
+- $P(\text{cat} \mid T_1) = 0.1$, $P(\text{cat} \mid T_2) = 0.01$
+- $P(\text{cat} \mid D) = \sum_j P(\text{cat} \mid T_j) \, P(T_j \mid D) = 0.8 \cdot 0.1 + 0.2 \cdot 0.01 = 0.082$
+
+## Applications
+- collections by subject; browsing / search through topics
+- recommendations: similar $P(T_j \mid D_i)$ mixture
+- $P(T_j \mid D_i)$ as classification features
+
+
+## See also
+- [Probabilistic LSA](Probabilistic_LSA)
+- [Latent Semantic Analysis](Latent_Semantic_Analysis)
+
+
 ## Sources
 - Aggarwal, Charu C., and ChengXiang Zhai. "A survey of text clustering algorithms." Mining Text Data. Springer US, 2012. [link](http://ir.nmu.org.ua/bitstream/handle/123456789/144935/d1784ebed3eab2708026b202b2b65309.pdf?sequence=1#page=90)

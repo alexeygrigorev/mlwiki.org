@@ -52,6 +52,23 @@ If a system is partition-tolerant, then it can continue to operate even in prese
 - historical example: DNS
 - databases: Memcache, [CouchDB](CouchDB)
 
+## Worked example
+- one data item, copies on nodes A and B
+1. client writes a new value to A: ok
+2. network between A and B breaks: B still has the old value
+3. another client reads the item from B
+
+Two options only:
+- B returns the old value: available + partition tolerant, but copies disagree, i.e. no consistency
+- B refuses to answer until A is reachable: copies never disagree, but the read fails, i.e. no availability
+
+A third option does not exist: B cannot return the new value, it never received it
+
+## Trade-offs
+- consistency given up during a partition => conflicts have to be resolved when the partition heals (version vectors, last-write-wins, ...); application code must tolerate stale reads
+- availability given up during a partition => reasoning is simpler, but reads/writes fail while the network is broken, also on nodes which are still up
+
+
 ## See also
 - [Consistency (databases)](Consistency_%28databases%29)
 - [BASE](BASE)

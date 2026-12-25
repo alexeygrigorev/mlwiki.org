@@ -71,6 +71,27 @@ Calculator below. Set the nodes, the keys and the virtual nodes per node. See th
 
 {% include quorum-calculator.html mode="hashing" title="Consistent Hashing Calculator" %}
 
+## Worked example
+- ring 0..99: $S_1 = 10$, $S_2 = 40$, $S_3 = 75$
+- key -> 1st server at / after the key; $> 75$ -> wrap to $S_1$
+- 5 -> $S_1$, 20 -> $S_2$, 50 -> $S_3$, 80 -> $S_1$, 95 -> $S_1$
+- new server $S_4 = 60$: 50 moves $S_3 \to S_4$, others stay
+- cf. $k \bmod N$: $N$ 3 -> 4 remaps most keys
+
+## Properties / guarantees
+- add / remove: $\approx 1/N$ of keys move (one segment)
+- no directory: owner = computed from the ring
+
+## Trade-offs
+- segments of unequal size => load is uneven; virtual nodes against it, at the price of more ring entries
+
+
+## See also
+- [Distributed Databases](Distributed_Databases)
+- [Hash Function](Hash_Function)
+- [Replication](Replication)
+
+
 ## Sources
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)
 - Amazon's Dynamo paper [link](http://s3.amazonaws.com/AllThingsDistributed/sosp/amazon-dynamo-sosp2007.pdf)

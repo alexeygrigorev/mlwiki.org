@@ -18,3 +18,19 @@ Any automatic WSD algorithm does at least the following:
 
 If we link all words and concepts, we'll get a *Semantic Network*
 - for example, [WordNet](WordNet) is such a network
+
+## How it works
+- input: word + its sentence; output: one sense from the repository
+- knowledge-based: overlap between the context and the definition / examples of each sense; largest overlap wins
+- supervised: training sentences with senses marked; features = neighbouring words
+- unsupervised: cluster occurrences; cluster = sense, repository is not needed
+
+## Applications
+- IR: query word -> documents with the intended sense only
+- machine translation: translation depends on the sense
+- classification: senses instead of raw words as features (less ambiguous)
+
+
+## See also
+- [WordNet](WordNet)
+- [Lexical Semantics](Lexical_Semantics)

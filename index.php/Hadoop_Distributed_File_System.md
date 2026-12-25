@@ -56,5 +56,26 @@ We need to make sure that all the replicas contain the same data (i.e. they are 
 <img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/DFS.png" alt="Image">
 
 
+## Worked example
+- file 128 MB, blocks of 64 MB => $b_1, b_2$
+- $b_1$ -> 3 data nodes (chosen by the name node): client -> 1st node -> 2nd -> 3rd, a copy per node
+- read of $b_1$: name node -> list of 3 nodes; client reads one of them, e.g. the closest
+- 1 node with a copy of $b_1$ is down => read from the other 2
+
+## Properties / guarantees
+- block survives while >= 1 copy is alive
+- consistency of copies: one pipeline writes them in one order
+
+## Trade-offs
+- name node: single point of failure + metadata in memory => # files is limited
+- appends only, no random access (see "not a DBS" above)
+
+
+## See also
+- [Hadoop](Hadoop)
+- [MapReduce](MapReduce)
+- [Replication](Replication)
+
+
 ## Sources
 - [Web Intelligence and Big Data (coursera)](Web_Intelligence_and_Big_Data_%28coursera%29)

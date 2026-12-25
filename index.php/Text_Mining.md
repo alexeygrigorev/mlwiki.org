@@ -25,3 +25,22 @@ Properties of textual data
   - so need to normalize
 
 - Berry, Michael W., Susan T. Dumais, and Gavin W. O'Brien. "Using linear algebra for intelligent information retrieval." (1995). [http://machinelearningtext.pbworks.com/w/file/fetch/47378285/lsiPaper_ut-cs-94-270.pdf]
+
+## How it works
+1. text processing first: tokenization, normalization, stop words removal
+2. document representation: e.g. a vector of term weights, or a probability distribution over words
+3. then usual data mining on this representation:
+   - classification: documents -> known categories
+   - clustering: group similar documents
+   - extraction: terms, names, relations
+
+## Applications
+- classification of incoming documents and messages
+- grouping news articles / papers by topic
+- term and named entity extraction from large collections
+- search in collections too large to read
+
+
+## See also
+- [Information Retrieval](Information_Retrieval)
+- [Topic Models](Topic_Models)

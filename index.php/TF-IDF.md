@@ -151,6 +151,31 @@ Explorer: edit the documents and the query. It computes tf, idf and tf-idf for t
 
 {% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
 
+## Worked example
+- $d_1$ = "cat sat cat", $d_2$ = "dog sat", $d_3$ = "cat dog bird", $N = 3$
+- idf as above: $\text{idf}(w) = \log \frac{N + 1}{\text{df}(w)}$
+- "cat" is in $d_1$ and $d_3$: df = 2, idf = $\log(4/2)$ = 0.693
+- "bird" is only in $d_3$: df = 1, idf = $\log(4/1)$ = 1.386
+- "dog" and "sat": df = 2, idf = 0.693 as well
+
+tf-idf values:
+- $\text{tf-idf}(\text{cat}, d_1) = 2 \cdot 0.693 = 1.386$
+- $\text{tf-idf}(\text{cat}, d_3) = 1 \cdot 0.693 = 0.693$
+- $\text{tf-idf}(\text{bird}, d_3) = 1 \cdot 1.386 = 1.386$
+
+i.e. rare "bird" in $d_3$ gets the same weight as "cat" repeated twice in $d_1$
+
+## Applications
+- ranking documents by a query
+- features for document classification / clustering
+- keyword extraction: terms with highest tf-idf describe the document best
+
+
+## See also
+- [Vector Space Models](Vector_Space_Models)
+- [Probabilistic Retrieval Model](Probabilistic_Retrieval_Model)
+- [Smoothing for Language Models](Smoothing_for_Language_Models)
+
 
 ## Sources
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)

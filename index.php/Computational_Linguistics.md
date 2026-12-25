@@ -27,6 +27,16 @@ NLP
 
 
 
+## Applications
+Applications. Computational linguistics provides the analysis methods that NLP applications are built on: grammars and parsers for sentence structure, models of word meaning, and descriptions of how sounds, words and sentences are formed. The results are used in machine translation, speech recognition and synthesis, information retrieval, and dialogue systems.
+
+
+## See also
+- [NLP](NLP)
+- [Linguistic Models](Linguistic_Models)
+- [Lexical Semantics](Lexical_Semantics)
+
+
 ## Sources
 - http://www.coli.uni-saarland.de/~hansu/what_is_cl.html
 - http://en.wikipedia.org/wiki/Computational_linguistics
