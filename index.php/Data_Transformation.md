@@ -30,5 +30,10 @@ By replacing low-level values by higher level abstractions
 - By replacing the age of a customer by a value in { young, middleaged, senior } 
 
 
+## See Also
+- [Data Discretization](Data_Discretization)
+- [Data Cleaning](Data_Cleaning)
+- [Data Reduction](Data_Reduction)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

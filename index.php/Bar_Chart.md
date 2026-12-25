@@ -72,6 +72,12 @@ They can represent the information about the distribution better than proportion
 - e.g. <img src="http://habrastorage.org/files/14f/ab1/399/14fab1399fb444f58e33a7032a6bef82.png" alt="Image">
 
 
+## See Also
+- [Mosaic Plot](Mosaic_Plot)
+- [Histogram](Histogram)
+- [Plots](Plots)
+- [R Visualization Snippets](R_Visualization_Snippets)
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [Data Analysis (coursera)](Data_Analysis_%28coursera%29)

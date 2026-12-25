@@ -31,6 +31,11 @@ Results can be used for
 - Histograms and [Density Plot](Density_Plot)s
 
 
+## See Also
+- [Bivariate Analysis](Bivariate_Analysis)
+- [Descriptive Analysis](Descriptive_Analysis)
+- [Exploratory Data Analysis](Exploratory_Data_Analysis)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - http://en.wikipedia.org/wiki/Univariate_analysis

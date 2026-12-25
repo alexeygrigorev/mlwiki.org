@@ -31,3 +31,8 @@ Example:
 - and a *block* - is a group of similar experimental units
 
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
+
+## See Also
+- [Quantitative Variables](Quantitative_Variables)
+- [Types of Variables](Types_of_Variables)
+- [Bar Chart](Bar_Chart)

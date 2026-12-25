@@ -41,5 +41,10 @@ mosaicplot(tab2, col=c('yellow2', 'skyblue2'),
 <img src="http://habrastorage.org/files/afd/8ce/0b7/afd8ce0b7f3d4f71ad86a07b56d3a098.png" alt="Image">
 
 
+## See Also
+- [Bar Chart](Bar_Chart)
+- [Contingency Table](Contingency_Table)
+- [Plots](Plots)
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

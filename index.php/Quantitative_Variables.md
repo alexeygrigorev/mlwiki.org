@@ -22,3 +22,8 @@ And we could create
 Scatterplot
 Dotplot 
 etc etc
+
+## See Also
+- [Categorical Variables](Categorical_Variables)
+- [Types of Variables](Types_of_Variables)
+- [Summary Statistics](Summary_Statistics)

@@ -120,6 +120,12 @@ qqnormsim(fdims$wgt)
 Most likely not normal 
 
 
+## See Also
+- [Histogram](Histogram)
+- [Density Plot](Density_Plot)
+- [Box Plot](Box_Plot)
+- [Scatter Plot](Scatter_Plot)
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
 - https://en.wikipedia.org/wiki/Q-Q_plot

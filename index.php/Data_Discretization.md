@@ -37,5 +37,10 @@ Uses entropy to find the best way to split your data
 
 
 
+## See Also
+- [Data Transformation](Data_Transformation)
+- [Categorical Variables](Categorical_Variables)
+- [Quantitative Variables](Quantitative_Variables)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

@@ -58,5 +58,10 @@ summarizing by columns or rows
 - <code>colSums</code>, <code>colMeans</code>
 
 
+## See Also
+- [Descriptive Analysis](Descriptive_Analysis)
+- [Exploratory Data Analysis](Exploratory_Data_Analysis)
+- [Handling Missing Values](Handling_Missing_Values)
+
 ## Source
 - [Data Analysis (coursera)](Data_Analysis_%28coursera%29)

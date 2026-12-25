@@ -33,6 +33,8 @@ Other techniques:
 
 ## See Also
 - [Bivariate Analysis](Bivariate_Analysis)
+- [Data Transformation](Data_Transformation)
+- [Data Cleaning](Data_Cleaning)
 
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

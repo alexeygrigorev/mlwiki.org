@@ -37,6 +37,11 @@ In this case, descriptive statistics include:
 
 
 
+## See Also
+- [Univariate Analysis](Univariate_Analysis)
+- [Bivariate Analysis](Bivariate_Analysis)
+- [Summarizing Data](Summarizing_Data)
+
 ## Sources
 - http://en.wikipedia.org/wiki/Descriptive_statistics
 - [Descriptive Statistics lecture](http://www.pitt.edu/~super1/lecture/lec0421/index.htm)

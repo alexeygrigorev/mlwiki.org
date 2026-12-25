@@ -43,6 +43,11 @@ lines(densF, lwd=3, col="orange")
 ```
 
 
+## See Also
+- [Histogram](Histogram)
+- [Box Plot](Box_Plot)
+- [Plots](Plots)
+
 ## Links
 - http://en.wikipedia.org/wiki/Density_estimation
 
