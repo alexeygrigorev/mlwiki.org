@@ -1,0 +1,106 @@
+<section class="ra-evaluator" data-ra-evaluator data-config='{"preset":"join"}'>
+  <style>
+    .ra-evaluator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .ra-evaluator label{display:block;margin:.4em 0}
+    .ra-evaluator textarea,.ra-evaluator input[type=text]{width:100%;box-sizing:border-box}
+    .ra-evaluator .ra-cols{display:flex;gap:1em;flex-wrap:wrap}
+    .ra-evaluator .ra-cols>div{flex:1 1 16em}
+    .ra-evaluator table{border-collapse:collapse;margin:.5em 0}
+    .ra-evaluator th,.ra-evaluator td{border:1px solid #ccc;padding:.2em .6em;text-align:left}
+    .ra-evaluator .ra-error{color:#a00;white-space:pre-wrap}
+    .ra-evaluator .ra-out-expr{font-weight:bold}
+  </style>
+
+  <div class="ra-cols">
+    <div>
+      <h3>R</h3>
+      <label>Schema <input class="ra-r-schema" type="text" value="A, B"></label>
+      <label>Tuples (one per line, comma-separated)
+        <textarea class="ra-r-rows" rows="4">1, 2
+3, 4</textarea>
+      </label>
+    </div>
+    <div>
+      <h3>S</h3>
+      <label>Schema <input class="ra-s-schema" type="text" value="B, D"></label>
+      <label>Tuples (one per line, comma-separated)
+        <textarea class="ra-s-rows" rows="4">2, 6
+3, 7
+4, 9</textarea>
+      </label>
+    </div>
+  </div>
+
+  <label>Operation
+    <select class="ra-op">
+      <option value="select">σ Selection</option>
+      <option value="project">π Projection</option>
+      <option value="rename">ρ Renaming</option>
+      <option value="union">∪ Union</option>
+      <option value="intersect">∩ Intersection</option>
+      <option value="difference">− Difference</option>
+      <option value="product">× Cartesian product</option>
+      <option value="join" selected>⋈ Natural join</option>
+    </select>
+  </label>
+
+  <div class="ra-unary">
+    <label>Relation
+      <select class="ra-source">
+        <option value="R">R</option>
+        <option value="S">S</option>
+      </select>
+    </label>
+  </div>
+  <div class="ra-binary">
+    <label>Left relation
+      <select class="ra-left">
+        <option value="R">R</option>
+        <option value="S">S</option>
+      </select>
+    </label>
+    <label>Right relation
+      <select class="ra-right">
+        <option value="R">R</option>
+        <option value="S" selected>S</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="ra-param-condition">
+    <label>Condition for σ (e.g. A ≥ 3, or B = C ∧ A &lt; 5)
+      <input class="ra-cond" type="text" value="A ≥ 3">
+    </label>
+  </div>
+  <div class="ra-param-attrs">
+    <label>Attributes for π (comma-separated)
+      <input class="ra-attrs" type="text" value="A, C">
+    </label>
+  </div>
+  <div class="ra-param-prefix">
+    <label>Prefix for ρ
+      <input class="ra-prefix" type="text" value="T">
+    </label>
+  </div>
+
+  <p><button class="ra-apply" type="button">Apply</button></p>
+  <p class="ra-out-expr" aria-live="polite"></p>
+  <div class="ra-out" aria-live="polite"></div>
+  <p class="ra-error" aria-live="polite"></p>
+
+  <noscript>
+    <div class="ra-fallback">
+      <ul>
+        <li>σ Selection: outputs all tuples of $R$ that satisfy a certain condition $\theta$.</li>
+        <li>π Projection: outputs only specified attributes $A_1, ..., A_n$ of $R$; for set-based projection there are no duplicates in the output.</li>
+        <li>∪ Union: both relations must have the same schema; the result contains elements that are in $R_1$ or in $R_2$.</li>
+        <li>∩ Intersection: both relations must have the same schema; the result contains elements that are in $R_1$ and in $R_2$.</li>
+        <li>− Difference: both relations must have the same schema; the result contains elements that are in $R_1$ but not in $R_2$.</li>
+        <li>× Cartesian product: each tuple in $R_1$ concatenated with each tuple in $R_2$; $R_1$ and $R_2$ must have disjoint schema.</li>
+        <li>⋈ Natural join: if the relations have attributes in common, tuples with same values are matched; if they don't have attributes in common, the result is the same as $R \times S$.</li>
+        <li>ρ Renaming: produces a new relation with $\text{prefix.}$ appended to all attributes.</li>
+      </ul>
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/ra-evaluator.js' | relative_url }}" defer></script>

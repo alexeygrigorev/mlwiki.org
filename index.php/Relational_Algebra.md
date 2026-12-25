@@ -543,6 +543,11 @@ $ (set semantics)
 <!-- Main: Translating SQL to Relational Algebra -->
 
 
+## Interactive: Evaluate Expressions
+R starts as (1, 2), (3, 4) over A, B and S as (2, 6), (3, 7), (4, 9) over B, D, and both are editable.
+
+{% include ra-evaluator.html %}
+
 ## See Also
 
 - [Translating SQL to Relational Algebra](Translating_SQL_to_Relational_Algebra)
