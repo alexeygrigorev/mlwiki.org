@@ -144,7 +144,10 @@ This is known as the **Cramer's Rule**
 This is known as not very practical method for computing the inverse or for solving the system
 - some more computationally efficient methods are [Gaussian Elimination](Gaussian_Elimination) (= [LU Decomposition](LU_Decomposition))
 
-
+## See Also
+- [Determinants](Determinants)
+- [System of Linear Equations](System_of_Linear_Equations)
+- [Gaussian Elimination](Gaussian_Elimination)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

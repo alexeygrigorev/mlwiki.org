@@ -217,6 +217,13 @@ Which makes sense: because we already computed the vectors for last $n - k$ eige
 ## Double-Shift Strategy
 Maybe later
 
+## See Also
+- [QR Algorithm Improvements](QR_Algorithm_Improvements)
+- [Inverse Iteration](Inverse_Iteration)
+- [Householder Transformation](Householder_Transformation)
+- [Givens Transformation](Givens_Transformation)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+
 ## Sources
 - http://www.aip.de/groups/soe/local/numres/bookcpdf/c11-3.pdf
 - https://www.math.kth.se/na/SF2524/matber15/qrmethod.pdf

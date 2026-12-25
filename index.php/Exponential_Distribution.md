@@ -15,6 +15,10 @@ The exponential distribution is a continuous probability distribution that descr
 
 - $F(X) = \int_{-\infty}^{x} f(x) dx = \int_{-\infty}^{0} 0 dx + \lambda \int_{0}^{x} e^{-\lambda x} dx = 1 - e^{-\lambda x}$
 
+### Cumulative Distribution Function
+- $F(x) = 1 - e^{-\lambda x}$ for $x \geqslant 0$, and $F(x) = 0$ for $x < 0$
+- so $P(X \leqslant x) = 1 - e^{-\lambda x}$: in the example below, $P(X \leqslant 1) = 1 - e^{-0.5} \approx 0.39$
+
 ### Moments
 - $\mathbb{E}[X] = \frac{1}{\lambda}$
 - $\text{Var}(X) = \frac{1}{\lambda^2}$
@@ -22,3 +26,8 @@ The exponential distribution is a continuous probability distribution that descr
 
 ### Example
 Customers arrive at a shop at a rate of $\lambda = 0.5$ per minute. The expected waiting time for the next customer is $\mathbb{E}[X] = 1 / \lambda = 2$ minutes, and the probability that the next customer arrives within one minute is $P(X \leqslant 1) = 1 - e^{-0.5} \approx 0.39$.
+
+## Relations
+- the [Geometric Distribution](Geometric_Distribution) is its discrete analogue: it counts the trials until the first event, the exponential distribution measures the time until it
+- it is the distribution of the waiting time between events of a [Poisson Process](Poisson_Process)
+- the sum of independent exponential variables with the same rate $\lambda$ follows the Erlang distribution (a special case of the gamma distribution), and the exponential distribution itself is its case with one term

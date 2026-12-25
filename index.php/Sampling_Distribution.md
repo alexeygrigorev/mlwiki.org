@@ -30,6 +30,9 @@ Experiment:
 
 The probability [distribution](Distributions) of all the possible values of an estimator is it's *sampling distribution*.
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- the [cumulative distribution function](Cumulative_Distribution_Function) of a sampling distribution gives the probability that the estimate does not exceed a value: $F(t) = P(\hat\theta \leqslant t)$
+- it is what standard errors and [confidence intervals](Confidence_Intervals) are computed from: e.g. for a sample proportion it is the rescaled cumulative function of the [Binomial Distribution](Binomial_Distribution)
 
 ### Unbiased estimation
 In our coin flipping example
@@ -80,6 +83,9 @@ For data, unbiased variance is
 - $\text{Var}(X) = \cfrac{1}{n-1} \sum (X_i - \bar{X})^2$ (unbiased)
 - not $\text{Var}(X) = \cfrac{1}{n} \sum (X_i - \bar{X})^2$ (biased)
 
+## Relations
+- it is a distribution like any other - of the estimator instead of the data: e.g. the sampling distribution of a sample proportion is the rescaled [Binomial Distribution](Binomial_Distribution)
+- by the [Central Limit Theorem](Central_Limit_Theorem), the sampling distribution of the sample mean approaches the [Normal Distribution](Normal_Distribution) as the sample size grows, whatever the distribution of the data
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

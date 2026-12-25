@@ -186,7 +186,12 @@ This matrix is used for Matrix Diagonalization
 - Markov Chains and PageRank 
 - many many others
 
-
+## See Also
+- [Eigendecomposition](Eigendecomposition)
+- [Power Iteration](Power_Iteration)
+- [Inverse Iteration](Inverse_Iteration)
+- [Spectral Theorem](Spectral_Theorem)
+- [Determinants](Determinants)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

@@ -26,6 +26,9 @@ Using Bernoulli Formula, can calculate that
 $X \sim \text{Bin}(10, 0.5)$
 - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/binomial-distr-ex.png" alt="Image">
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- $F(k) = P(X \leqslant k) = \sum_{i=0}^{k} C_n^i \, p^i q^{n-i}$
+- there is no shorter closed form, so in practice it is computed from this sum (or from tables and software)
 
 ## Main Properties
 ### [Expected Value](Expected_Value)
@@ -201,7 +204,10 @@ A [Sampling Distribution](Sampling_Distribution) for a population mean follows t
 - see also [Binomial Proportion Confidence Intervals](Binomial_Proportion_Confidence_Intervals)
 - and [Binomial Proportion Test](Binomial_Proportion_Test)
 
-
+## Relations
+- it is the distribution of the sum of $n$ independent [Bernoulli Distribution](Bernoulli_Distribution) variables with the same $p$
+- the [Negative Binomial Distribution](Negative_Binomial_Distribution) answers the inverse question: instead of counting successes in a fixed number of trials, it counts the trials needed for a fixed number of successes
+- for large $n$ it is approximated by the [Normal Distribution](Normal_Distribution) (see Normal Approximation above), and for large $n$ with small $p$ by the Poisson distribution
 
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical Statistics -- 9th edition. Moscow: Vyssh. shk., 2003.

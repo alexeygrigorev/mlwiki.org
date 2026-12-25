@@ -146,8 +146,11 @@ F_{k+1} = F_{k+1} \\
 - thus $\lambda_1$ controls everything
 - and we can approximate $F_{100} \approx c_1 \lambda_1^{100}$
 
-
-
+## See Also
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+- [Schur Decomposition](Schur_Decomposition)
+- [Spectral Theorem](Spectral_Theorem)
+- [Similar Matrices](Similar_Matrices)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

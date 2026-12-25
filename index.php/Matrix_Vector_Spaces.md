@@ -82,7 +82,11 @@ How do we define the [inner product](Dot_Product)?
 - Element-wise: $\langle A, B \rangle = \sum_{ij} a_{ij} b_{ij}$
 - then the norm based on this product is $\|  A \|_F = \langle A, A \rangle$, it's called the [Frobenius Norm](Frobenius_Norm).
 
-
+## See Also
+- [Vector Spaces](Vector_Spaces)
+- [Matrix](Matrix)
+- [Frobenius Norm](Frobenius_Norm)
+- [Dot Product](Dot_Product)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

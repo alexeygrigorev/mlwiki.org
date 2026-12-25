@@ -15,5 +15,10 @@ Inverse Iteration is a method for finding an eigenvector of a matrix $A$ for a k
 
 It's used in the [QR Algorithm](QR_Algorithm) for computing the eigenvectors once the eigenvalues are approximated.
 
+## See Also
+- [Power Iteration](Power_Iteration)
+- [QR Algorithm](QR_Algorithm)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+
 ## Sources
 - [Numerical Recipes, ch. 11](http://www.aip.de/groups/soe/local/numres/bookcpdf/c11-3.pdf)

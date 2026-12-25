@@ -99,6 +99,11 @@ d & c
 - $P^{-1} = P^T$
 - thus $P^T P = P P^T = I$
 
+## See Also
+- [LU Decomposition](LU_Decomposition)
+- [Orthogonal Matrices](Orthogonal_Matrices)
+- [Matrix Multiplication](Matrix_Multiplication)
+- [Determinants](Determinants)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

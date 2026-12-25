@@ -55,6 +55,15 @@ There are many distributions:
 - with gap
   - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-gap.png" alt="Image">
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+For any distribution, the [cumulative distribution function](Cumulative_Distribution_Function) collects the probability up to a value $x$:
+- $F(x) = P(X \leqslant x)$ - the sum of the probability mass function, or the area under the density function, up to $x$
+- see [Distribution Function](Distribution_Function) for the definition and properties, and the page of each distribution below for its own $F(x)$
+
+## Relations
+Distributions are related to each other by special cases, limits and transformations, and these relations are listed on the page of each distribution:
+- e.g. the [Binomial Distribution](Binomial_Distribution) is the distribution of the sum of independent [Bernoulli Distribution](Bernoulli_Distribution) trials
+- and the [Geometric Distribution](Geometric_Distribution) is a special case of the [Negative Binomial Distribution](Negative_Binomial_Distribution)
 
 ## See Also
 - :Category:Distributions

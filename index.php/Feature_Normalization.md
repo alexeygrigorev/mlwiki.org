@@ -42,6 +42,10 @@ Example
 ## Usages
 - to help [Gradient Descent](Gradient_Descent) converge faster, typically normalize to $[-1, 1]$ 
 
+## See Also
+- [Covariance Matrix](Covariance_Matrix)
+- [Dot Product](Dot_Product)
+- [Frobenius Norm](Frobenius_Norm)
 
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

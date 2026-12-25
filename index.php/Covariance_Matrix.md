@@ -17,5 +17,11 @@ Usual way to compute is
 - given that $\mathbf a_i$ are columns of $\mathbf X$:
 - $C = \cfrac{1}{n-1}\mathbf X^T \mathbf X$
 
+## See Also
+- [Positive-Definite Matrices](Positive-Definite_Matrices)
+- [Symmetric Matrices](Symmetric_Matrices)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+- [Singular Value Decomposition](Singular_Value_Decomposition)
+
 ## Sources
 - http://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Mei.pdf

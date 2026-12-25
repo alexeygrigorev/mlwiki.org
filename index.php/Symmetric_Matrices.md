@@ -127,6 +127,12 @@ Identity and square diagonal matrices are symmetric
 ## Links
 - https://inst.eecs.berkeley.edu/~ee127a/book/login/l_sym_psd.html
 
+## See Also
+- [Spectral Theorem](Spectral_Theorem)
+- [Eigendecomposition](Eigendecomposition)
+- [Positive-Definite Matrices](Positive-Definite_Matrices)
+- [Orthogonal Matrices](Orthogonal_Matrices)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 - http://www.math.ucsd.edu/~njw/Teaching/Math271C/Lecture_03.pdf

@@ -25,8 +25,9 @@ NBD:
 - $p$ - probability of success, $q = 1 - p$ - probability of failure
 - pmf: $Pr(X = x) = C^{k-1}_{n-1} q^{n-k} p^{k}$
 
-
-
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- $F(x) = P(X \leqslant x) = \sum_{n=k}^{x} C_{n - 1}^{k - 1} \, q^{n-k} p^{k}$ - the sum of the pmf over all trial counts $n$ up to $x$
+- like the pmf, it has no shorter closed form and is computed from this sum
 
 ## Example
 ### Example 1
@@ -55,6 +56,10 @@ There are 10 sequences that lead to this outcome
   - this is the probability of observing $n-k$ failures and $k$ successes
 - there are ${n - 1 \choose k - 1}$  ways to pick these elements ($C_{n - 1}^{k - 1}$)
 
+## Relations
+- the [Geometric Distribution](Geometric_Distribution) is its special case with $k = 1$: the first success instead of the $k$-th
+- it is the distribution of the sum of $k$ independent [Geometric Distribution](Geometric_Distribution) variables with the same $p$
+- the [Binomial Distribution](Binomial_Distribution) answers the inverse question: a fixed number of trials with a random number of successes, instead of a fixed number of successes in a random number of trials
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

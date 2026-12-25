@@ -39,3 +39,8 @@ since we don't know $\lambda_n$ in advance - we can use some estimate, e.g. Rayl
 Note that because of the shifts, the order in which we get the eigenvalues may be different (see above)
 
 http://www.aip.de/groups/soe/local/numres/bookcpdf/c11-3.pdf
+
+## See Also
+- [QR Algorithm](QR_Algorithm)
+- [Inverse Iteration](Inverse_Iteration)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)

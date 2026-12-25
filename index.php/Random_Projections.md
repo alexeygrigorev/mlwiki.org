@@ -14,5 +14,11 @@ by Johnson-Lidenstrauss Lemma (see Achlioptas2003) know that
 - so let's do a very simple embedding
 - pick up a random subspace $S$ and project all data on $S$ 
 
+## See Also
+- [Dot Product](Dot_Product)
+- [Singular Value Decomposition](Singular_Value_Decomposition)
+- [Reduced Rank Approximation](Reduced_Rank_Approximation)
+- [Covariance Matrix](Covariance_Matrix)
+
 ## References
 - Achlioptas, Dimitris. "Database-friendly random projections: Johnson-Lindenstrauss with binary coins." 2003. [http://www.sciencedirect.com/science/article/pii/S0022000003000254]

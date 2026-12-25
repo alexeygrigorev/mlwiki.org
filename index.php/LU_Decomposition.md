@@ -35,6 +35,11 @@ $L$
 ### $LDU$
 We can go further and obtain factorization $A = LU = LDU^*$, where $D$ is diagonal. I.e. we factorize $U = DU^*$
 
+## See Also
+- [Gaussian Elimination](Gaussian_Elimination)
+- [Permutation Matrices](Permutation_Matrices)
+- [System of Linear Equations](System_of_Linear_Equations)
+- [Determinants](Determinants)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

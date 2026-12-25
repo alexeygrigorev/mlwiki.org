@@ -67,7 +67,15 @@ binomialDensity = dbinom(x,size=10,prob=0.5)
 round(binomialDensity,2)
 ```
 
-
+### p<code>name</code>: [Cumulative Distribution Function](Cumulative_Distribution_Function)
+Calculates the value of the [cumulative distribution function](Cumulative_Distribution_Function) $F(x) = P(X \leqslant x)$
+```
+pnorm(1.96)
+> 0.975
+pbinom(3, size=10, prob=0.5)
+> 0.1719
+```
+- together with q<code>name</code> (the inverse, quantiles) these are the functions used for p-values and [confidence intervals](Confidence_Intervals)
 
 ## [Sampling](Sampling)
 Function <code>sample</code> draws a random sample 
@@ -105,6 +113,9 @@ When we experiment, we typically want to reproduce it later
 - for that we can set the seed for PRG
 - <code>set.seed(12345)</code>
 
+## Relations
+- the four function families describe the same distribution from four sides: d<code>name</code> gives its density (or probability mass), p<code>name</code> its [cumulative distribution function](Cumulative_Distribution_Function), q<code>name</code> the inverse of the cumulative function, and r<code>name</code> draws samples from it
+- a simulated sample approximates the distribution it was drawn from: the empirical cumulative distribution of the sample approaches $F(x)$ as the sample grows
 
 ## Source
 - [Data Analysis (coursera)](Data_Analysis_%28coursera%29)

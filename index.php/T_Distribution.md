@@ -71,7 +71,14 @@ par(default.par)
 
 </details>
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- the $t$ cumulative distribution function has no closed form in elementary functions: its values are taken from tables or computed by software (in R: <code>pt</code>)
+- it is symmetric around 0: $F(-t) = 1 - F(t)$
 
+## Relations
+- as the degrees of freedom grow, it approaches the [Normal Distribution](Normal_Distribution): for $\text{df} \geqslant 30$ the two are already almost indistinguishable, and for $\text{df} \geqslant 100$ they practically coincide (see the comparison above)
+- with $\text{df} = 1$ it is the Cauchy distribution
+- the square of a $t$ variable with $\text{df}$ degrees of freedom follows the F distribution with $(1, \text{df})$ degrees of freedom
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

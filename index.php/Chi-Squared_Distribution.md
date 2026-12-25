@@ -25,5 +25,14 @@ title: Chi-Squared Distribution
 Visualization 
 - http://homepage.stat.uiowa.edu/~mbognar/applets/chisq.html
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- $F(x) = \cfrac{\gamma(\text{df}/2, \ x/2)}{\Gamma(\text{df}/2)}$ for $x \geqslant 0$, where $\gamma$ is the lower incomplete gamma function
+- for [Chi-Squared tests](Chi-Squared_Tests) usually only the upper tail $1 - F(x)$ is needed, and its values are taken from tables
+
+## Relations
+- it is the distribution of the sum of $\text{df}$ independent squared standard normal variables: $\chi^2 = Z_1^2 + \ldots + Z_{\text{df}}^2$
+- it is a special case of the gamma distribution, with shape $\text{df}/2$ and scale 2
+- the sample variance of a normal sample follows it in rescaled form: $(n - 1) s^2 / \sigma^2$ has the chi-squared distribution with $n - 1$ degrees of freedom
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

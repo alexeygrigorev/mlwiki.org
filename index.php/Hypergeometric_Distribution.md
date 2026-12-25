@@ -30,12 +30,19 @@ $P(X = m) = \frac{C_M^m \cdot C_{N - M}^{m - n}}{C_N^n}$
 
 This formula defines the *hypergeometric distribution*.
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+The cumulative distribution has no closed form and is computed by summing the probabilities above:
+- $F(m) = P(X \leqslant m) = \sum_{i=0}^{m} \cfrac{C_M^i \cdot C_{N - M}^{n - i}}{C_N^n}$
 
 ### Example
 Among 50 items, 20 are painted. Find the probability that out of 5 drawn items, 3 will be painted.
 
 - $N = 50, M = 20, n = 5, m = 3$
 - $P(X = 3) = \frac{C_{20}^3 \cdot C_{30}^2}{C_{50}^5} = 0.234$
+
+## Relations
+- when the population is large compared to the sample ($N \gg n$), drawing without replacement is almost the same as drawing with replacement, and the hypergeometric distribution is approximated by the [Binomial Distribution](Binomial_Distribution)
+- with several categories of items instead of two, it generalizes to the multivariate hypergeometric distribution - the without-replacement analogue of the [Multinomial Distribution](Multinomial_Distribution)
 
 ## See also
 - [Binomial Distribution](Binomial_Distribution)

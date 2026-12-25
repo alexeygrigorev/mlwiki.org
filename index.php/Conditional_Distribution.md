@@ -41,6 +41,10 @@ Conditional distribution of sex given handedness (handedness is fixed):
 
 Note that sum of all values for one fixed variable should be 1
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- the conditional cumulative distribution function fixes the condition and accumulates the conditional probabilities: $F_{X | Y}(x \, | \, y) = P(X \leqslant x \mid Y = y)$
+- for categorical variables it is the cumulative sum of the conditional distribution above, taken over the values of $X$ up to $x$
+
 ## Simpson's paradox
 *Simpson's paradox* is when the conditional distributions within subgroups can difer from condition distributions for combined observations. 
 
@@ -58,6 +62,10 @@ Age vs Marital Status
 
 possible to detect if correlation exists between the age and the marital status
 if some strong correlation exists it can be possible to remove one of these attributes when building a model 
+
+## Relations
+- it is obtained from the [Joint Distribution](Joint_Distribution) by dividing by the [Marginal Distribution](Marginal_Distribution) of the condition: $P(X = x \mid Y = y) = \cfrac{P(X = x, \ Y = y)}{P(Y = y)}$
+- [Bayes' Theorem](Bayes_Theorem) connects the two directions of conditioning: the distribution of $X$ given $Y$ with the distribution of $Y$ given $X$
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

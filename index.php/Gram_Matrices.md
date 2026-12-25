@@ -107,6 +107,11 @@ Also can see that both $R^T R$ and $R R^T$ have non-negative eigenvalues:
 - can see the same for $RR^T$: if $\mathbf u$ is its eigenvector and $\lambda$ is eigenvalue, then
 - $\|  R^T \mathbf u \|^2 = \lambda \| \mathbf u \|^2$
 
+## See Also
+- [Dot Product](Dot_Product)
+- [Matrix Multiplication](Matrix_Multiplication)
+- [Singular Value Decomposition](Singular_Value_Decomposition)
+- [Positive-Definite Matrices](Positive-Definite_Matrices)
 
 ## Sources
 - other inner-wiki pages

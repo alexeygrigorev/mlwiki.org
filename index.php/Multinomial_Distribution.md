@@ -18,6 +18,10 @@ $P(X_1 = x_1, \ldots, X_k = x_k) = \cfrac{n!}{x_1! \cdots x_k!} \cdot p_1^{x_1} 
 
 Example: roll a fair die 10 times. The probability of getting exactly two 6s, three 5s and five other outcomes is $\cfrac{10!}{2! \cdot 3! \cdot 5!} \cdot \left( \cfrac{1}{6} \right)^2 \cdot \left( \cfrac{1}{6} \right)^3 \cdot \left( \cfrac{5}{6} \right)^5 = 2520 \cdot \cfrac{1}{7776} \cdot 0.402 \approx 0.13$.
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+There is no closed form: the cumulative distribution is the sum of the probability mass function over all count vectors that do not exceed the given one,
+- $F(x_1, \ldots, x_k) = P(X_1 \leqslant x_1, \ldots, X_k \leqslant x_k) = \sum_{y_1 \leqslant x_1} \cdots \sum_{y_k \leqslant x_k} P(X_1 = y_1, \ldots, X_k = y_k)$, where the counts $y_i$ sum to $n$
+- in practice the marginal cumulative distributions are used instead: each single count $X_i$ follows a [Binomial Distribution](Binomial_Distribution)
 
 ## Maximum Likelihood Estimator
 - consider log likelihood function: $\log P(D \mid \theta) = \sum_{w \in V} c(w, D) \, \log P(w \mid \theta)$ 
@@ -25,6 +29,11 @@ Example: roll a fair die 10 times. The probability of getting exactly two 6s, th
 - use Lagrange Multipliers to convert this constrained [optimization](Optimization) problem into an unconstrained one
 - so let $L(\theta, \lambda) = \log P(D \mid \theta) + \lambda \left(1 - \sum P(w \mid \theta) \right) = \sum_{w \in V} c(w, D) \, \log P(w \mid \theta) + \lambda \left(1 - \sum P(w \mid \theta) \right)$ 
 - by solving it, we get $P(w \mid \hat \theta) = \cfrac{c(w, D)}
+
+## Relations
+- it is the generalization of the [Binomial Distribution](Binomial_Distribution): the binomial distribution is its case with $k = 2$ outcomes
+- each single count is binomial: $X_i$ follows a [Binomial Distribution](Binomial_Distribution) with parameters $n$ and $p_i$
+- it also arises from independent Poisson variables: conditioned on their total count, their values follow the multinomial distribution
 
 ## Sources
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for [information retrieval](Information_Retrieval)." 2008.

@@ -87,8 +87,11 @@ What's the dimension of $C(A)$?
 - the easiest way to determine it - is calculate the number of pivot columns during [Gaussian Elimination](Gaussian_Elimination)
 - in this case, $\text{dim } C(A) = 2$ because the rank is 2 (the 3rd column is a linear combination of 1st and 2nd)
 
-
-
+## See Also
+- [Row Space](Row_Space)
+- [Nullspace](Nullspace)
+- [Four Fundamental Subspaces](Four_Fundamental_Subspaces)
+- [Projection onto Subspaces](Projection_onto_Subspaces)
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

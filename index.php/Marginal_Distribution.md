@@ -47,6 +47,14 @@ total.
 | not spam | 400/549 = 0.729 | 2659/2827 = 0.941 | 495/545 = 0.908 | 3684/3921 = 0.906 |
 | Total | 1.000 | 1.000 | 1.000 | 1.000 |
 
+## [Cumulative Distribution Function](Cumulative_Distribution_Function)
+- the marginal cumulative distribution function is the [cumulative distribution function](Cumulative_Distribution_Function) of the marginal distribution: $F_X(x) = P(X \leqslant x)$
+- it is obtained from the joint cumulative distribution function by fixing the other variable at its maximum: $F_X(x) = F_{X, Y}(x, \infty)$ - for a contingency table, the cumulative sums of the marginal probabilities
+
+## Relations
+- it is derived from the [Joint Distribution](Joint_Distribution): the joint distribution of two variables, summed over one of them, gives the marginal distribution of the other
+- together with the [Conditional Distribution](Conditional_Distribution) it reconstructs the joint distribution back: $P(X = x, \ Y = y) = P(X = x \mid Y = y) \cdot P(Y = y)$
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
