@@ -167,6 +167,11 @@ I & F \\
 - $\Rightarrow$ $I  x_\text{pivot} + F x_\text{free} = \mathbf 0$ or $x_\text{pivot} = - F x_\text{free}$
 - where for $x_\text{free}$ we use "special" choices $\mathbf e_1, \mathbf e_2, ...$ (columns of $I$)
 
+## Applications
+- $N(A)$ computations start from $A \mathbf x = \mathbf 0$
+- eigenvalue test: $(A - \lambda I) \mathbf x = \mathbf 0$ has $\mathbf x \neq \mathbf 0$ only for eigenvalues $\lambda$
+- balance equations in chemistry / economics: total in minus total out $= 0$
+
 ## See Also
 - [Nullspace](Nullspace)
 - [System of Linear Equations](System_of_Linear_Equations)

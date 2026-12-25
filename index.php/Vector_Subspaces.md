@@ -90,6 +90,11 @@ $S \cap T$ is a subspace:
 - if $v, w \in T$ then $v + w \in T$ (and all linear combinations)
 - then if $v, w \in S \cap T$ then  $v + w \in S \cap T$
 
+## Applications
+- $C(A)$, $C(A^T)$, $N(A)$, $N(A^T)$ are subspaces: questions about $A \mathbf x = \mathbf b$ are questions about them
+- solutions of $A \mathbf x = \mathbf 0$ form a subspace: one basis lists everything
+- data fitting: a low dimensional subspace fitted to data is the model in PCA
+
 ## See Also
 - [Vector Spaces](Vector_Spaces)
 - [Column Space](Column_Space)

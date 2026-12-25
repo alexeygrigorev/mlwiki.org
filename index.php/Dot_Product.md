@@ -87,6 +87,17 @@ Why?
 
 $\square$
 
+## Worked Example
+Take u = (1, 2, 3) and v = (4, -5, 6).
+- Multiply the corresponding components: 4, -10 and 18.
+- Add them: 4 - 10 + 18 = 12.
+- So the dot product of u and v is 12.
+
+## Applications
+- $||\mathbf u||^2 = \mathbf u \cdot \mathbf u$
+- $\mathbf u \cdot \mathbf v = 0$: orthogonality test
+- scores $\mathbf w^T \mathbf x$ in linear models; $\mathbf u \cdot \mathbf v$ as embedding similarity
+
 ## See Also
 - [Orthogonality](Orthogonality)
 - [Vector Orthogonality](Vector_Orthogonality)

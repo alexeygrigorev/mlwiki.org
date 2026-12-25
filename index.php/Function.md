@@ -61,6 +61,11 @@ These functions are more complex:
 Functions, like Vectors, can form [Vector Spaces](Vector_Spaces)
 - they are called [Function Spaces](Function_Spaces) for functions
 
+## Applications
+- a model is a function: inputs $\mathbf x$ in, prediction $f(\mathbf x)$ out
+- loss function: parameters in, one number out, this number is minimized in training
+- activation functions (sigmoid, ReLU): single variable functions, applied to each unit
+
 ## See Also
 - [Function Spaces](Function_Spaces)
 - [Vector Spaces](Vector_Spaces)

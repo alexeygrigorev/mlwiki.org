@@ -27,6 +27,24 @@ Schur Form $T$
 Computing Schur Decomposition:
 - [QR Algorithm](QR_Algorithm) is an iterative algorithm that does that
 
+## Properties
+- every square complex matrix has a Schur decomposition (for real matrices $T$ may need $2 \times 2$ blocks)
+- eigenvalues of $A$ sit on the diagonal of $T$: tr$(A)$ and det$(A)$ are read off $T$
+- $A$ and $T$ are similar: same eigenvalues, trace, determinant
+- $A$ normal $\Rightarrow T$ diagonal: the decomposition is then an eigendecomposition
+
+## Worked Example
+$A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
+- $A (1, 1)^T = (3, 3)^T = 3 \cdot (1, 1)^T$: eigenvalue 3
+- $A (1, -1)^T = (1, -1)^T$: eigenvalue 1
+- $Q$ from $(1, 1)/\sqrt 2$ and $(1, -1)/\sqrt 2$, $D = $ diag$(3, 1)$: $A = Q D Q^T$
+- $T = D$ here: symmetric $A$ has a diagonal Schur form
+
+## Applications
+- [QR Algorithm](QR_Algorithm) computes the Schur form: this is the standard way to get eigenvalues numerically
+- matrix functions, e.g. $e^A$: compute the function of $T$, then transform back
+- stability: discrete time system is stable iff all diagonal entries of $T$ are inside the unit circle
+
 ## See Also
 - [Eigendecomposition](Eigendecomposition)
 - [QR Algorithm](QR_Algorithm)

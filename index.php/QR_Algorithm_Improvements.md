@@ -40,6 +40,17 @@ Note that because of the shifts, the order in which we get the eigenvalues may b
 
 http://www.aip.de/groups/soe/local/numres/bookcpdf/c11-3.pdf
 
+## Worked Example
+$A = $ diag$(2, 5)$, shift $k = 4$.
+- eigenvalues of $A - kI$: $2 - 4 = -2$ and $5 - 4 = 1$
+- smallest in absolute value is now $1$: inverse iteration on $A - kI$ finds the eigenvector for $5$ first
+- eigenvalue of $A$: $1 + 4 = 5$
+
+## Applications
+- shifts + deflation are what makes the [QR Algorithm](QR_Algorithm) usable in practice (LAPACK)
+- Rayleigh quotient shift in [Inverse Iteration](Inverse_Iteration): eigenvector from an already accurate eigenvalue
+- deflation: a big eigenproblem splits into smaller independent ones
+
 ## See Also
 - [QR Algorithm](QR_Algorithm)
 - [Inverse Iteration](Inverse_Iteration)

@@ -132,6 +132,12 @@ RRA with SVD
 - but here we find the best basis ourselves with SVD
 - so we can see SVD as adaptive generalization of DFT
 
+## Applications
+- compression: store $U_k \Sigma_k$ and $V_k^T$ instead of $A$
+- images: top singular values keep most of the picture
+- [Latent Semantic Analysis](Latent_Semantic_Analysis): $A_k$ of the term document matrix
+- denoising: small singular values dropped
+
 ## See Also
 - [Singular Value Decomposition](Singular_Value_Decomposition)
 - [Frobenius Norm](Frobenius_Norm)

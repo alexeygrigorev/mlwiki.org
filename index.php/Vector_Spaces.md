@@ -103,6 +103,11 @@ In a function space, the "vectors" are functions:
 - we can define an Inner Product as $\langle f, g \rangle = \int\limits_{-\infty}^{\infty} f(x) \, g(x) \, dx$ with Integral instead of sum
 - and we define [orthogonality](Orthogonal_Functions) as $\langle f, g \rangle = 0$ 
 
+## Applications
+- $\{\mathbf x : A \mathbf x = \mathbf 0\}$ is a vector space for every $A$
+- polynomials of degree $\leq n$, functions on an interval: vector spaces without coordinates
+- $\mathbb R^n$ in ML: data points, weight vectors, gradients
+
 ## See Also
 - [Vector Subspaces](Vector_Subspaces)
 - [Basis (Linear Algebra)](Basis_(Linear_Algebra))

@@ -22,6 +22,16 @@ by Johnson-Lidenstrauss Lemma (see Achlioptas2003) know that
 - so let's do a very simple embedding
 - pick up a random subspace $S$ and project all data on $S$ 
 
+### Example
+$\mathbf x = (3, 4)$, $R = (1, 1) / \sqrt{2}$
+
+$R \mathbf x = 7/\sqrt{2} \approx 4.95$, $||\mathbf x|| = 5$
+
+## Applications
+- $k \ll n$: cluster / classify $R \mathbf x \in \mathbb R^k$ instead of $\mathbf x \in \mathbb R^n$
+- nearest neighbors in $\mathbb R^k$
+- streaming sketches: $R \mathbf x$ updated online, $\mathbf x$ itself not stored
+
 ## See Also
 - [Dot Product](Dot_Product)
 - [Singular Value Decomposition](Singular_Value_Decomposition)

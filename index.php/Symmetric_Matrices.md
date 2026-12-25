@@ -127,6 +127,11 @@ Identity and square diagonal matrices are symmetric
 ## Links
 - https://inst.eecs.berkeley.edu/~ee127a/book/login/l_sym_psd.html
 
+## Applications
+- covariance and Gram matrices are symmetric: their eigendecomposition is behind [PCA](Singular_Value_Decomposition)
+- quadratic forms: Hessian of a function is symmetric, signs of its eigenvalues decide minimum / maximum / saddle
+- physics: inertia tensor, stress tensor are symmetric
+
 ## See Also
 - [Spectral Theorem](Spectral_Theorem)
 - [Eigendecomposition](Eigendecomposition)

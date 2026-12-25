@@ -144,6 +144,11 @@ This is known as the **Cramer's Rule**
 This is known as not very practical method for computing the inverse or for solving the system
 - some more computationally efficient methods are [Gaussian Elimination](Gaussian_Elimination) (= [LU Decomposition](LU_Decomposition))
 
+## Applications
+- $2 \times 2$ and $3 \times 3$ systems by hand
+- symbolic answers: solution as a formula in the parameters
+- theory: solution components are ratios of determinants, rational in the entries of $A$ and $\mathbf b$
+
 ## See Also
 - [Determinants](Determinants)
 - [System of Linear Equations](System_of_Linear_Equations)

@@ -70,6 +70,11 @@ Back substitution:
 
 So $\mathbf{x} = (1, 2, 3)$.
 
+## Applications
+- cubic spline coefficients: one tridiagonal system
+- 1D heat / Poisson equations on a grid
+- Lanczos / QR: big matrix first reduced to tridiagonal form
+
 ## See Also
 - [Triangular Matrices](Triangular_Matrices) - non-zero elements on and on one side of the main diagonal only
 - [Hessenberg Decomposition](Hessenberg_Decomposition) - reduction to almost-triangular form; for symmetric matrices the result is tridiagonal

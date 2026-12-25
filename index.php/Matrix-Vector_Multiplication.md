@@ -109,6 +109,11 @@ A vector may be on the left of the matrix as well
 - $A \mathbf x = \mathbf 0$ iff $\mathbf x \in N(A)$, the [Nullspace](Nullspace) of $A$
 
 
+## Applications
+- $A \mathbf x = \mathbf b$: the product is the left hand side of every linear system
+- rotation / scaling / projection of $\mathbf x$: all are $A \mathbf x$
+- [Power Iteration](Power_Iteration): step $k+1$ is $A \mathbf x_k$, normalized
+- one prediction of a linear model: $\mathbf w^T \mathbf x$
 
 ## See Also
 - [Matrix Multiplication](Matrix_Multiplication)

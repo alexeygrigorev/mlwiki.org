@@ -56,6 +56,11 @@ Can a complex matrix be [orthogonal](Orthogonal_Matrices)?
 \end{cases}$
 - but here instead of "orthogonal" they are usually called "unitary" matrices
 
+## Applications
+- Fourier analysis: signals are complex vectors, frequencies are the components
+- quantum mechanics: states are vectors in a complex space with Hermitian inner product
+- communications: phase + amplitude of a signal = one complex number, channels act on complex vectors
+
 ## See Also
 - [Vector Spaces](Vector_Spaces)
 - [Orthogonality](Orthogonality)

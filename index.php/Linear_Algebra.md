@@ -18,6 +18,11 @@ The fundamental problem of Linear Algebra is solving a [System of Linear Equatio
   - each (sub)space have a [basis](Basis_%28Linear_Algebra%29)
 - by knowing the Rank we can know the dimensionality of these subspaces
 
+## Applications
+- graphics: $3 \times 3$ and $4 \times 4$ matrices rotate / scale / project objects
+- ML: $X \mathbf w$ for predictions, SVD of $X$ for PCA
+- engineering systems: $A \mathbf x = \mathbf b$ with $A$ from a circuit or a structure
+
 ## See Also
 - [Matrix](Matrix)
 - [Vector Spaces](Vector_Spaces)

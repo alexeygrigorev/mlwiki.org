@@ -142,6 +142,11 @@ def null(A, eps=1e-15):
 
 From [link](http://stackoverflow.com/questions/1835246/how-to-solve-homogeneous-linear-equations-with-numpy)
 
+## Applications
+- general solution of $A \mathbf x = \mathbf b$: one particular solution $+$ all of $N(A)$
+- design matrix with a nontrivial nullspace: some parameter combinations are not determined by the data
+- equilibrium / flow conditions $A \mathbf x = \mathbf 0$: the solution set is a nullspace
+
 ## See Also
 - [Column Space](Column_Space)
 - [Homogeneous Systems of Linear Equations](Homogeneous_Systems_of_Linear_Equations)

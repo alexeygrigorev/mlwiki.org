@@ -24,6 +24,16 @@ $\text{tr}(V U^T) = \sum_{ij} v_{ij} u_{ij}$ when $V$ and $U$ are both $m \times
 
 $J = 0.5 \text{tr}\Big( (A - UV^T)^T \, (A - UV^T) \Big) = \text{tr}\Big( AA^T - 2 A U V^T + U V^T V U^T \Big) = 0.5 \text{tr} (AA^T) - \text{tr}(A U V^T) + 0.5 \text{tr}(U V^T V U^T)$
 
+## Worked Example
+$A = \begin{pmatrix} 2 & 5 \\ 1 & 3 \end{pmatrix}$.
+- diagonal entries: $2$ and $3$
+- tr$(A) = 2 + 3 = 5$
+
+## Applications
+- check for eigenvalues: tr$(A)$ = sum of all eigenvalues of $A$
+- Frobenius norm: $||A||_F^2 = $ tr$(A^T A)$
+- trace shows up in ML objectives, e.g. trace regularization, and in $\mathbb E[\mathbf x^T A \mathbf x] = $ tr$(A \Sigma)$ for zero mean $\mathbf x$ with covariance $\Sigma$
+
 ## See Also
 - [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
 - [Frobenius Norm](Frobenius_Norm)

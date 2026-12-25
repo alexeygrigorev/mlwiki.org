@@ -87,6 +87,11 @@ What's the dimension of $C(A)$?
 - the easiest way to determine it - is calculate the number of pivot columns during [Gaussian Elimination](Gaussian_Elimination)
 - in this case, $\text{dim } C(A) = 2$ because the rank is 2 (the 3rd column is a linear combination of 1st and 2nd)
 
+## Applications
+- $A \mathbf x = \mathbf b$ solvable iff $\mathbf b \in C(A)$: the column space tells which $\mathbf b$ are reachable
+- least squares: fitted values $A \hat{\mathbf x}$ are the projection of $\mathbf b$ onto $C(A)$
+- rank of $A$ = dim $C(A)$: how many independent output directions $A$ produces
+
 ## See Also
 - [Row Space](Row_Space)
 - [Nullspace](Nullspace)

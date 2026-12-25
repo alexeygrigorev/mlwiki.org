@@ -33,6 +33,11 @@ Zero vectors $\mathbf 0$ are orthogonal to any vector in its space
 - $\mathbf 0 \; \bot \; \mathbf x$ $\forall \mathbf x$ 
 - because $\mathbf 0^T \mathbf x = 0$
 
+## Applications
+- projection: $\mathbf b = \mathbf p + \mathbf e$, $\mathbf e \perp$ subspace, $\mathbf e$ is the residual
+- least squares: $\mathbf b - A \hat{\mathbf x} \perp C(A)$, this is where the normal equations come from
+- orthonormal basis: $x_i = \mathbf q_i^T \mathbf x$
+
 ## See Also
 - [Orthogonality](Orthogonality)
 - [Space Orthogonality](Space_Orthogonality)

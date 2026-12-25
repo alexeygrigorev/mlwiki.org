@@ -185,6 +185,11 @@ In this 2D projection we don't see the row space altogether, so it looks like it
 
 You are probably wondering how we can obtain the row space solution $\mathbf x_r$. To do this, at first we need to recognize that it’s a projection of $\mathbf x_p$ onto the row space $C(A^T)$. We will see how to find this projection in the next post of this series: "The Least Squares: The Projection onto Subspaces". <!-- [The Least Squares: The Projection onto Subspaces](http://www.itshared.org/2015/06/the-least-squares-projection-onto.html). -->
 
+## Applications
+- solvability of $A \mathbf x = \mathbf b$: solvable iff $\mathbf b \perp N(A^T)$
+- least squares: residual is orthogonal to $C(A)$, this condition is the normal equations
+- counting: dimensions of the four subspaces give the number of free variables and of independent equations
+
 ## See Also
 - [Four Fundamental Subspaces](Four_Fundamental_Subspaces)
 - [Fundamental Theorem of Linear Algebra](Fundamental_Theorem_of_Linear_Algebra)

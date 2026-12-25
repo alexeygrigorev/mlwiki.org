@@ -226,6 +226,11 @@ What if we need to exchange rows?
 - in this case the correct solution is $E (PA) = U$
 
 
+## Applications
+- concrete systems from circuits, trusses, equilibrium problems
+- [LU Decomposition](LU_Decomposition): multipliers from elimination are the entries of $L$
+- echelon form: rank, consistency of the system
+
 ## See Also
 - [Inverse Matrices#Gauss-Jordan Elimination](Inverse_Matrices#gauss-jordan-elimination)
 - LU Factorization

@@ -255,6 +255,12 @@ for which $\mathbf b$ we can solve $A \mathbf x = \mathbf b$?
 
 Zero or $\infty$ solutions
 
+## Applications
+- circuits: Kirchhoff's laws for currents and voltages give a linear system
+- trusses: force equilibrium at each joint is one equation
+- Leontief input output model: production of each sector vs demand of all sectors
+- graphics: small systems for transformations and position constraints
+
 ## See Also
 - [Gaussian Elimination](Gaussian_Elimination)
 - [Homogeneous Systems of Linear Equations](Homogeneous_Systems_of_Linear_Equations)

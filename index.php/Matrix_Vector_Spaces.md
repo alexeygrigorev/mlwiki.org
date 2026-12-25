@@ -82,6 +82,11 @@ How do we define the [inner product](Dot_Product)?
 - Element-wise: $\langle A, B \rangle = \sum_{ij} a_{ij} b_{ij}$
 - then the norm based on this product is $\|  A \|_F = \langle A, A \rangle$, it's called the [Frobenius Norm](Frobenius_Norm).
 
+## Applications
+- dim of symmetric $n \times n$ matrices: $n(n+1)/2$ free entries
+- $AX = 0$ for matrix unknowns $X$: solutions are a subspace
+- Frobenius inner product $\langle A, B \rangle = $ tr$(A^T B)$: projections of matrices
+
 ## See Also
 - [Vector Spaces](Vector_Spaces)
 - [Matrix](Matrix)

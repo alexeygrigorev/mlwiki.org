@@ -217,6 +217,11 @@ Which makes sense: because we already computed the vectors for last $n - k$ eige
 ## Double-Shift Strategy
 Maybe later
 
+## Applications
+- eigenvalues of a general matrix: this is what numerical software (e.g. LAPACK) runs
+- [Schur Decomposition](Schur_Decomposition) is the output of the algorithm, eigenvectors come afterwards
+- eigenvalues from here go to stability analysis, vibrations, [PCA](Singular_Value_Decomposition)
+
 ## See Also
 - [QR Algorithm Improvements](QR_Algorithm_Improvements)
 - [Inverse Iteration](Inverse_Iteration)
