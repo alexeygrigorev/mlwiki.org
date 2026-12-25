@@ -43,30 +43,25 @@ are no accounts, comments, or uploads on this site.
 Legal basis: legitimate interest in running a secure website
 (Art. 6(1)(f) GDPR).
 
-### Analytics, only with your consent
+### Analytics without cookies
 
-We use Google Analytics 4 (a service of Google Ireland Limited) to count
-visits, to see which articles are read, and to count clicks on links to
-DataTalks.Club courses (a `course_click` event).
+We use Umami, which we host ourselves on our Contabo servers in the EU.
+It is not Umami Cloud.
+It counts anonymous pageviews of public pages and receives the page
+path, hostname, browser language, and screen size.
+It also counts clicks on links to DataTalks.Club courses (a
+`course_click` event that carries the address of the page the link
+leads to).
 
-Analytics is off by default.
-It starts only if you allow it in the banner or with the Analytics
-preferences button in the footer.
-Until you allow it, this site sets no analytics cookies and stores no
-analytics identifiers in your browser.
+Umami does not set cookies and stores nothing in your browser.
+Like any web server, it receives your IP address to answer the
+request; the address is not stored, and we see only aggregate
+statistics, never a record of an individual visit.
+Because no information is stored on or read from your device, this
+analytics does not need your consent.
 
-If you allow it, Google Analytics sets cookies (`_ga` and a
-property-specific cookie) that tell one browser from another for up to
-two years, and we receive aggregated reports: pages viewed, approximate
-location (country and city, derived from your IP address), device and
-browser type, and the events described above.
-Google Analytics does not store your full IP address.
-We keep analytics data for up to 14 months.
-
-Legal basis: your consent (Art. 6(1)(a) GDPR and § 25(1) TTDSG).
-You can withdraw it at any time with the Analytics preferences button in
-the footer; withdrawing stops further analytics collection from this
-site.
+Legal basis: legitimate interest in knowing which articles are read
+(Art. 6(1)(f) GDPR).
 
 ### Newsletter signup
 
@@ -100,14 +95,9 @@ Legal basis: legitimate interest in presenting the site's content
 
 ## 3. Cookies and browser storage
 
-- `mlwiki_analytics_consent` stores your analytics choice (allow or
-  deny) for 180 days.
-  It is needed for the site to remember your choice, so it does not
-  need consent.
-- `_ga` and the Google Analytics property cookie are set only after
-  you allow analytics (see section 2).
-
-This site sets no other cookies.
+This site sets no cookies and stores nothing in your browser's local
+storage.
+The analytics described in section 2 works without cookies.
 
 ## 4. Who receives your data
 
@@ -116,8 +106,10 @@ We share data only as far as each service needs it.
 - GitHub, Inc.
   Hosting of the site and of the public content repository.
   USA.
-- Google Ireland Limited and Google LLC.
-  Google Analytics, only with your consent, and Google Fonts.
+- Contabo GmbH.
+  The servers in the EU that run our self-hosted Umami analytics.
+- Google.
+  Google Fonts.
   EU and USA.
 - jsDelivr.
   Content delivery network for the code libraries.
@@ -141,9 +133,9 @@ You can ask us for a copy of the safeguards that apply by writing to
 
 ## 6. How long we keep data
 
-- Analytics data: up to 14 months.
-- Your analytics choice: 180 days, in the cookie described in
-  section 3. After that we ask again.
+- Analytics events: kept on the live system for up to 90 days, then
+  pruned; archive copies are kept for up to a year.
+  The statistics we keep are aggregate counts only.
 - Newsletter data: as described in the
   [DataTalks.Club privacy policy](https://datatalks.club/privacy).
 - Hosting logs are kept by GitHub under GitHub's own policy.
@@ -156,7 +148,6 @@ restriction of processing.
 You can also object to processing based on legitimate interests.
 You can withdraw consent at any time.
 
-- For analytics, use the Analytics preferences button in the footer.
 - For the newsletter, every email has an unsubscribe link.
 - For anything else, write to
   [alexey@datatalks.club](mailto:alexey@datatalks.club).

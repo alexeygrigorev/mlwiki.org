@@ -1,5 +1,6 @@
 title: ML Wiki
-google_analytics: "G-18JSVR1L5D"
+umami_url: "https://umami.datatalks.club/script.js"
+umami_website_id: "18bb8588-e23c-4521-bf04-c9138a0d60a2"
 email: alexey@datatalks.club
 description: >- # this means to ignore newlines until "baseurl:"
   Machine Learning Wiki - A collection of ML concepts, algorithms, and resources.
