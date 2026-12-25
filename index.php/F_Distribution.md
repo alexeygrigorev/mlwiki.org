@@ -45,7 +45,7 @@ How an $F$ variable is built:
 In R:
 - `rf(n, df1, df2)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=f is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="f" title="F Distribution Calculator" defaults='{"d1":5,"d2":10,"x":1}' %}
 
 ### Example
 Take $d_1 = 5$ and $d_2 = 10$. Then $E[X] = 10 / 8 = 1.25$ and $\text{Var}(X) \approx 1.354$. The density at 1 is $f(1) \approx 0.495$, and $F(1) \approx 0.535$: a value below 1 is a bit more likely than a value above 1. The 90% point is 2.52, i.e. $F(2.52) = 0.900$ and $P(X > 2.52) = 0.1$; this is the kind of value read from ANOVA tables. The mode is at 0.5, well below the mean: the distribution is skewed to the right.

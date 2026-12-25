@@ -50,7 +50,7 @@ last_updated: 2026-12-25
 In R:
 - `rweibull(n, shape = k, scale = lambda)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=weibull is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="weibull" title="Weibull Distribution Calculator" defaults='{"lambda":2,"k":1.5,"x":1}' %}
 
 ### Example
 Take $\lambda = 2$ and $k = 1.5$. Then:

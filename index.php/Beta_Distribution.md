@@ -48,7 +48,7 @@ last_updated: 2026-12-25
 In R:
 - `rbeta(n, shape1 = alpha, shape2 = beta)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=beta is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="beta" title="Beta Distribution Calculator" defaults='{"alpha":2,"beta":5,"x":0.3}' %}
 
 ### Example
 Take $\alpha = 2$ and $\beta = 5$. Then:

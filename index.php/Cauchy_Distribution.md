@@ -47,7 +47,7 @@ Compute $F(1)$ step by step:
 In R:
 - `rcauchy(n, location = x0, scale = gamma)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=cauchy is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="cauchy" title="Cauchy Distribution Calculator" defaults='{"x0":0,"gamma":1,"x":1}' %}
 
 ### Example
 Take the standard Cauchy distribution, $x_0 = 0$ and $\gamma = 1$. The density at the center is $f(0) = 1 / \pi \approx 0.318$. Further, $F(1) = 0.75$ and $F(-1) = 0.25$, so $P(-1 \leqslant X \leqslant 1) = 0.5$: half of the probability sits within one unit of the center, and the other half is spread over the rest of the line, however far out.

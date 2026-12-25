@@ -49,7 +49,7 @@ This page is about the distribution. It is not [Logistic Regression](Logistic_Re
 In R:
 - `rlogis(n, location = mu, scale = s)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=logistic is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="logistic" title="Logistic Distribution Calculator" defaults='{"mu":0,"s":1,"x":1}' %}
 
 ### Example
 Take $\mu = 0$ and $s = 1$. The density at the center is $f(0) = 0.25$. The CDF at 1 is $F(1) = \dfrac{1}{1 + e^{-1}} \approx 0.731$: about 73% of the probability lies below 1. The mean is $E[X] = 0$ and the variance is $\text{Var}(X) = \pi^2 / 3 \approx 3.290$. The quartiles are at $\pm \ln 3 \approx \pm 1.099$.

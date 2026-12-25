@@ -43,7 +43,7 @@ How the moments are computed:
 - thus $E[X_i] = p_i$ and $\text{Var}(X_i) = p_i (1 - p_i)$
 - for $p = (0.5, 0.3, 0.2)$: the variances are $0.25$, $0.21$ and $0.16$
 
-<!-- calculator pending component: type=categorical is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="categorical" title="Categorical Distribution Calculator" defaults='{"probabilities":"0.5, 0.3, 0.2","x":1}' %}
 
 ### Example
 Take $k = 3$ categories with $p = (0.5, 0.3, 0.2)$.

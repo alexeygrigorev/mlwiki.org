@@ -43,7 +43,7 @@ Compute $P(X = 1)$ for $s = 2$ step by step:
 - $P(X = 1) = \dfrac{1}{\zeta(2)} = \dfrac{6}{\pi^2} \approx 0.608$
 - the other values follow from it: $P(X = k) = \dfrac{P(X = 1)}{k^2}$, so $P(X = 2) \approx 0.152$ and $P(X = 3) \approx 0.0675$
 
-<!-- calculator pending component: type=zipf is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="zipf" title="Zipf Distribution Calculator" defaults='{"s":2,"x":1}' %}
 
 ### Example
 Take $s = 2$. Then $\zeta(2) = \dfrac{\pi^2}{6} \approx 1.645$, and

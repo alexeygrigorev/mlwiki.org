@@ -43,7 +43,7 @@ Compute $P(1)$ step by step:
 - for $d = 1$: $P(1) = \log_{10} 2 \approx 0.301$
 - the digit $1$ leads about 6.6 times more often than the digit $9$: $0.301$ against $0.046$
 
-<!-- calculator pending component: type=benford is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="benford" title="Benford's Law Calculator" defaults='{"x":1}' %}
 
 ### Example
 The full distribution of the first digit:

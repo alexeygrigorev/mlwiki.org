@@ -47,7 +47,7 @@ Compute $F(0.5)$ for $a = 0$, $b = 2$, $c = 1$ from the picture:
 - $F(0.5)$ is the area of the small triangle with base $0.5$ and height $0.5$: $\dfrac{0.5 \cdot 0.5}{2} = 0.125$
 - and $F(1) = 0.5$: the left half of the big triangle is half of its total area $1$
 
-<!-- calculator pending component: type=triangular is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="triangular" title="Triangular Distribution Calculator" defaults='{"a":0,"b":2,"c":1,"x":0.5}' %}
 
 ### Example
 Take $a = 0$, $b = 2$ and mode $c = 1$, the symmetric case. The peak of the density is $f(1) = \dfrac{2}{2 - 0} = 1.0$. On the left half the CDF is $F(x) = x^2 / 2$, so $F(0.5) = 0.125$ and $F(1) = 0.5$: the mode is also the median here. The mean is $E[X] = (0 + 2 + 1) / 3 = 1$ and the variance is $\text{Var}(X) = 1/6 \approx 0.167$, so the standard deviation is about 0.408.

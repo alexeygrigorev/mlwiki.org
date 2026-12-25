@@ -45,7 +45,7 @@ Compute the example step by step:
 - the constant is $\dfrac{\Gamma(2 + 2 + 2)}{\Gamma(2) \Gamma(2) \Gamma(2)} = \dfrac{120}{1} = 120$
 - at $(0.2, 0.3, 0.5)$: $f = 120 \cdot 0.2 \cdot 0.3 \cdot 0.5 = 120 \cdot 0.03 = 3.6$
 
-<!-- calculator pending component: type=dirichlet is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="dirichlet" title="Dirichlet Distribution Calculator" defaults='{"alphas":"2, 2, 2","point":"0.2, 0.3, 0.5"}' %}
 
 ### Example
 Take $K = 3$ and $\boldsymbol\alpha = (2, 2, 2)$. Then $\alpha_0 = 6$ and the normalizing constant is $\dfrac{\Gamma(6)}{\Gamma(2)^3} = 120$. The density at $(0.2, 0.3, 0.5)$ is $120 \cdot 0.2 \cdot 0.3 \cdot 0.5 = 3.6$ (a density, not a probability, so it can be larger than 1). Each component has the same mean: $E[X_i] = 2 / 6 = 1/3$, and the same variance: $\text{Var}(X_i) = \dfrac{2 \cdot 4}{36 \cdot 7} \approx 0.032$.

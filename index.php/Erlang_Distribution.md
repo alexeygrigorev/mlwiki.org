@@ -47,7 +47,7 @@ The Erlang distribution is a continuous probability distribution that describes 
 - $\text{Var}(X_i) = \dfrac{1}{\lambda^2}$, thus $\text{Var}(X) = \dfrac{k}{\lambda^2}$
 - the same computation as on the [Gamma Distribution](Gamma_Distribution) page, only $k$ is an integer here
 
-<!-- calculator pending component: type=erlang is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="erlang" title="Erlang Distribution Calculator" defaults='{"k":3,"lambda":1,"x":2}' %}
 
 ### Example
 Take $k = 3$ and $\lambda = 1$: the waiting time for the third event.

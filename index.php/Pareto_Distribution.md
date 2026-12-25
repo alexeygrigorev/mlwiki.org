@@ -48,7 +48,7 @@ Note: this is the Pareto distribution, not Pareto dominance from decision theory
 - the integral converges only for $\alpha > 1$, and then it is $\dfrac{x_m^{1 - \alpha}}{\alpha - 1}$
 - thus $E[X] = \alpha x_m^{\alpha} \cdot \dfrac{x_m^{1 - \alpha}}{\alpha - 1} = \dfrac{\alpha x_m}{\alpha - 1}$
 
-<!-- calculator pending component: type=pareto is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="pareto" title="Pareto Distribution Calculator" defaults='{"xm":1,"alpha":2,"x":2}' %}
 
 ### Example
 Take $x_m = 1$ and $\alpha = 2$. Then:

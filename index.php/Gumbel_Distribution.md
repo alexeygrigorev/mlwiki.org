@@ -43,7 +43,7 @@ Compute $F(0)$ for $\mu = 0$, $\beta = 1$ step by step:
 - at $x = 0$: $F(0) = \exp(-\exp(0)) = e^{-1} \approx 0.368$
 - the constant $\gamma \approx 0.5772$ in the mean is the Euler-Mascheroni constant
 
-<!-- calculator pending component: type=gumbel is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="gumbel" title="Gumbel Distribution Calculator" defaults='{"mu":0,"beta":1,"x":0}' %}
 
 ### Example
 Take $\mu = 0$ and $\beta = 1$. The density at 0 is $f(0) = e^{-1} \approx 0.368$, and the CDF at 0 is the same number: $F(0) = e^{-1} \approx 0.368$. So a maximum is below the mode with probability only about 0.37, not 0.5. The mean is $E[X] = \gamma \approx 0.577$ and the variance is $\text{Var}(X) = \pi^2 / 6 \approx 1.645$.

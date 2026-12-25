@@ -45,7 +45,7 @@ Compute $P(|X| \leqslant 1)$ for $\mu = 0$, $b = 1$ step by step:
 - the right tail is exponential: $P(X > 1) = \dfrac{1}{2} e^{-1}$
 - thus $P(|X| \leqslant 1) = 1 - e^{-1} \approx 0.632$
 
-<!-- calculator pending component: type=laplace is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="laplace" title="Laplace Distribution Calculator" defaults='{"mu":0,"b":1,"x":1}' %}
 
 ### Example
 Take $\mu = 0$ and $b = 1$. The density at the center is $f(0) = 0.5$. The probability of falling within one unit of the center is $P(|X| \leqslant 1) = 1 - e^{-1} \approx 0.632$. The mean is $E[X] = 0$ and the variance is $\text{Var}(X) = 2$. By symmetry, $F(1) = 1 - \dfrac{1}{2} e^{-1} \approx 0.816$.

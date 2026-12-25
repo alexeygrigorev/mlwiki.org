@@ -49,7 +49,7 @@ last_updated: 2026-12-25
 In R:
 - `rlnorm(n, meanlog = mu, sdlog = sigma)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=lognormal is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="lognormal" title="Log-Normal Distribution Calculator" defaults='{"mu":0,"sigma":1,"x":1}' %}
 
 ### Example
 Take $\mu = 0$ and $\sigma = 1$. Then:

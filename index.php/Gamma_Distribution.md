@@ -51,7 +51,7 @@ last_updated: 2026-12-25
 In R:
 - `rgamma(n, shape = k, scale = theta)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
-<!-- calculator pending component: type=gamma is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="gamma" title="Gamma Distribution Calculator" defaults='{"k":2,"theta":2,"x":4}' %}
 
 ### Example
 Take $k = 2$ and $\theta = 2$. Then:

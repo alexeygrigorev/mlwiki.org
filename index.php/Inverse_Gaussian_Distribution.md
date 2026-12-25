@@ -43,7 +43,7 @@ Compute $f(1)$ for $\mu = 1$, $\lambda = 2$ step by step:
 - at $x = 1 = \mu$ the exponent is $0$
 - thus $f(1) = \sqrt{\dfrac{2}{2 \pi}} = \dfrac{1}{\sqrt{\pi}} \approx 0.564$
 
-<!-- calculator pending component: type=inverseGaussian is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="inverseGaussian" title="Inverse Gaussian Distribution Calculator" defaults='{"mu":1,"lambda":2,"x":1}' %}
 
 ### Example
 Take $\mu = 1$ and $\lambda = 2$.

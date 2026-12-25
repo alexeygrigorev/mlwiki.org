@@ -40,7 +40,7 @@ The Rayleigh distribution answers a simple question: if a point lands at $(X, Y)
 - substitute $u = t^2 / (2 \sigma^2)$: the integral becomes $\int_0^{x^2 / (2 \sigma^2)} e^{-u} du$
 - thus $F(x) = 1 - e^{-x^2 / (2 \sigma^2)}$
 
-<!-- calculator pending component: type=rayleigh is not yet in the distribution-calculator component; the slot is here, after Moments -->
+{% include distribution-calculator.html type="rayleigh" title="Rayleigh Distribution Calculator" defaults='{"sigma":1,"x":1}' %}
 
 ### Example
 Take $\sigma = 1$. The density at the mode is $f(1) = e^{-1/2} \approx 0.607$, the highest value the density takes. The CDF at 1 is $F(1) = 1 - e^{-1/2} \approx 0.393$: about 39% of the points land within one unit of the center. The mean is $E[X] \approx 1.253$ and the variance is $\text{Var}(X) \approx 0.429$. The upper tail at 1 is $P(X > 1) = e^{-1/2} \approx 0.607$.
