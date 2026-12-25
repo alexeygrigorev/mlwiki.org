@@ -155,6 +155,13 @@ Full code of Matrix Multiplication in Flink: [link](https://github.com/alexeygri
 
 
 
+Row by column, step by step. For each row of A we calculate a dot product with each column of B - the stepper does one cell at a time and shows every term with the running sum. Entries and sizes are editable.
+
+<div class="matrix-multiplication" data-matrix-multiplication data-preset="three-by-three">
+<p>Example: $\begin{bmatrix} 1 & 2 & 3\\ 4 & 5 & 6\\ 7 & 8 & 10 \end{bmatrix} \cdot \begin{bmatrix} 2 & 0 & 1\\ 1 & 3 & 0\\ 0 & 1 & 2 \end{bmatrix} = \begin{bmatrix} 4 & 9 & 7\\ 13 & 21 & 16\\ 22 & 34 & 27 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
+</div>
+<script src="/assets/js/matrix-multiplication.js" defer></script>
+
 ## See Also
 
 - [Matrix Multiplication](Matrix_Multiplication)
