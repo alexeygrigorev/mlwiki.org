@@ -170,6 +170,10 @@ $\lim_{n \rightarrow \infty} P\left(\frac{S_n - A_n}{B_n} < x\right) = \frac{1}{
 $
 
 
+For a dice, the mean is 3.5 and the standard deviation is 1.708. With n = 10 the standard error is 1.708 / sqrt(10) = 0.540. In the simulator below, 500 sample means with seed 42 give the mean 3.5186 and the standard deviation 0.5213.
+
+{% include sampling-simulator.html mode="clt" title="Sampling Simulator" %}
+
 ## See Also
 - [Laws of Large Numbers](Laws_of_Large_Numbers)
 - [Normal Distribution](Normal_Distribution)

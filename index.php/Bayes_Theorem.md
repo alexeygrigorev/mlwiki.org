@@ -53,6 +53,10 @@ $D$ - the drawn coin is gold. Then $P(D\mid H_1) = 1$, $P(D\mid H_2) = 0.5$ and 
 
 We compute $P(H_1\mid D)$ using the formula $P(H_1\mid D) = \frac{ P(H_1) P(D\mid H_1) }{ \sum_{i=1}^{3} P(H_i) P(D\mid H_i) }$
 
+With prior 0.01 almost all positives are false: 0.05 * 0.99 = 0.0495 against 0.99 * 0.01 = 0.0099 true ones, so the posterior is 0.0099 / 0.0594 = 0.1667.
+
+{% include bayes-calculator.html title="Bayes Calculator" %}
+
 ## See also
 - [Conditional Probability](Conditional_Probability)
 - [Law of Total Probability](Law_of_Total_Probability)

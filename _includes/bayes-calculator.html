@@ -1,0 +1,27 @@
+<section class="bayes-calculator" data-bayes-calculator>
+  <style>
+    .bayes-calculator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .bayes-calculator label{display:block;margin:.4em 0}
+    .bayes-calculator .bayes-out{white-space:pre-wrap}
+  </style>
+  <h2>{{ include.title | default: "Bayes Calculator" }}</h2>
+  <p>Put in the prior, the sensitivity and the false-positive rate. You get the posterior after a positive test back.</p>
+  <form class="bayes-form">
+    <label>Prior P(condition) <input class="bayes-prior" type="number" step="0.001" min="0" max="1" value="0.01"></label>
+    <label>Sensitivity P(positive | condition) <input class="bayes-sens" type="number" step="0.01" min="0" max="1" value="0.99"></label>
+    <label>False-positive rate P(positive | no condition) <input class="bayes-fpr" type="number" step="0.01" min="0" max="1" value="0.05"></label>
+    <button type="submit">Calculate</button>
+    <p class="bayes-err" role="alert"></p>
+    <p class="bayes-out" aria-live="polite"></p>
+  </form>
+  <noscript>
+    <div class="bayes-fallback">
+      <ul>
+        <li>$P(D \mid +) = \dfrac{P(+ \mid D)\, P(D)}{P(+ \mid D)\, P(D) + P(+ \mid \bar D)\, (1 - P(D))}$</li>
+        <li>$P(+) = P(+ \mid D)\, P(D) + P(+ \mid \bar D)\, (1 - P(D))$</li>
+        <li>Example: prior $0.01$, sensitivity $0.99$, false-positive rate $0.05$ gives $P(D \mid +) = \dfrac{0.99 \cdot 0.01}{0.99 \cdot 0.01 + 0.05 \cdot 0.99} = 0.1667$.</li>
+      </ul>
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/bayes-calculator.js' | relative_url }}" defer></script>
