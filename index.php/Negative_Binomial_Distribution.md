@@ -6,6 +6,7 @@ tags:
 - probability
 title: Negative Binomial Distribution
 ---
+
 ## Negative Binomial Distribution
 The negative binomial distribution is a Discrete [Distribution](Distribution) of [Random Variable](Random_Variable)s
 - [Geometric Distribution](Geometric_Distribution): [probability](Probability) of observing first success on $n$th trial 
@@ -62,6 +63,12 @@ There are 10 sequences that lead to this outcome
 - the [Geometric Distribution](Geometric_Distribution) is its special case with $k = 1$: the first success instead of the $k$-th
 - it is the distribution of the sum of $k$ independent [Geometric Distribution](Geometric_Distribution) variables with the same $p$
 - the [Binomial Distribution](Binomial_Distribution) answers the inverse question: a fixed number of trials with a random number of successes, instead of a fixed number of successes in a random number of trials
+
+## Moments
+$X$ = number of trials needed to get $k$ successes, $p$ = success probability, $q = 1 - p$:
+- $\mathbb{E}[X] = \cfrac{k}{p}$
+- $\text{Var}(X) = \cfrac{k \cdot q}{p^2}$
+- e.g. $k = 4, p = 0.5$: $\mathbb{E}[X] = 4 / 0.5 = 8$ trials, $\text{Var}(X) = 4 \cdot 0.5 / 0.25 = 8$
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

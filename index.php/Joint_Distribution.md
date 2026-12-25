@@ -29,3 +29,8 @@ Stat Inference
 - the [Marginal Distribution](Marginal_Distribution) of one variable is obtained from the joint distribution by summing over all values of the other variable
 - conditioning the joint distribution on one variable gives the [Conditional Distribution](Conditional_Distribution) of the other
 - the two variables are independent exactly when the joint distribution is the product of the marginals: $P(X = x, \ Y = y) = P(X = x) \cdot P(Y = y)$
+
+## See also
+- [Marginal Distribution](Marginal_Distribution)
+- [Conditional Distribution](Conditional_Distribution)
+- [Contingency Table](Contingency_Table)

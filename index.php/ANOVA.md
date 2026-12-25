@@ -41,6 +41,9 @@ If not Normal, use these non-parametric tests
 
 ## See Also
 - [F Distribution](F_Distribution)
+- [One-Way ANOVA F-Test](One-Way_ANOVA_F-Test)
+- [T-tests](T-tests)
+- [Multiple Comparisons Tests](Multiple_Comparisons_Tests)
 
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

@@ -7,6 +7,7 @@ tags:
 title: Hypergeometric Distribution
 last_updated: 2026-12-25
 ---
+
 ## Hypergeometric Distribution
 
 The hypergeometric distribution is the [probability](Probability) distribution of the number of successes in a sample drawn *without replacement* from a finite population. Unlike the [Binomial Distribution](Binomial_Distribution), the composition of the population changes with every draw, so the draws are not independent.
@@ -62,6 +63,12 @@ Both distributions count successes in $n$ draws, and both are discrete. Unlike t
 - [Binomial Distribution](Binomial_Distribution)
 - [Multinomial Distribution](Multinomial_Distribution)
 - [Geometric Distribution](Geometric_Distribution)
+
+## Moments
+- $\mathbb{E}[X] = n \cdot \cfrac{M}{N}$
+- $\text{Var}(X) = n \cdot \cfrac{M}{N} \cdot \left(1 - \cfrac{M}{N}\right) \cdot \cfrac{N - n}{N - 1}$
+- the last factor is the finite population correction: the [Binomial Distribution](Binomial_Distribution) does not have it, because binomial draws are independent
+- example above ($N = 50, M = 20, n = 5$): $\mathbb{E}[X] = 5 \cdot 20 / 50 = 2$, $\text{Var}(X) = 5 \cdot 0.4 \cdot 0.6 \cdot 45 / 49 \approx 1.10$
 
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vyssh. shk., 2003.

@@ -7,6 +7,7 @@ tags:
 - model-performance-evaluation
 title: Cost Matrix
 ---
+
 ## Cost Matrix
 Used for comparing two different models
 - A *cost matrix* is a [matrix](Matrix) of the following form:
@@ -44,6 +45,16 @@ Selecting $C_1$
 - because $C_1$ has lower cost: $\text{cost}(C_1) < \text{cost}(C_2)$
 - even though $C_2$ has better accuracy: $\text{acc}(C_2) > \text{acc}(C_1)$ 
 
+
+## Properties
+- correct classifications can have zero or negative cost: in the example $C(+ | +) = -1$ is a gain, not a cost
+- total cost of a classifier = sum over the cells: cost entry $\times$ count in the [Contingency Table](Contingency_Table) cell
+- accuracy counts all errors equally, total cost does not: the classifier with higher accuracy can have higher cost (see the example: $C_2$)
+
+## See also
+- [Contingency Table](Contingency_Table)
+- [Precision and Recall](Precision_and_Recall)
+- [True Error of Model](True_Error_of_Model)
 
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

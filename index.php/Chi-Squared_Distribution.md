@@ -46,5 +46,22 @@ Visualization
 - it is a special case of the gamma distribution, with shape $\text{df}/2$ and scale 2
 - the sample variance of a normal sample follows it in rescaled form: $(n - 1) s^2 / \sigma^2$ has the chi-squared distribution with $n - 1$ degrees of freedom
 
+## Probability Density Function
+For $x \geqslant 0$ and $k = \text{df}$ degrees of freedom:
+
+$f(x) = \cfrac{1}{2^{k/2} \, \Gamma(k/2)} \, x^{k/2 - 1} e^{-x/2}$
+
+$f(x) = 0$ for $x < 0$. $\Gamma$ is the gamma function.
+
+## Worked example
+- $\text{df} = 4$: $\mathbb{E}[X] = 4$, $\text{Var}(X) = 8$, $\sigma = \sqrt{8} \approx 2.83$
+- $P(X \leqslant 6) \approx 0.80$
+- upper 5% point is 9.49: $P(X \leqslant 9.49) \approx 0.95$
+
+## See also
+- [Chi-Squared Tests](Chi-Squared_Tests)
+- [Normal Distribution](Normal_Distribution)
+- [T Distribution](T_Distribution)
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

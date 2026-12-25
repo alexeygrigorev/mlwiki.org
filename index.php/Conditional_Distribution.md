@@ -69,6 +69,11 @@ if some strong correlation exists it can be possible to remove one of these attr
 - it is obtained from the [Joint Distribution](Joint_Distribution) by dividing by the [Marginal Distribution](Marginal_Distribution) of the condition: $P(X = x \mid Y = y) = \cfrac{P(X = x, \ Y = y)}{P(Y = y)}$
 - [Bayes' Theorem](Bayes_Theorem) connects the two directions of conditioning: the distribution of $X$ given $Y$ with the distribution of $Y$ given $X$
 
+## See also
+- [Joint Distribution](Joint_Distribution)
+- [Marginal Distribution](Marginal_Distribution)
+- [Bayes' Theorem](Bayes_Theorem)
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

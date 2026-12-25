@@ -8,6 +8,7 @@ tags:
 - t-test
 title: One-Sample t-test
 ---
+
 ## [One-Sample $t$-test](One-Sample_t-test)
 This is a [t-test](T-test) for one variable
 - it can be used to calculate a [Confidence Interval](Confidence_Intervals) for the true mean $\mu$ 
@@ -75,6 +76,17 @@ pt(t, df=n-1, lower.tail=F) // 5.84E-24
 You put in the sample and μ0. You get the mean, s, t, df and the two-sided p-value back.
 
 {% include stat-test-calculator.html mode="t1" title="One-Sample t-Test Calculator" %}
+
+## Assumptions
+Assumptions for $t$ tests are similar to the assumptions of the [$z$-tests](Z-tests)
+- Observations are independent (if less than 10% of population is sampled, then we can make sure it's satisfied)
+- Sample size is sufficiently large so [C.L.T.](Central_Limit_Theorem) holds
+- Moderate skew, few [outliers](Outliers) (not too extreme)
+
+## Interpretation
+- $p < 0.05$: reject $H_0$
+- $p \geqslant 0.05$: do not reject $H_0$ (no proof that $\mu$ = null value)
+- example 1: $p \approx 1 / 10^{26}$, reject $H_0$, $\mu > 0$
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

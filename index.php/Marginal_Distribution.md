@@ -57,6 +57,11 @@ total.
 - it is derived from the [Joint Distribution](Joint_Distribution): the joint distribution of two variables, summed over one of them, gives the marginal distribution of the other
 - together with the [Conditional Distribution](Conditional_Distribution) it reconstructs the joint distribution back: $P(X = x, \ Y = y) = P(X = x \mid Y = y) \cdot P(Y = y)$
 
+## See also
+- [Joint Distribution](Joint_Distribution)
+- [Conditional Distribution](Conditional_Distribution)
+- [Contingency Table](Contingency_Table)
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

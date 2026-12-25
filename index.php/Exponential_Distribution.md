@@ -7,6 +7,7 @@ tags:
 title: Exponential Distribution
 last_updated: 2026-12-25
 ---
+
 ## Exponential Distribution
 
 The exponential distribution is a continuous probability distribution that describes the time between events in a Poisson process -- events that occur independently at a constant average rate $\lambda$. It is the standard model for waiting times: the time until the next customer arrives, until a component fails, until the next call comes in.
@@ -46,3 +47,8 @@ Customers arrive at a shop at a rate of $\lambda = 0.5$ per minute. The expected
   <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
 </div>
 <script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>
+
+## See also
+- [Geometric Distribution](Geometric_Distribution)
+- [Poisson Process](Poisson_Process)
+- [Normal Distribution](Normal_Distribution)

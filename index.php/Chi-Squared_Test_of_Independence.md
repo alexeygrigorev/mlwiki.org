@@ -7,6 +7,7 @@ tags:
 - statistics
 title: Chi-Squared Test of Independence
 ---
+
 ## Chi-Squared Test of Independence
 This is one of [$\chi^2$ tests](Chi-Squared_Tests)
 - one-way table tests - for testing Frequency Tables, [Chi-Squared Goodness of Fit Test](Chi-Squared_Goodness_of_Fit_Test)
@@ -248,6 +249,16 @@ c('p-value'=test$p.value, test$statistic)
 You put in the table, one row per line. You get the expected counts, χ², df and the p-value back.
 
 {% include stat-test-calculator.html mode="chi2ind" title="Chi-Squared Test of Independence Calculator" %}
+
+## Assumptions
+- observations are independent: each item falls into exactly one cell
+- expected count at least 5 in each cell: with smaller expected counts the $\chi^2$ approximation is not reliable
+- the data are counts, not percentages or measurements
+
+## Interpretation
+- $p < 0.05$: reject $H_0$ (not independent)
+- $p \geqslant 0.05$: do not reject $H_0$
+- strength of association: [Cramer's $V$](Cramer's_Coefficient), not this test
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

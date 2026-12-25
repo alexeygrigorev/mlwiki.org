@@ -6,6 +6,7 @@ tags:
 - norms
 title: Euclidean Distance
 ---
+
 ## Euclidean Distance
 Euclidean distance is a geometric [Distance](Distance) between two datapoints
 - [distance](Distance_Functions) between $\mathbf x_1$ and $\mathbf x_2$ is 
@@ -47,6 +48,16 @@ When the data is sparse it's better to use different measure of distance/similar
 
 
 
+
+## When to use
+- numeric features on comparable scales, data not sparse
+- scale the features first when units differ: the feature with the largest values dominates the sum of squares
+- sparse data (e.g. document vectors): [Cosine Similarity](Cosine_Similarity) is usually better, see the example under High Dimensionality
+
+## See also
+- [Distance Functions](Distance_Functions)
+- [Cosine Similarity](Cosine_Similarity)
+- [Dot Product](Dot_Product)
 
 ## Sources
 - http://en.wikipedia.org/wiki/Euclidean_distance

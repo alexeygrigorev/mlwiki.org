@@ -7,6 +7,7 @@ tags:
 - r
 title: T Distribution
 ---
+
 ## $t$ Distribution
 This is a family of Continuous [Distribution](Distribution)s
 - unimodal and bell-shaped, like [Normal Distribution](Normal_Distribution)
@@ -81,6 +82,20 @@ par(default.par)
 - as the degrees of freedom grow, it approaches the [Normal Distribution](Normal_Distribution): for $\text{df} \geqslant 30$ the two are already almost indistinguishable, and for $\text{df} \geqslant 100$ they practically coincide (see the comparison above)
 - with $\text{df} = 1$ it is the Cauchy distribution
 - the square of a $t$ variable with $\text{df}$ degrees of freedom follows the F distribution with $(1, \text{df})$ degrees of freedom
+
+## Probability Density Function
+For $k = \text{df}$ degrees of freedom:
+
+$f(x) = \cfrac{\Gamma((k + 1)/2)}{\sqrt{k \pi} \, \Gamma(k/2)} \left(1 + \cfrac{x^2}{k}\right)^{-(k + 1)/2}$
+
+## Worked example
+- $\text{df} = 10$: $\mathbb{E}[X] = 0$, $\text{Var}(X) = 10 / 8 = 1.25$, $\sigma = \sqrt{1.25} \approx 1.12$
+- variance 1.25 > 1, the variance of $N(0, 1)$: the $t$ tails are thicker
+
+## See also
+- [Normal Distribution](Normal_Distribution)
+- [T-tests](T-tests)
+- [Chi-Squared Distribution](Chi-Squared_Distribution)
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

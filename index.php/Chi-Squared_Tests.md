@@ -6,6 +6,7 @@ tags:
 - statistics
 title: Chi-Squared Tests
 ---
+
 ## Chi-Squared Tests
 This is a family of [Statistical Tests](Hypothesis_Testing) that use [Chi-Squared Distribution](Chi-Squared_Distribution) to calculate values of the [statistics](Statistics) 
 
@@ -25,6 +26,11 @@ Two-Way Table Tests
 - for checking if two categorical variables are independent
 - test: [Chi-Squared Test of Independence](Chi-Squared_Test_of_Independence)
 
+
+## See also
+- [Chi-Squared Goodness of Fit Test](Chi-Squared_Goodness_of_Fit_Test)
+- [Chi-Squared Test of Independence](Chi-Squared_Test_of_Independence)
+- [Chi-Squared Distribution](Chi-Squared_Distribution)
 
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

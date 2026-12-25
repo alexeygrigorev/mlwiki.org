@@ -7,6 +7,7 @@ tags:
 - statistics
 title: True Error of Model
 ---
+
 ## True Error of Model
 What do we do when we want to know how accurately the model *will* perform in practice
 - need to estimate its *true error*
@@ -51,3 +52,13 @@ Estimate of $\text{error}(C, D)$
 More accurate estimates:
 - [K-Fold Cross-Validation](K-Fold_Cross-Validation)
 - average over $K$ testing errors to reduce variability 
+
+## When to use
+- when comparing two classifiers, or reporting a classifier that will run on new data
+- measure on a test set the classifier was not trained on, or with [Cross-Validation](Cross-Validation)
+- error on the training set does not answer this question
+
+## See also
+- [Cross-Validation](Cross-Validation)
+- [Cost Matrix](Cost_Matrix)
+- [Overfitting](Overfitting)

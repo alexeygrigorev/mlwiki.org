@@ -7,6 +7,7 @@ tags:
 - statistics
 title: T-tests
 ---
+
 ## $t$ Tests
 $t$-tests is a family of [Statistical tests](Hypothesis_Testing) that use $t$-[statistics](Statistics) (those values come from the [$t$-distribution](t_Distribution)) to calculate $p$-values
 
@@ -305,6 +306,11 @@ E.g. use Bonferroni Correction
 - use modified confidence level $\alpha^* = \alpha \cdot \cfrac{1}{K}$
 - where for $k$ groups $K= \cfrac{k \cdot (k - 1)}{2}$ 
 
+
+## See also
+- [Z-tests](Z-tests)
+- [T Distribution](T_Distribution)
+- [Statistical Power](Statistical_Power)
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
