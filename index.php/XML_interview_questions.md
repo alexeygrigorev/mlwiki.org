@@ -7,6 +7,7 @@ tags:
 title: XML interview questions
 ---
 ## XML
+This page lists XML topics for interview preparation. The topics cover XPath, XSLT, SAX and DOM, DTD and XML Schema, namespaces, and well formed XML.
 - Overall experience with XML
 - Experience with XPath
 - Experience with XSLT
@@ -17,3 +18,9 @@ title: XML interview questions
 - What are siblings
 - What is XML Namespace
 - What characters are disallowed from XML without escaping
+
+
+## See also
+- [XML](XML)
+- [DTD](DTD)
+- [XML Schema](XML_Schema)

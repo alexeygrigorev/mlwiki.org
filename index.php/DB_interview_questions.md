@@ -7,6 +7,15 @@ tags:
 title: DB interview questions
 ---
 ## DB
+DB interview questions.
+
+- transactions and ACID
+- isolation levels
+- keys and constraints
+- views, joins
+- indexes
+
+Plus SQL questions (Oracle).
 - Czy kazdy system SQL implementuje standard SQL w jednakowy sposób? 
 - Podaj róznice pomiedzy tabela a perspektywa 
 - Jaka jest glówna róznica miedzy systemami SQL a [NoSQL](NoSQL)? 

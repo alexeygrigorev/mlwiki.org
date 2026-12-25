@@ -7,6 +7,9 @@ tags:
 title: Java interview questions
 ---
 ## Java basics
+Interview questions about Java.
+
+Sections: basics, exceptions, collections, Java 5+ specifics, multithreading, NIO, memory and GC, unit testing.
 - Meaning of keywords: static, final, transient
 - Contract between equals() and hashCode()
 - Rules to create equals method (stability, transitivity, reflectivity etc)

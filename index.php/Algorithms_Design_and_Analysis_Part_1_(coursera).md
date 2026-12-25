@@ -7,6 +7,10 @@ tags:
 - notes
 title: Algorithms Design and Analysis Part 1 (coursera)
 ---
+Notes for the course "Algorithms Design and Analysis Part 1" on Coursera.
+
+Covered: big O, divide and conquer, graphs and graph search, heaps, binary search trees, hash tables, Bloom filters.
+
 ## Analysis
 - [Big O](Big_O)
 

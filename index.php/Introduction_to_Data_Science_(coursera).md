@@ -5,6 +5,10 @@ tags:
 - coursera
 title: Introduction to Data Science (coursera)
 ---
+Notes for the course "Introduction to Data Science" on Coursera (spring 2013).
+
+Syllabus: data manipulation at scale, analytics, interpreting and communicating results.
+
 (Spring 2013)
 
 

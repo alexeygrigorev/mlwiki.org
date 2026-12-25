@@ -7,6 +7,9 @@ tags:
 title: Algo interview questions
 ---
 ## Algorithms & Data structures
+Interview questions about algorithms and data structures.
+
+Topics: recursion, sorting, complexity and big O, trees and graphs, tries, dynamic programming, NP complete problems.
 - Data structures
 - Boolean operations, short circuits in Boolean operations
 - Recursion, tail recursion, mutual recursion

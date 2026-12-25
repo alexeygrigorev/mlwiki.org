@@ -7,6 +7,9 @@ tags:
 title: Design interview questions
 ---
 ## Design patterns
+Interview questions about software design.
+
+Sections: design patterns, OOP, domain driven design, craftsmanship, code.
 - [Design patterns cheat sheet (in Russian)](http://habrahabr.ru/post/210288/)
 - What major patterns do the Java APIs utilize? 
 - Pattern used in Java 

@@ -7,6 +7,7 @@ tags:
 title: Hibernate interview questions
 ---
 ## Hibernate
+Interview questions about Hibernate: SessionFactory, HQL, lazy loading, get() vs load(), entity states, collection types.
 - Benefits and risks of using Hibernate
 - What is a SessionFactory? Is it a thread-safe object?  
 - What is the difference between merge and update

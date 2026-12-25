@@ -8,6 +8,9 @@ tags:
 title: Spring interview questions
 ---
 ## Spring
+Questions about Spring for interviews.
+
+IoC and its benefits, configuration files, bean scopes, dependency injection and autowiring, inner beans, Spring modules, AOP.
 - Basic idea of IoC pattern. Benefits.
 - What is Spring configuration file? How does it look like?
 - Out of the box bean scopes (singleton, prototype, request, session, global session)

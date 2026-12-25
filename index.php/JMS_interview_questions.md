@@ -7,6 +7,7 @@ tags:
 title: JMS interview questions
 ---
 ## JMS
+This page lists JMS topics for interview preparation. The topics cover messaging paradigms, topics and queues, the publish subscribe model and the point to point model, durability, message types, and enterprise integration with ESB and Apache Camel.
 - What is the purpose of JMS
 - What are the different messaging paradigms JMS supports?
 - Difference between topic and queue

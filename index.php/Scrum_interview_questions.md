@@ -6,6 +6,9 @@ tags:
 title: Scrum interview questions
 ---
 ## Scrum
+Questions about Scrum for interviews.
+
+How meetings in Scrum look, velocity and burn down charts, poker game and story points, Scrum master, Scrum artifacts.
 - How meeting in scrum looks like (three questions)
 - What is team velocity and burn down chart
 - What is poker game and what are story points

@@ -6,6 +6,9 @@ tags:
 title: Web Intelligence and Big Data (coursera)
 ---
 ## Web Intelligence and Big Data
+Notes for the course "Web Intelligence and Big Data" on Coursera (spring 2013).
+
+Parts: Look, Listen, Load, Learn, Connect, Predict. Topics include search, MapReduce, machine learning and predictive analytics.
 (Spring 2013)
 
 
@@ -34,3 +37,9 @@ Connect
 Predict
 - Hierarchical Reasoning
 - Predictive Analytics in Business
+
+
+## See also
+- [MapReduce](MapReduce)
+- [Database](Database)
+- [Machine Learning](Machine_Learning)

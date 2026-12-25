@@ -6,6 +6,8 @@ tags:
 - interviews
 title: Interview questions
 ---
+This page is an index of the interview question pages on this site. It groups the pages by area: Java and related technologies, other technical areas such as data science, algorithms, design, databases, and XML, and non technical topics such as Scrum.
+
 ## Java and related
 - [Java interview questions](Java_interview_questions)
 - [Spring interview questions](Spring_interview_questions)
