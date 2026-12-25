@@ -287,6 +287,27 @@ You put in the four counts of the table: TP, FP, FN and TN. You get P and R back
 
 {% include metrics-explorer.html mode="confusion" title="Precision and Recall from Counts" %}
 
+## Properties
+- $0 \leqslant P \leqslant 1$, $0 \leqslant R \leqslant 1$
+- $\text{TN}$ is not used: more true negatives $\Rightarrow$ $P, R$ unchanged
+- predict all positive: $R = 1$, $P =$ fraction of positives in the data
+- no predicted positives: $P$ undefined ($\text{TP} + \text{FP} = 0$)
+- threshold $\tau \uparrow$ $\Rightarrow$ usually $P \uparrow$, $R \downarrow$
+
+
+## When to Use
+- classes imbalanced:
+  - never predict rare class: accuracy high, $R = 0$
+- costs: $\text{FN} \ne \text{FP}$ (missed patient vs false alarm)
+- retrieval, ranking: returned items only, $\text{TN}$ - no role
+- balanced classes, equal costs: accuracy enough
+
+
+## See Also
+- [ROC Analysis](ROC_Analysis)
+- [Evaluation of Binary Classifiers](Evaluation_of_Binary_Classifiers)
+- [Document Classification](Document_Classification)
+
 
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)

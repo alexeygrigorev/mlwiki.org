@@ -174,6 +174,14 @@ For a dice, the mean is 3.5 and the standard deviation is 1.708. With n = 10 the
 
 {% include sampling-simulator.html mode="clt" title="Sampling Simulator" %}
 
+## Properties
+- the mean of the sampling distribution of $\bar{X}$ is the population mean $\mu$
+- its standard deviation is the [Standard Error](Standard_Error) $\cfrac{\sigma}{\sqrt{n}}$: it shrinks as $n$ grows
+- the shape gets closer to normal as $n$ grows, for any starting distribution with finite variance
+- the variables have to be independent (or almost independent) and no single variable may dominate the sum
+- the theorem says nothing about the distribution of the data itself: the data keep their original distribution, only the sums and means become normal
+
+
 ## See Also
 - [Laws of Large Numbers](Laws_of_Large_Numbers)
 - [Normal Distribution](Normal_Distribution)

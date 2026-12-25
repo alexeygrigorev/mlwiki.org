@@ -160,6 +160,21 @@ What if we want to preserve the class [distribution](Distributions) over $K$ run
 - it's very important if the test distribution is not uniform 
 
 
+## Worked Example
+5-fold cross-validation of one classifier gives fold errors:
+- $\delta_1 = 0.10, \delta_2 = 0.12, \delta_3 = 0.08, \delta_4 = 0.11, \delta_5 = 0.09$
+- $\delta^* = \cfrac{1}{5} (0.10 + 0.12 + 0.08 + 0.11 + 0.09) = \cfrac{0.50}{5} = 0.10$
+- the cross-validation estimate of the error rate is $0.10$
+
+
+## Properties
+- $K$-fold: test fold - each example exactly 1 time, training folds - $K - 1$ times
+- $\delta^*$ = average over folds, not one split $\Rightarrow$ less variable
+- cost: $K$ trainings
+- $K = n$: leave-one-out, training sets of $n - 1$, trainings: $n$
+- test set $\notin$ folds
+
+
 ## See Also
 - Overfitting
 - Model Selection

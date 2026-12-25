@@ -57,6 +57,21 @@ With prior 0.01 almost all positives are false: 0.05 * 0.99 = 0.0495 against 0.9
 
 {% include bayes-calculator.html title="Bayes Calculator" %}
 
+## Properties
+- posterior is proportional to prior times likelihood: $P(H_i \mid A) \propto P(H_i) \, P(A \mid H_i)$, the denominator is the same for all hypotheses
+- the posteriors over a complete group of hypotheses sum to $1$
+- with equal priors the posterior order is the likelihood order
+- the posterior of one update can be used as the prior for the next one, when new data arrives
+- if $P(A \mid H_i) = 0$, then $P(H_i \mid A) = 0$ whatever the prior was, as long as it was not $1$
+
+
+## Applications
+- medical testing: from the sensitivity of a test and the prior probability of a disease to the probability of the disease given a positive result
+- the [Naive Bayes classifier](Naive_Bayes_on_Apache_Flink): classify a document by comparing the posteriors of the classes
+- spam filtering: the class is "spam" or "not spam", the evidence is the words of the message
+- [Document Classification](Document_Classification) and other classifiers built on conditional probabilities
+
+
 ## See also
 - [Conditional Probability](Conditional_Probability)
 - [Law of Total Probability](Law_of_Total_Probability)

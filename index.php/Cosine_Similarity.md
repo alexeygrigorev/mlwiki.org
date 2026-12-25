@@ -76,5 +76,27 @@ For [PCA](PCA) we usually do mean-correction
 
 
 
+## Worked Example
+Two document vectors: $\mathbf d_1 = (1, 2, 0)$ and $\mathbf d_2 = (2, 1, 0)$
+- dot product: $\mathbf d_1 \cdot \mathbf d_2 = 1 \cdot 2 + 2 \cdot 1 + 0 \cdot 0 = 4$
+- norms: $\| \mathbf d_1 \| = \sqrt{1 + 4 + 0} = \sqrt{5}$, and $\| \mathbf d_2 \| = \sqrt{5}$ as well
+- $\text{cosine}(\mathbf d_1, \mathbf d_2) = \cfrac{4}{\sqrt{5} \cdot \sqrt{5}} = \cfrac{4}{5} = 0.8$
+- cosine distance: $1 - 0.8 = 0.2$
+
+
+## When to Use
+- [Vector Space Model](Vector_Space_Model): rank documents by a query
+  - a long document is not better just because it is long
+- texts as TF-IDF vectors, embeddings: direction matters, magnitude does not
+- magnitude matters (counts, amounts) $\Rightarrow$ not cosine, use [Euclidean Distance](Euclidean_Distance)
+
+
+## See Also
+- [Dot Product](Dot_Product)
+- [Euclidean Distance](Euclidean_Distance)
+- [Vector Space Model](Vector_Space_Model)
+- [Distance Functions](Distance_Functions)
+
+
 ## Sources
 - Korenius, Tuomo, Jorma Laurikkala, and Martti Juhola. "On [principal component analysis](Principal_Component_Analysis), cosine and Euclidean measures in information retrieval." 2007. [link](http://www.sciencedirect.com/science/article/pii/S0020025507002630) 

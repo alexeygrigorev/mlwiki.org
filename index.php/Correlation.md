@@ -77,6 +77,32 @@ $r(X, Y) = r = \cfrac{\text{cov}(X, Y)}{\sigma(X) \sigma(Y)}$
 
 Since $| \text{cov}(X, Y)| \leqslant \sigma(X)\sigma(Y)$, it follows that $-1 \leqslant r \leqslant 1$
 
+## Worked Example
+$X = (1, 2, 3)$, $Y = (2, 4, 5)$
+- $\bar{X} = 2$, $\bar{Y} = \cfrac{11}{3} \approx 3.67$
+- $\sum (X_i - \bar{X})(Y_i - \bar{Y}) = (-1)(-1.67) + 0 \cdot 0.33 + 1 \cdot 1.33 = 3$
+- $\sum (X_i - \bar{X})^2 = 1 + 0 + 1 = 2$
+- $\sum (Y_i - \bar{Y})^2 = 2.78 + 0.11 + 1.78 = \cfrac{14}{3} \approx 4.67$
+- $r = \cfrac{3}{\sqrt{2} \cdot \sqrt{14/3}} = \cfrac{3}{1.414 \cdot 2.160} \approx 0.98$
+- strong positive linear dependence
+
+
+## Applications
+- do two quantities move together? e.g. height and weight
+- feature selection:
+  - feature correlates with target $\Rightarrow$ candidate predictor
+  - two features correlate with each other $\Rightarrow$ almost the same information twice
+- [Linear Regression](Linear_Regression): in standardized units the slope is $r$
+- $r$ high $\nRightarrow$ causation
+
+
+## See Also
+- [Variance](Variance)
+- [Expected Value](Expected_Value)
+- [Linear Regression](Linear_Regression)
+- [Independence](Independence)
+
+
 ## Sources
 - Gmurman V.E., [Probability](Probability) Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vyssh. shk., 2003.
 - http://ru.wikipedia.org/wiki/Covariance

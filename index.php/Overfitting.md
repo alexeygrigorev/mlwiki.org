@@ -114,6 +114,28 @@ To identify overfitting we can use Machine Learning Diagnosis:
 
 
 
+## Properties
+- complexity $\uparrow$: training error $\downarrow$, test error $\downarrow$ then $\uparrow$
+- gap training vs test error - large and growing
+- high variance, low bias
+- data $\uparrow$ $\Rightarrow$ overfitting $\downarrow$
+- features / parameters $\uparrow$ $\Rightarrow$ overfitting $\uparrow$
+
+
+## When to Use
+A diagnosis, not a method:
+- train score $\gg$ new-data score
+- [Model Selection](Model_Selection): degree $d$, tree depth, $\lambda$ of [Regularization](Regularization)
+- leaderboard $\ne$ held-out score
+
+
+## See Also
+- [Cross-Validation](Cross-Validation)
+- [Regularization](Regularization)
+- [Learning Curves](Learning_Curves)
+- [Model Selection](Model_Selection)
+
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

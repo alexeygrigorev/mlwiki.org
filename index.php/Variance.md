@@ -72,5 +72,34 @@ st.dev = sd(data)
 ```
 
 
+## Worked Example
+| $X$ | 1 | 2 | 3 |
+| $p$ | 0.25 | 0.5 | 0.25 |
+
+- $\mathbb{E}[X] = 2$
+- $\mathbb{E}[X^2] = 4.5$
+- $\text{Var}[X] = \mathbb{E}[X^2] - \mathbb{E}^2[X] = 4.5 - 4 = 0.5$
+- $\sigma(X) = \sqrt{0.5} \approx 0.71$
+
+Directly:
+- $(1-2)^2 \cdot 0.25 + (2-2)^2 \cdot 0.5 + (3-2)^2 \cdot 0.25 = 0.25 + 0 + 0.25 = 0.5$ - same
+
+
+## Applications
+- return of an asset: $\text{Var}$ = risk
+- $\text{Var}(\bar{X}) = \cfrac{\sigma^2}{n}$
+  - [Standard Error](Standard_Error)
+  - [Central Limit Theorem](Central_Limit_Theorem)
+- error decomposition into bias and variance - [Overfitting](Overfitting)
+- measurements: unbiased, smaller $\text{Var}$ - better
+
+
+## See Also
+- [Expected Value](Expected_Value)
+- [Correlation](Correlation)
+- [Standard Error](Standard_Error)
+- [Central Limit Theorem](Central_Limit_Theorem)
+
+
 ## Sources
 - Gmurman V.E., [Probability](Probability) Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vysshaya Shkola, 2003.

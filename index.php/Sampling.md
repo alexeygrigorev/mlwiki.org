@@ -27,6 +27,13 @@ For [ML](Machine_Learning) models there are other goals
 
 
 
+## Formula
+- population size $N$, sample size $n$
+- sampling fraction: $f = \cfrac{n}{N}$
+- under simple random sampling without replacement, every unit of the population has the same probability $\cfrac{n}{N}$ of getting into the sample
+- example: $n = 100$ out of $N = 10000$ gives $f = 0.01$, each unit is sampled with probability $0.01$
+
+
 ## Types of Sampling
 We need a *representative* sample to be able to generalize from the statistics calculated on a sample to the population parameters
 - For that we need to use randomization - and have [#Random Sampling](#random-sampling)
@@ -119,6 +126,13 @@ So we know that
 - Selection bias - when you systematically exclude or under-represent a part of population
 - Measurement/Response bias - when data is collected with systematic error 
 - Non-response bias - when responses aren't obtained from all individuals selected for inclusion in sampling
+
+
+## See Also
+- [Sampling Distribution](Sampling_Distribution)
+- [Data Collection](Data_Collection)
+- [Bias](Bias)
+- [Inferential Statistics](Inferential_Statistics)
 
 
 ## Sources

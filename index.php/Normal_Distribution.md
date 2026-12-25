@@ -15,6 +15,7 @@ This is a continuous Symmetric, unimodal bell-shaped [Distribution](Distribution
 
 
 ### [Probability Density Function](Probability_Density_Function)
+$f(x) = \cfrac{1}{\sigma \sqrt{2\pi}} e^{-\cfrac{(x - \mu)^2}{2\sigma^2}}$
 ```
 x = seq(from=-3, to=3, length=15)
 normalDensity = dnorm(x, mean=0, sd=1)
@@ -119,6 +120,33 @@ Code to produce  Q-Q Plots
 qqnorm(fdims$hgt, col="orange", pch=19)
 qqline(fdims$hgt, lwd=2)
 ```
+
+
+## Cumulative Distribution Function
+$F(x) = P(X \leqslant x) = \Phi\left(\cfrac{x - \mu}{\sigma}\right)$
+- $\Phi$ - CDF of $N(0, 1)$
+- closed form: none - tables, software
+
+$X \sim N(100, 15)$:
+- $P(X \leqslant 130) = \Phi(2) \approx 0.977$
+- $P(X \leqslant 85) = \Phi(-1) \approx 0.159$
+
+
+## Moments
+- $\mathbb{E}[X] = \mu$
+- $\text{Var}(X) = \sigma^2$, so the standard deviation is $\sigma$
+- mean, median and mode are all equal to $\mu$
+- skewness is $0$ and excess kurtosis is $0$
+
+
+## Relations
+- $aX + b \sim N(a\mu + b, a^2\sigma^2)$ for $X \sim N(\mu, \sigma^2)$
+- sum of independent normals is normal:
+  - $X \sim N(\mu_1, \sigma_1^2)$, $Y \sim N(\mu_2, \sigma_2^2)$, independent
+  - $X + Y \sim N(\mu_1 + \mu_2, \sigma_1^2 + \sigma_2^2)$
+- $Z \sim N(0, 1) \Rightarrow Z^2 \sim$ [Chi-Squared Distribution](Chi-Squared_Distribution) with 1 degree of freedom
+- $X \sim N(\mu, \sigma^2) \Rightarrow e^X \sim$ [Log-Normal Distribution](Log-Normal_Distribution)
+- sums and means of many independent variables $\approx$ normal - [Central Limit Theorem](Central_Limit_Theorem)
 
 
 ## See Also

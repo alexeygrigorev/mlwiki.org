@@ -89,5 +89,19 @@ If a random event has a very small probability, then in practice it can be consi
 
 *Significance level* - a sufficiently small probability at which an event can be considered impossible.
 
+## Applications
+- [Statistics](Statistics): inference from a sample to a population is stated in probabilities, e.g. $p$-values and confidence levels
+- machine learning: many models output probabilities, e.g. [Logistic Regression](Logistic_Regression) outputs $P(y = 1 \mid x)$
+- risk: expected losses and insurance premiums are computed from probabilities of events
+- randomized algorithms and [Sampling](Sampling): randomization works because the probabilities of the outcomes are known
+
+
+## See Also
+- [Random Variable](Random_Variable)
+- [Conditional Probability](Conditional_Probability)
+- [Bayes Theorem](Bayes_Theorem)
+- [Expected Value](Expected_Value)
+
+
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vyssh. shk., 2003.

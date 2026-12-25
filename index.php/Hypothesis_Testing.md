@@ -124,6 +124,40 @@ The result is statistically significant if the evidence is strong.
 The final step: 
 - *make a conclusion based on the $p$-value* and on the context of the problem (important|  ) 
 
+## Assumptions
+The exact assumptions depend on the test. For $z$-tests and $t$-tests (from [Z-tests](Z-tests)):
+- Observations are independent (if less than 10% of population is sampled, then we can make sure it's satisfied)
+- Sample size is sufficiently large so [C.L.T.](Central_Limit_Theorem) holds
+- Moderate skew, few [outliers](Outliers) (not too extreme)
+
+
+## Worked Example
+One-sample $z$-test, from [Z-tests](Z-tests):
+
+Sample: 110 students, conditions are met:
+- less than 10% of all students are sampled,
+- sufficiently large $\geqslant 30$
+- only a couple of outliers, which is acceptable for sample size $n=110$
+
+So we can apply the Normal Model and do the following test:
+- $H_0: \mu = 7$ - students sleep only 7 hours on avg, $H_A: \mu > 7$ students sleep more than 7 hours on avg
+
+Calculate
+- the sample mean: $\bar{x} = 7.42$
+- the [Standard Error](Standard_Error): $\text{SE}_{\bar{x}} = \cfrac{s_x}{\sqrt{n}} = \cfrac{1.75}{\sqrt{110}} = 0.17$
+
+$Z$ score:
+- then compute the $Z$ score: $Z = \cfrac{\bar{x} - \text{null value}}{\text{SE}_{\bar{x}}} = \cfrac{7.42 - 7}{0.17} = 2.47$
+- then calculate the $p$-value for this test statistics
+  - $p = 0.007$
+
+so, under $H_0$ the [probability](Probability) of observing such $\bar{x}$ is just $p = 0.007$
+- our level of significance is $\alpha = 0.05$, we compare $\alpha$ and $p$:
+- $p = 0.007 < 0.05 = \alpha$,
+- $\Rightarrow$ we reject $H_0$ in favor of $H_A$: what we observe is so unusual under $H_0$ which casts a doubt on $H_0$ and provides strong evidence to $H_A$
+- so we reject $H_0$ and conclude that on average students sleep more than 7 hours
+
+
 ## Common Test Statistics
 - [$z$-tests](Z-tests) - [normal](Normal_Distribution), for comparing means
 - [Binomial Proportion Test](Binomial_Proportion_Test)s - for comparing proportions, typically approximated by $z$ statistics as well
