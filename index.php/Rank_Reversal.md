@@ -29,6 +29,12 @@ This issue occurs in:
 ## Links
 - http://en.wikipedia.org/wiki/Rank_reversals_in_decision-making
 
+
+## See also
+- [PROMETHEE Rank Reversal](PROMETHEE_Rank_Reversal)
+- [Independence to Third Alternatives](Independence_to_Third_Alternatives)
+- [Non-Discriminating Criteria](Non-Discriminating_Criteria)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - An Introduction to Multicriteria Decision Aid: The PROMETHEE and GAIA Methods, Yves De Smet, Karim Lidouh, 2013

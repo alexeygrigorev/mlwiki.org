@@ -132,6 +132,13 @@ Once we found the Pareto-optimal set of solutions in a  problem, we need to find
 - http://www.liacs.nl/~emmerich/moda03mcda.pdf
 
 
+
+## See also
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [ELECTRE](ELECTRE)
+- [Dominance](Dominance)
+- [Multi-Objective Optimization](Multi-Objective_Optimization)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - Multiple Criteria [Decision Analysis](Decision_Analysis): State of the Art Surveys, 2005 

@@ -36,5 +36,10 @@ For example,
 - [Jefferson's Method](Jefferson's_Method)
 
 
+
+## See also
+- [Hamilton's Method](Hamilton's_Method)
+- [Jefferson's Method](Jefferson's_Method)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

@@ -63,5 +63,12 @@ How to select the best one?
 - Ant Colony optimization for Waste Utilization problem: http://thescipub.com/pdf/10.3844/jmssp.2009.199.205 
 
 
+
+## See also
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Ideal Point Model](Ideal_Point_Model)
+- [Dominance](Dominance)
+- [Multi-Objective Optimization](Multi-Objective_Optimization)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

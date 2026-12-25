@@ -150,5 +150,11 @@ title: Repeated Game
     - $\beta \frac{2}{1 - \beta} - 2 \geqslant 0$
     - $\beta \geqslant 0.5$
 
+
+## See also
+- [Prisoner's Dilemma](Prisoner's_Dilemma)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Game Theory](Game_Theory)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

@@ -103,5 +103,11 @@ Now we want to check how the decision maker obtained this ranking
   - thus it's not possible to establish 
 
 
+
+## See also
+- [Expected Utility Theory](Expected_Utility_Theory)
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

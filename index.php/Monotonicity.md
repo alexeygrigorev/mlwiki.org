@@ -35,5 +35,30 @@ Methods that don't respect Monotonicity
 - [Condorcet's Rule](Condorcet's_Rule)
 
 
+
+
+
+## Worked Example
+$N = 12$ voters, $A = \{ x, y, z \}$, [Plurality Voting](Plurality_Voting)
+
+Votes:
+- 5 votes $x > y > z$
+- 4 votes $y > x > z$
+- 3 votes $z > y > x$
+
+First places: $x$ 5, $y$ 4, $z$ 3
+- $x$ wins
+
+Change: 2 votes $z > y > x$ become $x > z > y$ ($x$ is raised)
+- first places: $x$ 7, $y$ 4, $z$ 1
+- $x$ wins again
+
+## See also
+- [May's Theorem](May's_Theorem)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+- [Plurality Voting](Plurality_Voting)
+- [Borda's Rule](Borda's_Rule)
+- [Separability](Separability)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

@@ -53,6 +53,9 @@ Suppose we have two scenarios:
 
 ## See Also
 - [Laplace Distribution](Laplace_Distribution)
+- [Max Min Strategy](Max_Min_Strategy)
+- [Max Max Strategy](Max_Max_Strategy)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
 
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

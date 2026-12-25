@@ -129,5 +129,11 @@ title: Bayesian Game
   - ==> sheriff's best reply to shoot if $p > 1/3$
 
 
+
+## See also
+- [Game Theory](Game_Theory)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Extensive Form Game](Extensive_Form_Game)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

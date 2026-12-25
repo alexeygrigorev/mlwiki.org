@@ -19,5 +19,10 @@ $f_k$ is non-discriminating criterion because for all alternatives it evaluates 
 - for [PROMETHEE](PROMETHEE) it will not: we can safely remove such criteria 
 
 
+
+## See also
+- [Rank Reversal](Rank_Reversal)
+- [PROMETHEE Rank Reversal](PROMETHEE_Rank_Reversal)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

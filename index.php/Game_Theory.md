@@ -78,6 +78,15 @@ Other
 - [Bertrand Duopoly Model](Bertrand_Duopoly_Model)
 - [Median Voter Theorem](Median_Voter_Theorem) (also known as the [Allocation Problem](Allocation_Problem))
 
+
+## See also
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Prisoner's Dilemma](Prisoner's_Dilemma)
+- [Normal Form Game](Normal_Form_Game)
+- [Extensive Form Game](Extensive_Form_Game)
+- [Bayesian Game](Bayesian_Game)
+- [Coalitional Game](Coalitional_Game)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

@@ -35,5 +35,11 @@ Methods that don't respect Separability:
 
 
 
+
+## See also
+- [Borda's Rule](Borda's_Rule)
+- [Plurality Voting](Plurality_Voting)
+- [Monotonicity](Monotonicity)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

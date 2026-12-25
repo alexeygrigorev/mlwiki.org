@@ -77,6 +77,22 @@ Advantages:
 - *saddle point* - where minimax = maximin
 
 
+
+
+
+## Variants
+Other criteria for [Decision Under Uncertainty](Decision_Under_Uncertainty), same decision table:
+
+- [Laplace Rule](Laplace_Rule): all states equally likely, best average consequence
+- [Max Max Strategy](Max_Max_Strategy): only the best consequence counts
+- [Min Max Regret Strategy](Min_Max_Regret_Strategy): smallest maximal regret
+  - regret of $a$ in state $e$: best consequence in $e$ minus $c(a, e)$
+
+## See also
+- [Max Max Strategy](Max_Max_Strategy)
+- [Laplace Rule](Laplace_Rule)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

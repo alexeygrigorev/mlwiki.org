@@ -125,6 +125,13 @@ But we see that $c$ and $d$ aren't that good, but both are in $A^*$
 - i.e. we should have taken $b$ instead them 
 
 
+
+## See also
+- [Unanimity](Unanimity)
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Nash Equilibrium](Nash_Equilibrium)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

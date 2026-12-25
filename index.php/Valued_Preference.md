@@ -27,5 +27,11 @@ This is quite similar to [Condorcet's Rule](Condorcet's_Rule):
 <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/graph-3.png" alt="Image">
 
 
+
+## See also
+- [Modeling Preferences](Modeling_Preferences)
+- [Voting Theory Relations](Voting_Theory_Relations)
+- [SemiOrder Preference Structure](SemiOrder_Preference_Structure)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

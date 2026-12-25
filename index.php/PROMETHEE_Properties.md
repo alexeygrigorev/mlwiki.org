@@ -157,6 +157,12 @@ Let's show that
 So we see that Monotonicity is satisfied
 
 
+
+## See also
+- [PROMETHEE Rank Reversal](PROMETHEE_Rank_Reversal)
+- [Rank Reversal](Rank_Reversal)
+- [Preferential Independence](Preferential_Independence)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - An Introduction to Multicriteria Decision Aid: The PROMETHEE and GAIA Methods, Yves De Smet, Karim Lidouh, 2013

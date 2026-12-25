@@ -84,5 +84,13 @@ Also [MCDA](Multi-Criteria_Decision_Aid) is used for that:
 - find the Pareto-optimal solutions
 - apply [MCDA](MCDA) to find the best one
 
+
+## See also
+- [Multi-Objective Knapsack Problem](Multi-Objective_Knapsack_Problem)
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Dominance](Dominance)
+- [Portfolio Management](Portfolio_Management)
+- [Flowshop Problem](Flowshop_Problem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

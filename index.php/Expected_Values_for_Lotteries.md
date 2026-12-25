@@ -72,5 +72,11 @@ We need to use a different approach
 - [Expected Utility Theory](Expected_Utility_Theory)
 
 
+
+## See also
+- [Expected Utility Theory](Expected_Utility_Theory)
+- [Decision Under Risk](Decision_Under_Risk)
+- [Saint Petersburg Paradox](Saint_Petersburg_Paradox)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

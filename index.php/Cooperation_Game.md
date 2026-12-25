@@ -60,5 +60,11 @@ There are two [Nash Equilibria](Nash_Equilibrium):
 - consider $(B, F)$ - in this case both want to deviate 
 
 
+
+## See also
+- [Prisoner's Dilemma](Prisoner's_Dilemma)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Coalitional Game](Coalitional_Game)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

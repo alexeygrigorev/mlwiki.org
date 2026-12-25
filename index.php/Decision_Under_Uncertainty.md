@@ -102,5 +102,13 @@ Note that in this case all the methods will give different results
 - Savage - $d$
 
 
+
+## See also
+- [Decision Under Risk](Decision_Under_Risk)
+- [Max Min Strategy](Max_Min_Strategy)
+- [Max Max Strategy](Max_Max_Strategy)
+- [Laplace Rule](Laplace_Rule)
+- [Dominance](Dominance)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

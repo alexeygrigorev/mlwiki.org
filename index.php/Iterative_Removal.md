@@ -133,6 +133,12 @@ Now apply the Nash Equilibrium rule
 - the Nash Equilibria are $(R_2, C_1)$ and $(R_3, C_3)$ - they are stable and no one wants to deviate
 
 
+
+## See also
+- [Dominance](Dominance)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Normal Form Game](Normal_Form_Game)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

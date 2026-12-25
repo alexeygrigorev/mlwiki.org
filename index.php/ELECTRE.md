@@ -211,6 +211,12 @@ Based on the Concordance and Discordance we define the outranking relation $S$
 
 
 
+
+## See also
+- [PROMETHEE](PROMETHEE)
+- [Rank Reversal](Rank_Reversal)
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - http://web.itu.edu.tr/~topcuil/ya/MDM08Outranking.pptx

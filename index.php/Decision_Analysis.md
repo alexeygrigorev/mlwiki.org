@@ -56,5 +56,11 @@ Methods
 - http://answers.mheducation.com/business/economics/business-economics/decisions-under-risk-and-uncertainty
 - http://ids355.wikispaces.com/Ch.+5s+Decision+Making - Questions and Answers
 
+
+## See also
+- [Decision Under Risk](Decision_Under_Risk)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+- [Decision Tree (Decision Theory)](Decision_Tree_(Decision_Theory))
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

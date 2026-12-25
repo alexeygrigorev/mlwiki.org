@@ -42,6 +42,12 @@ Expected gains of different actions:
 
 
 
+
+## See also
+- [Partial Order Preference Structure](Partial_Order_Preference_Structure)
+- [SemiOrder Preference Structure](SemiOrder_Preference_Structure)
+- [Modeling Preferences](Modeling_Preferences)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - http://web.itu.edu.tr/~topcuil/ya/MDM03ConstructingModel.pptx

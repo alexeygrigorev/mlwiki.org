@@ -76,6 +76,14 @@ Other principles:
 - Book: Voting, Arbitration, and Fair Division [link](http://xaravve.trentu.ca/pivato/Teaching/voting.pdf)
 - Methods vs Voting Criteria [link](http://en.wikipedia.org/wiki/Voting_system_criterion)
 
+
+## See also
+- [Voting Theory Examples](Voting_Theory_Examples)
+- [Voting Theory Relations](Voting_Theory_Relations)
+- [Plurality Voting](Plurality_Voting)
+- [Borda's Rule](Borda's_Rule)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - The mathematics of voting and elections: Paradox, deception, and chaos [link](http://xaravve.trentu.ca/pivato/Teaching/votingslides.pdf)

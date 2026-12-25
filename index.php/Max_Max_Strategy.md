@@ -33,5 +33,11 @@ Advantages:
 - no need for rich scale, ordinal scale is enough
 
 
+
+## See also
+- [Max Min Strategy](Max_Min_Strategy)
+- [Laplace Rule](Laplace_Rule)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

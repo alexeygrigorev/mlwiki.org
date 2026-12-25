@@ -79,6 +79,14 @@ The profile (500, 500) is the Nash Equilibria
 
 
 
+
+## See also
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Dominance](Dominance)
+- [Game Theory](Game_Theory)
+- [Cooperation Game](Cooperation_Game)
+- [Repeated Game](Repeated_Game)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

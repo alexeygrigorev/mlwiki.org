@@ -23,5 +23,22 @@ Let's calculate the expected value
 - clearly this is not good enough to model such situation
 
 
+
+
+## Properties and Results
+- term $n$: $2^n \cdot \cfrac{1}{2^n} = 1$
+- infinitely many terms $\Rightarrow EV = \infty$
+- but $P(\text{pay } 2) = 0.5$
+
+With utility $u(x) = \ln x$ instead of money:
+- $E[u] = \sum_{n=1}^{\infty} \cfrac{\ln 2^n}{2^n} = \ln 2 \cdot \sum_{n=1}^{\infty} \cfrac{n}{2^n} = 2 \ln 2 \approx 1.39$
+- certainty equivalent: $e^{1.39} \approx 4$ euro
+
+One of the motivations for [Expected Utility Theory](Expected_Utility_Theory).
+
+## See also
+- [Expected Utility Theory](Expected_Utility_Theory)
+- [Decision Under Risk](Decision_Under_Risk)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

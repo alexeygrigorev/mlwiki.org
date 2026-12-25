@@ -159,5 +159,13 @@ Translation to Normal Form Game
   - Prisoners' Dilemma <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/3ddd4rn3pfhl7ttpg26htcu6en.png" alt="Image" />
 
 
+
+## See also
+- [Normal Form Game](Normal_Form_Game)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Bayesian Game](Bayesian_Game)
+- [Repeated Game](Repeated_Game)
+- [Prisoner's Dilemma](Prisoner's_Dilemma)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

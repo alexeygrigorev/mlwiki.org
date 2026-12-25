@@ -17,5 +17,25 @@ These lotteries are compared by the decision maker and he chooses the best optio
 - Expected Utility Approach - more preferred 
 
 
+
+
+## Worked Example
+| Lottery | Outcomes | $EV$ |
+| $A$ | 100 w.p. 0.3, 20 w.p. 0.7 | $0.3 \cdot 100 + 0.7 \cdot 20 = 44$ |
+| $B$ | 40 for sure | 40 |
+| $C$ | 200 w.p. 0.1, 0 w.p. 0.9 | $0.1 \cdot 200 = 20$ |
+
+By expected value: $A > B > C$.
+
+But a risk averse decision maker may take $B$ anyway:
+- no uncertainty in $B$
+- $A$ pays only 20 with probability 0.7
+
+## See also
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+- [Expected Values for Lotteries](Expected_Values_for_Lotteries)
+- [Expected Utility Theory](Expected_Utility_Theory)
+- [Saint Petersburg Paradox](Saint_Petersburg_Paradox)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

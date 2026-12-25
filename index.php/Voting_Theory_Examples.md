@@ -75,5 +75,12 @@ We see that $z$ is the winner
 
 
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Plurality Voting](Plurality_Voting)
+- [Borda's Rule](Borda's_Rule)
+- [Two-Round Voting](Two-Round_Voting)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

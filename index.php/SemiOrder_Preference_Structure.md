@@ -43,5 +43,11 @@ $a \ P \ b, b \ I \ c, c \ P \ d \Rightarrow a \ P \ d$
 
 
 
+
+## See also
+- [Luce's Coffee Cups](Luce's_Coffee_Cups)
+- [Partial Order Preference Structure](Partial_Order_Preference_Structure)
+- [Complete Pre-Order Preference Structure](Complete_Pre-Order_Preference_Structure)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

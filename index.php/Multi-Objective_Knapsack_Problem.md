@@ -30,5 +30,28 @@ We see that there are only two interesting solutions
 
 
 
+
+
+## Worked Example
+| Project | Weight | $v_1$ | $v_2$ |
+| $a$ | 4 | 10 | 3 |
+| $b$ | 5 | 8 | 9 |
+| $c$ | 3 | 5 | 6 |
+| $d$ | 6 | 11 | 5 |
+
+Capacity 10, maximize both $v_1$ and $v_2$.
+
+Pareto-optimal feasible subsets:
+- $\{b, c\}$: weight 8, $(13, 15)$
+- $\{a, b\}$: weight 9, $(18, 12)$
+- $\{a, d\}$: weight 10, $(21, 8)$
+
+Dominated, e.g.: $\{a, c\}$: weight 7, $(15, 9)$
+
+## See also
+- [Multi-Objective Optimization](Multi-Objective_Optimization)
+- [Portfolio Management](Portfolio_Management)
+- [Waste Utilization Problem](Waste_Utilization_Problem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

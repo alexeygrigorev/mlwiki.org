@@ -87,5 +87,10 @@ We can use express Preference and Indifference via this relation:
 ## Links
 - http://en.wikipedia.org/wiki/Pairwise_comparison
 
+
+## See also
+- [Modeling Preferences](Modeling_Preferences)
+- [Voting Theory](Voting_Theory)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

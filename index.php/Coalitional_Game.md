@@ -138,5 +138,10 @@ title: Coalitional Game
   - (possible to do both stable and fair division)
 
 
+
+## See also
+- [Game Theory](Game_Theory)
+- [Nash Equilibrium](Nash_Equilibrium)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

@@ -119,6 +119,12 @@ However an employee would prefer:
 - in [PROMETHEE](PROMETHEE)
 
 
+
+## See also
+- [PROMETHEE Properties](PROMETHEE_Properties)
+- [Multi-Attribute Utility Theory](Multi-Attribute_Utility_Theory)
+- [Modeling Preferences](Modeling_Preferences)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - http://wiki.ece.cmu.edu/ddl/index.php/Preferential_independence

@@ -26,5 +26,10 @@ The same concept in different disciplines is also often called [Dominance](Domin
 - [Decision Under Uncertainty](Decision_Under_Uncertainty)
 
 
+
+## See also
+- [Dominance](Dominance)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

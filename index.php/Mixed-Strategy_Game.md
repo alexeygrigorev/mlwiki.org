@@ -144,5 +144,11 @@ predator:
     - {L} $K: q+0.25(1-q)  = 1-q;$ {R}, $q = 3/7$ 
     - result: Kicker kicks more to the Right
 - because G has adjusted
+
+## See also
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Normal Form Game](Normal_Form_Game)
+- [Matching Pennies](Matching_Pennies)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)

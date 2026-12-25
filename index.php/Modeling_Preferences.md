@@ -51,5 +51,12 @@ There are several preference structures that can do that:
 This is an important condition between preferences and criteria: the criteria should be preferentially independent.
 
 
+
+## See also
+- [Partial Order Preference Structure](Partial_Order_Preference_Structure)
+- [Complete Pre-Order Preference Structure](Complete_Pre-Order_Preference_Structure)
+- [SemiOrder Preference Structure](SemiOrder_Preference_Structure)
+- [Valued Preference](Valued_Preference)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

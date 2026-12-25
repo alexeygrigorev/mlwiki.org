@@ -79,5 +79,23 @@ With weighted sum not all the solutions can be found
 - (b) cannot be found: only the convex part is discovered
 
 
+
+
+## Properties
+From the formula $V(a) = \sum_{i = 1}^{q} w_i f_i (a)$:
+
+- the contribution of one criterion does not depend on the other criteria
+  - $f_i$ always contributes $w_i f_i(a)$, no matter what the other $f_j(a)$ are
+- compensation is possible:
+  - a bad value on one criterion can be compensated by a good value on another one
+  - because in the end only the total $V(a)$ is compared
+- if all $w_i > 0$ and one criterion value of $a$ gets better (others do not change), then $V(a)$ cannot get worse
+
+## See also
+- [Multi-Objective Optimization](Multi-Objective_Optimization)
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+- [Dominance](Dominance)
+- [Ideal Point Model](Ideal_Point_Model)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

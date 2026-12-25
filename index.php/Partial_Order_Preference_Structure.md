@@ -30,5 +30,11 @@ so we have partial order:
 - and $J$ is not empty
 
 
+
+## See also
+- [Complete Pre-Order Preference Structure](Complete_Pre-Order_Preference_Structure)
+- [SemiOrder Preference Structure](SemiOrder_Preference_Structure)
+- [Modeling Preferences](Modeling_Preferences)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

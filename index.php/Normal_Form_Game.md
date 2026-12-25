@@ -71,6 +71,13 @@ There are several types of normal form games:
   - [Coordination Game](Coordination_Game)
   - [Battle of the Sexes](Battle_of_the_Sexes)
 
+
+## See also
+- [Extensive Form Game](Extensive_Form_Game)
+- [Nash Equilibrium](Nash_Equilibrium)
+- [Mixed-Strategy Game](Mixed-Strategy_Game)
+- [Prisoner's Dilemma](Prisoner's_Dilemma)
+
 ## Sources
 - [Game Theory (coursera)](Game_Theory_%28coursera%29)
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
