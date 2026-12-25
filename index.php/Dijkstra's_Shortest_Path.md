@@ -129,6 +129,58 @@ private static List<HeapNode<Integer, Integer>> prepareHeapNodesList(int n) {
 
 Heap implementation can be found here: Heap#Implementation
 
+### In Python
+The same algorithm, with `heapq` from the standard library:
+
+```python
+import heapq
+
+
+def dijkstra(graph, source):
+    dist = {v: float('inf') for v in graph}
+    prev = {v: None for v in graph}
+    dist[source] = 0
+    pq = [(0, source)]
+
+    while pq:
+        d, v = heapq.heappop(pq)
+        if d > dist[v]:
+            continue
+        for w, length in graph[v]:
+            nd = d + length
+            if nd < dist[w]:
+                dist[w] = nd
+                prev[w] = v
+                heapq.heappush(pq, (nd, w))
+
+    return dist, prev
+
+
+graph = {
+    's': [('a', 1), ('b', 4)],
+    'a': [('b', 2), ('c', 5)],
+    'b': [('c', 1)],
+    'c': [],
+}
+
+dist, prev = dijkstra(graph, 's')
+print(dist)
+print(prev)
+```
+
+Output:
+```
+{'s': 0, 'a': 1, 'b': 3, 'c': 4}
+{'s': None, 'a': 's', 'b': 'a', 'c': 'b'}
+```
+
+dist from s:
+- a = 1 (edge s-a)
+- b = 3 (via a: 1 + 2; direct edge s-b = 4)
+- c = 4 (via b: 3 + 1; via a: 1 + 5 = 6)
+
+prev: a from s, b from a, c from b. path to c: s, a, b, c
+
 
 ## See also
 - [Graphs](Graphs)

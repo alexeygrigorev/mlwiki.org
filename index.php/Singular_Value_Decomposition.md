@@ -5,6 +5,7 @@ tags:
 - linear-algebra
 - matrix-decomposition
 title: Singular Value Decomposition
+last_updated: 2026-12-24
 ---
 ## Singular Value Decomposition
 SVD is a decomposition of rectangular $m \times n$ [matrix](Matrix) $A$ as
@@ -315,6 +316,62 @@ In terms of sum of rank-1 matrices, we can approximate $A$ by
 Given SVD $A V = U \Sigma$, why $U$ in is the column space of $A$ and $V$ is the row space?
 - For all $i$: $A \mathbf v_i = \sigma_i \mathbf u_i$. Since there's a solution, then $\sigma_i \mathbf u_i \in C(A)$
 - for all $i$: $A^T \mathbf u_i = \sigma_i \mathbf v_i$. Then $\sigma_i \mathbf u_i \in C(A^T)$ which is the row space of $A$ 
+
+
+## Example in Python
+numpy: `U, S, Vt = np.linalg.svd(A)`
+
+```python
+import numpy as np
+
+np.set_printoptions(precision=2, suppress=True)
+
+A = np.array([
+    [1.0, 2.0],
+    [3.0, 4.0],
+    [5.0, 6.0],
+])
+
+U, S, Vt = np.linalg.svd(A, full_matrices=False)
+print('S =', S)
+print('U =')
+print(U)
+print('Vt =')
+print(Vt)
+
+A_reconstructed = U @ np.diag(S) @ Vt
+print('reconstruction matches A:', np.allclose(A, A_reconstructed))
+
+# rank-1 approximation: keep only the first singular value
+A1 = S[0] * np.outer(U[:, 0], Vt[0, :])
+print('A1 =')
+print(A1)
+print('error of the rank-1 approximation:', np.linalg.norm(A - A1))
+```
+
+Output:
+```
+S = [9.53 0.51]
+U =
+[[-0.23  0.88]
+ [-0.52  0.24]
+ [-0.82 -0.4 ]]
+Vt =
+[[-0.62 -0.78]
+ [-0.78  0.62]]
+reconstruction matches A: True
+A1 =
+[[1.36 1.72]
+ [3.1  3.92]
+ [4.84 6.13]]
+error of the rank-1 approximation: 0.5143005806586443
+```
+
+- S = singular values $\sigma_1 \geqslant \sigma_2 \geqslant \ldots$, sorted decreasingly
+- Vt is $V^T$, not $V$
+- check: $U \,\text{diag}(S)\, V^T = A$
+
+rank-1 approximation: keep $\sigma_1$ only. error = $\sigma_2$ = 0.51
 
 
 ## Applications
