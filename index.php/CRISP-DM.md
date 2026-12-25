@@ -78,6 +78,35 @@ Objective Measures:
 Subjective Measures:
 - Visualization
 
+### Deployment
+Main Objectives
+- Put the model into production use
+- Integrate the results with the existing systems and reports
+- Monitor the model after deployment: data changes, and the model degrades
+- Plan the next iteration: what deployment shows feeds back into Business Understanding
+
+
+
+## Worked Example
+- project: churn, mobile operator
+- Business Understanding: saved subscribers; a ranked list for the campaign
+- Data Understanding: billing, support tickets, 12 months
+- Data Preparation: tenure, bill, support calls → target: churn next month
+- Modeling: decision tree, logistic regression
+- Evaluation: 40% of the leavers in the top 5% by score (the tree)
+- Deployment: monthly scoring; offer to the top 5%; retraining
+
+## Variants and Extensions
+- KDD Process: the academic process CRISP-DM is based on. Selection, Preprocessing, Transformation, Data Mining, Interpretation. It has no business and deployment phases.
+- SEMMA: the process of SAS. Sample, Explore, Modify, Model, Assess. Only the technical part of a project: it starts with the data, not with the business problem.
+- In practice CRISP-DM is rarely followed strictly from the first phase to the last: the phases are iterated, and a project often returns from Modeling to Data Preparation or from Evaluation to Business Understanding.
+
+## Applications
+- Customer analytics: churn prediction, customer segmentation, next-best-offer
+- Banking: credit scoring, fraud detection
+- Manufacturing: predictive maintenance
+- Any data mining project that has to be planned, documented and handed over to a business team
+
 
 ## See Also
 

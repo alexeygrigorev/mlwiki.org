@@ -244,6 +244,26 @@ The same net as in Petri Nets:
 
 
 
+## Variants and Extensions
+YAWL = [Workflow Nets](Workflow_Nets) + extensions:
+
+- transitions can be connected directly (an implicit place between them)
+- a transition is not atomic: it takes time
+- OR-split and OR-join: not expressible in workflow nets directly
+- cancellation regions
+- a stronger completion property: YAWL-OTC (see above)
+
+The YAWL system: an engine that executes such nets, with data, timers and resources (see above).
+
+## Applications
+When a workflow net is not expressive enough:
+
+- an OR-join is needed: several incoming branches may be active, not known in advance which
+- a part of a running case has to be cancelled: cancellation regions
+- examples: the [Housing Agency Workflow](Housing_Agency_Workflow), the travel agency, the homework submission (see Examples)
+
+When a workflow net is enough, use it instead: soundness is easier to check.
+
 ## Links
 - http://www.yawlfoundation.org/yawlbook/downloads.html
 - http://yawlfoundation.org/yawldocs/GettingStartedWithYAWL.pdf
