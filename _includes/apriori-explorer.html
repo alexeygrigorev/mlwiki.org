@@ -1,0 +1,26 @@
+<section class="apriori-explorer" data-apriori-explorer>
+  <h3>{{ include.title | default: "Try it" }}</h3>
+  <p>Transactions, one per line, items separated by commas:</p>
+  <textarea class="ap-transactions" rows="8" cols="60"></textarea>
+  <div class="ap-controls">
+    <label>Minimal count: <strong class="ap-minsup-val">3</strong>
+      <input type="range" class="ap-minsup" min="1" max="8" step="1" value="3">
+    </label>
+    <label>Minimal confidence: <strong class="ap-minconf-val">0.60</strong>
+      <input type="range" class="ap-minconf" min="0.1" max="1" step="0.05" value="0.6">
+    </label>
+  </div>
+  <div class="ap-output" aria-live="polite"></div>
+  <noscript>
+    <div class="ap-fallback">
+      <p>The support of an itemset is the share of transactions that contain it. Apriori grows itemsets level by level and drops every candidate that has an infrequent subset. For a rule $A \to B$: confidence $= \text{support}(A \cup B) / \text{support}(A)$, lift $= \text{confidence} / \text{support}(B)$. Enable JavaScript to edit the transactions.</p>
+    </div>
+  </noscript>
+</section>
+<style>
+  .apriori-explorer { margin: 1em 0; }
+  .apriori-explorer .ap-transactions { max-width: 100%; font-family: monospace; }
+  .apriori-explorer .ap-controls { display: flex; flex-wrap: wrap; gap: 0.4em 1.2em; margin: 0.5em 0; }
+  .apriori-explorer .ap-controls input[type="range"] { width: 130px; vertical-align: middle; }
+</style>
+<script src="{{ '/assets/js/apriori-explorer.js' | relative_url }}" defer></script>

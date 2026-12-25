@@ -104,6 +104,15 @@ Computational complexity:
 
 
 
+## Try it
+
+- we start with every point as its own cluster and merge the two closest ones
+- repeat until one cluster is left
+- the linkage decides what the distance between clusters is
+- the merges and their distances are below
+
+{% include model-playground.html mode="hier" title="Agglomerative clustering" %}
+
 ## References
 - Rasmussen, Edie M. "Clustering Algorithms." Information retrieval: data structures & algorithms 1992. [link](http://orion.lcg.ufrj.br/Dr.Dobbs/books/book5/chap16.htm)
 - Voorhees, Ellen M. "Implementing agglomerative hierarchic clustering algorithms for use in document retrieval." 1986. [link](https://ecommons.library.cornell.edu/handle/1813/6605)

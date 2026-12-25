@@ -16,6 +16,16 @@
       <p>A full step is one Lloyd iteration: assign every point to the nearest centroid, then move each centroid to the mean of its points. A mini-batch step takes $b$ points and moves the nearest centroid with the per-centroid rate $\eta = 1/v$, where $v$ is the number of points this centroid has taken so far. Enable JavaScript to step through the algorithm.</p>
       {% when "dbscan" %}
       <p>A point is a core point if at least $\text{min\_pts}$ points lie within distance $\epsilon$. Clusters are connected groups of core points, together with the border points in their neighbourhoods. The rest is noise. Enable JavaScript to change $\epsilon$ and $\text{min\_pts}$.</p>
+      {% when "logistic" %}
+      <p>The model is $P(y = 1 \mid x) = \sigma(w \cdot x + b)$ with $\sigma(z) = 1 / (1 + e^{-z})$. Training is full-batch gradient descent on the log-loss; the features are standardized first. The boundary is the line $w \cdot x + b = 0$. Enable JavaScript to train it step by step.</p>
+      {% when "svm" %}
+      <p>Training here is Pegasos: stochastic subgradient descent on $\frac{\lambda}{2} \|w\|^2 + \frac{1}{n} \sum \max(0, 1 - y_i (w \cdot x_i + b))$, with step size $\eta_t = 1 / (\lambda t)$ and projection back to $\|w\| \le 1 / \sqrt{\lambda}$. The margin width is $2 / \|w\|$. Enable JavaScript to run epochs and watch the margin.</p>
+      {% when "descent" %}
+      <p>Gradient descent: $p \leftarrow p - \eta \nabla f(p)$. On $f(p) = \frac{1}{2} p^T A p$ the gradient is $Ap$, and the iteration converges only for $\eta < 2 / \lambda_{\max}(A)$. Enable JavaScript to step it and to break it with a big step size.</p>
+      {% when "mlp" %}
+      <p>A 2-4-1 network: hidden units $\tanh(W_1 x + b_1)$, output $\sigma(W_2 h + b_2)$, trained by backpropagation (full-batch gradient descent on the log-loss, learning rate 0.5) on the XOR pattern, which no single line can separate. Enable JavaScript to train it.</p>
+      {% when "hier" %}
+      <p>Agglomerative clustering starts with every point as its own cluster and merges the two closest clusters until one is left. The cluster distance is the minimum (single linkage), maximum (complete) or average (average linkage) of the pairwise point distances. Enable JavaScript to step through the merges.</p>
       {% when "pca" %}
       <p>The first principal component is the eigenvector of the covariance matrix with the largest eigenvalue; its share of the variance is $\lambda_1 / (\lambda_1 + \lambda_2)$. Enable JavaScript to see the components and the projections.</p>
       {% endcase %}

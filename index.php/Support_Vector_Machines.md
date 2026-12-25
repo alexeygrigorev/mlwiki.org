@@ -303,6 +303,15 @@ Logistic Regression and SVM without a kernel are pretty similar and have similar
 - SVM models always have global optimum, whereas Neural Networks have local optima
 
 
+## Try it
+
+- trained with Pegasos, a subgradient method for the hinge loss
+- an epoch = one pass over all the points
+- we want $\theta^T x \geqslant 1$ for $y = 1$ and $\leqslant -1$ for $y = 0$: the dashed lines
+- circled points are inside the margin
+
+{% include model-playground.html mode="svm" title="SVM (Pegasos)" %}
+
 ## See also
 - Logistic Regression
 - Machine Learning Diagnosis

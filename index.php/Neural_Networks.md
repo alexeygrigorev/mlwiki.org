@@ -343,6 +343,14 @@ We can break the symmetry with random initialization
 
 
 
+## Try it
+
+- XOR, one hidden layer
+- a step = 50 steps of backprop
+- the loss is below
+
+{% include model-playground.html mode="mlp" title="Neural network on XOR" %}
+
 ## See also
 - Logistic Regression
 

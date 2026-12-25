@@ -336,6 +336,18 @@ See ipython notebook for complete code:
 - [sheet06-kmeans.ipynb](http://nbviewer.ipython.org/github/alexeygrigorev/notebooks/blob/master/studies/tub-ml1/sheet06-kmeans.ipynb) 
 
 
+## Try it
+
+Lloyd algorithm is the most popular way of implementing k-means:
+
+- cluster assignment step
+- move centroids step
+- repeat this until converges
+
+Here it runs on points. Batch = all is the version above, a small batch is mini-batch with $\eta = 1/v$.
+
+{% include model-playground.html mode="kmeans" title="K-Means" %}
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - [Python for Machine Learning (TUB)](Python_for_Machine_Learning_%28TUB%29)

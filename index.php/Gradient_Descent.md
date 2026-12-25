@@ -149,5 +149,14 @@ Apart from Linear Regression, Gradient Descent may also be used for
 - and many others 
 
 
+## Try it
+
+- $f = \frac{1}{2} p^T A p$, we keep changing $p$ to reduce $f$ until we end up in the minimum
+- $\alpha$ is the step size, it specifies how small are steps we take
+- for $\alpha < 0.55$ it converges, for bigger $\alpha$ it diverges
+- click moves the start
+
+{% include model-playground.html mode="descent" title="Gradient descent" %}
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)

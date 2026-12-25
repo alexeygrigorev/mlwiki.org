@@ -155,6 +155,14 @@ Remark:
 
 
 
+## Try it
+
+- the transactions are editable
+- support, confidence and lift are computed for every rule
+- minimal count and minimal confidence are the sliders
+
+{% include apriori-explorer.html title="Apriori" %}
+
 ## See Also
 - [Local Pattern Discovery](Local_Pattern_Discovery)
 - [Frequent Pattern Mining](Frequent_Pattern_Mining)

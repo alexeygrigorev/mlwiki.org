@@ -159,6 +159,14 @@ Matlab/Octave implementation:
 - [one-vs-all prediction](http://code.google.com/p/stolzen/source/browse/trunk/courses/coursera/Machine%20Learning/week04/mlclass-ex3/predictOneVsAll.m)
 
 
+## Try it
+
+- the model is fit by gradient descent on the log-loss
+- press step and it does 10 steps
+- watch the loss: for blobs it goes down, for moons it stays high, because there the classes are not separable
+
+{% include model-playground.html mode="logistic" title="Logistic regression" %}
+
 ## See also
 - Linear Regression
 - One-vs-All Classification

@@ -184,5 +184,14 @@ lm1 = lm(diff ~ log10(bmi))
 ```
 
 
+## Try it
+
+- the line from above, on points
+- $\lambda = 0$ gives OLS
+- make $\lambda$ bigger and the slope goes to 0
+- click adds a point, and the line is fit again
+
+{% include model-playground.html mode="ridge" title="Linear regression" %}
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

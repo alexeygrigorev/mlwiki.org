@@ -131,6 +131,14 @@ Normal Equation:
 - if $(X^T X)$ is not-invertible - we have problems
 
 
+## Try it
+
+- the solution is obtained via minimizing the squared error
+- here it is computed on points, $\lambda = 0$
+- with $\lambda > 0$ it becomes ridge, and the slope is smaller
+
+{% include model-playground.html mode="ridge" title="OLS regression" %}
+
 ## See Also
 - Multivariate Linear Regression
 - Gradient Descent

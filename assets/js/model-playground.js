@@ -363,13 +363,227 @@
     return { x: v.x / l, y: v.y / l };
   }
 
+  /* ---------- shared: standardization (population std) ---------- */
+  function standardize(points) {
+    var n = points.length, mx = 0, my = 0, i;
+    points.forEach(function (p) { mx += p.x; my += p.y; });
+    mx /= n; my /= n;
+    var sx = 0, sy = 0;
+    points.forEach(function (p) { sx += (p.x - mx) * (p.x - mx); sy += (p.y - my) * (p.y - my); });
+    sx = Math.sqrt(sx / n) || 1; sy = Math.sqrt(sy / n) || 1;
+    return {
+      mean: { x: mx, y: my }, std: { x: sx, y: sy },
+      scaled: points.map(function (p) {
+        return { x: (p.x - mx) / sx, y: (p.y - my) / sy, c: p.c };
+      })
+    };
+  }
+
+  function sigmoid(z) { return 1 / (1 + Math.exp(-z)); }
+
+  /* ---------- logistic regression (full-batch GD on log-loss) ---------- */
+  function logisticTrain(points, lr, steps) {
+    var st = standardize(points), data = st.scaled, n = data.length;
+    var w = [0, 0], b = 0, i, s;
+    function lossAndGrad() {
+      var gw = [0, 0], gb = 0, loss = 0;
+      data.forEach(function (p) {
+        var z = w[0] * p.x + w[1] * p.y + b;
+        var pr = sigmoid(z);
+        loss += -(p.c * Math.log(Math.max(pr, 1e-12)) + (1 - p.c) * Math.log(Math.max(1 - pr, 1e-12)));
+        gw[0] += (pr - p.c) * p.x; gw[1] += (pr - p.c) * p.y; gb += (pr - p.c);
+      });
+      return { loss: loss / n, gw: [gw[0] / n, gw[1] / n], gb: gb / n };
+    }
+    var cur = lossAndGrad();
+    for (s = 0; s < steps; s++) {
+      w[0] -= lr * cur.gw[0]; w[1] -= lr * cur.gw[1]; b -= lr * cur.gb;
+      cur = lossAndGrad();
+    }
+    var correct = 0;
+    data.forEach(function (p) {
+      var pred = sigmoid(w[0] * p.x + w[1] * p.y + b) >= 0.5 ? 1 : 0;
+      if (pred === p.c) correct++;
+    });
+    /* back to original coordinates */
+    var wo = [w[0] / st.std.x, w[1] / st.std.y];
+    var bo = b - w[0] * st.mean.x / st.std.x - w[1] * st.mean.y / st.std.y;
+    return {
+      wStd: w, bStd: b, w: wo, b: bo, loss: cur.loss,
+      accuracy: correct / n, steps: steps
+    };
+  }
+
+  /* ---------- SVM by Pegasos (bias as a constant feature) ---------- */
+  function pegasos(points, lambda, epochs) {
+    var st = standardize(points), data = st.scaled, n = data.length;
+    var w = [0, 0, 0], t = 0, e, i;
+    var bound = 1 / Math.sqrt(lambda);
+    for (e = 0; e < epochs; e++) {
+      for (i = 0; i < n; i++) {
+        t++;
+        var p = data[i], y = p.c === 1 ? 1 : -1;
+        var eta = 1 / (lambda * t);
+        var score = w[0] * p.x + w[1] * p.y + w[2];
+        var shrink = 1 - eta * lambda;
+        if (y * score < 1) {
+          w[0] = shrink * w[0] + eta * y * p.x;
+          w[1] = shrink * w[1] + eta * y * p.y;
+          w[2] = shrink * w[2] + eta * y;
+        } else {
+          w[0] *= shrink; w[1] *= shrink; w[2] *= shrink;
+        }
+        var norm = Math.sqrt(w[0] * w[0] + w[1] * w[1] + w[2] * w[2]);
+        if (norm > bound) {
+          var f = bound / norm;
+          w[0] *= f; w[1] *= f; w[2] *= f;
+        }
+      }
+    }
+    var wNorm = Math.sqrt(w[0] * w[0] + w[1] * w[1]);
+    var violations = 0, correct = 0;
+    data.forEach(function (p) {
+      var y = p.c === 1 ? 1 : -1;
+      var s = w[0] * p.x + w[1] * p.y + w[2];
+      if (y * s < 1) violations++;
+      if ((s >= 0) === (y > 0)) correct++;
+    });
+    var wo = [w[0] / st.std.x, w[1] / st.std.y];
+    var bo = w[2] - w[0] * st.mean.x / st.std.x - w[1] * st.mean.y / st.std.y;
+    return {
+      wStd: w, w: wo, b: bo,
+      margin: wNorm > 0 ? 2 / wNorm : Infinity,
+      violations: violations, accuracy: correct / n, epochs: epochs
+    };
+  }
+
+  /* ---------- gradient descent on a quadratic ---------- */
+  function descentPath(A, start, lr, steps) {
+    var p = { x: start.x, y: start.y };
+    var path = [{ x: p.x, y: p.y, f: quadF(A, p) }];
+    for (var s = 0; s < steps; s++) {
+      var gx = A[0][0] * p.x + A[0][1] * p.y;
+      var gy = A[1][0] * p.x + A[1][1] * p.y;
+      p = { x: p.x - lr * gx, y: p.y - lr * gy };
+      path.push({ x: p.x, y: p.y, f: quadF(A, p) });
+      if (Math.abs(p.x) > 1e8 || Math.abs(p.y) > 1e8) break;
+    }
+    return path;
+  }
+
+  function quadF(A, p) {
+    return 0.5 * (A[0][0] * p.x * p.x + 2 * A[0][1] * p.x * p.y + A[1][1] * p.y * p.y);
+  }
+
+  /* ---------- small MLP on XOR (2-4-1, tanh + sigmoid) ---------- */
+  function datasetXor(seed) {
+    var rng = mulberry32(seed), pts = [], i;
+    var corners = [
+      { x: 2.5, y: 2.5, c: 0 }, { x: 7.5, y: 7.5, c: 0 },
+      { x: 7.5, y: 2.5, c: 1 }, { x: 2.5, y: 7.5, c: 1 }
+    ];
+    corners.forEach(function (cn) {
+      for (i = 0; i < 11; i++)
+        pts.push({ x: cn.x + 0.9 * gauss(rng), y: cn.y + 0.9 * gauss(rng), c: cn.c });
+    });
+    return pts;
+  }
+
+  function mlpInit(seed) {
+    var rng = mulberry32(seed), W1 = [], b1 = [], W2 = [], i, j;
+    for (i = 0; i < 4; i++) {
+      W1.push([rng() * 2 - 1, rng() * 2 - 1]);
+      b1.push(rng() * 2 - 1);
+    }
+    for (j = 0; j < 4; j++) W2.push(rng() * 2 - 1);
+    return { W1: W1, b1: b1, W2: W2, b2: rng() * 2 - 1 };
+  }
+
+  function mlpForward(net, p) {
+    var h = [], i;
+    for (i = 0; i < 4; i++) h.push(Math.tanh(net.W1[i][0] * p.x + net.W1[i][1] * p.y + net.b1[i]));
+    var z = net.b2;
+    for (i = 0; i < 4; i++) z += net.W2[i] * h[i];
+    return { h: h, out: sigmoid(z) };
+  }
+
+  /* inputs must already be scaled to roughly [-1, 1] */
+  function mlpTrain(data, net, lr, steps) {
+    var n = data.length, s, i, j;
+    function lossNow() {
+      var L = 0;
+      data.forEach(function (p) {
+        var o = mlpForward(net, p).out;
+        L += -(p.c * Math.log(Math.max(o, 1e-12)) + (1 - p.c) * Math.log(Math.max(1 - o, 1e-12)));
+      });
+      return L / n;
+    }
+    for (s = 0; s < steps; s++) {
+      var gW1 = [[0, 0], [0, 0], [0, 0], [0, 0]], gb1 = [0, 0, 0, 0], gW2 = [0, 0, 0, 0], gb2 = 0;
+      data.forEach(function (p) {
+        var f = mlpForward(net, p);
+        var dz = (f.out - p.c) / n;
+        for (i = 0; i < 4; i++) {
+          gW2[i] += dz * f.h[i];
+          var dh = dz * net.W2[i] * (1 - f.h[i] * f.h[i]);
+          gW1[i][0] += dh * p.x; gW1[i][1] += dh * p.y; gb1[i] += dh;
+        }
+        gb2 += dz;
+      });
+      for (i = 0; i < 4; i++) {
+        net.W1[i][0] -= lr * gW1[i][0]; net.W1[i][1] -= lr * gW1[i][1];
+        net.b1[i] -= lr * gb1[i]; net.W2[i] -= lr * gW2[i];
+      }
+      net.b2 -= lr * gb2;
+    }
+    var correct = 0;
+    data.forEach(function (p) {
+      if ((mlpForward(net, p).out >= 0.5 ? 1 : 0) === p.c) correct++;
+    });
+    return { net: net, loss: lossNow(), accuracy: correct / n };
+  }
+
+  /* ---------- agglomerative clustering ---------- */
+  function agglomerative(points, linkage) {
+    function pairDist(p, q) { return Math.sqrt(dist2(p, q)); }
+    function clusterDist(A, B) {
+      var vals = [];
+      A.forEach(function (i) { B.forEach(function (j) { vals.push(pairDist(points[i], points[j])); }); });
+      if (linkage === "single") return Math.min.apply(null, vals);
+      if (linkage === "complete") return Math.max.apply(null, vals);
+      return vals.reduce(function (a, b) { return a + b; }, 0) / vals.length;
+    }
+    var clusters = points.map(function (_, i) { return [i]; });
+    var merges = [];
+    while (clusters.length > 1) {
+      var best = null, bi = -1, bj = -1, i, j;
+      for (i = 0; i < clusters.length; i++) {
+        for (j = i + 1; j < clusters.length; j++) {
+          var d = clusterDist(clusters[i], clusters[j]);
+          if (best === null || d < best - 1e-12) { best = d; bi = i; bj = j; }
+        }
+      }
+      var merged = clusters[bi].concat(clusters[bj]);
+      merges.push({ a: clusters[bi].slice(), b: clusters[bj].slice(), dist: best, size: merged.length });
+      clusters.splice(bj, 1);
+      clusters[bi] = merged;
+    }
+    return merges;
+  }
+
   var Core = {
     mulberry32: mulberry32,
     datasets: {
       blobs: datasetBlobs, overlap: datasetOverlap, moons: datasetMoons,
       clusters: datasetClusters, density: datasetDensity,
-      line: datasetLine, cloud: datasetCloud
+      line: datasetLine, cloud: datasetCloud, xor: datasetXor
     },
+    standardize: standardize,
+    logisticTrain: logisticTrain,
+    pegasos: pegasos,
+    descentPath: descentPath, quadF: quadF,
+    mlpInit: mlpInit, mlpForward: mlpForward, mlpTrain: mlpTrain,
+    agglomerative: agglomerative,
     fitRidge: fitRidge,
     knnPredict: knnPredict, knnLooAccuracy: knnLooAccuracy,
     buildTree: buildTree, treePredict: treePredict, treeLeaves: treeLeaves,
@@ -677,6 +891,239 @@
           "<br>Line length is 2 sqrt(eigenvalue). Red = PC1, blue = PC2.";
       }
       pdraw();
+    }
+
+    /* ----- logistic regression ----- */
+    if (mode === "logistic") {
+      var ldata = Core.datasets.blobs(seed);
+      var llr = 0.5, lsteps = 0;
+      selectPreset("Data", ["blobs", "overlap", "moons"], function (nm) {
+        ldata = Core.datasets[nm](seed); lsteps = 0; ldraw();
+      });
+      slider("learning rate", 0.05, 1, 0.05, 0.5, function (v) { llr = v; ldraw(); }, function (v) { return fmt(v, 2); });
+      button("Step 10", function () { lsteps += 10; ldraw(); });
+      button("Run 200", function () { lsteps += 200; ldraw(); });
+      button("Reset", function () { lsteps = 0; ldraw(); });
+      function ldraw() {
+        frame(XR, YR);
+        var res = Core.logisticTrain(ldata, llr, lsteps);
+        var gx, gy, step = 0.25;
+        for (gx = 0; gx <= 10; gx += step) {
+          for (gy = 0; gy <= 10; gy += step) {
+            var z = res.w[0] * gx + res.w[1] * gy + res.b;
+            var pr = 1 / (1 + Math.exp(-z));
+            var xy = toPx({ x: gx, y: gy }, XR, YR);
+            ctx.fillStyle = pr >= 0.5
+              ? "rgba(220,38,38," + (0.05 + 0.25 * (pr - 0.5)) + ")"
+              : "rgba(37,99,235," + (0.05 + 0.25 * (0.5 - pr)) + ")";
+            ctx.fillRect(xy[0] - W / 10 * step / 2, xy[1] - H / 10 * step / 2, W / 10 * step + 1, H / 10 * step + 1);
+          }
+        }
+        if (Math.abs(res.w[1]) > 1e-9 || Math.abs(res.w[0]) > 1e-9) {
+          var yA = -(res.b + res.w[0] * 0) / (res.w[1] || 1e-9);
+          var yB = -(res.b + res.w[0] * 10) / (res.w[1] || 1e-9);
+          if (Math.abs(res.w[1]) < 1e-9) { yA = 0; yB = 10; }
+          var a = toPx({ x: 0, y: Math.max(-2, Math.min(12, yA)) }, XR, YR);
+          var b2 = toPx({ x: 10, y: Math.max(-2, Math.min(12, yB)) }, XR, YR);
+          ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b2[0], b2[1]);
+          ctx.strokeStyle = "#111"; ctx.lineWidth = 2; ctx.stroke(); ctx.lineWidth = 1;
+        }
+        drawPoints(ldata, XR, YR, function (p) { return CLASS_COLORS[p.c]; });
+        output.innerHTML = "Steps: " + lsteps +
+          " &nbsp; log-loss: " + fmt(res.loss, 4) +
+          " &nbsp; training accuracy: " + fmt(res.accuracy, 3) +
+          "<br>Boundary: " + fmt(res.w[0], 3) + " x + " + fmt(res.w[1], 3) + " y + " + fmt(res.b, 3) + " = 0. On moons no line separates the classes, the loss stays high.";
+      }
+      ldraw();
+    }
+
+    /* ----- SVM (Pegasos) ----- */
+    if (mode === "svm") {
+      var sdata = Core.datasets.blobs(seed);
+      var slam = 0.01, sepochs = 0;
+      selectPreset("Data", ["blobs", "overlap"], function (nm) {
+        sdata = Core.datasets[nm](seed); sepochs = 0; sdraw();
+      });
+      slider("lambda", -3, -1, 0.5, -2, function (v) { slam = Math.pow(10, v); sepochs = 0; sdraw(); }, function (v) { return fmt(Math.pow(10, v), 3); });
+      button("1 epoch", function () { sepochs += 1; sdraw(); });
+      button("20 epochs", function () { sepochs += 20; sdraw(); });
+      button("Reset", function () { sepochs = 0; sdraw(); });
+      function sline(res, val, dash) {
+        if (Math.abs(res.w[1]) < 1e-9) return;
+        var yA = (val - res.b) / res.w[1];
+        var yB = (val - res.b - res.w[0] * 10) / res.w[1];
+        var a = toPx({ x: 0, y: yA }, XR, YR), b = toPx({ x: 10, y: yB }, XR, YR);
+        ctx.beginPath(); ctx.setLineDash(dash || []); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]);
+        ctx.strokeStyle = "#111"; ctx.lineWidth = dash ? 1 : 2; ctx.stroke();
+        ctx.setLineDash([]); ctx.lineWidth = 1;
+      }
+      function sdraw() {
+        frame(XR, YR);
+        var res = Core.pegasos(sdata, slam, Math.max(sepochs, 0));
+        if (sepochs > 0) {
+          ctx.fillStyle = "rgba(37,99,235,0.06)";
+          ctx.fillRect(0, 0, W, H);
+          sline(res, 1, [5, 4]); sline(res, -1, [5, 4]); sline(res, 0, null);
+        }
+        drawPoints(sdata, XR, YR, function (p) { return CLASS_COLORS[p.c]; });
+        if (sepochs > 0) {
+          sdata.forEach(function (p) {
+            var y = p.c === 1 ? 1 : -1;
+            var s = res.w[0] * p.x + res.w[1] * p.y + res.b;
+            if (y * s < 1) {
+              var xy = toPx(p, XR, YR);
+              ctx.beginPath(); ctx.arc(xy[0], xy[1], 8, 0, 2 * Math.PI);
+              ctx.strokeStyle = "#111"; ctx.lineWidth = 1.5; ctx.stroke(); ctx.lineWidth = 1;
+            }
+          });
+        }
+        output.innerHTML = "Epochs: " + sepochs +
+          " &nbsp; margin 2/||w|| (standardized units): " + (isFinite(res.margin) ? fmt(res.margin, 3) : "—") +
+          " &nbsp; points inside the margin or wrong: " + res.violations +
+          " &nbsp; accuracy: " + fmt(res.accuracy, 3) +
+          "<br>Dashed lines: w·x + b = ±1. Circled points violate the margin.";
+      }
+      sdraw();
+    }
+
+    /* ----- gradient descent on a quadratic ----- */
+    if (mode === "descent") {
+      var A = [[3, 1], [1, 2]];
+      var DXR = [-5, 5], DYR = [-5, 5];
+      var start = { x: 4.2, y: 3.4 }, dlr = 0.3, dsteps = 0;
+      slider("step size", 0.05, 0.7, 0.05, 0.3, function (v) { dlr = v; ddraw(); }, function (v) { return fmt(v, 2); });
+      button("Step", function () { dsteps += 1; ddraw(); });
+      button("Run 10", function () { dsteps += 10; ddraw(); });
+      button("Reset", function () { dsteps = 0; ddraw(); });
+      var lamMax = (5 + Math.sqrt(5)) / 2;
+      function ddraw() {
+        frame(DXR, DYR);
+        /* contours of f = 0.5 p'Ap: ellipses from the eigendecomposition */
+        var tr = A[0][0] + A[1][1], det = A[0][0] * A[1][1] - A[0][1] * A[1][0];
+        var disc = Math.sqrt(Math.max(0, tr * tr / 4 - det));
+        var l1 = tr / 2 + disc, l2 = tr / 2 - disc;
+        var v1 = Math.abs(A[0][1]) > 1e-12
+          ? (function () { var x = l1 - A[1][1], y = A[0][1], n = Math.sqrt(x * x + y * y); return { x: x / n, y: y / n }; })()
+          : { x: 1, y: 0 };
+        var v2 = { x: -v1.y, y: v1.x };
+        [0.4, 1.2, 2.6, 4.6, 7.4, 11, 16].forEach(function (c) {
+          ctx.beginPath();
+          for (var t = 0; t <= 64; t++) {
+            var ang = 2 * Math.PI * t / 64;
+            var r = Math.sqrt(2 * c);
+            var pt = {
+              x: r * (Math.cos(ang) * v1.x / Math.sqrt(l1) + Math.sin(ang) * v2.x / Math.sqrt(l2)),
+              y: r * (Math.cos(ang) * v1.y / Math.sqrt(l1) + Math.sin(ang) * v2.y / Math.sqrt(l2))
+            };
+            var xy = toPx(pt, DXR, DYR);
+            if (t === 0) ctx.moveTo(xy[0], xy[1]); else ctx.lineTo(xy[0], xy[1]);
+          }
+          ctx.strokeStyle = "#d1d5db"; ctx.stroke();
+        });
+        var path = Core.descentPath(A, start, dlr, dsteps);
+        ctx.beginPath();
+        path.forEach(function (p, i) {
+          var xy = toPx(p, DXR, DYR);
+          if (i === 0) ctx.moveTo(xy[0], xy[1]); else ctx.lineTo(xy[0], xy[1]);
+        });
+        ctx.strokeStyle = "#dc2626"; ctx.lineWidth = 2; ctx.stroke(); ctx.lineWidth = 1;
+        path.forEach(function (p) {
+          var xy = toPx(p, DXR, DYR);
+          ctx.beginPath(); ctx.arc(xy[0], xy[1], 3, 0, 2 * Math.PI);
+          ctx.fillStyle = "#dc2626"; ctx.fill();
+        });
+        var last = path[path.length - 1];
+        var diverged = Math.abs(last.x) > 20 || Math.abs(last.y) > 20;
+        output.innerHTML = "f(x, y) = 0.5 (3x² + 2xy + 2y²)" +
+          " &nbsp; steps: " + (path.length - 1) +
+          " &nbsp; f = " + fmt(last.f, 4) +
+          (diverged ? " &nbsp; <strong>diverged</strong>" : "") +
+          "<br>Stability needs step size &lt; 2/lambda_max = " + fmt(2 / lamMax, 3) +
+          ". Click the picture to move the start.";
+      }
+      canvas.addEventListener("click", function (ev) {
+        var r = canvas.getBoundingClientRect();
+        start = {
+          x: (ev.clientX - r.left) / r.width * 10 - 5,
+          y: (1 - (ev.clientY - r.top) / r.height) * 10 - 5
+        };
+        dsteps = 0; ddraw();
+      });
+      ddraw();
+    }
+
+    /* ----- MLP on XOR ----- */
+    if (mode === "mlp") {
+      var raw = Core.datasets.xor(seed);
+      var mdata = raw.map(function (p) { return { x: (p.x - 5) / 5, y: (p.y - 5) / 5, c: p.c }; });
+      var net = Core.mlpInit(7), msteps = 0, mloss = null, macc = null;
+      button("Step 50", function () { mtrain(50); });
+      button("Run 1000", function () { mtrain(1000); });
+      button("Reset", function () { net = Core.mlpInit(7); msteps = 0; mloss = null; mdraw(); });
+      function mtrain(s) {
+        var r = Core.mlpTrain(mdata, net, 0.5, s);
+        net = r.net; msteps += s; mloss = r.loss; macc = r.accuracy; mdraw();
+      }
+      function mdraw() {
+        frame(XR, YR);
+        var gx, gy, step = 0.25;
+        for (gx = 0; gx <= 10; gx += step) {
+          for (gy = 0; gy <= 10; gy += step) {
+            var o = Core.mlpForward(net, { x: (gx - 5) / 5, y: (gy - 5) / 5 }).out;
+            var xy = toPx({ x: gx, y: gy }, XR, YR);
+            ctx.fillStyle = o >= 0.5
+              ? "rgba(220,38,38," + (0.04 + 0.22 * (o - 0.5)) + ")"
+              : "rgba(37,99,235," + (0.04 + 0.22 * (0.5 - o)) + ")";
+            ctx.fillRect(xy[0] - W / 10 * step / 2, xy[1] - H / 10 * step / 2, W / 10 * step + 1, H / 10 * step + 1);
+          }
+        }
+        drawPoints(raw, XR, YR, function (p) { return CLASS_COLORS[p.c]; });
+        output.innerHTML = "Steps: " + msteps +
+          (mloss === null ? " &nbsp; not trained yet" :
+            " &nbsp; log-loss: " + fmt(mloss, 4) + " &nbsp; training accuracy: " + fmt(macc, 3)) +
+          "<br>2 inputs, 4 hidden tanh units, 1 sigmoid output. Full-batch gradient descent, learning rate 0.5. XOR is not linearly separable, so the hidden layer has to bend the boundary.";
+      }
+      mdraw();
+    }
+
+    /* ----- agglomerative clustering ----- */
+    if (mode === "hier") {
+      var hdata = Core.datasets.clusters(seed).slice(0, 12);
+      var hlink = "average", hstep = 0;
+      var merges = Core.agglomerative(hdata, hlink);
+      selectPreset("Linkage", ["single", "complete", "average"], function (nm) {
+        hlink = nm; merges = Core.agglomerative(hdata, hlink); hstep = 0; hdraw();
+      });
+      button("Merge step", function () { if (hstep < merges.length) hstep++; hdraw(); });
+      button("Run all", function () { hstep = merges.length; hdraw(); });
+      button("Reset", function () { hstep = 0; hdraw(); });
+      function hdraw() {
+        frame(XR, YR);
+        var clusters = hdata.map(function (_, i) { return [i]; });
+        var lines = [];
+        for (var s = 0; s < hstep; s++) {
+          var m = merges[s];
+          var ia = -1, ib = -1;
+          clusters.forEach(function (cl, ci) {
+            if (cl.length === m.a.length && cl[0] === m.a[0]) ia = ci;
+            if (cl.length === m.b.length && cl[0] === m.b[0]) ib = ci;
+          });
+          if (ia >= 0 && ib >= 0) {
+            var merged = clusters[ia].concat(clusters[ib]);
+            clusters.splice(Math.max(ia, ib), 1);
+            clusters[Math.min(ia, ib)] = merged;
+          }
+          lines.push("step " + (s + 1) + ": merge sizes " + m.a.length + " + " + m.b.length +
+            " at distance " + fmt(m.dist, 3));
+        }
+        var assign = {};
+        clusters.forEach(function (cl, ci) { cl.forEach(function (pi) { assign[pi] = ci; }); });
+        drawPoints(hdata, XR, YR, function (p, i) { return CLASS_COLORS[assign[i] % CLASS_COLORS.length]; }, 5);
+        output.innerHTML = "Merges done: " + hstep + " of " + merges.length +
+          " &nbsp; clusters left: " + clusters.length +
+          (lines.length ? "<br>" + lines.join("<br>") : "");
+      }
+      hdraw();
     }
   }
 
