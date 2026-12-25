@@ -30,7 +30,7 @@ Consequence of property 2:
 ### Property 3: Linearity
 - determinant is a linear function of a row - if all other rows stays the same 
 - 3a) $\begin{vmatrix} t a_{11} & t a_{12} & t a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} = t \cdot \begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix}$
-- 3b) $\begin{vmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} & a_{13} + a'_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} + \begin{vmatrix} a'_{11} & a'_{12} & a'_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix}$
+- 3b) $\begin{vmatrix} a_{11} + a'&#95;{11} & a_{12} + a'&#95;{12} & a_{13} + a'&#95;{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} + \begin{vmatrix} a'&#95;{11} & a'&#95;{12} & a'&#95;{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix}$
 - applies to all the rows: we always can put any row to the first position (property 2), then apply the property 3, and then put the row back 
 
 
@@ -91,8 +91,8 @@ Proof:
 - property 2: if we exchange two rows of $A$, the same rows are exchanged for $AB$, thus $\text{det } AB$ changes the sign, and so does $D(A)$
 - property 3:
   - 3a) multiply row 1 of $A$ by $c$, then row 1 of $AB$ also gets multiplied by $c$
-  - 3b) add $[a'_{11}, \ ... \ , a'_{1n}]$ to row 1 of $A$ - then row 1 of $AB$ gets row 1 of $A' B$ (where $A'$ is $A$ with row 1 replaced)
-  - illustration: $\text{det } \begin{bmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} \\\\ ... & ... \\\\ \end{bmatrix} \begin{bmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\\\ \end{bmatrix} = $
+  - 3b) add $[a'&#95;{11}, \ ... \ , a'&#95;{1n}]$ to row 1 of $A$ - then row 1 of $AB$ gets row 1 of $A' B$ (where $A'$ is $A$ with row 1 replaced)
+  - illustration: $\text{det } \begin{bmatrix} a_{11} + a'&#95;{11} & a_{12} + a'&#95;{12} \\\\ ... & ... \\\\ \end{bmatrix} \begin{bmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\\\ \end{bmatrix} = $
 $$\begin{vmatrix}
 (a_{11} + a'_{11}) b_{11} + (a_{12} + a'_{12}) b_{21} & (a_{11} + a'_{11}) b_{12} + (a_{12} + a'_{12}) b_{22}\\ 
 ... & ... \\ 
@@ -159,7 +159,7 @@ Let's try to find out how we can compute the determinant using the properties
 ### $2 \times 2$ case
 - $\begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} = \ ...$ 
 - can use the property 3 to divide the problem into smaller parts, and solve them separately
-- $... \ = \begin{vmatrix} a_{11} + 0 & 0 + a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & 0 \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} = \underbrace{\begin{vmatrix} a_{11} & 0 \\\\ a_{21} & 0 \\\\ \end{vmatrix}}_{0} + \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & 0 \\\\ \end{vmatrix} + \underbrace{\begin{vmatrix} 0 & a_{12} \\\\ 0 & a_{22} \\\\ \end{vmatrix}}_{0} = \ ...$ 
+- $... \ = \begin{vmatrix} a_{11} + 0 & 0 + a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & 0 \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} = \underbrace{\begin{vmatrix} a_{11} & 0 \\\\ a_{21} & 0 \\\\ \end{vmatrix}}&#95;{0} + \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & 0 \\\\ \end{vmatrix} + \underbrace{\begin{vmatrix} 0 & a_{12} \\\\ 0 & a_{22} \\\\ \end{vmatrix}}&#95;{0} = \ ...$ 
 - by property 6 (zero row) and 10 (determinant of transpose), we know that some parts are 0. so we're left with 
 - $... \ = \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & 0 \\\\ \end{vmatrix} = \ ...$
 - now can change the rows of the second summand by property 2 (sign reversal) and get

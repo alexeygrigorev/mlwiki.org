@@ -43,12 +43,7 @@ let $x_0 = 1$ (i.e. all $x_0^{(i)} = 1$) - so-called zeroth feature - always 1 (
 
 
 So now we can view $x^{(i)}$ as $n+1$ vector: $x^{(i)} \in \mathbb{R}^{n + 1}$, 
-$x = 
-\left[
-\begin{[matrix](Matrix)}
-x_0 \\ \vdots \\ x_n
-\end{matrix}
-\right]$
+$x = \left[ \begin{matrix} x_0 \\\\ \vdots \\\\ x_n \end{matrix} \right]$
 and 
 $$\theta = 
 \left[

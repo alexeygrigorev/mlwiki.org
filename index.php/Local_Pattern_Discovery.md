@@ -58,15 +58,15 @@ Confidence of an association rule $X \to Y$
 ### Example
 Consider this 
 - items: ${A, B, C, D, E, F}$
-- $
+- $$
 \left[
-\begin{[matrix](Matrix)} 
+\begin{matrix} 
 {\color{red}{1}} & {\color{red}{1}} & {\color{red}{1}} & 0 & 0 & 0 \\
 1 & 0 & 1 & 1 & 1 & 1 \\
 {\color{red}{1}} & {\color{red}{1}} & {\color{red}{1}} & 0 & 0 & 0 \\
 0 & 0 & 0 & 1 & 1 & 0 \\
 \end{matrix} 
-\right]$
+\right]$$
 
 - $\text{supp}(AC) = 3/4$ 
   - in 3 cases out of 4 the statement is true

@@ -91,12 +91,12 @@ Suppose we
 - divided the set of criteria $G$ into $J$ and $\overline{J}$ and 
 - have alternatives $a,b,c,d \in A$ for which the following holds 
 - $(*)
-\left\{\begin{[matrix](Matrix)}
+$$\left\{\begin{matrix}
   g_i(a) = g_i(b), \forall i \not \in J \\ 
   g_i(c) = g_i(d), \forall i \not \in J \\ 
   g_i(a) = g_i(a), \forall i \in J \\
   g_i(b) = g_i(d), \forall i \in J
-\end{matrix}\right. $
+\end{matrix}\right.$$
 
 
 Now we show that $J$ is preferentially independent, i.e. $a \ P \ c \iff b \ P \ d$

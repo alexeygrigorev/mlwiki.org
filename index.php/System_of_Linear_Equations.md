@@ -14,12 +14,12 @@ The fundamental problem of [Linear Algebra](Linear_Algebra) is solving a system 
 ### Matrix View
 Suppose we have a system with $m$ equations and $n$ unknowns:
 
-$\left\{\begin{[matrix](Matrix)}
+$$\left\{\begin{matrix}
 a_{11} x_1 + a_{12} x_2 + \ ... \ + a_{1n} x_n = b_1\\ 
 a_{21} x_1 + a_{22} x_2 + \ ... \ + a_{2n} x_n = b_2\\ 
 \vdots \\
 a_{m1} x_1 + a_{22} x_2 + \ ... \ + a_{mn} x_n = b_m\\ 
-\end{matrix}\right.$
+\end{matrix}\right.$$
 
 
 The coefficients of the unknowns form a Matrix - a rectangular array of numbers:

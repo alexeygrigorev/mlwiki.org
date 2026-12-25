@@ -52,11 +52,7 @@ We want to maximize the payoff
   - $\cfrac{\partial \Pi_2(q_1, q_2)}{\partial q_2} = 0$
   - or $A - c_2 = q_1 + 2 q_2$
 - so assuming they cooperate and both want to find the best strategy, we have
-  - $
-\left\{\begin{[matrix](Matrix)}
-A - c_1 = q_2 - 2q_1 \\ 
-A - c_2 = q_1 + 2q_2
-\end{matrix}\right.$
+  - $\left\{\begin{matrix} A - c_1 = q_2 - 2q_1 \\\\ A - c_2 = q_1 + 2q_2 \end{matrix}\right.$
 - now we can take express $q_1$ via $q_2$
   - $q_1 = \cfrac{1}{2} (A - c_1 - q_2)$
   - $2A - 2c_2 = A - c_1 - q_2 + 4q_2$

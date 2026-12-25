@@ -55,7 +55,7 @@ This is usual [dot product](Dot_Product) multiplication:
 For each column $\mathbf{b}_j$ of $B$ 
 - we multiply each column of $A$ with $\mathbf{b}_j$ - like in column at a time for matrix by vector
 - <img src="/assets/images/habrastorage/fe8ffbfb9ede4ad18a868024f8e791a1.png" alt="Image">
-- $`\mathbf{c}_j = \begin{bmatrix} \vert & \vert & & \vert \\\\ \mathbf{a}_1 & \mathbf{a}_2 & \cdots & \mathbf{a}_n \\\\ \vert & \vert & & \vert \end{bmatrix} \times \mathbf{b}_j`$
+- $\mathbf{c}_j = \begin{bmatrix} \vert & \vert & & \vert \\\\ \mathbf{a}_1 & \mathbf{a}_2 & \cdots & \mathbf{a}_n \\\\ \vert & \vert & & \vert \end{bmatrix} \times \mathbf{b}_j$
 - so each $\mathbf{c}_j$ is a combination of columns of $A$
 
 
