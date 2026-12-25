@@ -406,6 +406,24 @@ public static double auc(List<TrainingInstance> list) {
 }
 ```
 
+## Applications
+### Medical Diagnosis
+- e.g. cancer prediction: we have a binary classifier, if $h_{\theta}(x) = 1$, we predict cancer, and if $h_{\theta}(x) = 0$, we predict no cancer
+- but only 0.5% of patients have cancer - this is a *skewed class*, so we need different evaluation metrics, not just error rate
+- we may predict cancer only if we're very confident, and change the threshold to 0.7: we'll have higher precision, but lower recall (we'll miss more patients that actually have cancer, but we failed to spot them)
+- or we may change the threshold to 0.3 to avoid missing too many cases: higher recall (we'll correctly flag higher fraction of patients with cancer), but lower precision (and higher fraction will turn out to actually have no cancer)
+
+### Direct Marketing
+Suppose we have a direct marketing campaign
+- population is very big
+- we want to select only a fraction of the population for marketing - those that are likely to respond
+- we build a model that scores receivers - assigns [probability](Probability) that he will reply
+- want to evaluate the performance of this model
+
+### Anomaly Detection
+- when ground-truth labels for anomalies are available, detection quality is typically evaluated with precision/recall curves and ROC analysis
+
+
 ## See Also
 - Evaluation of Binary Classifiers
 - [Cumulative Gain Chart](Cumulative_Gain_Chart)
