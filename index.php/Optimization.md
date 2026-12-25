@@ -12,3 +12,7 @@ Problems
 - Graph Coloring
 - Traveling Salesman Problem
 - Vehicle Routing Problem
+
+## See Also
+- [Linear Programming](Linear_Programming)
+- [Simplex Method](Simplex_Method)
