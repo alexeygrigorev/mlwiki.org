@@ -5,6 +5,7 @@ tags:
 - interviews
 - scala
 title: Scala interview questions
+last_updated: 2026-09-23
 ---
 ## Part 1 Theoretical
 - Scala collections

@@ -6,6 +6,7 @@ tags:
 - graphs
 - petri-nets
 title: Reachability Graph
+last_updated: 2026-09-23
 ---
 ## Reachability Graph
 This is a way of representing the states of [Petri Nets](Petri_Nets)

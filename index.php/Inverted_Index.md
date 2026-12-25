@@ -5,6 +5,7 @@ tags:
 - database-indexes
 - information-retrieval
 title: Inverted Index
+last_updated: 2026-09-23
 ---
 ## Inverted Index
 ### Indexing for [Information Retrieval](Information_Retrieval)

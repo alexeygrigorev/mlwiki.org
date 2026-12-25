@@ -4,12 +4,13 @@ permalink: /Matrix_Multiplication
 tags:
 - linear-algebra
 title: Matrix Multiplication
+last_updated: 2026-09-23
 ---
 ## Matrix Multiplication
 
 | | |
 | --- | --- |
-| **Definition** | A matrix can be multiplied by a scalar, by a vector, or by another matrix; each case has its own rule |
+| **Definition** | A [Matrix](Matrix) can be multiplied by a scalar, by a vector, or by another matrix |
 | **By a scalar** | $(cA)_{ij} = c \cdot a_{ij}$: every entry of $A$ is multiplied by $c$ |
 | **By a vector** | See [Matrix-Vector Multiplication](Matrix-Vector_Multiplication) |
 | **By a matrix** | See [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication) |

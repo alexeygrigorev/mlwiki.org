@@ -4,6 +4,7 @@ permalink: /Spectral_Theorem
 tags:
 - linear-algebra
 title: Spectral Theorem
+last_updated: 2026-12-25
 ---
 ## Spectral Theorem
 Spectral Theorem is also sometimes called Principal Axis Theorem

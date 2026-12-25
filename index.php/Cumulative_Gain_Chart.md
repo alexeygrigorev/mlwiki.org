@@ -7,6 +7,7 @@ tags:
 - model-performance-evaluation
 - r
 title: Cumulative Gain Chart
+last_updated: 2026-09-23
 ---
 ## Cumulative Gain Chart
 Gain Charts are used for [Evaluation of Binary Classifiers](Evaluation_of_Binary_Classifiers)

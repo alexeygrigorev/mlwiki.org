@@ -5,6 +5,7 @@ tags:
 - regression
 - statistics
 title: Method of Least Squares
+last_updated: 2026-09-23
 ---
 ## Method of Least Squares
 

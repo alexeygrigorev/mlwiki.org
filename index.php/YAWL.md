@@ -4,6 +4,7 @@ permalink: /YAWL
 tags:
 - business-process-management
 title: YAWL
+last_updated: 2026-09-23
 ---
 ## YAWL
 YAWL is a graphical notation for expressing workflows, similar to [Workflow Nets](Workflow_Nets) based on [Petri Nets](Petri_Nets), but with more expressive syntax.

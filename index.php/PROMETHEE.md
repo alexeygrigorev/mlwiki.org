@@ -4,6 +4,7 @@ permalink: /PROMETHEE
 tags:
 - multi-criteria-decision-aid
 title: PROMETHEE
+last_updated: 2026-09-23
 ---
 ## PROMETHEE
 This is a method from the family of outranking (i.e. based on pair-wise comparison) [MCDA](MCDA) methods.

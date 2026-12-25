@@ -5,6 +5,7 @@ tags:
 - information-retrieval
 - nlp
 title: Information Retrieval Models
+last_updated: 2026-09-23
 ---
 ## Information Retrieval Models
 General goal of an [Information Retrieval](Information_Retrieval) systems: rank relevant items much higher than non-relevant

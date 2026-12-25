@@ -6,6 +6,7 @@ tags:
 - matrix-decomposition
 - python
 title: Householder Transformation
+last_updated: 2026-09-23
 ---
 ## Householder Transformation
 Householder Transformation (also "Householder Reflection") is an orthogonal reflection transformation:

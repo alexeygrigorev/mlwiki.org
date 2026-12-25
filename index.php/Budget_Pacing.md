@@ -5,6 +5,7 @@ tags:
 - adtech
 - machine-learning
 title: Budget Pacing
+last_updated: 2026-09-23
 ---
 ## Budget Pacing
 Budget pacing control:

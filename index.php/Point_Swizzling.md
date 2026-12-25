@@ -4,6 +4,7 @@ permalink: /Point_Swizzling
 tags:
 - database-systems-architecture
 title: Point Swizzling
+last_updated: 2026-09-23
 ---
 How to manage pointers to blocks and records if they are moved between main and secondary memory? 
 

@@ -4,6 +4,7 @@ permalink: /Projection_onto_Subspaces
 tags:
 - linear-algebra
 title: Projection onto Subspaces
+last_updated: 2026-12-25
 ---
 $\require{cancel}$
 

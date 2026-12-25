@@ -11,12 +11,12 @@ title: Chi-Squared Distribution
 
 | | |
 | --- | --- |
-| **Definition** | The distribution of a sum of squared independent standard normal variables: $X = Z_1^2 + \dots + Z_k^2$ |
+| **Definition** | The distribution of $X = Z_1^2 + \dots + Z_k^2$, where $Z_1, \dots, Z_k$ are independent standard normal variables |
 | **Parameter** | $k > 0$, the degrees of freedom (df) |
 | **Support** | $x \in [0, \infty)$ |
 | **PDF** | $f(x) = \dfrac{x^{k/2 - 1} e^{-x/2}}{2^{k/2} \Gamma(k/2)}$ for $x > 0$ |
-| **Mean** | $k$ |
-| **Variance** | $2k$ |
+| **Mean** | $E[X] = k$ |
+| **Variance** | $\text{Var}(X) = 2k$ |
 
 - always positive 
 - typically right-skewed 

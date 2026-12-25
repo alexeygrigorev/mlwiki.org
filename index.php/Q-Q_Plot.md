@@ -6,6 +6,7 @@ tags:
 - plots
 - r
 title: Q-Q Plot
+last_updated: 2026-09-23
 ---
 ## Q-Q Plot
 ### Probability Plot

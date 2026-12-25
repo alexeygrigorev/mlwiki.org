@@ -4,6 +4,7 @@ permalink: /Linear_Independence
 tags:
 - linear-algebra
 title: Linear Independence
+last_updated: 2026-12-25
 ---
 ## Linear Independence
 Vectors $\mathbf x_1, \mathbf x_2, \dots, \mathbf x_n$ are *linearly independent* if the only linear [combination](Combinations) of them that gives the zero vector $\mathbf 0$ is the trivial one:

@@ -5,6 +5,7 @@ tags:
 - calculus
 - linear-algebra
 title: Function Spaces
+last_updated: 2026-09-23
 ---
 
 ## Function Spaces

@@ -10,10 +10,10 @@ title: Trace (Matrix)
 
 | | |
 | --- | --- |
-| **Definition** | The trace of a square matrix is the sum of its diagonal elements: $\text{tr}(A) = \sum_i a_{ii}$ |
-| **Linearity** | $\text{tr}(A + B) = \text{tr}(A) + \text{tr}(B)$ and $\text{tr}(cA) = c \cdot \text{tr}(A)$ |
+| **Definition** | $\text{tr}(A) = \sum_i a_{ii}$: the sum of the diagonal elements of a square matrix $A$ |
+| **Linearity** | $\text{tr}(A + B) = \text{tr}(A) + \text{tr}(B)$, $\text{tr}(cA) = c \cdot \text{tr}(A)$ |
 | **Cyclic property** | $\text{tr}(AB) = \text{tr}(BA)$ |
-| **Eigenvalues** | The trace equals the sum of the eigenvalues of $A$ |
+| **Eigenvalues** | $\text{tr}(A) = \lambda_1 + \dots + \lambda_n$ for the eigenvalues $\lambda_i$ of $A$ |
 
 
 Properties:

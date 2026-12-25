@@ -5,6 +5,7 @@ tags:
 - functional-programming
 - programming
 title: Functional Programming
+last_updated: 2026-09-23
 ---
 ## Functional Programming
 

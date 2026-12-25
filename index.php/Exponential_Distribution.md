@@ -5,6 +5,7 @@ tags:
 - probability
 - probability-distributions
 title: Exponential Distribution
+last_updated: 2026-12-25
 ---
 ## Exponential Distribution
 

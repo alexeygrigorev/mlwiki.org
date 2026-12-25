@@ -4,6 +4,7 @@ permalink: /Triangular_Matrices
 tags:
 - linear-algebra
 title: Triangular Matrices
+last_updated: 2026-12-25
 ---
 
 ## Triangular Matrices

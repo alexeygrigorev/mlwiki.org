@@ -4,6 +4,7 @@ permalink: /Extensive_Form_Game
 tags:
 - game-theory
 title: Extensive Form Game
+last_updated: 2026-09-23
 ---
 
 ## Extensive Form Games

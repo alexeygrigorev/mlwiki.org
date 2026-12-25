@@ -4,6 +4,7 @@ permalink: /Outer_Product
 tags:
 - linear-algebra
 title: Outer Product
+last_updated: 2026-12-25
 ---
 ## Outer Product
 The outer product of two vectors $\mathbf u \in \mathbb R^m$ and $\mathbf v \in \mathbb R^n$ is the $m \times n$ [matrix](Matrix) $A = \mathbf u \mathbf v^T$ whose entries are all pairwise products of the components: $a_{ij} = u_i v_j$.

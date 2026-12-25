@@ -6,6 +6,7 @@ tags:
 - concurrency
 - petri-nets
 title: Petri Nets
+last_updated: 2026-09-23
 ---
 ## Petri Nets
 Petri nets is a technique for description and analysis of concurrent systems

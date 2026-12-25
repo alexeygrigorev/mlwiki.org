@@ -5,6 +5,7 @@ tags:
 - database-indexes
 - database-systems-architecture
 title: Sparse Index
+last_updated: 2026-09-23
 ---
 ## Sparse Index
 A sparse [index](Indexing_%28databases%29) has one (key, pointer) per each block

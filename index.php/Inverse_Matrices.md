@@ -4,6 +4,7 @@ permalink: /Inverse_Matrices
 tags:
 - linear-algebra
 title: Inverse Matrices
+last_updated: 2026-09-23
 ---
 ## Inverse Matrices
 A square $n \times n$ [matrix](Matrix) $A$ has inverse (or $A$ is *invertible*) if there exists $B$ s.t. $A \times B = B \times A = I_n$ 

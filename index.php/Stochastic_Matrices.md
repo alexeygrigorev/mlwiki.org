@@ -5,6 +5,7 @@ tags:
 - linear-algebra
 - probability
 title: Stochastic Matrices
+last_updated: 2026-12-25
 ---
 ## Stochastic Matrices
 A stochastic matrix (or Markov matrix) is a square [matrix](Matrix) of transition probabilities for a Markov chain: the entry $a_{ij}$ is the probability of moving from state $j$ to state $i$ in one step. It is a matrix $A$ which

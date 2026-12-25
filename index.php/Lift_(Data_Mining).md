@@ -4,6 +4,7 @@ permalink: /Lift_(Data_Mining)
 tags:
 - rule-mining
 title: Lift (Data Mining)
+last_updated: 2026-09-23
 ---
 ## Lift ([Data Mining](Data_Mining))
 Lift is an interestness measure used in [Rule Mining](Rule_Mining)

@@ -4,6 +4,7 @@ permalink: /Cost-Complexity_Pruning
 tags:
 - machine-learning
 title: Cost-Complexity Pruning
+last_updated: 2026-09-23
 ---
 ## Cost-Complexity Pruning
 Post-pruning algorithm for [Decision Trees](Decision_Tree_%28Data_Mining%29)

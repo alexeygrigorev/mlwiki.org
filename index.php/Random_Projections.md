@@ -11,8 +11,8 @@ title: Random Projections
 
 | | |
 | --- | --- |
-| **Definition** | Projecting high-dimensional data onto a random lower-dimensional subspace while keeping pairwise distances almost unchanged |
-| **Why it works** | The Johnson-Lindenstrauss lemma |
+| **Definition** | An embedding of data into a random lower-dimensional subspace: by the Johnson-Lindenstrauss lemma, $N$ points can be embedded into a subspace of dimension $\log N$ with little distortion of the pairwise distances |
+| **Why it works** | The Johnson-Lindenstrauss lemma (see Achlioptas2003) |
 | **Target dimension** | $O(\log N)$ dimensions are enough for $N$ points at a fixed distortion level |
 | **Used for** | Dimensionality reduction before clustering, search and learning |
 

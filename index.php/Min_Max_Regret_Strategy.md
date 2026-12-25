@@ -5,6 +5,7 @@ tags:
 - decision-under-uncertainty
 - game-theory
 title: Min Max Regret Strategy
+last_updated: 2026-09-23
 ---
 ## Min Max Regret Strategy
 How to choose an alternative? 

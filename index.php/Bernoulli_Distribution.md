@@ -6,6 +6,7 @@ tags:
 - probability
 - distributions
 title: Bernoulli Distribution
+last_updated: 2026-12-25
 ---
 
 ## Bernoulli Distribution
@@ -37,12 +38,11 @@ Example: a landing page converts with probability $p = 0.02$. For one visitor, $
 
 ### Bernoulli vs Binomial
 
-The Bernoulli distribution is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: one trial instead of $n$. Side by side:
+It is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: a single Bernoulli trial. Side by side:
 
 | | Bernoulli | Binomial |
 | --- | --- | --- |
-| Trials | one trial | $n$ independent trials |
-| Counts | success or failure of the single trial | the number of successes in $n$ trials |
+| Trials | $1$ | $n$ independent trials |
 | Values | $0$ or $1$ | $0, 1, \dots, n$ |
 | PMF | $P(X = 1) = p$, $P(X = 0) = 1 - p$ | $P_n(k) = C_n^k \, p^k q^{n - k}$, where $q = 1 - p$ |
 | Mean | $p$ | $np$ |

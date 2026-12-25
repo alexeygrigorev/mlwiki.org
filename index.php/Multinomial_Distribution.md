@@ -4,6 +4,7 @@ permalink: /Multinomial_Distribution
 tags:
 - distributions
 title: Multinomial Distribution
+last_updated: 2026-12-25
 ---
 
 ## Multinomial Distribution

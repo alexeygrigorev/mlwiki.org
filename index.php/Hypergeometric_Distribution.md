@@ -5,6 +5,7 @@ tags:
 - probability
 - probability-distributions
 title: Hypergeometric Distribution
+last_updated: 2026-12-25
 ---
 ## Hypergeometric Distribution
 
@@ -48,12 +49,12 @@ Among 50 items, 20 are painted. Find the probability that out of 5 drawn items, 
 
 ### Hypergeometric vs Binomial
 
-Both distributions count successes in $n$ draws, and both are discrete. The difference is the replacement:
+Both distributions count successes in $n$ draws, and both are discrete. Unlike the [Binomial Distribution](Binomial_Distribution), in the hypergeometric case the composition of the population changes with every draw, so the draws are not independent:
 
 | | Hypergeometric | Binomial |
 | --- | --- | --- |
-| Drawing | without replacement, from a finite population | with replacement, or from an unlimited population |
-| Draws independent | no: the population composition changes after each draw | yes |
+| Drawing | without replacement, finite population | with replacement |
+| Draws independent | no | yes |
 | PMF | $P(X = m) = \dfrac{C_M^m \cdot C_{N - M}^{n - m}}{C_N^n}$ | $P_n(k) = C_n^k \, p^k q^{n - k}$ with $p = M / N$ |
 | Mean | $n \cdot \dfrac{M}{N}$ | $np$ |
 

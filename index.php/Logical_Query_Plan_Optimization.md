@@ -4,6 +4,7 @@ permalink: /Logical_Query_Plan_Optimization
 tags:
 - relational-databases
 title: Logical Query Plan Optimization
+last_updated: 2026-09-23
 ---
 ## [Logical Query Plan](Query_Plan#logical-query-plan) Optimization
 <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/query-processing-1st.png" alt="Image">

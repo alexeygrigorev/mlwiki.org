@@ -7,6 +7,7 @@ tags:
 - model-performance-evaluation
 - r
 title: ROC Analysis
+last_updated: 2026-12-24
 ---
 ## ROC Analysis
 ROC stands for *R*eceiver *O*perating *C*haracteristic (from Signal Detection Theory)

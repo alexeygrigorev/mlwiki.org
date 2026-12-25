@@ -4,6 +4,7 @@ permalink: /Workflow_Soundness
 tags:
 - business-process-management
 title: Workflow Soundness
+last_updated: 2026-09-23
 ---
 ## Workflow Soundness
 Soundness is a notion of correctness of [workflow nets](Workflow_Nets)

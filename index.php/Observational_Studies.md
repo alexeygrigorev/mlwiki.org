@@ -4,6 +4,7 @@ permalink: /Observational_Studies
 tags:
 - statistics
 title: Observational Studies
+last_updated: 2026-12-25
 ---
 ## Observation Studies
 There are two types of [Data Collection](Data_Collection)

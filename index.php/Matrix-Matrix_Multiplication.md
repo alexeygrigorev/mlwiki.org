@@ -4,15 +4,16 @@ permalink: /Matrix-Matrix_Multiplication
 tags:
 - linear-algebra
 title: Matrix-Matrix Multiplication
+last_updated: 2026-09-23
 ---
 ## Matrix-Matrix Multiplication
 
 | | |
 | --- | --- |
-| **Definition** | The product $C = AB$ of an $m \times n$ matrix $A$ and an $n \times p$ matrix $B$ |
+| **Definition** | Suppose we multiply an $m \times n$ matrix $A$ by an $n \times p$ matrix $B$: the product $C = AB$ is an $m \times p$ matrix |
 | **Entry formula** | $c_{ij} = \sum_{k=1}^{n} a_{ik} b_{kj}$ |
 | **Result size** | $m \times p$ |
-| **Properties** | Associative and distributive, but not commutative in general: $AB \ne BA$ |
+| **Properties** | Associative: $(AB)C = A(BC)$; distributive: $A(B + C) = AB + AC$; not commutative in general: $AB \ne BA$ |
 
 Suppose we want to multiply $m \times n$ [matrix](Matrix) $A$ on $n \times p$ matrix $B$, we get an $m \times p$ matrix $C$
 

@@ -6,6 +6,7 @@ tags:
 - graphs
 - sorting
 title: Topological Ordering
+last_updated: 2026-09-23
 ---
 ## Topological Ordering
 A *topological ordering* for a directed [graph](Graph) $G$ is a labelling $f$ of $G$'s nodes such that

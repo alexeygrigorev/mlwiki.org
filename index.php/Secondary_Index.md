@@ -5,6 +5,7 @@ tags:
 - database-indexes
 - database-systems-architecture
 title: Secondary Index
+last_updated: 2026-09-23
 ---
 ## Secondary Index
 What if we want to support efficient search by some other attribute (not one that is already indexed)

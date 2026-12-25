@@ -6,6 +6,7 @@ tags:
 - distributed-systems
 - nosql
 title: Eventual Consistency
+last_updated: 2026-12-25
 ---
 ## Eventual Consistency
 Eventual consistency is a consistency model for replicated data: once an update is made, all replicas will eventually converge to the same value — but until the update has propagated, different replicas may return different (stale) values for the same item, and a read is not guaranteed to return the most recent write.

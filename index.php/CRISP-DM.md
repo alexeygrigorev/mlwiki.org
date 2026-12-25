@@ -4,6 +4,7 @@ permalink: /CRISP-DM
 tags:
 - data-mining
 title: CRISP-DM
+last_updated: 2026-09-23
 ---
 ## Data Mining Process
 CRISP-DM [link](http://en.wikipedia.org/wiki/Cross_Industry_Standard_Process_for_Data_Mining)

@@ -4,14 +4,15 @@ permalink: /Positive-Definite_Matrices
 tags:
 - linear-algebra
 title: Positive-Definite Matrices
+last_updated: 2026-09-23
 ---
 ## Positive-Definite Matrices
 
 | | |
 | --- | --- |
-| **Definition** | A square matrix $A$ is positive-definite if $\mathbf{x}^T A \mathbf{x} > 0$ for every non-zero vector $\mathbf{x}$ |
+| **Definition** | A square matrix $A$ is called positive-definite when $\mathbf{x}^T A \mathbf{x} > 0$ for every non-zero vector $\mathbf{x}$ |
 | **Semi-definite** | $A$ is positive semi-definite if $\mathbf{x}^T A \mathbf{x} \geqslant 0$ for all $\mathbf{x}$ |
-| **Tests (symmetric $A$)** | All eigenvalues are positive; all leading principal minors are positive (Sylvester's criterion) |
+| **Tests (symmetric $A$)** | All eigenvalues are positive; all leading principal minors are positive (Sylvester's criterion); $A = L L^T$ for a lower triangular $L$ (Cholesky) |
 | **Factorization** | A symmetric positive-definite matrix has a Cholesky decomposition $A = L L^T$ |
 
 ### Energy-Based Definition

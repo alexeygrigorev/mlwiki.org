@@ -4,6 +4,7 @@ permalink: /Deterministic_Finite_Automata
 tags:
 - automata
 title: Deterministic Finite Automata
+last_updated: 2026-09-23
 ---
 ## Deterministic Finite Automata
 Deterministic Finite Automata (DFA) are [Automata](Automata) that defile [Regular Languages](Regular_Languages)

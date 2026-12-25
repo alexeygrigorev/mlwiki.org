@@ -4,6 +4,7 @@ permalink: /Gram_Matrices
 tags:
 - linear-algebra
 title: Gram Matrices
+last_updated: 2026-12-25
 ---
 ## Gram Matrices
 A Gram matrix of vectors $\mathbf a_1 , \ ... \ , \mathbf a_n$ is a [matrix](Matrix) $G$ 

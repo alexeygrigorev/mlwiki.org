@@ -5,6 +5,7 @@ tags:
 - linear-algebra
 - matrix-decomposition
 title: Hessenberg Decomposition
+last_updated: 2026-09-23
 ---
 
 ## Hessenberg Decomposition

@@ -5,6 +5,7 @@ tags:
 - distributions
 - probability
 title: Geometric Distribution
+last_updated: 2026-12-25
 ---
 ## Geometric Distribution
 The geometric distribution is the [distribution](Distribution) of the number of trials needed to get the first success in a sequence of independent Bernoulli trials with success [probability](Probability) $p$.

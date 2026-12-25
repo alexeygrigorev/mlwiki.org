@@ -6,6 +6,7 @@ tags:
 - norms
 - vector-spaces
 title: Frobenius Norm
+last_updated: 2026-12-25
 ---
 ## Frobenius Norm
 Is a norm for [Matrix Vector Spaces](Matrix_Vector_Spaces): a [vector space](Vector_Spaces) of matrices
