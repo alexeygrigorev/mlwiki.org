@@ -38,13 +38,13 @@ We can do it for all the coefficients
 ## Discrete Fourier Transform
 ### Fourier Matrix
 Let $F_n$ be a Fourier [matrix](Matrix):
-- $F_n = \begin{bmatrix} 
+- $$F_n = \begin{bmatrix} 
 1 & 1 & 1 & \cdots & 1 \\
 1 & w^2 & w^2 & \cdots & w^{n - 1} \\
 1 & w^3 & w^4 & \cdots & w^{2(n-1)} \\
 \vdots & \vdots & \vdots & \ddots & \vdots \\
 1 & w^{n-1} & w^{2(n-1)} & \cdots & w^{(n-1)^2} \\
-\end{bmatrix}$
+\end{bmatrix}$$
 - each element is $(F_n)_{ij} = w^{ij}$ for all $i,j$ (indexes of $F_n$)
 - matrix $F_n$ is a symmetric
 
@@ -62,7 +62,7 @@ Example
 $n = 4$
 - $w = \exp \left( i \ \cfrac{2\pi}{4} \right) = i$
 - so we have $1, i, i^2 = -1, i^3 = 1$
-- thus, $F_4 = \begin{bmatrix} 
+- thus, $$F_4 = \begin{bmatrix} 
 1 & 1 & 1 & 1 \\
 1 & w^2 & w^3 & w^4 \\
 1 & w^3 & w^4 & w^5 \\
@@ -77,7 +77,7 @@ $n = 4$
 1 & i & -1 & -i \\
 1 & -1 & 1 & -1 \\
 1 & -i & -1 & i \\
-\end{bmatrix}$
+\end{bmatrix}$$
 - for 4-point Fourier transform: for a vector with 4 components 
 
 
@@ -114,7 +114,7 @@ Example:
 How can we use this fact? 
 - we want to go from $W_64$ to a matrix $\left[ \begin{array}{c&#124; c}W_{32} & 0 \\\\ \hline 0 & W_{32} \\\\ \end{array} \right]$ 
 - i.e. factorize $W_{64}$ in terms of $W_{32}$
-- can factorize it as $W_{64} = \begin{bmatrix}
+- can factorize it as $$W_{64} = \begin{bmatrix}
 I_{32} & D_{32} \\
 I_{32} & -D_{32} 
 \end{bmatrix} 
@@ -122,8 +122,8 @@ I_{32} & -D_{32}
 W_{32} & 0 \\
 0 & W_{32}
 \end{bmatrix} 
-P_{64}$
-  - where $P_n$ is a $n \times n$ [permutation matrix](Permutation_Matrices) $P_n = \begin{bmatrix}
+P_{64}$$
+  - where $P_n$ is a $n \times n$ [permutation matrix](Permutation_Matrices) $$P_n = \begin{bmatrix}
 1 &   &   &   & \cdots &   &    \\
   &   & 1 &   & \cdots &   &   \\
 \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
@@ -133,26 +133,26 @@ P_{64}$
   &   &   & 1 & \cdots &   &   \\
 \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
   &   &   &   & \cdots &   & 1 \\
-\end{bmatrix}$
+\end{bmatrix}$$
   - first, in $P$ we have rows with even columns containing $1$, and then, in the second half, rows that contain $1$ in odd columns (here we start indexing columns from 0)
   - $P_n$ takes even-numbered components first, and then odd-numbered
   - $D_n$ is a diagonal matrix, 
-  - $D_n = \begin{bmatrix}
+  - $$D_n = \begin{bmatrix}
 1 &   &      &        &   \\
   & w &      &        &   \\
   &   & w^2  &        &   \\
   &   &      & \ddots  &   \\
   &   &      &        & w^{n/2 - 1}
-\end{bmatrix}$
+\end{bmatrix}$$
 - now we can break $W_{32}$ down in the same way
-- $W_{32} = \begin{bmatrix} |I_{16} &  D_{16} \\
+- $$W_{32} = \begin{bmatrix} |I_{16} &  D_{16} \\
 I_{16} & -D_{16} 
 \end{bmatrix} 
 \begin{bmatrix}
 W_{16} & 0 \\
 0 & W_{16}
 \end{bmatrix} 
-P_{32}$
+P_{32}$$
 - use recursion
 
 
