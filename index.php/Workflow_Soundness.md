@@ -9,7 +9,7 @@ last_updated: 2026-09-23
 ## Workflow Soundness
 Soundness is a notion of correctness of [workflow nets](Workflow_Nets)
 - for [Petri Nets](Petri_Nets) and Workflow Nets
-- for [YAWL](YAWL)
+- for [Workflow Language (YAWL)](Workflow_Language_(YAWL))
 
 These properties are usually checked with [Reachability Graph](Reachability_Graph)s
 

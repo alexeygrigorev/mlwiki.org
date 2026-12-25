@@ -60,7 +60,7 @@ Bad sides of the model:
 - the model is too restrictive
 
 
-## [YAWL](YAWL) Model
+## [YAWL](Workflow_Language_(YAWL)) Model
 The main flow:
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-housing-agency1.png" alt="Image">
 - there are 2 [Cancellation Regions](Cancellation_Regions)

@@ -9,7 +9,7 @@ title: Process Mining
 ## Process Mining
 Suppose we have a log of our process, but do not have the model of this process
 - the *process mining* is a way to find a process from the logs
-- the model can be a [Workflow Net](Workflow_Nets), [YAWL](YAWL) or [BPMN](BPMN) model. 
+- the model can be a [Workflow Net](Workflow_Nets), [YAWL](Workflow_Language_(YAWL)) or [BPMN](BPMN) model. 
 
 
 ### Definitions

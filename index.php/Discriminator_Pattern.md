@@ -35,7 +35,7 @@ There are 6 kinds of Discriminator pattern [link](http://www.workflowpatterns.co
 ### Canceling Discriminator
 This is a discriminator that cancels the other process [link](http://www.workflowpatterns.com/patterns/control/new/wcp29.php)
 
-In [YAWL](YAWL) this is achieved:
+In [YAWL](Workflow_Language_(YAWL)) this is achieved:
 - with one Parallel Split (AND-Split)
 - a [Cancellation Region](Cancellation_Regions) for the two processes 
 - one Simple Merge (XOR-Join) that is also the cancel task for the cancellation region

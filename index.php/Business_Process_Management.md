@@ -36,7 +36,7 @@ This is a business process
 ### BPM: Managing Business Processes
 How to model BPs?
 - [Petri Nets](Petri_Nets) and [Workflow Nets](Workflow_Nets) - basis, originally for modeling concurrent systems
-- [YAWL](YAWL) - academic 
+- [Workflow Language (YAWL)](Workflow_Language_(YAWL)) - academic 
 - [BPMN](BPMN) - the de-facto standard
 
 

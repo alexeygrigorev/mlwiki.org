@@ -13,7 +13,7 @@ BPMN - Business Process Modeling Notation
 
 
 ## Control Flow Syntax
-Differences with [YAWL](YAWL) and [Workflow Nets](Workflow_Nets)
+Differences with [YAWL](Workflow_Language_(YAWL)) and [Workflow Nets](Workflow_Nets)
 - no such things as places in BPML
 
 
@@ -36,7 +36,7 @@ There are the following gateways
 - AND-split and AND-join
 - XOR-split and XOR-join
 - Event-based (which is [Deferred Choice](Deferred_Choice))
-- OR-split and OR-join (same semantics as in [YAWL](YAWL))
+- OR-split and OR-join (same semantics as in [YAWL](Workflow_Language_(YAWL)))
 
 
 Note that activities can be connected to multiple activities without any gateways 
@@ -144,7 +144,7 @@ Example 2:
 
 Example 3:
 - booking a trip
-- [YAWL](YAWL) diagram:
+- [YAWL](Workflow_Language_(YAWL)) diagram:
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-travel-agency.png" alt="Image">
 - converting it to BPMN:
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-insurance-ex.png" alt="Image">

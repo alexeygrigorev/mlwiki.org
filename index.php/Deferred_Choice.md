@@ -25,8 +25,8 @@ Consider a flight:
 - it's a deferred choice: the company doesn't know which option you chose
 
 
-## [YAWL](YAWL)
-In [YAWL](YAWL) it's possible to tell the difference between XOR-split and Deferred choice
+## [YAWL](Workflow_Language_(YAWL))
+In [YAWL](Workflow_Language_(YAWL)) it's possible to tell the difference between XOR-split and Deferred choice
 
 Consider this:
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-deferred-choice.png" alt="Image">

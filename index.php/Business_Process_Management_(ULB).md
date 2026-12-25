@@ -24,7 +24,7 @@ title: Business Process Management (ULB)
   - [Reachability Graph](Reachability_Graph)
   - [Coverability Graph](Coverability_Graph)
 
-### [YAWL](YAWL)
+### [YAWL](Workflow_Language_(YAWL))
 - [Workflow Patterns](Workflow_Patterns)
 - [Deferred Choice](Deferred_Choice) versus Exclusive Choice (xor-split)
 - [Cancellation Regions](Cancellation_Regions)

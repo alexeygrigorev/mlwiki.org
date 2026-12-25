@@ -12,7 +12,7 @@ This is a way of representing states of workflows, similar to [Reachability Grap
 
 
 ### Motivation
-Consider the following [YAWL](YAWL) flow:
+Consider the following [YAWL](Workflow_Language_(YAWL)) flow:
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-cr-unboundness.png" alt="Image">.
 - because of the [Cancellation Regions](Cancellation_Regions) the Reachability Graph of this workflow becomes infinitely large
 - it is possible to know when we need to stop expanding it?

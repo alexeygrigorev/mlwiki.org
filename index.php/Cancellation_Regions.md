@@ -9,7 +9,7 @@ title: Cancellation Regions
 Consider the following scenario:
 - at each point of time the user may decide to cancel the order 
 - this is very difficult to express with plain [Workflow Nets](Workflow_Nets)
-- therefore in [YAWL](YAWL) there is a special syntactic construction for that
+- therefore in [YAWL](Workflow_Language_(YAWL)) there is a special syntactic construction for that
 
 ### Motivation
 - at the beginning we have the following
