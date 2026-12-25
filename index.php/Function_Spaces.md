@@ -21,11 +21,57 @@ Properties:
 - this is an inner product for functions: we multiply the values for every $x$ and sum them using integral 
 
 
+## Form
+A function space is specified by:
+- a domain: $[a, b]$ or the whole line
+- a class of functions on it: all functions, continuous functions, polynomials of degree at most $n$
+
+Operations are pointwise:
+- $(f + g)(x) = f(x) + g(x)$
+- $(c f)(x) = c f(x)$
+
+Zero element: $f(x) = 0$ for all $x$
+
+Norm from the inner product: $\|f\| = \sqrt{\langle f, f \rangle}$
+
+
+## Worked Example
+Take $f(x) = \sin x$ and $g(x) = \cos x$ on $[0, 2\pi]$
+- $\langle f, g \rangle = \int\limits_0^{2\pi} \sin x \, \cos x \, dx = \Big[ 0.5 (\sin x)^2 \Big]_0^{2\pi} = 0 - 0 = 0$
+- so $\sin x$ and $\cos x$ are orthogonal
+
+Take $f(x) = \sin x$ and $h(x) = \sin 2x$ on the same interval
+- $\langle f, h \rangle = \int\limits_0^{2\pi} \sin x \, \sin 2x \, dx = 0$
+- so $\sin x$ and $\sin 2x$ are orthogonal as well
+
+Not orthogonal: $f(x) = x$, $g(x) = x^2$ on $[0, 1]$
+- $\langle f, g \rangle = \int\limits_0^1 x^3 \, dx = \frac{1}{4}$, not 0
+- so $x$ and $x^2$ are not orthogonal on $[0, 1]$
+- $\|f\|^2 = \int\limits_0^1 x^2 \, dx = \frac{1}{3}$; $\|g\|^2 = \int\limits_0^1 x^4 \, dx = \frac{1}{5}$
+
+
+## Expanding a Function in an Orthogonal Basis
+Coefficients of an expansion:
+- $f = a_0 + a_1 \cos x + b_1 \sin x + a_2 \cos 2x + b_2 \sin 2x + \ ...$
+- multiply by $\cos x$, integrate over $[0, 2\pi]$
+- orthogonality: all cross terms are 0; only $a_1 \langle \cos x, \cos x \rangle = a_1 \pi$ survives
+- $a_1 = \frac{1}{\pi} \langle f, \cos x \rangle$
+- in general, for a basis function $e$: coefficient $= \langle f, e \rangle / \langle e, e \rangle$
+
+
+## Applications
+- [Fourier series](Fourier_Transformation): expand a periodic function in the trig basis $1, \cos x, \sin x, \cos 2x, \sin 2x, \ ...$
+- approximation: replace $f$ by a combination of a few basis functions; the least-squares choice of coefficients minimizes the integral of the squared error over the interval
+- orthogonal bases turn expansion into independent coefficient computations: each coefficient is one inner product
+
+
 ## See Also
 
 - [Vector Spaces](Vector_Spaces)
 - [Function](Function)
 - [Orthogonal Functions](Orthogonal_Functions)
+- [Fourier Transformation](Fourier_Transformation)
+- [Basis (Linear Algebra)](Basis_(Linear_Algebra))
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
