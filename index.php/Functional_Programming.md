@@ -49,6 +49,22 @@ A *side effect* is a change in previously established definitions. Functions wit
 - Replace the function call in the code with the body of that function
 - Replace formal arguments in the function body with the values
 
+### Worked Example
+The Substitution Model is used to evaluate function values.
+
+```
+def square(x: Double) = x * x
+```
+
+call-by-value (<code>CBV</code>)
+
+```
+- square(2 + 2)
+- square(4)
+- 4 * 4
+- 16
+```
+
 ## Functional Languages
 - Scala ([Functional Programming Principles in Scala (coursera)](Functional_Programming_Principles_in_Scala_%28coursera%29))
 - Haskell
@@ -56,6 +72,10 @@ A *side effect* is a change in previously established definitions. Functions wit
 ## Literature
 - Structure and Interpretation of Computer Programs [[link](http://newstar.rinet.ru/~goga/sicp/sicp.pdf)(http://mitpress.mit.edu/sicp/full-text/book/book.html])
 - A. Field, P. Harrison, Functional Programming.
+
+## See Also
+- [Functional Programming Principles in Scala (coursera)](Functional_Programming_Principles_in_Scala_%28coursera%29)
+- [MapReduce](MapReduce)
 
 ## Sources
 - Functional Programming Principles in Scala (coursera)
