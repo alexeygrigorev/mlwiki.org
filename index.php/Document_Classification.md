@@ -136,5 +136,13 @@ Good classifiers for text:
 - depending on how P and R were calculated, there are $F_\beta$-micro and $F_\beta$-macro measures
 
 
+## Try it
+
+- a document is a vector of tf-idf weights, as above
+- a query is a document too, and the ranking is by cosine similarity
+- edit the documents, the weights are recomputed
+
+{% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
+
 ## Sources
 - Sebastiani, Fabrizio. "Machine learning in automated text categorization." (2002). [link](http://arxiv.org/pdf/cs/0110053.pdf)

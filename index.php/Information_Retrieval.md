@@ -131,6 +131,14 @@ Pre-retrieval
 
 
 
+## Try it
+
+- 4 small documents, one query
+- for every term we compute tf-idf
+- then the documents are sorted by cosine similarity to the query
+
+{% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
+
 ## Sources
 - Information Retrieval (UFRT)
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.
