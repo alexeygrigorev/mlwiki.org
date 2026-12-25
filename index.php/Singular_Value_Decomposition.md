@@ -427,6 +427,7 @@ There are many other applications
 ## See Also
 - Eigendecomposition and Spectral Theorem
 - Note that $A A^T$ and $A^T A$ are called [Gram Matrices](Gram_Matrices)
+- [NumPy](NumPy)
 
 
 ## Sources

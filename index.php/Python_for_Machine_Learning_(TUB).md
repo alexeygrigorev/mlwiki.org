@@ -14,7 +14,7 @@ title: Python for Machine Learning (TUB)
 
 ## Course Content
 Prelimilaries:
-- numpy, scipy and matplotlib
+- [numpy](NumPy), scipy and matplotlib
 - loading graphics and data
 
 

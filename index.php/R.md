@@ -33,4 +33,5 @@ Many pages on this wiki use R for examples of statistical computations and plott
 ## See Also
 
 - [Statistics](Statistics)
+- [NumPy](NumPy)
 - [Machine Learning (coursera)](Machine_Learning_(coursera))
