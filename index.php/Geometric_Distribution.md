@@ -7,17 +7,12 @@ tags:
 title: Geometric Distribution
 ---
 ## Geometric Distribution
-A geometric distribution is a Discrete [Distribution](Distribution) of [Random Variable](Random_Variable)s
+The geometric distribution is the [distribution](Distribution) of the number of trials needed to get the first success in a sequence of independent Bernoulli trials with success [probability](Probability) $p$.
 
+Run a series of trials where the probability of the event $A$ is $p$, so the probability of not seeing $A$ is $q = 1 - p$, and let the [random variable](Random_Variable) $X$ be the number of the trial on which $A$ first occurs. Then
+- $P(X = k) = q^{k - 1} p$ for $k = 1, 2, \dots$ — $k - 1$ failures, then a success
 
-Assume we run a series of Bernoulli Trials where the [probability](Probability) of seing the event $A$ is $p$, and, therefore, the probability of not seing $A$ is $q = 1 - p$
-
-The trials stop once $A$ occures, i.e. if $A$ occures at $k$-th trial, it didn't occur in previous $k -1$ trials
-
-Random Variable $X$ is the number of trials we should run until we see $A$
-- the [distribution](Distributions) of $X$ is called *Geomentric*
-
-Formally, Geometric Distribution describes the waiting time until a success for indepented and identically distributed Bernoulli Random Variables
+Example: roll a die until the first 1 appears, $p = 1/6$. The probability that it takes exactly three rolls is $P(X = 3) = (5/6)^2 \cdot (1/6) = 25/216 \approx 0.116$.
 
 
 

@@ -6,9 +6,13 @@ tags:
 title: Linear Independence
 ---
 ## Linear Independence
-Vectors $\mathbf x_1, \mathbf x_2, ... , \mathbf x_n$ are *linearly independent* if no linear [combinations](Combinations) gives a zero vector $\mathbf 0$ 
-- $c_1 \mathbf x_1 + c_2 \mathbf x_2 + ... + c_n \mathbf x_n \ne \mathbf 0$ 
-- only when $\forall i: c_i = 0$ it's true that $\sum c_i \mathbf x_i = 0$
+Vectors $\mathbf x_1, \mathbf x_2, \dots, \mathbf x_n$ are *linearly independent* if the only linear [combination](Combinations) of them that gives the zero vector $\mathbf 0$ is the trivial one:
+- $c_1 \mathbf x_1 + c_2 \mathbf x_2 + \dots + c_n \mathbf x_n = \mathbf 0$ only when $c_1 = c_2 = \dots = c_n = 0$
+- if a combination with some $c_i \ne 0$ gives $\mathbf 0$, the vectors are *linearly dependent*, and at least one of them is a combination of the others
+
+Example: $\mathbf v_1 = (1, 0)$ and $\mathbf v_2 = (0, 1)$ are independent — $c_1 \mathbf v_1 + c_2 \mathbf v_2 = (c_1, c_2) = \mathbf 0$ forces $c_1 = c_2 = 0$. Adding $\mathbf v_3 = (1, 1)$ makes the set dependent: $\mathbf v_1 + \mathbf v_2 - \mathbf v_3 = \mathbf 0$ with nonzero coefficients.
+
+Taken as columns of a [matrix](Matrix) $A$, vectors are independent exactly when $A \mathbf x = \mathbf 0$ has only the zero solution, i.e. when $\text{rank } A = n$ (see Matrices below).
 
 
 ### Examples

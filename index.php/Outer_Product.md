@@ -5,6 +5,13 @@ tags:
 - linear-algebra
 title: Outer Product
 ---
+## Outer Product
+The outer product of two vectors $\mathbf u \in \mathbb R^m$ and $\mathbf v \in \mathbb R^n$ is the $m \times n$ [matrix](Matrix) $A = \mathbf u \mathbf v^T$ whose entries are all pairwise products of the components: $a_{ij} = u_i v_j$.
+
+Example: $\mathbf u = (1, 2, 3)$ and $\mathbf v = (4, 5)$ give $A = \mathbf u \mathbf v^T = \begin{bmatrix} 4 & 5 \\ 8 & 10 \\ 12 & 15 \end{bmatrix}$.
+
+An outer product always has rank 1 — every row is a multiple of $\mathbf v$ and every column is a multiple of $\mathbf u$ — so outer products are the building blocks of rank-1 matrices.
+
 ## Rank One Matrices
 Suppose we have two vectors $\mathbf u \in \mathbb R^m$ and $\mathbf v \in \mathbb R^n$. Then multiplication $\mathbf u \times \mathbf v^T$ gives us a [matrix](Matrix) $A = \mathbf u \cdot \mathbf v^T$, $A \in \mathbb R^{m \times n}$
 - This multiplication produces rank-1 matrices

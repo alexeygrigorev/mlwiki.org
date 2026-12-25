@@ -7,12 +7,14 @@ tags:
 title: Stochastic Matrices
 ---
 ## Stochastic Matrices
-Stochastic matrices (or Markov matrices) - matrices used to describe transitions in Markov Chains
-
-A stochastic [matrix](Matrix) is a matrix $A$ which
+A stochastic matrix (or Markov matrix) is a square [matrix](Matrix) of transition probabilities for a Markov chain: the entry $a_{ij}$ is the probability of moving from state $j$ to state $i$ in one step. It is a matrix $A$ which
 - is square $n \times n$
-- for all entires $0 \leqslant a_{ij} \leqslant 1$
-- sum over columns is 1
+- for all entries $0 \leqslant a_{ij} \leqslant 1$
+- sum over each column is 1
+
+If $\mathbf u_0$ is the distribution of the system over the states at step 0, then after one step the distribution is $\mathbf u_1 = A \mathbf u_0$, and after $k$ steps $\mathbf u_k = A^k \mathbf u_0$.
+
+Example: take $A = \begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix}$ and start in state 1 for sure, $\mathbf u_0 = (1, 0)$. Then $\mathbf u_1 = A \mathbf u_0 = (0.8, 0.2)$: after one step the system is in state 1 with probability 0.8 and in state 2 with probability 0.2. As $k$ grows, $\mathbf u_k$ approaches the steady state $(0.6, 0.4)$ (worked out in Example 1 below).
 
 
 ## Properties

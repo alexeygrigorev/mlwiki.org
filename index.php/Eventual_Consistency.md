@@ -8,6 +8,12 @@ tags:
 title: Eventual Consistency
 ---
 ## Eventual Consistency
+Eventual consistency is a consistency model for replicated data: once an update is made, all replicas will eventually converge to the same value — but until the update has propagated, different replicas may return different (stale) values for the same item, and a read is not guaranteed to return the most recent write.
+
+With $N$ replicas, a write quorum $W$ and a read quorum $R$: if $R + W > N$, reads and writes overlap and the system can be strongly consistent; eventual consistency chooses small quorums (often $W = R = 1$) so that writes stay fast and always available.
+
+Example: $N = 3$, $W = 1$, $R = 1$. A *put* returns as soon as one replica has stored the new value; a *get* served by another replica can still return the old value until the update reaches it. Systems like Dynamo, MongoDB and CouchDB accept this and leave conflict resolution to the application (see Conflict Resolution below).
+
 - In highly available systems it is very hard to keep replicas consistent, because they have to contact each other every time a write occurs (e.g. with [Two-Phase Commit](Two-Phase_Commit)) to preserve [consistency](Consistency_%28databases%29).
 - During the time the replicas synchronize everybody should be prevented from writing 
 - But that impacts availability, and to have high availability we have to sacrifice that (See the [CAP Theorem](CAP_Theorem))
