@@ -294,5 +294,9 @@ Suppose by mistake instead of $b$ you have $bb$
 
 
 
+
+## Applications
+Region based mining is used to discover Petri nets from event logs in cases where the log is complete enough to build a transition system. It is applied to logs from workflow systems and from software execution traces, where the discovered net is then used for conformance checking and for comparing the behavior of different system versions.
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

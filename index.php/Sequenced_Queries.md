@@ -417,6 +417,16 @@ WHERE NOT EXISTS
 ```
 
 
+
+## Applications
+Applications that keep history:
+- payroll: salaries as they were in a past month
+- insurance: state of a policy at the time of a claim
+- reporting over slowly changing dimensions in warehouses
+
+## See also
+- [Temporal Databases](Temporal_Databases)
+
 ## Links
 - Exercises from the [ADB](Advanced_Databases_%28ULB%29) course: [link](https://www.dropbox.com/s/es8a430fhgg55ow/202-temporal_exercices.pdf)
 

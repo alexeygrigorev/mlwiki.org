@@ -50,5 +50,12 @@ Let's construct the coverability graph for this example
 - and we can see that in this graph we do have the option to complete 
 
 
+
+## Applications
+Boundedness is the question that the coverability graph answers for nets that may be unbounded, and coverability of a marking, and whether a place can grow without limit. In workflow analysis it takes over where the reachability graph stops being finite, in nets with cancellation regions for example, where soundness still has to be checked somehow.
+
+## See also
+- [Reachability Graph](Reachability_Graph)
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

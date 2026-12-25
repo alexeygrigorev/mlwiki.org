@@ -17,5 +17,11 @@ Consider the following example:
 
 
 
+
+## Applications
+Used when an activity is available only while the process is in a certain state:
+- flight check in: possible only after the booking is paid and only until the flight departs
+- comments on a draft: accepted only while the draft is in review - before the review starts and after it closes the comment activity is not enabled
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

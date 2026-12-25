@@ -99,6 +99,10 @@ So, a rewriting for $Q(x)$ is
 - $R(x) \leftarrow V_2(y, y, x), V_1(x, y')$
 
 
+
+## Applications
+Query answering using views. The mediator scenario, sources are described as views, a query arrives, and Minicon computes which views, combined how, give an answer. Without such an algorithm the mediator would have to try combinations blindly.
+
 ## See Also
 - [Data Integration](Data_Integration)
 - [Mediator (Data Integration)](Mediator_%28Data_Integration%29)

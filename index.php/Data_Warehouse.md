@@ -91,6 +91,10 @@ Amounts of Data
 - new data arrive to fast to process
 
 
+
+## Applications
+Management reports, sales per region and month, customer analysis, planning. The data come from the operational systems, they are integrated and they keep their history, and the analysts run their long queries on the warehouse and not on the systems that have to process orders and payments during the day.
+
 ## See Also
 - Hadoop
 - http://it.toolbox.com/wiki/index.php/Data_Warehouse_Fundamentals

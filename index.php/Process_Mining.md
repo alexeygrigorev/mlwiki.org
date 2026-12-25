@@ -117,5 +117,17 @@ These algorithms let you find a Petri Net from logs
 - Genetic Process Miner - good performance, much less susceptible to noise
 
 
+
+## Variants/extensions
+- discovery: log -> model
+- conformance checking: model + log -> deviations
+- enhancement: model + log -> model with times, frequencies, bottlenecks
+
+## Applications
+- purchasing and order handling in ERP systems: where are the waiting times, where are the loops
+- hospitals: how patients really go through the treatment
+- banks: loan applications, and where they get stuck
+- audits: payments without the required approval
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

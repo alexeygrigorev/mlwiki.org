@@ -58,6 +58,16 @@ suppose a crash happens between (5) and (6)
 Usually deal with it with [Database Transaction Log](Database_Transaction_Log) (e.g. [Undo/Redo Logging](Undo_Redo_Logging))
 
 
+
+## Worked example
+T updates A from 500 to 400, the change is written to disk, then a crash - before T commits.
+- recovery reads the log: no commit record for T
+- T is unfinished, its change is undone: A back to 500
+- another transaction, committed before the crash, keeps its changes
+
+## Applications
+Part of every DBMS that stores data on disk: survive power failures and software crashes without losing committed transactions and without keeping half finished ones.
+
 ## See also
 - [ACID](ACID): Consistency (databases) and [Durability (databases)](Durability_%28databases%29)
 - Database Transaction Log

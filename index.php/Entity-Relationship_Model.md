@@ -154,6 +154,20 @@ Car insurance company
 
 
 
+
+## Applications
+Design phase of a database project:
+- draw entities, relationships, attributes of the domain
+- discuss the diagram with the users
+- reduce it to a relational schema, implement in a DBMS
+
+The standard notation for documenting the structure of a database before tables are created.
+
+## See also
+- [Relational Databases](Relational_Databases)
+- [Data Model](Data_Model)
+- [Temporal Entity-Relationship Model](Temporal_Entity-Relationship_Model)
+
 ## Sources
 - Database Systems Concept, slides for chapter 7 [link](http://codex.cs.yale.edu/avi/db-book/db6/slide-dir/index.html): Most of the figures are taken from there
 - [Data Warehousing (ULB)](Data_Warehousing_%28ULB%29)

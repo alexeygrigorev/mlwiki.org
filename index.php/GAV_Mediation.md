@@ -113,6 +113,10 @@ Simplification
 - thus, for [Semantic Web](Semantic_Web), LAV Mediation is more preferred
 
 
+
+## Applications
+GAV is used where the sources are known and stable and the global schema is fixed, in company integration projects for example. Query answering is then cheap, the query is unfolded into the source queries by substitution, and that simplicity is the reason for choosing GAV.
+
 ## See Also
 - Data Integration
 - Mediator (Data Integration)

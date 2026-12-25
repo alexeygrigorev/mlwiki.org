@@ -223,6 +223,10 @@ $T(R \Join S) = \cfrac{T(R) \times T(S)}{\max(V(R, Y_1), V(S, Y_1) \times \max(V
 This formula generalizes to more than 2 joining attributes
 
 
+
+## Applications
+Size estimation is used by cost based query optimizers to compare candidate plans: the estimated size of intermediate results decides which join order and which physical operators are cheapest. It is also used to estimate the cost of selections and joins before any data is read.
+
 ## See also
 - Database System Catalog
 - Relational Algebra

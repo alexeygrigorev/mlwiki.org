@@ -62,5 +62,9 @@ perform $d$ after $b$ or $c$ finishes [link](http://www.workflowpatterns.com/pat
 - Cancel Case
 
 
+
+## Applications
+The catalog is a comparison tool. A workflow system is checked against the patterns, this one it can do, this one it cannot, this one only with a trick. And in teaching the patterns give names to the structures that appear in every process model, so that people can talk about a discriminator instead of describing it every time.
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

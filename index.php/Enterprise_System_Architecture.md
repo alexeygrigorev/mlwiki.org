@@ -75,5 +75,12 @@ There are three kind of workflow management systems:
 
 
 
+
+## Applications
+These patterns appear when a company grows from isolated applications to connected systems. Example: a retailer with separate shop, warehouse and accounting applications
+- first connects them point to point
+- then moves to a central ERP system or to message-oriented middleware, when the number of connections grows
+- and adds workflow management when the order of steps across applications has to be controlled, e.g. order fulfilment that spans sales, logistics and billing
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

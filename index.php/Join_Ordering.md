@@ -130,6 +130,10 @@ Suppose:
 ## Exercises
 <!-- Main: Query Plan Selection Exercises -->
 
+
+## Applications
+Done by the query optimizer of every relational DBMS whenever a query joins more than two tables. Example: data warehouse queries with star schemas - a large fact table joined with many dimension tables. There a good order can change the runtime from hours to minutes.
+
 ## See also
 - Physical Operators (databases)
 - [Query Result Size Estimation](Query_Result_Size_Estimation)

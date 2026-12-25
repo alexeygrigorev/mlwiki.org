@@ -797,6 +797,11 @@ $\pi_{\text{F.name}}
 
 
 
+
+## Applications
+- first step of query processing in a relational DBMS: the optimizer works on the algebra expression, not on the SQL text
+- teaching and query analysis: the translation makes the meaning of a query precise, in particular for nested queries with EXISTS and NOT EXISTS, where the SQL text hides the actual computation
+
 ## See also
 - Relational Algebra
 - Lecture Notes by S. Vansummeren [link](https://dl.dropboxusercontent.com/s/5e6w6pia970bnki/lect1-notes-relalg.pdf)  

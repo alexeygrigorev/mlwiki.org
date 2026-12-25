@@ -16,6 +16,15 @@ title: I/O Model of Computation
 - i.e. search in the main memory is less than %1 of the block access time, can neglect it safely
 
 
+
+## Applications
+The model is the basis for analyzing database algorithms on disk, external merge sort first of all, and sort based joins, and index structures. An algorithm is good in this model when it moves few blocks, and that is normally also what makes it fast in a real system.
+
+## See also
+- [External Merge Sort](External_Merge_Sort)
+- [Memory Hierarchy](Memory_Hierarchy)
+- [Secondary Storage](Secondary_Storage)
+
 ## Sources
 - [Database](Database) Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)

@@ -7,6 +7,8 @@ tags:
 title: Query Processing
 ---
 ## Query Processing Pipeline
+
+Query processing is the sequence of steps a database system performs to answer a query written in a high level language such as SQL. The system translates the query into an internal form, rewrites it into a cheaper equivalent form, chooses a concrete plan for executing it, and then runs that plan on the stored data.
 <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/query-processing-outline.png" alt="Image">
 
 Steps:

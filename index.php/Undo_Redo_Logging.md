@@ -67,6 +67,13 @@ Notation:
 ## Exercises
 <!-- Main: Database Transaction Log Exercises -->
 
+
+## Worked example
+T doubles A, A is 8, so the new value is 16, and the log record has both, 8 and 16. Crash before the commit, recovery takes the old value and writes 8. Crash after the commit, and the new value is not on disk yet, recovery takes the new value and writes 16. One record, both directions, that is the point of undo/redo logging.
+
+## Applications
+This is the scheme of the real systems, because it leaves the buffer manager free, a page can be written whenever, before commit or after, and no page has to be written at commit time.
+
 ## See also
 - Crash Recovery
 - Undo Logging and Redo Logging

@@ -29,6 +29,10 @@ Example
 |   range   |  [1, 10)   |  [11, 20)  |  [21, 30)  |  [31, 40)  |  [41, 50)  ||   # of tuples   |  50  |  2000  |  2000  |  3000  |  2950  |
 
 
+
+## Applications
+The optimizer lives on the catalog, sizes of tables, histograms of columns, that is what its cost estimates are made of. The DBMS itself needs the catalog to check a query, does this table exist, does it have this column. And the administrator looks into the catalog when he wants to know what is in his system.
+
 ## See Also
 - Physical Operators (databases)
 - [Data Discretization](Data_Discretization)

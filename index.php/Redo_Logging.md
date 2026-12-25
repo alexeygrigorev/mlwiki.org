@@ -116,5 +116,14 @@ Undo/Redo Logging is the combination of Undo Logging and Redo Logging
 ## Exercises
 <!-- Main: Database Transaction Log Exercises -->
 
+
+## Applications
+Deferred update, that is the home of redo logging. The data stay out of the database until the commit, only the log grows, and at recovery time the log is replayed for the committed transactions. Systems that buffer a lot and write late are built like this.
+
+## See also
+- [Undo Logging](Undo_Logging)
+- [Undo/Redo Logging](Undo_Redo_Logging)
+- [Database Transaction Log](Database_Transaction_Log)
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)

@@ -101,6 +101,10 @@ We translate it as
 \big)$
 
 
+
+## Applications
+Translations between conjunctive queries, relational algebra and SQL are used inside query processors and in data integration, where a query written against a mediated schema has to be rewritten into the language and schema of each source.
+
 ## See Also
 - Conjunctive Query
 

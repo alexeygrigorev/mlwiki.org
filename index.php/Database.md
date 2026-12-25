@@ -115,6 +115,15 @@ sometimes also *Storage Manager*
   - [Document-Oriented Databases](Document-Oriented_Databases) ([CouchDB](CouchDB))
 
 
+
+## Applications
+Administration, banking, shops, booking systems, science. Everywhere data are structured, are used by many people at the same time, and must survive a crash. The DBMS does the concurrency, the recovery and the querying for all of them.
+
+## See also
+- [Relational Databases](Relational_Databases)
+- [Data Model](Data_Model)
+- [Query Processing](Query_Processing)
+
 ## Sources
 - Database Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)

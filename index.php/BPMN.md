@@ -151,6 +151,13 @@ Example 3:
 
 
 
+
+## Variants/extensions
+There is the process diagram, one process in one pool, and there is the collaboration diagram, several pools exchanging messages, and there is the choreography diagram, which describes the exchanges themselves. Data objects, groups and annotations can be added to all of them.
+
+## Applications
+Documenting business processes is the main use, one notation for everybody. The models are also analyzed, where are the bottlenecks, which steps are manual, and they are the input of BPM systems that run the process.
+
 ## Links
 - Lecture notes from Evernote: [link](https://www.evernote.com/shard/s344/sh/9de02c1b-f96f-41ff-9095-13ae608be099/e1e4dd29c665b5f2a6f21c45ea90a467) 
 - BPMN 2.0 reference card [link](http://www.chellar.com/AnalysisFu/images/ccp/BPMN_Poster.pdf)

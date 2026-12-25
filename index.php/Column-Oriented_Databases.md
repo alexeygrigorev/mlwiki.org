@@ -62,5 +62,19 @@ Downside
 But it can be overcome by adding a special table with indexes (it's used by Google App Engine) -- Add details? 
 
 
+
+## Applications
+Analytical workloads: queries read a few columns of very many rows.
+- aggregations over sales data
+- log analysis
+- reporting in data warehouses
+
+Poor fit: transactional workloads, whole rows read and updated one at a time.
+
+## See also
+- [Data Warehouse](Data_Warehouse)
+- [OLAP](OLAP)
+- [NoSQL](NoSQL)
+
 ## Sources
 - [Web Intelligence and Big Data (coursera)](Web_Intelligence_and_Big_Data_%28coursera%29)

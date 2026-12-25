@@ -68,6 +68,20 @@ Algorithm:
 - so the total cost is $\underbrace{2 \times B(R)}_\text{1 read + 1 write} \times P =  2 \times B(R) \times \lceil \log_M B(R) \rceil$
 
 
+
+## Worked example
+A relation has 100 blocks, main memory can hold 10 blocks at a time.
+- first pass: read chunks of 10 blocks, sort each chunk in memory, write it back - this produces 10 sorted runs of 10 blocks each
+- second pass: merge the 10 runs - 9 blocks of memory are input buffers, one per run, and 1 block is the output buffer
+- result: one sorted run of 100 blocks
+
+2 passes in total, and each pass reads and writes every block once, so the cost is 2 x 2 x 100 = 400 block accesses.
+
+## Applications
+- sorting relations that do not fit in main memory, e.g. a query that asks for a large table ordered by some attribute
+- removing duplicates
+- as a building block of sort based joins and grouping
+
 ## See also
 - Merge Sort
 - [Physical Operators (databases)](Physical_Operators_%28databases%29)

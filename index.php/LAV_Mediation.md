@@ -89,5 +89,14 @@ Algorithms to do that
 - [Inverse-Rules Algorithm](Inverse-Rules_Algorithm)
 
 
+
+## Applications
+LAV mediation is used in data integration systems where sources are added independently and often, for example web data integration over many online sources. Each new source is described once as a view over the global schema, without changing the descriptions of the sources that are already there.
+
+## See also
+- [GAV Mediation](GAV_Mediation)
+- [Mediator (Data Integration)](Mediator_%28Data_Integration%29)
+- [Data Integration](Data_Integration)
+
 ## Sources
 - Web Data Management book [link](http://webdam.inria.fr/Jorge)

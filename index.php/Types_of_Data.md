@@ -33,3 +33,10 @@ There are two types of data:
 ### Machine-generated data
 - Sensors, 
 - Internet of Things
+
+## Applications
+In practice the classification is a storage decision. Relations for structured data, documents for semi-structured data, and indexes and text mining for unstructured data, because a free text cannot be queried like a table.
+
+## See also
+- [Data Model](Data_Model)
+- [Relational Databases](Relational_Databases)

@@ -148,6 +148,10 @@ np.abs((A - Q.dot(R)).sum()) < 1e-6
 ```
 
 
+
+## Variants/extensions
+Classical Gram-Schmidt computes all projections with the original vectors. Modified Gram-Schmidt subtracts one projection at a time and continues with the vector that comes out. Mathematically the same, numerically not, the modified version loses less precision and is the one that is implemented. A zero vector during the process means the vectors were linearly dependent.
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 - Strang, G. Introduction to linear algebra.

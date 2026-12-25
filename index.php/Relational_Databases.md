@@ -66,6 +66,16 @@ We indicate that the attributes form a key by <u>underlining</u> them:
 <!-- Main: Query Processing --> How to translate a SQL query into physical [query plan](Query_Plan)
 
 
+
+## Applications
+The relational model won in business data processing, and its databases run the administrations, the banks, the shops and the booking systems. Structured data, concurrent users, transactions, ad hoc queries over several tables, that is what they are built for.
+
+## See also
+- [Relational Algebra](Relational_Algebra)
+- [Data Model](Data_Model)
+- [Entity-Relationship Model](Entity-Relationship_Model)
+- [NoSQL](NoSQL)
+
 ## Sources
 - Database Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)

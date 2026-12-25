@@ -145,6 +145,10 @@ Log-level fitness is
 
 
 
+
+## Applications
+Process discovery on difficult logs, with noise and with many variants, where the standard algorithms produce unusable models. The genetic miner is slower, but it searches globally and is used for example on healthcare processes and on administrative processes with many exceptions.
+
 ## Links
 - http://www.processmining.org/blogs/pub2006/genetic_process_mining
 

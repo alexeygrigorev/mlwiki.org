@@ -186,6 +186,10 @@ The final result is
 
 
 
+
+## Applications
+The bucket algorithm answers queries with views, in data integration. It is the simple method, each subgoal of the query is looked at alone and the views for it are collected in a bucket, and then combinations are tried. Simple, but it produces combinations that do not work together, and those have to be thrown away in the end, which is what Minicon avoids.
+
 ## See Also
 - [Data Integration](Data_Integration)
 - [Mediator (Data Integration)](Mediator_%28Data_Integration%29)

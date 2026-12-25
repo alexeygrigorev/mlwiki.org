@@ -88,5 +88,13 @@ Temporality is inherited
 - same for <code>Employee</code> and <code>Project</code>
 
 
+
+## Applications
+Temporal ER models are drawn when the database must remember the past, personnel data, insurance data, contract data. The model makes visible which attributes change over time and which relationships have a validity, before the schema is built.
+
+## See also
+- [Entity-Relationship Model](Entity-Relationship_Model)
+- [Temporal Databases](Temporal_Databases)
+
 ## Sources
 - [Advanced Databases (ULB)](Advanced_Databases_%28ULB%29)

@@ -79,6 +79,10 @@ But there's no homomorphism from $C_2$ to $C_1$
 - since $h$ must be a function, there is no homomorphism from $C_2$ to $C_1$
 
 
+
+## Applications
+Answering queries using views stands and falls with containment, and containment for conjunctive queries is decided by looking for a homomorphism. So the homomorphism is a practical tool, it is computed by query rewriters in data integration systems.
+
 ## See Also
 - Conjunctive Query
 

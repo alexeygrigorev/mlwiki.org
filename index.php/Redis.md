@@ -129,5 +129,12 @@ A P/S model implemented in Scala: https://gist.github.com/debasishg/7056696
 - finally, it's possible to write stored procedures in Lua 
 
 
+
+## Applications
+Redis is used as a cache in front of a database, to store sessions of web applications, as a message broker through its publish and subscribe mechanism, and for counters and leaderboards, where its in memory speed matters more than durability of every single write.
+
+## See also
+- [NoSQL](NoSQL)
+
 ## Sources
 - Little Redis Book: https://github.com/karlseguin/the-little-redis-book

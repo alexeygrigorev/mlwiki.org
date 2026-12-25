@@ -435,6 +435,10 @@ Cost
 
 
 
+
+## Applications
+Physical operators are the building blocks from which a DBMS assembles physical query plans. The choice of operators decides the runtime of a query: for the same logical join, a hash join, a sort based join and a nested loop join can differ by orders of magnitude on large tables.
+
 ## See also
 - Query Plan
 - [Query Processing](Query_Processing)

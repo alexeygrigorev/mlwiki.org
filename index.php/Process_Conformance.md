@@ -60,5 +60,9 @@ After the execution we can see:
 - etc
 
 
+
+## Applications
+Compliance is the big application, banks and insurers have to show that their processes were executed as prescribed, and conformance checking does that on the log, automatically, for all cases and not for a sample. The other application is model improvement, deviations that occur often are usually a model error, not a people error.
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

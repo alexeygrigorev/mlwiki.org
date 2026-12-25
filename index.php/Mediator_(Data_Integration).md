@@ -91,5 +91,14 @@ Discussion
 - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/semantic-web-data-access.png" alt="Image">
 
 
+
+## Applications
+Mediator systems are used for virtual data integration on the web and inside companies: a portal that answers queries over several supplier catalogs, or a research system that combines several scientific databases, without copying all data into one warehouse.
+
+## See also
+- [Data Integration](Data_Integration)
+- [GAV Mediation](GAV_Mediation)
+- [LAV Mediation](LAV_Mediation)
+
 ## Sources
 - Web Data Management book [link](http://webdam.inria.fr/Jorge)

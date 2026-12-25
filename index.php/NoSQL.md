@@ -82,6 +82,15 @@ Showed that persistend record storage could be scaled to thousands of nodes
 
 
 
+
+## Applications
+NoSQL systems are used for data that does not fit the relational model well or that arrives at very large scale: user sessions and profiles in web applications, product catalogs with varying attributes, event and log data, and caches. Document stores serve content management and catalog applications, key value stores serve caching and session storage, and wide column stores serve large scale event data.
+
+## See also
+- [Relational Databases](Relational_Databases)
+- [Column-Oriented Databases](Column-Oriented_Databases)
+- [Redis](Redis)
+
 ## Sources
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)
 - [Web Intelligence and Big Data (coursera)](Web_Intelligence_and_Big_Data_%28coursera%29)

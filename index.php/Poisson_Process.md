@@ -43,6 +43,18 @@ This formula satisfies all three properties.
 
 The number of events in an interval of length $t$ follows the [Poisson Distribution](Poisson_Distribution) with parameter $\lambda t$, and a worked example with numbers is on that page.
 
+
+## Variants/extensions
+- homogeneous: intensity constant over time
+- non-homogeneous: intensity depends on time - more events at some hours than at others
+- compound: each event also has a random size, e.g. an insurance claim amount; count of events + total size
+
+## Applications
+- arrivals in queues: customers at a desk, requests at a server
+- calls at a call center
+- radioactive decay events
+- insurance claims over time
+
 ## See also
 - Poisson Limit Theorem
 - [Poisson Distribution](Poisson_Distribution)

@@ -75,5 +75,9 @@ if $A$ has finish, but $B$ hasn't
 
 
 
+
+## Applications
+Ask five suppliers for a quote and take the first one, that is a discriminator, the other four quotes are worthless when they arrive and the process does not wait for them. Or ask three managers for an approval and take the first, same structure, parallel branches, first result wins, rest is cancelled or ignored.
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

@@ -42,5 +42,11 @@ In BMPN the deferred choice is represented by a special-purpose gateway
 - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-deferred-choice.png" alt="Image">
 
 
+
+## Applications
+Used when a process has to react to the external event that happens first:
+- a support ticket: resolved either by a reply from the customer or by a timeout after three days - the event that occurs first wins, the other alternative is withdrawn
+- order processing: an order can be cancelled by the customer or confirmed by payment - again the first event decides the path
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

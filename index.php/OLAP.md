@@ -47,6 +47,13 @@ Column-oriented databases (see [Column-Oriented Databases](Column-Oriented_Datab
 
 Note that [OLAP is not a good fit for MapReduce](Hadoop_MapReduce): map-reduce frameworks work well for batch processing, while OLAP expects interactive response times.
 
+
+## Worked example
+Units sold: North sold 10 in January and 14 in February, South sold 6 in January and 8 in February. Roll up everything and the cube gives 38. Slice it to North and it gives 24, the sum of 10 and 14. Dice it to February and it gives 22, the sum of 14 and 8.
+
+## Applications
+Sales reporting is the typical case, managers look at the numbers per region, per product and per month and drill down where something looks unusual. Finance uses the same cubes for reporting, marketing for campaign numbers.
+
 ## See Also
 
 - [Data Warehouse](Data_Warehouse)

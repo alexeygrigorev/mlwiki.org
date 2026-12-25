@@ -51,6 +51,14 @@ Consider this example:
 ## Exercises
 <!-- Main: Query Plan Selection Exercises -->
 
+
+## Applications
+Runs inside every relational DBMS after logical optimization. It decides e.g.:
+- whether a join is executed as a nested loop, a sort merge join or a hash join
+- whether an index is used to read a table
+
+These choices decide the runtime of queries over large tables.
+
 ## See also
 - Query Plan
 - Physical Operators (databases)

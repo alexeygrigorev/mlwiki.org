@@ -220,6 +220,12 @@ Main advantage
 
 
 
+
+## Applications
+Answering queries using views, in LAV data integration. Alternative to the bucket algorithm and Minicon:
+- bucket and Minicon combine views during query planning
+- inverse rules create rules describing the sources in terms of the global schema, then unfold the query with these rules
+
 ## See Also
 - [Data Integration](Data_Integration)
 - [Mediator (Data Integration)](Mediator_%28Data_Integration%29)
