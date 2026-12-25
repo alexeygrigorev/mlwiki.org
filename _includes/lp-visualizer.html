@@ -1,0 +1,22 @@
+<section class="lp-visualizer">
+  <p>With two variables the region can be drawn and the optimum found by inspection. This plot does the drawing, for the coefficients typed in above it.</p>
+  <div class="mlwiki-lp-visualizer" data-preset="{{ include.preset | default: "wyndor" }}"></div>
+  <script src="{{ '/assets/js/lp-visualizer.js' | relative_url }}" defer></script>
+  <noscript>
+    <div class="lp-viz-fallback">
+      <p>The visualizer needs JavaScript. The same example worked out by hand:
+      maximize $3x_1 + 5x_2$ subject to $x_1 \le 4$, $2x_2 \le 12$,
+      $3x_1 + 2x_2 \le 18$, $x_1, x_2 \ge 0$. The vertices of the feasible
+      region and the objective values there are:</p>
+      <table>
+        <tr><th>Vertex</th><th>z = 3x1 + 5x2</th></tr>
+        <tr><td>(0, 0)</td><td>0</td></tr>
+        <tr><td>(4, 0)</td><td>12</td></tr>
+        <tr><td>(4, 3)</td><td>27</td></tr>
+        <tr><td>(2, 6)</td><td>36</td></tr>
+        <tr><td>(0, 6)</td><td>30</td></tr>
+      </table>
+      <p>The largest value is at $(2, 6)$, so that vertex is the optimum.</p>
+    </div>
+  </noscript>
+</section>
