@@ -101,7 +101,7 @@ Example:
   a_1 & b_1 \\ 
   a_2 & b_1 \\
 \end{array}
-\cup
+-
 \begin{array}{ c |  c } |  A & B \\
   \hline \hline
   a_1 & b_1 \\
@@ -139,7 +139,7 @@ $\begin{array}{ c |  c } |  A & B \\
   a_1 & b_1 \\ 
   a_2 & b_1 \\
 \end{array}
-\cup
+\cap
 \begin{array}{ c |  c } |  A & B \\
   \hline
   \hline
