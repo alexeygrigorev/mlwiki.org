@@ -215,6 +215,11 @@ Can try:
 
 
 
+Explorer: put in counts, set α. Get the smoothed probability of each word and the mass on unseen words.
+
+{% include tfidf-explorer.html mode="smoothing" title="Smoothing Explorer" %}
+
+
 ## References
 - Chen, Stanley F., and Joshua Goodman. "An empirical study of smoothing techniques for language modeling." 1996 [and 1999 [link](http://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf)(http://arxiv.org/pdf/cmp-lg/9606011.pdf]).
 

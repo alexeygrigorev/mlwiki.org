@@ -269,6 +269,11 @@ Reference:
 
 
 
+Explorer: documents and query as vectors. It shows the tf-idf weight of each query term in each document and ranks the documents by cosine similarity.
+
+{% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
+
+
 ## Sources
 - Salton, Gerard, Anita Wong, and Chung-Shu Yang. "A vector space model for automatic indexing." (1975). [link](https://doi.org/10.1145/361219.361220)
 - Jing, Liping. "Survey of text clustering." 2008. [link](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.112.3476)

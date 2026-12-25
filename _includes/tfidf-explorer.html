@@ -1,0 +1,65 @@
+<section class="tfidf-explorer" data-tfidf-explorer data-config='{"mode":"{{ include.mode }}"{% if include.defaults %}, "defaults": {{ include.defaults }}{% endif %} }'>
+  <style>
+    .tfidf-explorer .tidx-field { display: block; margin: 0.4em 0; }
+    .tfidf-explorer .tidx-field span { display: block; font-size: 0.9em; }
+    .tfidf-explorer .tidx-doc, .tfidf-explorer .tidx-query { width: 100%; max-width: 34em; }
+    .tfidf-explorer .tidx-counts { width: 100%; max-width: 20em; }
+    .tfidf-explorer .tidx-table { border-collapse: collapse; margin: 0.6em 0; }
+    .tfidf-explorer .tidx-table th, .tfidf-explorer .tidx-table td { border: 1px solid #ccc; padding: 0.2em 0.5em; text-align: right; }
+    .tfidf-explorer .tidx-table th:first-child, .tfidf-explorer .tidx-table td:first-child { text-align: left; }
+    .tfidf-explorer .tidx-error { color: #b00; }
+    .tfidf-explorer .tidx-alpha { vertical-align: middle; }
+  </style>
+  {% if include.mode == "smoothing" %}
+  <h2>{{ include.title | default: "Smoothing Explorer" }}</h2>
+  <form class="tidx-form" novalidate>
+    <label class="tidx-field">
+      <span>Word counts, one per line as word: count</span>
+      <textarea class="tidx-counts" rows="6"></textarea>
+    </label>
+    <label class="tidx-field">
+      <span>Smoothing parameter α: <span class="tidx-alpha-value">1</span></span>
+      <input type="range" class="tidx-alpha" min="0" max="2" step="0.1" value="1">
+    </label>
+    <button type="submit" class="tidx-button">Compute</button>
+    <p class="tidx-error" role="alert"></p>
+    <div class="tidx-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <div class="tidx-fallback">
+      <p>Add-α (Laplace) smoothing replaces the maximum-likelihood estimate with</p>
+      <ul>
+        <li>$P(w) = \dfrac{c(w) + \alpha}{N + \alpha (|V| + 1)}$, where $N$ is the total count, $|V|$ the number of vocabulary words, and the $+1$ is an extra unseen word $\langle \text{unk} \rangle$</li>
+        <li>the total probability mass on unseen events is $P(\langle \text{unk} \rangle) = \dfrac{\alpha}{N + \alpha (|V| + 1)}$</li>
+        <li>$\alpha = 1$ is Laplace ("+1") smoothing; $\alpha = 0$ is the unsmoothed MLE</li>
+      </ul>
+      <p>Worked example: counts the: 10, cat: 4, dog: 3, sits: 2, mat: 1, so $N = 20$ and $|V| + 1 = 6$. With $\alpha = 1$ the denominator is $20 + 6 = 26$: $P(\text{the}) = 11/26 \approx 0.423077$, $P(\text{cat}) = 5/26 \approx 0.192308$, and the unseen mass is $P(\langle \text{unk} \rangle) = 1/26 \approx 0.038462$. All six probabilities sum to 1.</p>
+    </div>
+  </noscript>
+  {% else %}
+  <h2>{{ include.title | default: "TF-IDF Explorer" }}</h2>
+  <form class="tidx-form" novalidate>
+    <div class="tidx-docs"></div>
+    <label class="tidx-field">
+      <span>Query</span>
+      <input type="text" class="tidx-query">
+    </label>
+    <button type="submit" class="tidx-button">Compute</button>
+    <p class="tidx-error" role="alert"></p>
+    <div class="tidx-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <div class="tidx-fallback">
+      <p>The explorer tokenizes by lowercasing and splitting on non-letters, then computes, for each query term $w$ and document $d$:</p>
+      <ul>
+        <li>$\text{tf}(w, d) = \dfrac{\text{count}(w, d)}{|d|}$</li>
+        <li>$\text{idf}(w) = \ln \dfrac{1 + N}{1 + \text{df}(w)} + 1$, where $N$ is the number of documents and $\text{df}(w)$ the number of documents containing $w$</li>
+        <li>$\text{tf-idf}(w, d) = \text{tf}(w, d) \cdot \text{idf}(w)$; documents and the query become vectors of these weights over the query terms</li>
+        <li>ranking is by cosine similarity $\dfrac{d \cdot q}{\| d \| \, \| q \|}$ between each document vector and the query vector</li>
+      </ul>
+      <p>Worked example: documents "the cat sits on the mat", "the dog sits on the rug", "machine learning learns from data", "the cat and the dog are friends", query "cat". Here $N = 4$, $\text{df}(\text{cat}) = 2$, so $\text{idf}(\text{cat}) = \ln(5/3) + 1 \approx 1.510826$. In the first document $\text{tf} = 1/6$, so $\text{tf-idf} \approx 0.251804$; in the fourth $\text{tf} = 1/7$, so $\text{tf-idf} \approx 0.215832$; the other two documents get 0. With a one-term query both matching documents have cosine 1 and the rest 0.</p>
+    </div>
+  </noscript>
+  {% endif %}
+</section>
+<script src="{{ '/assets/js/tfidf-explorer.js' | relative_url }}" defer></script>

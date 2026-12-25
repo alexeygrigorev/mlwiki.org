@@ -147,6 +147,11 @@ Smoothing and TF-IDF are connected
 
 
 
+Explorer: edit the documents and the query. It computes tf, idf and tf-idf for the query terms and ranks the documents by cosine similarity to the query.
+
+{% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
+
+
 ## Sources
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.
