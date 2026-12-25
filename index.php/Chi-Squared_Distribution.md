@@ -22,7 +22,7 @@ title: Chi-Squared Distribution
 - typically right-skewed 
 - one param: $\text{df}$
 
-<img src="http://habrastorage.org/files/936/3c9/506/9363c9506c8f4953973be84906eb1e6a.png" alt="Image">
+<img src="/assets/images/habrastorage/9363c9506c8f4953973be84906eb1e6a.png" alt="Image">
 
 
 - when df becomes larger, the center moves, i.e. the mean value grows as well

@@ -40,7 +40,7 @@ In [YAWL](Workflow_Language_(YAWL)) this is achieved:
 - a [Cancellation Region](Cancellation_Regions) for the two processes 
 - one Simple Merge (XOR-Join) that is also the cancel task for the cancellation region
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-dicr-canc.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-dicr-canc.png" alt="Image">
 
 
 What if we don't want to interrupt the 2nd activity?
@@ -49,7 +49,7 @@ What if we don't want to interrupt the 2nd activity?
 - but we cannot discard the results of the second result
 - so we do the full analysis when we have both results 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-dicr-non-canc1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-dicr-non-canc1.png" alt="Image">
 - this way we start treatment as soon as possible
 - but start the full diagnosis only when the second arrive
 
@@ -58,7 +58,7 @@ We may as well add a timing constrain
 - we wait for the result only for 24 hours 
 - and then do the diagnosis based only on partial information
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-dicr-timer.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-dicr-timer.png" alt="Image">
 
 if $A$ has finish, but $B$ hasn't
 - case 1:

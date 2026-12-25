@@ -14,7 +14,7 @@ Suppose we have 4 alternatives $a,b,c,d$ and a subset of criteria $J \subset G$ 
 - $g_i(a) = g_i(a), \forall i \in J$
 - $g_i(b) = g_i(d), \forall i \in J$
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/preferential-independence.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/preferential-independence.png" alt="Image">
 - for criteria that are in $J$, $a$ is the same as $c$ and $b$ is the same as $d$
 - for criteria not in $J$, $a$ is the same as $b$, $c$ is the same as $d$ 
 
@@ -83,7 +83,7 @@ Color is preferentially independent from style when
   - (red, SUV) to (black, SUV)
 - then the color is preferentially independent from style
   - red is preferred to black regardless of style
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/preferential-independence-ex0.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/preferential-independence-ex0.png" alt="Image">
 
 
 However style is not necessarily independent from color
@@ -95,7 +95,7 @@ However style is not necessarily independent from color
 
 
 With graphical depiction it's clear:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/preferential-independence-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/preferential-independence-ex1.png" alt="Image">
 - red is always preferred to black (all edges come from red to black)
 - but when it comes to style, it's not the case: one edge comes from sport to SUV, another from SUV to sport
 

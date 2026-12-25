@@ -72,13 +72,13 @@ Intuition
 - can do it for all possible fractions of our data set and get this chart:
 
 
-<img src="http://habrastorage.org/files/e79/67f/d02/e7967fd0250d439d86771ec15aa3dd28.gif" alt="Image">
+<img src="/assets/images/habrastorage/e7967fd0250d439d86771ec15aa3dd28.gif" alt="Image">
 
 
 Best classifier 
 - the optimal classifier will score positives and negatives s.t. there's a clear separation between them
 - in such a case the gain chart will always go up until it reaches 1, and then go left
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart-ex.png" alt="Image">
 - the closer our chart to the best one, the better our classifier is 
 
 
@@ -86,14 +86,14 @@ Best classifier
 So a gain chart shows
 - Predicted Positive Rate (or support of the classifier)
 - vs True Positive Rate (or sensitivity of the classifier)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart.png" alt="Image">
 - it says how much population we should sample to get the desired sensitivity of our classifier 
 - i.e. if we want to direct 40% of potential repliers to our targeting campaign, we should select 20% 
 
 
 [Cross-Validation](Cross-Validation)
 - when we divide our data into two subsets, we can plot the charts for both
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart-ex2.png" alt="Image">
 - we can easily see if a classifier overfits on the test set, but underperforms on the testing
 
 
@@ -113,16 +113,16 @@ Given
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart-ex5.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart-ex5.png" alt="Image">
 
 
 
 ### Comparing Binary Classifiers
 Can draw two or more gain charts over the same plot
 - and thus be able to compare two or more classifiers 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart-ex3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart-ex3.png" alt="Image">
 - we see that one of the classifiers most likely overfits the training data
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-chart-ex4.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/gain-chart-ex4.png" alt="Image">
 - but when we test, we see that it performs as good (bas) as other classfiers
 
 
@@ -150,7 +150,7 @@ gain = performance(pred, "tpr", "rpp")
 plot(gain, col="orange", lwd=2)
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-r1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/gain-r1.png" alt="Image">
 
 But we also can add the baseline and the ideal line:
 
@@ -166,7 +166,7 @@ gain.y = unlist(slot(gain, 'y.values'))
 lines(x=gain.x, y=gain.y, col="orange", lwd=2)
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/gain-r2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/gain-r2.png" alt="Image">
 
 
 
@@ -174,7 +174,7 @@ lines(x=gain.x, y=gain.y, col="orange", lwd=2)
 Lift charts show basically the same information as Gain charts
 - $\text{ppr}$ Predicted Positive Rate (or support of the classifier)
 - vs $\cfrac{\text{tpr}}{\text{ppr}}$ True Positive over Predicted Positive
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/lift-chart-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/lift-chart-ex.png" alt="Image">
 
 
 ## See Also

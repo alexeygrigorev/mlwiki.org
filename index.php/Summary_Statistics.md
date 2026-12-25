@@ -27,12 +27,12 @@ In [R](R), command <code>summary</code> returns the 5 number summary as well as 
 ## Visualization
 ### [Box Plot](Box_Plot)
 A visual summary of all the 5 numbers is called a *[box plot](Box_Plot)*
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot.png" alt="Image">
 
 *Modified box plot*
 - is a variation of the box plot
 - it's used to explain data with unusual values - [Outliers](Outliers)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-modified.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot-modified.png" alt="Image">
 
 
 ## Measures of the Center

@@ -24,7 +24,7 @@ Suppose we have an $n$-dimensional subspace that we want to project on
 Suppose we have two vectors $\mathbf a$ and $\mathbf b$
 - we want to *project* $\mathbf b$ to $\mathbf a$: find a point on $\mathbf a$ that is closest to $\mathbf b$ 
 
-<img src="http://habrastorage.org/files/2fa/2d0/3be/2fa2d03be62e43f3a14f0e4c7bb1398c.png" alt="Image">
+<img src="/assets/images/habrastorage/2fa2d03be62e43f3a14f0e4c7bb1398c.png" alt="Image">
 
 
 - let $\mathbf e$ be the vector from $\mathbf b$ to $\mathbf  a$ - it's our *projection error* - how much we're wrong about it
@@ -33,7 +33,7 @@ Suppose we have two vectors $\mathbf a$ and $\mathbf b$
 
 
 ### Trigonometry
-<img src="http://habrastorage.org/files/a46/b84/d2b/a46b84d2b26c4f678d84ec343ce4d0a8.png" alt="Image">
+<img src="/assets/images/habrastorage/a46b84d2b26c4f678d84ec343ce4d0a8.png" alt="Image">
 - (Triangle method of subtraction)
 
 Can use trigonometry to do it
@@ -96,7 +96,7 @@ Suppose we cannot solve $A \mathbf x = \mathbf b$
 Example $\mathbb R^3 \to \mathbb R^2$
 - suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_| ^| \ \mathop{\mathbf a_1}\limits_|^| \ \Bigg]$
 - $\mathbf a_1$ and $\mathbf a_2$ are [linearly independent](Linear_Independence)
-- <img src="http://habrastorage.org/files/245/834/296/245834296b494b6a8f42522ff1feb119.png" alt="Image">
+- <img src="/assets/images/habrastorage/245834296b494b6a8f42522ff1feb119.png" alt="Image">
 - $\mathbf b$ is not on the plane $C(A)$, but we project on it to get $\mathbf p$ 
 - $\mathbf e = \mathbf b - \mathbf p$ is our projection error
 
@@ -133,7 +133,7 @@ Now we're solving $\mathbf p = A \mathbf{\hat x}$
 
 - thus $\mathbf e \in N(A^T)$ - the projection error belongs to the [left nullspace](Nullspace#left-nullspace)
 - and we know that $C(A) \; \bot \; N(A^T)$ (see [Space Orthogonality](Space_Orthogonality))
-- <img src="http://habrastorage.org/files/f3a/ab5/ebc/f3aab5ebc51540579f18f34bff5d4476.png" alt="Image">
+- <img src="/assets/images/habrastorage/f3aab5ebc51540579f18f34bff5d4476.png" alt="Image">
 
 Let's solve it
 - $A^T \mathbf e = \mathbf 0$, $\mathbf e = \mathbf b - \mathbf p = \mathbf b - A \mathbf{ \hat x}$
@@ -207,7 +207,7 @@ We want to project $\mathbf b$.
 We can show the projection matrix $P$ as an action performed on $A$ 
 - in terms of pictures, here's what $P$ does:
 
-<img src="http://habrastorage.org/files/3fd/d21/ded/3fdd21ded0584e229a06f03ca6c0689c.png" alt="Image">
+<img src="/assets/images/habrastorage/3fdd21ded0584e229a06f03ca6c0689c.png" alt="Image">
 
 
 

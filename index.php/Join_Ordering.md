@@ -17,7 +17,7 @@ In a Logical [Query Plan](Query_Plan) the order of joins is not fixed
 Example
 - $R(A, B), S(B, C), T(C, D), U(D, A)$
 - want $R \Join S \Join T \Join U$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/joins-ordering-logical.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/joins-ordering-logical.png" alt="Image">
 
 
 ## Importance of Orderings
@@ -83,7 +83,7 @@ The query [optimization](Optimization) must not take longer than the most stupid
 ### Types of Ordering
 Instead of listing all possible orderings we will consider only one of the following types 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/joins-ordering-types.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/joins-ordering-types.png" alt="Image">
 - (a): $((R \Join S) \Join T) \Join U$
 - (b): $(R \Join S) \Join (T \Join U)$
 - (c): $R \Join (S \Join (T \Join U))$

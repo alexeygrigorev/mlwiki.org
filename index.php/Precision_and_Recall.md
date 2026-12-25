@@ -43,9 +43,9 @@ More formally,
 
 Let $k$ be the number of retrieved documents 
 - then by varying $k$ from $0$ to $N = | C|$ we can draw $P$ vs $R$ and obtain the Precision/recall curve:
-- <img src="https://habrastorage.org/files/26b/c1e/a38/26bc1ea381424262b9d966c63f418661.png" alt="Image"> source: [link](http://www.searchtechnologies.com/precision-recall)
+- <img src="/assets/images/habrastorage/26bc1ea381424262b9d966c63f418661.png" alt="Image"> source: [link](http://www.searchtechnologies.com/precision-recall)
 - the closer the curve to the $(1, 1)$ point - the better the IR system performance
-- <img src="https://habrastorage.org/files/010/ded/77e/010ded77e8d0454b99f0cafd3d962613.png" alt="Image"> source: [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29) lecture 2
+- <img src="/assets/images/habrastorage/010ded77e8d0454b99f0cafd3d962613.png" alt="Image"> source: [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29) lecture 2
 
 
 Area under P/R Curve:
@@ -200,7 +200,7 @@ So the confusion matrix is:
 
 ### Example
 Consider the following example (from the IR book [link](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html))
-- <img src="http://nlp.stanford.edu/IR-book/html/htmledition/img1393.png" alt="Image">
+- <img src="/assets/images/nlp.stanford.edu/img1393.png" alt="Image">
 - there are $\cfrac{n \, (n - 1)}{2} = 136$ pairs of documents
 - $\text{TP} + \text{FP} = {6 \choose 2}  + {6 \choose 2}  + {5 \choose 2}  = 40$
 - $\text{TP} = {5 \choose 2}  + {4 \choose 2}  + {3 \choose 2}  + {2 \choose 2}  = 20$
@@ -243,7 +243,7 @@ Contingency Table for $C_i$:
 - let $C_-$ be all other classes except for $C_i$, i.e. $C_- = \{ C_j \} - C_i$ (all classes except for $i$)
 - then we create a contingency table 
 - and calculate $\text{TP}_i, \text{FP}_i, \text{FN}_i, \text{TN}_i$ for them
-- <img src="http://habrastorage.org/files/468/b51/be7/468b51be729a42ff8195b6fc05292508.png" alt="Image">
+- <img src="/assets/images/habrastorage/468b51be729a42ff8195b6fc05292508.png" alt="Image">
 
 
 Now estimate precision and recall for class $C_i$

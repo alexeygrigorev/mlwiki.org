@@ -18,7 +18,7 @@ Suppose that there are two events $A$ and $B$
 - $A$ may happen before $B$ or $B$ may happen before $A$
 - what the probability that both $A$ and $B$ happen?
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/bayesian-formula.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/ru/bayesian-formula.png" alt="Image">
 - $P(A \land B) = P(A) \cdot P(B \mid A) = P(B) \cdot P(A \mid B)$
 - it's either $A$ happens first and then $B$ happens (given that $A$ has happened)
 - or $B$ happens first and then $A$ happens (given that $B$ has happened)

@@ -43,12 +43,12 @@ while $X \neq V$:
 
 Example 
 - $s$ - starting vertex 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/2b7gkb7r01nl56v8o3l1pgpchd.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/2b7gkb7r01nl56v8o3l1pgpchd.png" alt="Image" />
 
 
 Non-example 
 - won't compute the shortest path for non-negative edges
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/1ivblqfc6cju4p352nbq9mmad2.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/1ivblqfc6cju4p352nbq9mmad2.png" alt="Image" />
 
 ## Worked example
 directed graph, source $A$:

@@ -58,7 +58,7 @@ Virtual views
   - they are needed for joining
 - they join the fact table with its dimensions
 - only views are exposed to users for querying, not the tables
-- <img src="https://raw.github.com/alexeygrigorev/ulb-dw-project-hadoop/master/report/images/virt-views.png" alt="Image">
+- <img src="/assets/images/ulb-dw-project-hadoop/report/images/virt-views.png" alt="Image">
 
 
 ### Operations

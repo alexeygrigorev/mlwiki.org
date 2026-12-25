@@ -27,7 +27,7 @@ DIKW [link](http://en.wikipedia.org/wiki/DIKW_Pyramid): data $\to$ information $
 - W - to increase effectiveness 
 - see also [link](http://semanticabyss.blogspot.fr/2009/03/dikw-hierarchy-data-information.html)
 
-<img src="http://upload.wikimedia.org/wikipedia/en/9/93/DIKW.png" alt="Image">
+<img src="/assets/images/upload.wikimedia.org/DIKW.png" alt="Image">
 
 
 ## Smart Web of Linked Data
@@ -64,7 +64,7 @@ Linked Open Data: a giant [graph](Graph)
 - all these sources provide RDF data
 - every circle - a source of data, the bigger - the more articles it has 
 - the bigger the arrow - the more links from one source to another
-- <img src="http://lod-cloud.net/versions/2011-09-19/lod-cloud_colored_300px.png" alt="Image">
+- <img src="/assets/images/lod-cloud.net/lod-cloud_colored_300px.png" alt="Image">
 - http://dbpedia.org - the main hub in LOD
   - gets data from wikipedia:
   - http://en.wikipedia.org/wiki/Birmingham $\to$  http://dbpedia.org/resource/Birmingham

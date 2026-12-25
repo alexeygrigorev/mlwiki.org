@@ -14,7 +14,7 @@ A *kernel* of a [graph](Graph) $K \subset V$ is ($V$ - all nodes of a graph)
 
 For the example above:
 - $K = \{b, d, e\}$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-graph-kernel1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-graph-kernel1.png" alt="Image">
 
 Remarks:
 - If the graph has no cycles then the kernel is unique 

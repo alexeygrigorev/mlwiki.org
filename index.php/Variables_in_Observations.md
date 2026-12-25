@@ -24,7 +24,7 @@ The relationships between the explanatory variable and the outcome
 
 
 Confounding variables:
-:<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/experiment-confounders.png" alt="Image" />
+:<img src="/assets/images/wiki-figures/legacy/experiment-confounders.png" alt="Image" />
 
 
 ### Lurking variables

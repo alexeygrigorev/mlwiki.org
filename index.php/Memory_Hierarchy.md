@@ -6,7 +6,7 @@ tags:
 title: Memory Hierarchy
 ---
 ## The Memory Hierarchy
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/memory-hierarchy.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/memory-hierarchy.png" alt="Image">
 
 Two main categories:
 - *volatile*: forgets what it stores when power goes off

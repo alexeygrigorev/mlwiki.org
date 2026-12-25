@@ -38,7 +38,7 @@ This technique is based on how our brain works - it tries to mimic its behavior.
 
 
 it's called *sigmoid (logistic) activation function*: 
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-sigmoid.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/nn-sigmoid.png" alt="Image">
 
 
 Bias unit
@@ -57,7 +57,7 @@ Result
 
 ### Neural Network Model
 Let's have a look at an actual neural network
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-representation.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/nn-representation.png" alt="Image">
 
 - A NN model is a network of many sigmoid activation units, organized in *layers* 
   - where the next layer's input is the current layer's output 
@@ -128,7 +128,7 @@ This process is called *forward propagation*
 
 ### What's going on?
 Let's have a look at the 2nd and 3rd layers of our NN 
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-representation.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/nn-representation.png" alt="Image">
 
 - $h_{\theta} = g((\theta^{(2)})^T \cdot a^{(2)})$, and $a^{(2)}$ is given by the 2nd level units 
 - so it's doing a logistic regression, but it uses $a^{(2)} = [a_0^{(2)} ... a_3^{(2)}]$ for features (instead of $x$s)
@@ -148,7 +148,7 @@ So we want
 - and so on
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-multiclass.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/nn-multiclass.png" alt="Image">
 
 
 For training set ${(x^{(i)}, y^{(i)})}$
@@ -166,7 +166,7 @@ Suppose we have $m$ training examples $\{(x^{(i)}, y^{(i)})\}$
 output $h_{\theta}(x) \in \mathbb{R}^{K}$
 
 For example,
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-3layers.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/nn-3layers.png" alt="Image">
 - $L = 3$
 - $S_1 = 3, S_2 = 4, K = S_3 = 3$
 
@@ -195,7 +195,7 @@ here we also don't regularize bias inputs
 *Back Propagation* is a technique for calculating partial derivatives in neural networks
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-propagation-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/nn-propagation-ex.png" alt="Image">
 
 suppose we have a training example $(x, y)$
   To compute cost $J(\theta)$ we use [Forward Propagation](#forward-propagation) (vectorized)
@@ -283,7 +283,7 @@ Implementing back-propagation can be hard and bug-prone, but we can perform Nume
 
 suppose $\theta \in \mathbb{R}$
 - We can estimate real slope of the derivative by calculating $J(\theta + \epsilon) - J(\theta - \epsilon)$ for small $\epsilon$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/nn-backprop-gradientcheck.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/nn-backprop-gradientcheck.png" alt="Image">
 - $\cfrac{d}{d \theta} J(\theta) \approx \cfrac{J(\theta + \epsilon) - J(\theta - \epsilon)}{2\epsilon}$
 - And that will give us a numerical estimate of the gradient and that point
 

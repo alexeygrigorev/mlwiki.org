@@ -23,7 +23,7 @@ We can infer the following relations:
   - but 3rd say $c \ P \ b$
   - therefore we cannot compare $a$ and $b$
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/graph-2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/graph-2.png" alt="Image">
 
 so we have partial order:
 - $P$ is transitive

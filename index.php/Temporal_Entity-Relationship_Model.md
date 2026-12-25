@@ -10,13 +10,13 @@ title: Temporal Entity-Relationship Model
 This is an extension of [ER-Diagrams](Entity-Relationship_Model) to [Temporal Databases](Temporal_Databases). 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-ex1.png" alt="Image">
 - temporality can be added to attributes, entities and relationships
 
 
 ## Translation to [Relational](Relational_Databases) Schema
 ### Entities and Lifecycles
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-entity.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-entity.png" alt="Image">
 
 If an entity is temporal, we create an additional table EntityLifecycle
 - where we keep all changes 
@@ -30,7 +30,7 @@ If an entity is temporal, we create an additional table EntityLifecycle
 Note that there could be several type of lifecycle tables
 - Continuous (not intermittent)
 - Discontinuous (can be intermittent and after a while continued)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-continious.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-continious.png" alt="Image">
 
 
 ### Temporal Attributes
@@ -39,7 +39,7 @@ Translating attributes
 - If not - the attribute is not temporal and we keep only the current version
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-atr.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-atr.png" alt="Image">
 - Each temporal attribute is modeled with a separate table
 
 
@@ -54,7 +54,7 @@ Translating attributes
 <code>EmployeeProjects</code>
 |   Name  |  Projects  |  FromTime  |  ToTime  |  Peter  |  {MADS}  |  7/94  |  8/95 ||  Peter  |  {MADS, HELIOS}  |  9/95  |  now |
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-atr2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-atr2.png" alt="Image">
 - there's a clock for the <code>manager</code> - so it's temporal
 - when updating <code>manager</code> - adding an element to the manager history
 - when updating <code>project.name</code> - just update the name 
@@ -64,16 +64,16 @@ Translating attributes
 ### Generalization
 Temporality is inherited
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-inheritance1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-inheritance1.png" alt="Image">
 - Temporary and <code>Permanent</code> are implicitly temporal
 - they inherit temporality from <code>Employee</code> but use the lifecycle of <code>Employee</code> (don't have their own)
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-inheritance2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-inheritance2.png" alt="Image">
 - but in this case <code>Student</code> and <code>Faculty</code> have their own lifecycles 
 
 
 ### Relationships
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-er-temp-rel.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-rel.png" alt="Image">
 - note that the one-to-many relationship is temporal
 - and it has a temporal attribute
 

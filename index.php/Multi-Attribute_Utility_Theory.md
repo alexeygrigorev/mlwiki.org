@@ -45,15 +45,15 @@ Suppose you want to buy a car
 - so first step is assigning 1 to 15k and 0 to 50k
   - we've got a linear utility function
   - but this is only just the first approximation of our preferences
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/maut-marginal-utilities.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/mcda/maut-marginal-utilities.png" alt="Image">
 - we know that we're willing to spend somewhere around 20k 
   - we want $u(20k) = 0.5$
   - so we modify the function by adding an additional point - now there're two linear function
   - this is the second approximation of our preferences
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/maut-marginal-utilities2.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/mcda/maut-marginal-utilities2.png" alt="Image">
 - can repeat this for both left and right sides to get the 3rd approximation
   - and define $u(p_1) = 0.75$ and  $u(p_2) = 0.25$
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/maut-marginal-utilities3.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/mcda/maut-marginal-utilities3.png" alt="Image">
 - and so on
 
 

@@ -24,7 +24,7 @@ Using Bernoulli Formula, can calculate that
 
 ### Example
 $X \sim \text{Bin}(10, 0.5)$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/binomial-distr-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/binomial-distr-ex.png" alt="Image">
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
 - $F(k) = P(X \leqslant k) = \sum_{i=0}^{k} C_n^i \, p^i q^{n-i}$
@@ -94,7 +94,7 @@ Link: http://socr.stat.ucla.edu/htmls/SOCR_Experiments.html
   - the applet allows to simulate coin flips and we see that the empirical distribution approaches the theoretical
 - what's the $n$ when we can obtain a unimodal and symmetric distribution?
 
-<img src="http://habrastorage.org/files/d05/00d/a7a/d0500da7a9a54694940d278ee9b2878c.gif" alt="Image">
+<img src="/assets/images/habrastorage/d0500da7a9a54694940d278ee9b2878c.gif" alt="Image">
 
 <details>
 <summary>R code to produce the figure</summary>
@@ -125,7 +125,7 @@ saveGIF({
 </details>
 
 We see that around $n = $ 50-60 it becomes quite symmetric
-- <img src="http://habrastorage.org/files/09d/d1b/c35/09dd1bc35cbe4f8280804f6e1eb1939e.png" alt="Image">
+- <img src="/assets/images/habrastorage/09dd1bc35cbe4f8280804f6e1eb1939e.png" alt="Image">
 
 
 It's reasonable to use the Normal Distribution to approximate Binomial
@@ -134,7 +134,7 @@ It's reasonable to use the Normal Distribution to approximate Binomial
   - both $n \cdot p$ and $n \cdot q$ should be at least 10
 - here's the same distribution ($p=0.13$, and $n$ increasing) plus $N(np, \sqrt{npq})$
 
-<img src="http://habrastorage.org/files/ad7/d13/3a5/ad7d133a5b254d62a83fe4c8f0d349d8.gif" alt="Image">
+<img src="/assets/images/habrastorage/ad7d133a5b254d62a83fe4c8f0d349d8.gif" alt="Image">
 
 
 
@@ -193,7 +193,7 @@ Example:
 
 
 Reason why:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/b/openintrostat/binom-normal-approx.png" alt="Image">
+- <img src="/assets/images/wiki-figures/b/openintrostat/binom-normal-approx.png" alt="Image">
 - (source: Figure 3.19 from [OpenIntro](OpenIntro_Statistics_%28book%29))
 - normal curve + ares between 69 and 71 is shaded
 - outlined area - exact binomial probability

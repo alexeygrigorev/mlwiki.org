@@ -39,7 +39,7 @@ Best way to see if you overfit:
 
 
 It's clear that a model overfits when we plot the generalization error
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/ds/overfitting.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/ds/overfitting.png" alt="Image">
 - we have low error on the training data, but high on the testing data
 - may perform [Machine Learning Diagnosis](Machine_Learning_Diagnosis) to see that
 
@@ -50,7 +50,7 @@ Generalization error can be decomposed into bias and variance
 - variance: tendency to learn random things irrespective to the input data
 
 Dart throwing illustration:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/ds/high-variance-bias.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/ds/high-variance-bias.png" alt="Image">
 
 
 ### Underfitting
@@ -67,25 +67,25 @@ example:
 ## Examples
 ### [Multivariate Linear Regression](Multivariate_Linear_Regression)
 Suppose we have a set of data 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/overfit-dataset-lin.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/overfit-dataset-lin.png" alt="Image">
 - We can fit the following [Multivariate Linear Regression](Multivariate_Linear_Regression) model
 - linear: $\theta_0 + \theta_1 x$, likely to underfit (high bias)
 - quadratic: $\theta_0 + \theta_1 x + \theta_2 x^2 $
 - extreme: $\theta_0 + \theta_1 x + \theta_2 x^2 +  \theta_3 x^3 +  \theta_4 x^4 $
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/overfit-dataset-lin-ex.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/overfit-dataset-lin-ex.png" alt="Image">
 
 
 ### [Logistic Regression](Logistic_Regression)
 Same applies for [Logistic Regression](Logistic_Regression)
 - Suppose we have the following set
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/overfit-dataset.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/overfit-dataset.png" alt="Image">
 - We may underfit with just a line
   - $g(\theta_0 + \theta_1 x_1 + \theta_2 x_2)$
 - We may perform just right, but missing some positive examples
   - $g(\theta_0 + \theta_1 x_1 + \theta_2 x_2 + \theta_3 x_1^2 + \theta_4 x_2^2 + \theta_5 x_1 x_2)$
 - Or we may overfit using high-polynomial model
   - $g(\theta_0 + \theta_1 x_1 + \theta_2 x_2 + \theta_3 x_1^2 + \theta_4 x_2^2 + \theta_5 x_1 x_2 + \theta_6 x_1^2 x_2 + \theta_7 x_1 x_2^2 + \theta_8 x_1^2 x_2^2 + \theta_9 x_1^3 + ...)$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/overfitting-logreg-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/overfitting-logreg-ex.png" alt="Image">
 
 
 The problem with it

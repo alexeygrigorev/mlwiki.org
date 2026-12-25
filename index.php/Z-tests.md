@@ -33,7 +33,7 @@ If these assumptions are hold, then we can use the $z$ statistics
 ## One-Sample $z$ Test
 ### Example 1: One-Sided
 Assume we have the following
-- <img src="http://habrastorage.org/files/9d6/bf3/a36/9d6bf3a3673e4ca9a37fe1e94a481b29.png" alt="Image">
+- <img src="/assets/images/habrastorage/9d6bf3a3673e4ca9a37fe1e94a481b29.png" alt="Image">
 - source: [OpenIntro](OpenIntro_Statistics_%28book%29), figure 4.14
 
 Sample: 110 students, conditions are met:
@@ -54,7 +54,7 @@ $Z$ score:
 - then compute the $Z$ score: $Z = \cfrac{x - \text{null value}}{\text{SE}_{\bar{x}}} = \cfrac{7.42 - 7}{0.17} = 2.47$
 - then calculate the $p$-value for this test statistics 
   - $p = 0.007$
-  - <img src="http://habrastorage.org/files/4c3/5c0/ae1/4c35c0ae1faf403cbb35255a3bd20544.png" alt="Image">
+  - <img src="/assets/images/habrastorage/4c35c0ae1faf403cbb35255a3bd20544.png" alt="Image">
   - source: OpenIntro, figure 4.15
 
 

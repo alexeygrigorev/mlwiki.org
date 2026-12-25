@@ -8,7 +8,7 @@ tags:
 - semantic-web
 title: Web Data Management (book)
 ---
-<img src="https://habrastorage.org/files/dcc/17a/111/dcc17a11149a435292b4984fdd2b69fa.jpg" alt="Image">
+<img src="/assets/images/habrastorage/dcc17a11149a435292b4984fdd2b69fa.jpg" alt="Image">
 
 ## Web Data Management (book)
 - A book by Serge Abiteboul, Ioana Manolescu, Philippe Rigaux, Marie-Christine Rousset, Pierre Senellart; 

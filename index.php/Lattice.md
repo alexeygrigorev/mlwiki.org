@@ -121,7 +121,7 @@ digraph A {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/language-lattice.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/language-lattice.png" alt="Image">
 
 
 ## See Also

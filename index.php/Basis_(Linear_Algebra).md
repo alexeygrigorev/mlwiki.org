@@ -54,7 +54,7 @@ Non-Example:
 3 \\ 3 \\ 7 
 \end{bmatrix}$, the 3rd vector is a linear combination of first 2 
 - the first case is 2 vectors on a plane, and 2nd is 3 vectors on a plane
-- <img src="http://habrastorage.org/files/328/4c6/a34/3284c6a346ff491e8ac295ec82ea1f91.png" alt="Image">
+- <img src="/assets/images/habrastorage/3284c6a346ff491e8ac295ec82ea1f91.png" alt="Image">
 
 
 Another example: 

@@ -14,7 +14,7 @@ title: Hypothesis Testing
 ### Motivation
 Suppose we have 2 groups and we observe the difference between them
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/tests-diff.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/tests-diff.png" alt="Image" />
 
 Question: 
 - Is this difference significant?
@@ -211,21 +211,21 @@ Consider the following one-sample $z$-test for means:
 - $\mu_0$ is called the "null value" because we assume it under $H_0$
 - i.e. we want to check if population mean is larger than some value 
 - under the Normal Model we calculate the $z$-score and corresponding $p$ value of the right tail
-- <img src="http://habrastorage.org/files/ab5/ad1/a1f/ab5ad1a1f6054967aecca86243c4b433.png" alt="Image">
+- <img src="/assets/images/habrastorage/ab5ad1a1f6054967aecca86243c4b433.png" alt="Image">
   - (source: [OpenIntro](OpenIntro_Statistics_%28book%29), figure 4.16)
 
 
 Analogously, for 
 - $H_0: \mu = \mu_0, H_A: \mu < \mu_0$ 
 - we calculate the $p$-value based on the left tail 
-- <img src="http://habrastorage.org/files/bb4/edb/b53/bb4edbb5330e4c0c814a89d52c821690.png" alt="Image">
+- <img src="/assets/images/habrastorage/bb4edbb5330e4c0c814a89d52c821690.png" alt="Image">
   - (source: OpenIntro, figure 4.16. modified)
 
 
 ### Two-Sided
 Two-Sided alternative hypotheses looks at both left and right tails. E.g.
 - $H_0: \mu = \mu_0, H_A: \mu \ne \mu_0$ 
-- <img src="http://habrastorage.org/files/34a/68f/2b4/34a68f2b488c420fbc9ec0d522a9e906.png" alt="Image">
+- <img src="/assets/images/habrastorage/34a68f2b488c420fbc9ec0d522a9e906.png" alt="Image">
   - (source: OpenIntro, figure 4.19, modified)
 - if this case, we reject $H_0$ if the test statistics gets under any of the shaded tails 
   - i.e. the $p$-value is (typically) twice bigger than for one-sided tests 
@@ -247,7 +247,7 @@ Two-Sided alternative hypotheses looks at both left and right tails. E.g.
 ### Two-Sided Tests
 Always try to use 2-sided tests 
 - Unless you're really sure you need one direction
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/tests-1vs2sides.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/tests-1vs2sides.png" alt="Image">
 - $p$-value for one-sided test is 0.5 of p-value of 2-sided 
 
 

@@ -9,7 +9,7 @@ title: Semantic Domains in Computational Linguistics (book)
 ---
 ## Semantic Domains in Computational Linguistics
 
-<img src="http://ecx.images-amazon.com/images/I/41R5wnsvR4L._SY344_BO1,204,203,200_.jpg" alt="Image">
+<img src="/assets/images/ecx.images-amazon.com/41R5wnsvR4L._SY344_BO1-204-203-200_.jpg" alt="Image">
 
 
 - 2009

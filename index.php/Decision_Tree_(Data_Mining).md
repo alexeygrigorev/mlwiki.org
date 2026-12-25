@@ -47,7 +47,7 @@ If we put if conditions inside
     - IF age >= 4 THEN survive=no
 
 We have a decision tree:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex-tit.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex-tit.png" alt="Image">
 
 
 ### Decision Trees
@@ -55,7 +55,7 @@ Consider this dataset
 
 |   Tid  |  Refund  |  Marital Status  |  Income  |  Cheat  |  1  |  Yes  |  Single  |  125K  |  No ||  2  |  No  |  Married  |  100K  |  No ||  3  |  No  |  Single  |  70K  |  No ||  4  |  Yes  |  Married  |  120K  |  No ||  5  |  No  |  Divorced  |  95K  |  Yes ||  6  |  No  |  Married  |  60K  |  No ||  7  |  Yes  |  Divorced  |  220K  |  No ||  8  |  No  |  Single  |  85K  |  Yes ||  9  |  No  |  Married  |  75K  |  No ||  10  |  No  |  Single  |  90K  |  Yes |
 There could be several decision trees for this dataset:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex.png" alt="Image">  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex.png" alt="Image">  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex2.png" alt="Image">
 
 
 *Decision Tree*:
@@ -73,7 +73,7 @@ Classification:
 
 ### Error Measures
 A tree is *perfect* if it makes no errors on the training set
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex2.png" alt="Image">
 - this tree is perfect w.r.t. the training dataset
 - learning error = 0%
 
@@ -114,7 +114,7 @@ The structure is recursive:
 - how to determine the best split?
 
 Splitting:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-leaves.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-leaves.png" alt="Image">
 - multiway: good for nominal, most of the time select all of the attributes
 - binary: good for numeric, but need to find where to split
 
@@ -149,7 +149,7 @@ Given a set $S$ with $K$ classes $C_1, ..., C_K$
   - $I(S) = 1 - \sum_k p_k \cdot c_k$
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-impurity.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-impurity.png" alt="Image">
 
 
 ### Information Gain
@@ -207,7 +207,7 @@ Perfect decision trees perform 100% accurate on the training set
 - but perform very poorly on a test set
 - this is called [Overfitting](Overfitting)
 - when performing [Machine Learning Diagnosis](Machine_Learning_Diagnosis) we see that the more nodes a decision tree has, the poorer it performs
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/overfitting-learning-curves.png" alt="Image">  
+- <img src="/assets/images/wiki-figures/ufrt/kddm/overfitting-learning-curves.png" alt="Image">  
 
 
 
@@ -243,7 +243,7 @@ More complex:
 ## Practical Issues
 ### Decision Boundaries
 the decision boundaries are rectilinear
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-boundary.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-boundary.png" alt="Image">
 - for some problems not always good
 - use another models: [Linear Regression](Linear_Regression), [Neural Networks](Neural_Networks) etc
 
@@ -324,7 +324,7 @@ Classification:
 - predict that a record belongs to class $C$ by selecting the highest probability $P(C\mid E,T)$
 
 #### Example
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-class-with-nas.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-class-with-nas.png" alt="Image">
 - assume that $X$ is unknown - how to classify the case? 
 - $P(+ \mid E,T) = \sum_{k=1}^{K} P(+ \mid E,T_k) = \cfrac{20}{50} \cdot \cfrac{15}{20} + \cfrac{30}{50} \cdot \cfrac{5}{30} = \cfrac{20}{50}$
 - $P(- \mid E,T) = \sum_{k=1}^{K} P(- \mid E,T_k) = \cfrac{20}{50} \cdot \cfrac{5}{20} + \cfrac{30}{50} \cdot \cfrac{25}{30} = \cfrac{30}{50}$
@@ -335,17 +335,17 @@ Classification:
 ## Decision Tree Learning Examples
 ### Example 1
 Suppose we have the following data:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex1-0.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-0.png" alt="Image">
 - 2 classes: $\square$ (S) and $\bigcirc$ (C)
 - there are 5S and 3C, total 8: 
   - $I(S) = - \frac{3}{8} \log_2 \frac{3}{8} - \frac{5}{8} \log_2 \frac{5}{8}  = 0.954$
 - there are 2 attributes: $X$ and $Y$ 
   - and 2 ways to split each: $X < 1.5, X < 2.5, Y < 1.5, Y < 2.5$
 
-|    |   |  $S_L$  |  $I(S_L)$  |  $S_R$  |  $I(S_R)$  |  $E[I(\{S_L, S_R\})]$  |  $\Delta I$  |   $X < 1.5$   |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex0-1.png" alt="Image"> ||  $2C$  |  0  |  $3C, 3S$  |  1  |  $\frac{2}{8} \cdot 0 + \frac{5}{8} \cdot 1 = 0.75$  |  $0.954 - 0.75 = \fbox{0.204}$ ||   $X < 2.5$   |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex0-2.png" alt="Image"> ||  $3C, 2S$  |  0.971  |  $2C, 1S$  |  0.918  |  $\frac{5}{8} \cdot 0.971 + \frac{3}{8} \cdot 0.918 = 0.951$  |  0.003 ||   $Y < 1.5$   |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex0-3.png" alt="Image"> ||  $2C, 1S$  |  0.918  |  $3C, 2S$  |  0.971  |  0.951  |  0.003 ||   $Y < 2.5$   |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex0-4.png" alt="Image"> ||  $2C$  |  1  |  $3C, 3S$  |  0  |  0.75  |  0.204 |
+|    |   |  $S_L$  |  $I(S_L)$  |  $S_R$  |  $I(S_R)$  |  $E[I(\{S_L, S_R\})]$  |  $\Delta I$  |   $X < 1.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-1.png" alt="Image"> ||  $2C$  |  0  |  $3C, 3S$  |  1  |  $\frac{2}{8} \cdot 0 + \frac{5}{8} \cdot 1 = 0.75$  |  $0.954 - 0.75 = \fbox{0.204}$ ||   $X < 2.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-2.png" alt="Image"> ||  $3C, 2S$  |  0.971  |  $2C, 1S$  |  0.918  |  $\frac{5}{8} \cdot 0.971 + \frac{3}{8} \cdot 0.918 = 0.951$  |  0.003 ||   $Y < 1.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-3.png" alt="Image"> ||  $2C, 1S$  |  0.918  |  $3C, 2S$  |  0.971  |  0.951  |  0.003 ||   $Y < 2.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-4.png" alt="Image"> ||  $2C$  |  1  |  $3C, 3S$  |  0  |  0.75  |  0.204 |
 
 We decide to use $X < 1.5$ to split the data
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex1-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-1.png" alt="Image">
 - left part is pure - no need to split it
 - right part: $3C, 3S$, it's not pure: $I(S) = 1$
 
@@ -353,9 +353,9 @@ We decide to use $X < 1.5$ to split the data
 |    |  $I(S_L)$  |  $I(S_R)$  |  $\Delta I$  |   $X < 2.5$  |  0.918  |  0.918  |  0.082 ||   $Y < 1.5$  |  1  |  1  |  0 ||   $Y < 2.5$  |  0.811  |  0  |  $\fbox{0.459}$ |
 
 - $Y < 2.5$ - next best splitting criterion
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex1-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-2.png" alt="Image">
 - if we stop here, we obtain the following tree:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-ex1-res.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-res.png" alt="Image">
 - this tree is not a perfect tree - we can continue and at the end obtain a perfect one 
 
 

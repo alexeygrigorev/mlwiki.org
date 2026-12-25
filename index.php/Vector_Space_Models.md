@@ -124,7 +124,7 @@ A geometrical way to express BoW features is the Vector Space Model
 *TextVSM*: Document Vector Space Model - it's the [Row Space](Row_Space) of $D$
 - each document $d_i$ is $i$th row of the matrix 
 - dimensions are words and vectors are documents
-- <img src="https://habrastorage.org/files/ace/015/d08/ace015d080da420d98b4228dfaeeb0d0.png" alt="Image">
+- <img src="/assets/images/habrastorage/ace015d080da420d98b4228dfaeeb0d0.png" alt="Image">
 - source: [Semantic Domains in Computational Linguistics (book)](Semantic_Domains_in_Computational_Linguistics_%28book%29), Fig 3.1
 - similarity between two documents: [dot product](Inner_Product) or [cosine](Cosine_Similarity)
 
@@ -132,7 +132,7 @@ A geometrical way to express BoW features is the Vector Space Model
 *TermVSM*: Term Vector Space model - it's the [Column Space](Column_Space) of $D$
 - Can do the same for the terms:
 - dimensions are documents and vector are terms
-- <img src="https://habrastorage.org/files/e86/a64/ab6/e86a64ab6f904b9180ff7874495a445f.png" alt="Image">
+- <img src="/assets/images/habrastorage/e86a64ab6f904b9180ff7874495a445f.png" alt="Image">
 - source: Semantic Domains in Computational Linguistics (book), Fig 3.1
 - terms are expressed by documents in which they occur
 - similarity between two terms: dot product or cosine

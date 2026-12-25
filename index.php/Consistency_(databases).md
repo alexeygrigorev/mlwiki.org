@@ -44,7 +44,7 @@ We can define a *transaction* as a sequence of updates on the database.
 - It *preserves consistency* if executing it brings a database from one consistent state to another. 
 - The database doesn't have to be consistent during the transaction.  
 - For transactions, consistency is the letter "C" in the [ACID](ACID).
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/transaction-consistency.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/transaction-consistency.png" alt="Image">
 - And a transaction should happen in [Isolation](Isolation_%28databases%29) (Letter "I" in ACID)
 
 

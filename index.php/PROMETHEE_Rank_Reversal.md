@@ -42,7 +42,7 @@ Suppose an alternative $a_i \in A$ dominates $a_j \in A$:
   - preference $b$ over $a_1$ is less than preference $b$ over $a_j$
 - it means that 
   - $\Phi(a_i) \geqslant \Phi(a_j)$ with whatever $b$  
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-rankreversal-dominance.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-rankreversal-dominance.png" alt="Image">
 
 So a dominated alternative $b$ can never have a score higher score than the alternative $a$ that dominates $b$
 

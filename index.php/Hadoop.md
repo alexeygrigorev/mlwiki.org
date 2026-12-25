@@ -65,7 +65,7 @@ So it's performed in two steps
 
 Hadoop in one picture: 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/hadoop.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/hadoop.png" alt="Image">
 
 (Figure source: Huy Vo, NYU Poly and [link](http://escience.washington.edu/get-help-now/what-hadoop))
 
@@ -80,7 +80,7 @@ In short:
 - Reduce workers read the regions from the map workers' local disks 
 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/map-reduce2.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/map-reduce2.png" alt="Image">
 
 
 ### Fault-Tolerance

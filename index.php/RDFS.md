@@ -68,7 +68,7 @@ WHERE {
 ```
 
 Another example
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdfs-subproperty.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdfs-subproperty.png" alt="Image">
 
 
 ### <code>rdfs:domain</code> and <code>rdfs:range</code>
@@ -103,7 +103,7 @@ WHERE {
 Suppose we have the following schema
 - <code>:MarriedWoman rdfs:subClassOf :Woman.</code>
 - <code>:hasMaidenName rdfs:domain :MarriedWoman.</code>
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdfs-ex-dom.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdfs-ex-dom.png" alt="Image">
 
 And the following assertions: 
 - <code>:Karen :hasMaidenName "Stephens".</code>

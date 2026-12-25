@@ -72,7 +72,7 @@ Another example
 - then $f(\mathbf x) = \mathbf x^T A_1 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 7 x_2^2$
 - there exists $\mathbf x$ such that $f(\mathbf x) < 0$, e.g. $(1, -1)$
 - in this system, there's a Saddle Point - a max for one direction and min for another
-- <img src="http://habrastorage.org/files/806/5cd/ad5/8065cdad5e2c4642bc8a9b74feb907d9.png" alt="Image">
+- <img src="/assets/images/habrastorage/8065cdad5e2c4642bc8a9b74feb907d9.png" alt="Image">
 
 
 Consider an alternative:
@@ -82,13 +82,13 @@ Consider an alternative:
 \end{bmatrix}$
 - $f(\mathbf x) = \mathbf x^T A_2 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 20 x_2^2$
 - here squares always overwhelm $12 x_1 x_2$
-- <img src="http://habrastorage.org/files/07a/cbc/a56/07acbca564ff4962993cf450951146bf.png" alt="Image">
+- <img src="/assets/images/habrastorage/07acbca564ff4962993cf450951146bf.png" alt="Image">
 
 
 We say that $A_1$ is *indefinite*, and $A_2$ is *positive-definite*
 
 
-<img src="http://brickisland.net/cs177/wp-content/uploads/2011/11/ddg_definiteness.svg" alt="Image" />
+<img src="/assets/images/brickisland.net/ddg_definiteness.svg" alt="Image" />
 
 Source: [link](http://brickisland.net/cs177fa12/?p=302)
 

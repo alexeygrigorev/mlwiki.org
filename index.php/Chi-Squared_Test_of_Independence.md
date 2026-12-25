@@ -211,7 +211,7 @@ Now we can compute the $X^2$ test statistics
 - $X^2 = \cfrac{( 3511 - 3539 )^2}{ 3539 } + \cfrac{( 1489 - 1461 )^2}{ 1461 } + \cfrac{( 1749 - 1769.5 )^2}{ 1769.5 } + \cfrac{( 751 - 730.5 )^2}{ 730.5 } +  \cfrac{( 1818 - 1769.5 )^2}{ 1769.5 } + \cfrac{( 682 - 730.5 )^2}{ 730.5 } = 6.12$
 - under $H_0$ it follows $\chi^2$ [distribution](Distributions) with $\text{df} = (3 - 1) \cdot (2 - 1)$
 - the $p$ value is $p=0.047$, which is less than $\alpha = 0.05$ so we can reject $H_0$ 
-- <img src="http://habrastorage.org/files/2b5/c8f/c6e/2b5c8fc6e4f5414fa115c7e1ffd00375.png" alt="Image">
+- <img src="/assets/images/habrastorage/2b5c8fc6e4f5414fa115c7e1ffd00375.png" alt="Image">
 - also, it makes sense to have a look at expected $X^2$ for $\alpha = 0.05$, which is  $X^2_{\text{exp}} = 5.99$, and $X^2_{\text{exp}} < X^2$
 
 

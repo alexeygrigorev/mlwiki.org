@@ -87,7 +87,7 @@ So our problem is
 In Linear algebra we typically use different notation
 - Instead of $X$ we use $A$ - it's a [System of Linear Equations](System_of_Linear_Equations) that is very tall and thin
 - so we have an $m \times n$ matrix $A$ s.t. $m > n$ - 
-- <img src="http://habrastorage.org/files/618/d1c/dc2/618d1cdc2f5c4d2fb19a34eb118d5f5f.png" alt="Image">
+- <img src="/assets/images/habrastorage/618d1cdc2f5c4d2fb19a34eb118d5f5f.png" alt="Image">
 - we need to solve the system $A \mathbf x = \mathbf b$
 - if $\mathbf b \not \in C(A)$ ([Column Space](Column_Space)) then there's no solution
 - how to find an approximate solution? Project onto $C(A)$
@@ -144,7 +144,7 @@ $(A^T A)$ may be not invertible if
 
 ### $\mathbb R^2$ Case
 - suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_| ^| \ \mathop{\mathbf a_2}\limits_|^| \ \Bigg]$
-- <img src="http://habrastorage.org/files/245/834/296/245834296b494b6a8f42522ff1feb119.png" alt="Image">
+- <img src="/assets/images/habrastorage/245834296b494b6a8f42522ff1feb119.png" alt="Image">
 - $\mathbf b$ is not on the plane $C(A)$, but we project on it to get $\mathbf p$ 
 - $\mathbf e$ is our projection error
 
@@ -190,7 +190,7 @@ x_0 \\ x_1
 - this system is invertible, so we solve it and get $\hat x_0 = 2/3, \hat x_1 = 1/2$
 - thus the best line is $y = x_0 + x_1 t = 2/3 + 1/2 t$
 
-<img src="http://habrastorage.org/files/9af/963/3b5/9af9633b58c04fc9b5ba4aa720e63a8f.png" alt="Image">
+<img src="/assets/images/habrastorage/9af9633b58c04fc9b5ba4aa720e63a8f.png" alt="Image">
 
 
 Is this indeed the best straight line through these points? 
@@ -200,7 +200,7 @@ Is this indeed the best straight line through these points?
 - so we minimize this: $\|  \mathbf e \|^2 = \| A \mathbf x - \mathbf b \|^2$
 - we claim that the solution to $A^T A \mathbf{\hat x} = A^T \mathbf b$ minimizes $\|  A \mathbf x - \mathbf b \|^2$
 
-<img src="http://habrastorage.org/files/ae0/b63/5a2/ae0b635a2e81493bb363d898b0e6369c.png" alt="Image">
+<img src="/assets/images/habrastorage/ae0b635a2e81493bb363d898b0e6369c.png" alt="Image">
 
 
 Let's check if $\mathbf p \; \bot \; \mathbf e$

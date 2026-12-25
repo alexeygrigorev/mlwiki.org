@@ -22,20 +22,20 @@ Index structures to do that are Secondary Indexes
 
 ### [Sparse Index](Sparse_Index)?
 Doesn't make sense
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-sparse-no-sense.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-sparse-no-sense.png" alt="Image">
 - since the file is sorted by another key
 
 ### [Dense Index](Dense_Index)?
 Idea: 
 - build a [dense index](Dense_Index), sort it,
 - construct [sparse index](Sparse_Index) on it
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-dense-sparse.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-dense-sparse.png" alt="Image">
 
 
 ## Duplicates
 ### Just Repeat
 Suppose we use Dense Index as our secondary index
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-dense-dups-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-dense-dups-1.png" alt="Image">
 - Same is Option 1 from Dense Index (note that Option 2 will not work here - file is not ordered by this key)
 - 10 occurs 3 times - may lead to waste of space
 - may look innocent for integers, but often keys are strings
@@ -43,7 +43,7 @@ Suppose we use Dense Index as our secondary index
 ### Variable-Length Records
 Another way is to use variable-length records
 - now need to store the key value only once
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-dense-dups-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-dense-dups-2.png" alt="Image">
 - problem now: need to support variable-length records (which is hard)
 
 ### Buckets of Pointers
@@ -60,7 +60,7 @@ So now we have
 
 Also saves space
  |Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-level-of-ind.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-level-of-ind.png" alt="Image">
 - index pointers point to the first occurrence of 10
 - we read buckets down till there's no 10 anymore
 

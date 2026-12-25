@@ -13,7 +13,7 @@ Goal of Data Integration - provide uniform access to heterogeneous [data sources
 ### [Data Warehousing](Data_Warehousing)
 - data from all data sources are federated into one main warehouse (using ETLs)
 - the queries are issued to this federated storage
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/architecture-dwh.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/architecture-dwh.png" alt="Image">
 
 
 ### [Mediator](Mediator_%28Data_Integration%29)
@@ -24,7 +24,7 @@ Goal of Data Integration - provide uniform access to heterogeneous [data sources
 - also better if you want to access "fresh" data
 - but way harder to implement - need to transform data during the query time 
   - need to use [Ontologies](Ontologies) for that, no ETLs
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/architecture-mediator.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/architecture-mediator.png" alt="Image">
 
 
 ## See Also

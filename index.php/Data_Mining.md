@@ -80,7 +80,7 @@ Sequence Mining:
 
 ## Data Mining Process
 [CRISP-DM](CRISP-DM) (CRoss Industry Standard Process for Data Mining)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/datamining-process.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/datamining-process.png" alt="Image">
 
 
 Business Understanding

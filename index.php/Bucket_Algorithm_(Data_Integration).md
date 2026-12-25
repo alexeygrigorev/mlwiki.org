@@ -173,7 +173,7 @@ Validation
 $
 - Now check the containment:
 - the following is the canonical database $D_{r_1(x)}$ for $\text{Exp} \big[ r_1(x) \big]$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/lav-bucket-validation-candb.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/lav-bucket-validation-candb.png" alt="Image">
 - evaluation of $Q$ on this canonical database is empty: $Q\big( D_{r_1(x)} \big) \equiv \varnothing$ 
   - no way to assign variables $s$ and $p$ 
 - so it's not a valid rewriting

@@ -19,7 +19,7 @@ General idea:
 - Are there [Outliers](Outliers)?
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/da/boxplot.png" alt="Image">
 - IQR = Q3 - Q1 - the length of the box
 - whiskers (fences) capture data outside of the box
 
@@ -42,7 +42,7 @@ boxplot(..., horizontal=T, ...) // horizontal boxplot
 - observations beyond the whiskers (fences) are outliers and marked with dots 
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-modified.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/da/boxplot-modified.png" alt="Image">
 
 In R
 - by default <code>boxplot</code> shows modified box plot
@@ -53,7 +53,7 @@ In R
 We can calculate [all 5 number](Summary_Statistics) values for all quantitative variables associated with a specific category.
 - And for each category get a box plot 
 - With box plots, we also can see how two values interact 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-bivariate.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot-bivariate.png" alt="Image">
 
 
 ### R
@@ -61,7 +61,7 @@ We can calculate [all 5 number](Summary_Statistics) values for all quantitative 
 boxplot(d$a ~ as.factor(d$f))
 ```
 - it will show separate boxplot of values in $a$ for each values of $f$ 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-bivariate-r.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot-bivariate-r.png" alt="Image">
 
 ```
 boxplot(d$a ~ as.factor(d$f), col=c("blue","orange"), names=c("yes","no"), varwidth=T)
@@ -69,13 +69,13 @@ boxplot(d$a ~ as.factor(d$f), col=c("blue","orange"), names=c("yes","no"), varwi
 - if we want to show how much data is there for each factor, 
 - we can make the with of the boxes proportional to the volume of data
 - using <code>varwidth=T</code>
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-bivariate-r2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot-bivariate-r2.png" alt="Image">
 
 
 ## Box Plot with Other [Plot](Plot)s
 Box plots are nice to combine with other plots
 - for example, with a [Scatter Plot](Scatter_Plot) 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/b/openintrostat/scatter-plot-with-boxplot.png" alt="Image"> [link](http://www.statmethods.net/advgraphs/layout.html)
+- <img src="/assets/images/wiki-figures/b/openintrostat/scatter-plot-with-boxplot.png" alt="Image"> [link](http://www.statmethods.net/advgraphs/layout.html)
 - [This](R_Visualization_Snippets#scatter-plot-and-box-plots) is the R snipped to produce this figure
 
 

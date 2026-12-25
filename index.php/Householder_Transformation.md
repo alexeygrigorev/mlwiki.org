@@ -33,7 +33,7 @@ Householder matrices are [symmetric](Symmetric_Matrices) and [orthogonal](Orthog
 So we have $P = I - 2vv^T$:
 - this is reflection across the plane orthogonal to $v$
 - suppose we have some vector $x$ and want to reflect it such that it becomes parallel to some unit vector $y$
-- <img src="https://habrastorage.org/web/c24/6e0/3ba/c246e03bace34da19bf1a18b832f2f23.png" alt="Image"> <img src="https://habrastorage.org/web/668/dca/ac3/668dcaac3b5f4581abb7a7beca03430d.png" alt="Image">
+- <img src="/assets/images/habrastorage/c246e03bace34da19bf1a18b832f2f23.png" alt="Image"> <img src="/assets/images/habrastorage/668dcaac3b5f4581abb7a7beca03430d.png" alt="Image">
 - here we want to reflect around the place that is between $y$ and $x$ - that bisects the angle between them
 - the vector orthogonal to this place is $x - \|  x \| y$
 - so let $u = x - \|  x \| y$ and $v = u / \| u \|$
@@ -78,7 +78,7 @@ Like in case of [LU Decomposition](LU_Decomposition), where we applied a series 
 - thus by the appropriate choice of $H$ we can take $A$ and zero all the sub-diagonal elements
 - can do that multiple times for each column of $A$
 
-<img src="https://habrastorage.org/web/f97/c9d/02e/f97c9d02e5a34d52b0763a544aa742bc.png" alt="Image">
+<img src="/assets/images/habrastorage/f97c9d02e5a34d52b0763a544aa742bc.png" alt="Image">
 
 
 This way we can perform [QR Decomposition](QR_Decomposition):

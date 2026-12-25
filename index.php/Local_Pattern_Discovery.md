@@ -38,7 +38,7 @@ Can reformulate these rules with probabilities
 Search space - [Lattice](Lattice)
 - all possible [combinations](Combinations) of our items
 - with arrows showing inclusions of one itemset into another
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/language-lattice.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/language-lattice.png" alt="Image">
 
 
 ### Support

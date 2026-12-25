@@ -53,7 +53,7 @@ qqnorm(fdims$hgt, col="orange", pch=19)
 qqline(fdims$hgt, lwd=2)
 ```
 
-<img src="http://habrastorage.org/files/fb0/7c2/422/fb07c242281d4b25911459e38f3f1d58.png" alt="Image">
+<img src="/assets/images/habrastorage/fb07c242281d4b25911459e38f3f1d58.png" alt="Image">
 
 Does it look similar to real Normal Distribution?
 - it does
@@ -66,7 +66,7 @@ qqnorm(sim.norm, col="orange", pch=19, main="Normal Q-Q Plot of simulated data")
 qqline(sim.norm, lwd=2)
 ```
 
-<img src="http://habrastorage.org/files/471/d9f/11a/471d9f11a690436f96f56ad0c4c544c4.png" alt="Image">
+<img src="/assets/images/habrastorage/471d9f11a690436f96f56ad0c4c544c4.png" alt="Image">
 
 
 Can try to plot several simulations 
@@ -86,7 +86,7 @@ qqnormsim = function(dat, dim=c(2,2)) {
 qqnormsim(fdims$hgt)
 ```
 
-<img src="http://habrastorage.org/files/828/0c1/c21/8280c1c21ec94cd69916fc92d26dfe3b.png" alt="Image">
+<img src="/assets/images/habrastorage/8280c1c21ec94cd69916fc92d26dfe3b.png" alt="Image">
 
 Looks like it's indeed normal
 
@@ -100,7 +100,7 @@ Let's take a look at another dataset
 hist(fdims$wgt)
 ```
 
-<img src="http://habrastorage.org/files/600/799/aa1/600799aa1fd24b03beed1d063fd7cb0f.png" alt="Image">
+<img src="/assets/images/habrastorage/600799aa1fd24b03beed1d063fd7cb0f.png" alt="Image">
 
 Looks a bit skewed 
 
@@ -109,13 +109,13 @@ qqnorm(fdims$wgt, col="orange", pch=19)
 qqline(fdims$wgt, lwd=2)
 ```
 
-<img src="http://habrastorage.org/files/fba/bb4/94c/fbabb494c4554aa8b9c88d58b0ae0213.png" alt="Image">
+<img src="/assets/images/habrastorage/fbabb494c4554aa8b9c88d58b0ae0213.png" alt="Image">
 
 ```
 qqnormsim(fdims$wgt)
 ```
 
-<img src="http://habrastorage.org/files/5ca/bf6/072/5cabf607296141b5b4297fe749f1bbd2.png" alt="Image">
+<img src="/assets/images/habrastorage/5cabf607296141b5b4297fe749f1bbd2.png" alt="Image">
 
 Most likely not normal 
 

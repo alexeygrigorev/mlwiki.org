@@ -26,7 +26,7 @@ or
 - then there exists some *input tolerance* $\delta$ such that $L$ lies within $\varepsilon$ of $f(x)$
 - if you change $\varepsilon$, you need to be able to update $\delta$ - this has to be true for any $\varepsilon$
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-def.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-def.png" alt="Image">
 
 
 ### $x \to \infty$
@@ -45,7 +45,7 @@ Interpretation:
 - instead of input tolerance $\infty \pm \delta, we mean some very large $M$:
 - we always can find some large $M$ after which $f(x)$ is always within $\varepsilon$ of $L$ 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-def-infty.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-def-infty.png" alt="Image">
 
 as $\varepsilon$ becomes tighter, we still should be able to find larger $M$ for which the function lies within $\varepsilon$
 
@@ -56,20 +56,20 @@ Some functions are not well-behaved, so things can go wrong
 ### Discontinuity
 The limit does not exist because the limit from the left and the limit from the right are not equal.
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-discontinuity.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-discontinuity.png" alt="Image">
 
 
 ### Blow-Up
 The function has a vertical asymptote:
 - functions gets to $\infty$ as $x \to a$ 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-blowup.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-blowup.png" alt="Image">
 
 
 ### Oscillation
 The function oscillates up and down as the input approaches some value
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-oscillation.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-oscillation.png" alt="Image">
 
 
 ## Rules

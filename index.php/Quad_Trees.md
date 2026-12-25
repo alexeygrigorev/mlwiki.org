@@ -16,7 +16,7 @@ Idea:
 
 
 ### Building
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/quad-tree-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/quad-tree-1.png" alt="Image">
 
 Algorithm
 - if a number of points in a cube is larger that can fit in a block
@@ -24,7 +24,7 @@ Algorithm
 - and divide the cube recursively (i.e. we create 4 children for each quadrant)
 - otherwise we create a leaf block
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/quad-tree-repr.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/quad-tree-repr.png" alt="Image">
 
 
 ## Operations

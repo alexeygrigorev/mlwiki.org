@@ -29,13 +29,13 @@ Markings:
 
 ### Examples
 Not workflow nets
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-notwf.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-notwf.png" alt="Image">
 - (1): no start, no end
 - (2): $b$ is not connected to the end
 - (3): $d$ is also not on the path from $i$ to $o$
 
 Workflow net:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-ex.png" alt="Image">
 - all workflow net properties are satisfied
 
 

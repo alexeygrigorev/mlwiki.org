@@ -89,7 +89,7 @@ END
 <br>
 that overlap with each over
 <br>
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-sequenced-key.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-sequenced-key.png" alt="Image">
 <br>
 also we don't allow <code>NULL</code>s
 
@@ -133,7 +133,7 @@ But it's not easy to do the second one
 
 Main idea:
 - find intervals that overlap or adjacent and merge them 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalecsing-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-coalecsing-ex1.png" alt="Image">
 - if we have 5 periods
   - (title A, salary X), (title B, salary X), (title B, salary Y), (title C, salary Y), (title D, salary Y)
 - we want to extract only periods with equal salary and get (salary X) and (salary Y)
@@ -148,9 +148,9 @@ Idea:
     - $T_1$ starts before $T_2$ starts
     - $T_2$ starts when $T_1$ has not finished yet
     - $T_2$ finishes after $T_1$ finishes 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalecsing-imperative-idea.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/td-coalecsing-imperative-idea.png" alt="Image">
 - if there exists such $T_2$ then update the finish time of $T_1$ to $T_2$
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalecsing-imperative-idea2.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/td-coalecsing-imperative-idea2.png" alt="Image">
 
 ```sql
 CREATE TABLE Temp(Salary, FromDate, ToDate) AS
@@ -175,7 +175,7 @@ until no tuples updated
 ```
 
 This is how it looks like after each pass:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalecsing-imperative-pre-result.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-coalecsing-imperative-pre-result.png" alt="Image">
 - we see that it there are intervals that are no longer needed 
 - so we remove intervals that are not maximal
 
@@ -230,9 +230,9 @@ More formally this looks like this:
 
 Let's see how it looks like graphically 
 
-|  find $f, l \in E$ such that  |  ||  $f.\text{from} < l.\text{to} \land$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalescing-dec-1.png" alt="Image"> ||  $f.\text{salary} = l.\text{salary} \land $  |   ||  $\forall t \in E$   |   ||  $\ \  t.\text{salary} = f.\text{salary} \land$  |  ||  $\ \  f.\text{from} < t.\text{from} \land t.\text{from} < l.\text{to} \land$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalescing-dec-2.png" alt="Image"> ||  $\ \ \exists t_1 \in E:$  |  for all such $t$ there exists $t_1$ ||  $\ \ \ \ t_1.\text{salary} = f.\text{salary} \land$  |  ||  $\ \ \ \ t_1.\text{from} < t.\text{from} \land f.\text{from} \leqslant t1.\text{to}$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalescing-dec-3.png" alt="Image"> ||  $\land$  |   ||  $\lnot \exists t_2 \in E $  |  ||  $\ \ t_1.\text{salary} = f.\text{salary} \land$  |  ||  $\ \ \Big[ (t_2.\text{from} < f.\text{from} \land f.\text{from} \leqslant t_2.\text{to}) \lor \\ \ \ \ (t_2.\text{from} \leqslant l.\text{to} \land l.\text{to} < t_2.\text{to}) \Big]$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalescing-dec-4.png" alt="Image"> |
+|  find $f, l \in E$ such that  |  ||  $f.\text{from} < l.\text{to} \land$  |  <img src="/assets/images/wiki-figures/ulb/adb/td-coalescing-dec-1.png" alt="Image"> ||  $f.\text{salary} = l.\text{salary} \land $  |   ||  $\forall t \in E$   |   ||  $\ \  t.\text{salary} = f.\text{salary} \land$  |  ||  $\ \  f.\text{from} < t.\text{from} \land t.\text{from} < l.\text{to} \land$  |  <img src="/assets/images/wiki-figures/ulb/adb/td-coalescing-dec-2.png" alt="Image"> ||  $\ \ \exists t_1 \in E:$  |  for all such $t$ there exists $t_1$ ||  $\ \ \ \ t_1.\text{salary} = f.\text{salary} \land$  |  ||  $\ \ \ \ t_1.\text{from} < t.\text{from} \land f.\text{from} \leqslant t1.\text{to}$  |  <img src="/assets/images/wiki-figures/ulb/adb/td-coalescing-dec-3.png" alt="Image"> ||  $\land$  |   ||  $\lnot \exists t_2 \in E $  |  ||  $\ \ t_1.\text{salary} = f.\text{salary} \land$  |  ||  $\ \ \Big[ (t_2.\text{from} < f.\text{from} \land f.\text{from} \leqslant t_2.\text{to}) \lor \\ \ \ \ (t_2.\text{from} \leqslant l.\text{to} \land l.\text{to} < t_2.\text{to}) \Big]$  |  <img src="/assets/images/wiki-figures/ulb/adb/td-coalescing-dec-4.png" alt="Image"> |
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-coalescing-dec-5.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/td-coalescing-dec-5.png" alt="Image">
 
 
 But there's no $\forall$ operator in SQL:
@@ -341,7 +341,7 @@ WHERE S.Name = T.Name
   AND T.FromDate >= S.FromDate
   AND T.ToDate <= S.ToDate
 ```
-|  |<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-temporal-join-idea.png" alt="Image">
+|  |<img src="/assets/images/wiki-figures/ulb/adb/td-temporal-join-idea.png" alt="Image">
 
 
 ### Aggregation Functions
@@ -349,7 +349,7 @@ Suppose we want to apply some aggregation function to each period in the valid t
 
 Example:
 - compute the maximal salary for each period 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-aggregations.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-aggregations.png" alt="Image">
 
 This is done in 3 steps:
 - compute all possible periods
@@ -395,7 +395,7 @@ Step 3
 
 *Count* is a little bit different
 - we need to identify gaps in the history and put there zeros
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/td-aggregations-count.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/td-aggregations-count.png" alt="Image">
 
 Step 2 for count
 ```sql

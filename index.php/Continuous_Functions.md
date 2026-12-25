@@ -29,7 +29,7 @@ Careful
 
 Discontinuous: 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/limit-discontinuity.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/limit-discontinuity.png" alt="Image">
 
 
 ## Sources

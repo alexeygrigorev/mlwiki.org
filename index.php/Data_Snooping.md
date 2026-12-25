@@ -20,7 +20,7 @@ Summary statistics (source: table 5.27 OpenIntro):
 | Sample mean ($\bar{x}_i$) | 0.334 | 0.332 | 0.348 | 0.323 |
 | Sample SD ($s_i$) | 0.029 | 0.037 | 0.036 | 0.045 |
 
-http://habrastorage.org/files/05a/241/ce5/05a241ce52204838a53ad13554c3372d.png
+/assets/images/habrastorage/05a241ce52204838a53ad13554c3372d.png
 (source: fig 5,28)
 
 We see that DH and C look really different. Why don't we just check if $\mu_\text{DH} = \mu_\text{C}$?

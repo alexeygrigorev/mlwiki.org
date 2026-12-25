@@ -676,7 +676,7 @@ Some classes and objects are imported automatically. These include the contents 
 - For all classes, the base class is <code>AnyRef</code> (which is a synonym for <code>java.lang.Object</code>)
 - For primitives, the base type is <code>AnyVal</code>
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/class-hierarchy.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/class-hierarchy.png" alt="Image" />
 
 
 - The type <code>Nothing</code> is at the bottom of the hierarchy and is a subtype of all types.
@@ -1288,7 +1288,7 @@ val s: Range = 1 to 5 // 1, 2, 3, 4, 5
 ### Seq
 <code>Seq</code> is the common base class for <code>Vector</code>, <code>List</code>, and <code>Range</code>:
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/collections-hier.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/collections-hier.png" alt="Image" />
 
 Strings (type <code>String</code>) and arrays (type <code>Array</code>) support the same operations as Seq, and are implicitly converted to the <code>Seq</code> type when needed (but they cannot be subclasses of Seq since they come from Java)
 

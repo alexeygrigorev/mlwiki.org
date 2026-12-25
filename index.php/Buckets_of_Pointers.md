@@ -20,7 +20,7 @@ So now we have
 
 Also saves space
  |Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-level-of-ind.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-level-of-ind.png" alt="Image">
 - index pointers point to the first occurrence of 10
 - we read buckets down till there's no 10 anymore
 
@@ -36,7 +36,7 @@ Suppose we want to ask the following:
 ```sql
 SELECT * FROM Emp where dept = 'Toy' AND floor = 2
 ```
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/secondary-buckets-range-q.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/secondary-buckets-range-q.png" alt="Image">
 - need to compute the intersection of set of pointers (very fast)
 - and this is before reading from disk
 

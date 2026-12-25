@@ -57,7 +57,7 @@ where $w \in \mathbb C$:
 
 Example 
 - $n = 6, w = \exp \left( 2 \ \cfrac{2\pi}{6} \right) = \exp \left( \cfrac{2\pi}{3} \right)$
-- <img src="http://habrastorage.org/files/6f0/506/22c/6f050622c0eb47e4bd5eeb8c3dfcd463.png" alt="Image">
+- <img src="/assets/images/habrastorage/6f050622c0eb47e4bd5eeb8c3dfcd463.png" alt="Image">
 
 $n = 4$
 - $w = \exp \left( i \ \cfrac{2\pi}{4} \right) = i$
@@ -109,7 +109,7 @@ Example:
 - $w$ is 64th root of 1
 - in $W_{32}$, $w$ is 32th root of 1
 - so $w_{64}^2 = w_{32}$
-- <img src="http://habrastorage.org/files/96f/2c3/858/96f2c3858129488290280b709be08893.png" alt="Image">
+- <img src="/assets/images/habrastorage/96f2c3858129488290280b709be08893.png" alt="Image">
 
 How can we use this fact? 
 - we want to go from $W_64$ to a matrix $\left[ \begin{array}{c| c} |W_{32} & 0 \\

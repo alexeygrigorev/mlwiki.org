@@ -23,7 +23,7 @@ C.L.T. allows us to assume that [Sampling Distribution](Sampling_Distribution)s 
 
 
 Assume we want to sample from 3 distributions:
-- <img src="http://habrastorage.org/files/e99/d4c/a20/e99d4ca2047b4969a9bc366507a63f8a.png" alt="Image">
+- <img src="/assets/images/habrastorage/e99d4ca2047b4969a9bc366507a63f8a.png" alt="Image">
 - Uniform Distribution (blue line)
 - Lognormal Distribution (orange line)
 - [Exponential Distribution](Exponential_Distribution) (red line)
@@ -32,16 +32,16 @@ Assume we want to sample from 3 distributions:
 There are 3 various degrees of skewness in these distributions
 
 Uniform:
-- <img src="http://habrastorage.org/files/15f/4dd/ff4/15f4ddff472a4335a686cfdfa5e83ead.gif" alt="Image">
-- <img src="http://habrastorage.org/files/737/4d8/03c/7374d803c1fd448d9c393b907886e05f.png" alt="Image">
+- <img src="/assets/images/habrastorage/15f4ddff472a4335a686cfdfa5e83ead.gif" alt="Image">
+- <img src="/assets/images/habrastorage/7374d803c1fd448d9c393b907886e05f.png" alt="Image">
 
 Lognormal:
-- <img src="http://habrastorage.org/files/14a/549/77d/14a54977dcb84e5eb39f0f5868380665.gif" alt="Image">
-- <img src="http://habrastorage.org/files/7cf/90d/f36/7cf90df361da48bda3ea90d1d3803421.png" alt="Image">
+- <img src="/assets/images/habrastorage/14a54977dcb84e5eb39f0f5868380665.gif" alt="Image">
+- <img src="/assets/images/habrastorage/7cf90df361da48bda3ea90d1d3803421.png" alt="Image">
 
 Exponential
-- <img src="http://habrastorage.org/files/e30/f3b/352/e30f3b35268f4d61bc6f2e560430e35c.gif" alt="Image">
-- <img src="http://habrastorage.org/files/42f/406/6fb/42f4066fba924f5396986fb4d23d4356.png" alt="Image">
+- <img src="/assets/images/habrastorage/e30f3b35268f4d61bc6f2e560430e35c.gif" alt="Image">
+- <img src="/assets/images/habrastorage/42f4066fba924f5396986fb4d23d4356.png" alt="Image">
 
 
 <details>

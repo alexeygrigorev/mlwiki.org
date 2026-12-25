@@ -55,7 +55,7 @@ $x_1 = 125.1$
 $+1.96 = z_2 = \cfrac{x_2 - 130}{2.5}
 $x_2 = 134.9$
 
-<img src="http://habrastorage.org/files/a3a/866/c33/a3a866c339cb4a35b54543a63b0ac593.png" alt="Image">
+<img src="/assets/images/habrastorage/a3a866c339cb4a35b54543a63b0ac593.png" alt="Image">
 
 
 Step 2
@@ -67,7 +67,7 @@ area: 0.003
 $z_\text{right} = \cfrac{134.9 - 132}{2.5} = 1.16$
 area: 0.123
 
-<img src="http://habrastorage.org/files/aff/5d0/286/aff5d02862104e998bcab1248b983de3.png" alt="Image">
+<img src="/assets/images/habrastorage/aff5d02862104e998bcab1248b983de3.png" alt="Image">
 
 so the probability of rejecting $H_0$ if the true mean is 132 is 
 0.004 + 0.123 = 0.126

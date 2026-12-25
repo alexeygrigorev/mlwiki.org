@@ -45,7 +45,7 @@ bp = barplot(d)
 axis(side=1, at=bp[1:10], labels=1:10)
 ```
 
-<img src="http://habrastorage.org/files/b39/001/83f/b3900183fe9f478fadf895deed1d0d56.png" alt="Image">
+<img src="/assets/images/habrastorage/b3900183fe9f478fadf895deed1d0d56.png" alt="Image">
 
 
 This sampling distribution is used for [Binomial Proportion Confidence Intervals](Binomial_Proportion_Confidence_Intervals) and for [Binomial Proportion Test](Binomial_Proportion_Test)
@@ -68,7 +68,7 @@ hist(sample_means50, breaks=13, probability=T, col='orange',
      xlab='point estimates of mean', main='Sampling distribuion of mean')
 ```
 
-<img src="http://habrastorage.org/files/d9a/06a/02d/d9a06a02d0944fb495c81c29daa29047.png" alt="Image">
+<img src="/assets/images/habrastorage/d9a06a02d0944fb495c81c29daa29047.png" alt="Image">
 
 
 ### Example: Running Mean
@@ -76,7 +76,7 @@ There's another example that shows that the more data we have, the more accurate
 - A *running mean* (or '[Moving Average](Moving_Average)') is a sequence of means, where each following mean uses one extra observation
 - If we take the moving average from 1 data point and keep including next ones, it approaches the "true mean"
 
-<img src="http://habrastorage.org/files/454/073/b0a/454073b0ac4149c789916b3dba2c61c6.png" alt="Image">
+<img src="/assets/images/habrastorage/454073b0ac4149c789916b3dba2c61c6.png" alt="Image">
 
 
 <details><summary>R code to produce the figure</summary>

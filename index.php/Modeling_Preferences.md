@@ -31,13 +31,13 @@ Transitivity
 - but $I$ is not|   by [Luce's Coffee Cups](Luce's_Coffee_Cups) (In contract to [Voting Theory](Voting_Theory) - there we assumed it's transitive) 
 
 We can show the preferences of a decision maker with a [graph](Graph):
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/preference-modelling.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/preference-modelling.png" alt="Image">
 
  
 ## Preference Structures
 How to build a mathematical model from statements of a decision maker? 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/mcda-dm.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/mcda-dm.png" alt="Image">
 
 There are several preference structures that can do that:
 - [Complete Pre-Order Preference Structure](Complete_Pre-Order_Preference_Structure) ($I$ is not transitive) - The Traditional Model

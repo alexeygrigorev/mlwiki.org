@@ -16,7 +16,7 @@ For example, you want to buy a new car:
 We need to find a compromise that answers the expectation of a decision maker
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/mcda.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/mcda.png" alt="Image">
 - Step 1: Define the set of alternatives $A = \{a_1, ..., a_n\}$
 - Step 2: Define the set of criteria $G = \{g_1, ..., g_k\}$
 - Step 3: Define the Preferences (the expectations of a decision maker)
@@ -90,7 +90,7 @@ Given two alternatives $a$ and $b$ a decision maker can say if
 - $a \ I \ b$ - the indifference relation (not transitive|   see [Luce's Coffee Cups](Luce's_Coffee_Cups))
 - $a \ J \ b$ - the incomparability relation, when you cannot compare things
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/mcda-dm.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/mcda-dm.png" alt="Image">
 
 How to represent a Decision Maker's preferences in some model?
 

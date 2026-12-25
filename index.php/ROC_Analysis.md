@@ -40,7 +40,7 @@ When evaluating a binary classifier, we often use a Confusion Matrix
 - ROC space is 2DIM:
   - $X: \text{fpr}, Y: \text{tpr}$
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-space.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/roc-space.png" alt="Image">
 
 
 ### ROC Space Baseline
@@ -69,12 +69,12 @@ If you have a multi-class classifier, use [One-vs-All Classification](One-vs-All
 ### ROC Convex Hull
 Suppose we have 5 classifiers $C_1, C_2, ..., C_5$
 - we calculate $\text{fpr}$ and $\text{tpr}$ for each and plot them on one plot
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-plot-classifiers.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-plot-classifiers.png" alt="Image">
 
 
 Then we can try to find classifiers that achieve the best $\text{fpr}$ and $\text{tpr}$
 - by the [Dominance](Dominance) principle, we have the following Pereto frontier
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-convex-hull.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull.png" alt="Image">
 - this is called the "ROC Convex Hull"
 - classifiers below this Hull are always suboptimal 
 - e.g. $C_3$ is always worse than anything else
@@ -107,11 +107,11 @@ to calculate the corresponding accuracy
 - and the descending diagonal (blue)
 
 
-| + Examples ||   $\text{neg} / \text{pos}$  |  Accuracy Lines   |  $\text{neg} / \text{pos} = 1$  |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/iso-lines-50.png" alt="Image"> ||  $\text{neg} / \text{pos} = 0.5$  |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/iso-lines-25.png" alt="Image"> |
+| + Examples ||   $\text{neg} / \text{pos}$  |  Accuracy Lines   |  $\text{neg} / \text{pos} = 1$  |  <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-50.png" alt="Image"> ||  $\text{neg} / \text{pos} = 0.5$  |  <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-25.png" alt="Image"> |
 
 ### ISO Accuracy Lines vs Convex Hull
 Recall this picture:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-convex-hull.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull.png" alt="Image">
 - this the convex hull of the ROC plot
 
 
@@ -138,7 +138,7 @@ First, we need to know the ratio $\text{neg} / \text{pos}$
 - given it, we can find the classifier that achieves the highest accuracy for this ratio
 - fix the ratio, keep increasing accuracy until reach the end of the hull
 
-|   Distribution  |  Best Classifier  |  Accuracy  |  ISO Accuracy Line  |  $\text{neg} / \text{pos} = 1/1$  |  $C_2$  |  $\approx$ 81%  |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-convex-hull-best-acc-1.png" alt="Image"> ||  $\text{neg} / \text{pos} = 1/4$  |  $C_4$  |  $\approx$ 83%  |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-convex-hull-best-acc-2.png" alt="Image"> ||  $\text{neg} / \text{pos} = 4/1$  |  $C_4$  |  $\approx$ 81%  |  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-convex-hull-best-acc-3.png" alt="Image"> |
+|   Distribution  |  Best Classifier  |  Accuracy  |  ISO Accuracy Line  |  $\text{neg} / \text{pos} = 1/1$  |  $C_2$  |  $\approx$ 81%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-1.png" alt="Image"> ||  $\text{neg} / \text{pos} = 1/4$  |  $C_4$  |  $\approx$ 83%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-2.png" alt="Image"> ||  $\text{neg} / \text{pos} = 4/1$  |  $C_4$  |  $\approx$ 81%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-3.png" alt="Image"> |
 
 
 ## ROC Curves
@@ -192,13 +192,13 @@ Given
 - $C$ - actual class of the training example
 - $\text{pos} / \text{neg} = 1$, i.e. $1/\text{pos} = 1/\text{neg} = 0.1$ 
 
-<img src="http://habrastorage.org/files/267/36b/ff1/26736bff158a4d82893ff85b2022cc5b.gif" alt="Image">
+<img src="/assets/images/habrastorage/26736bff158a4d82893ff85b2022cc5b.gif" alt="Image">
 
 
 Best threshold
 - we know the slope of the accuracy line: it's 1
 - the best classifier for this slope is the 6th one
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-curve-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-curve-ex1.png" alt="Image">
 - threshold value $\theta$
   - so we take the score obtained on the 6th record 
   - and use it as the threshold value $\theta$
@@ -224,7 +224,7 @@ Given
 
 <td>
 Now draw the curves:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-curve-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-curve-ex2.png" alt="Image">
 - best accuracy achieved with example # 18
 - so setting $\theta$ to 0.88
 - obtained accuracy is $15/20$
@@ -238,7 +238,7 @@ Now draw the curves:
 ### Other ROC Curve Examples
 Taken from [link](http://people.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf)
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-curves.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/roc-curves.png" alt="Image">
 
 
 
@@ -246,7 +246,7 @@ Taken from [link](http://people.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialP
 Area Under ROC Curve
 - Measure for evaluating the performance of a classifier
 - it's the area under the ROC Curve
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/roc-auc-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/roc-auc-ex1.png" alt="Image">
 
 total area is 100%
 - so AUC = 1 is for a perfect classifier for which all positive come after all negatives
@@ -314,7 +314,7 @@ lines(x=c(0, 1), y=c(0, 1), col="black", lwd=1)
 ```
 
 
-<img src="http://i.stack.imgur.com/Zw4Yw.png" alt="Image">
+<img src="/assets/images/i.stack.imgur.com/Zw4Yw.png" alt="Image">
 
 
 ### AUC
@@ -331,11 +331,11 @@ auc
 Also, can generate a plot of accuracy vs threshold - to select the best threshold.
 Suppose we have the following ROC curve:
 
-<img src="http://habrastorage.org/files/54b/611/188/54b611188a8b4b2a9ca1e41884f21a3f.png" alt="Image">
+<img src="/assets/images/habrastorage/54b611188a8b4b2a9ca1e41884f21a3f.png" alt="Image">
 
 For that we can plot accuracy vs cutoff plot:
 
-<img src="http://habrastorage.org/files/b97/77c/d8e/b9777cd8e9334b9486f79c0dbfb7d00a.png" alt="Image">
+<img src="/assets/images/habrastorage/b9777cd8e9334b9486f79c0dbfb7d00a.png" alt="Image">
 
 So the best cutoff is at around 0.5 for this [graph](Graph)
 

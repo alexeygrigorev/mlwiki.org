@@ -16,7 +16,7 @@ Bitmap heap scan - reading the rows of an unclustered index:
 Index can be clustered or unclustered
 - When index is clustered it means the records themselves are stored in index, not pointers
 - I.e. a clustered index ensures that all data is stored in some order 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
 - Usually there is only one clustered index per relation (otherwise the data will be duplicated)
 
 If an index (say, [B-Tree](B-Tree)) is not clustered, 

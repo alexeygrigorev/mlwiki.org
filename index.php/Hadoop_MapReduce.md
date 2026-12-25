@@ -73,7 +73,7 @@ General flow:
 - mappers write their results to their disks
 - *reduce phase*: once they finish, reducers take the results and process
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/map-reduce2.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/map-reduce2.png" alt="Image">
 
 
 *map phase*
@@ -91,7 +91,7 @@ General flow:
 - each record is assigned to only one reduces
 
 
-<img src="https://habrastorage.org/files/29b/802/f87/29b802f87a734694b9e5fcf16fd016e9.png" alt="Image"> <!-- Image: map-to-reduce.png -->
+<img src="/assets/images/habrastorage/29b802f87a734694b9e5fcf16fd016e9.png" alt="Image"> <!-- Image: map-to-reduce.png -->
 *reduce phase*
 - Reducers ask the Application Master where the mappers are located
 - and then they start pulling files from mappers as soon as mappers complete
@@ -101,7 +101,7 @@ General flow:
 
 Hadoop in one picture: 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/hadoop.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/hadoop.png" alt="Image">
 
 (Figure source: Huy Vo, NYU Poly and [link](http://escience.washington.edu/get-help-now/what-hadoop))
 
@@ -112,7 +112,7 @@ Hadoop in one picture:
 - *Shuffle* is the process of sorting and transferring map output to the reducers
 - The output of mappers is not just written to disk, Hadoop does some pre-sorting 
 
-<img src="https://habrastorage.org/files/9f3/a16/024/9f3a16024acb42d98c8aeb320b370d1e.png" alt="Image"> <!-- Image: shuffling.png -->
+<img src="/assets/images/habrastorage/9f3a16024acb42d98c8aeb320b370d1e.png" alt="Image"> <!-- Image: shuffling.png -->
 
 For tuning MapReduce jobs, it may be useful to know how the shuffling is performed
 - Each mapper has ~100 mb buffer (buffer size is configured in <code>mapreduce.task.io.sort.mb</code>)

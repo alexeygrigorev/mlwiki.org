@@ -26,7 +26,7 @@ Unstructured VQ:
 
 
 Illustration:
-- <img src="https://habrastorage.org/files/6ec/d01/8e3/6ecd018e30b74a4ea977186ec9809bd3.png" alt="Image">
+- <img src="/assets/images/habrastorage/6ecd018e30b74a4ea977186ec9809bd3.png" alt="Image">
 - Euclidean LSH (Random Projection LSH) vs K-Means
 - K-Means adapts to data while others don't
 - source: Paulevé2010 figure 3

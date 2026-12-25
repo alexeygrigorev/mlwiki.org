@@ -47,7 +47,7 @@ Procession
 - each piece is given for a map task to execute
 - also there are one or more reduce tasks
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/map-reduce.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/map-reduce.png" alt="Image">
 
 So it's performed in two steps 
 - map phase 

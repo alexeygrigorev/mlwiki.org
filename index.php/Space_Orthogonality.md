@@ -25,7 +25,7 @@ Consider two subspaces $S$ and $T$
 ## Examples
 ### Example 1
 Suppose you have two spaces: a wall and a floor. Are they orthogonal? 
-- <img src="http://habrastorage.org/files/40a/44a/1b5/40a44a1b5a02484cbab4cbff0176e6f2.png" alt="Image">
+- <img src="/assets/images/habrastorage/40a44a1b5a02484cbab4cbff0176e6f2.png" alt="Image">
 - take one vector from the wall that is 45° to one of the axis. It's not orthogonal to the floor|   it's 45°
 - also, there are vectors that belong to both subspaces (and not just the origin| ) - these vectors are not orthogonal  
 So, if two spaces intersect in more than just the zero-vector, then they cannot be orthogonal 
@@ -34,12 +34,12 @@ So, if two spaces intersect in more than just the zero-vector, then they cannot 
 ### Example 2
 Two subspaces that meet in $\mathbf 0$ can be orthogonal
 
-<img src="http://habrastorage.org/files/a8f/5a6/c88/a8f5a6c88d5641afb9845c57911c0b15.png" alt="Image">
+<img src="/assets/images/habrastorage/a8f5a6c88d5641afb9845c57911c0b15.png" alt="Image">
 
 
 ### [Row space](Row_Space) and [Nullspace](Nullspace)
 [Row space](Row_Space) $C(A^T)$ and [nullspace](Nullspace) $N(A)$ are orthogonal.
-- <img src="http://habrastorage.org/files/c67/a41/cc5/c67a41cc5bfb4bcaa634b1135f5d97ad.png" alt="Image">
+- <img src="/assets/images/habrastorage/c67a41cc5bfb4bcaa634b1135f5d97ad.png" alt="Image">
 
 why?
 
@@ -68,7 +68,7 @@ what else is in the row space? linear [combinations](Combinations) of rows of $A
 
 ### [Column Space](Column_Space) and Left Nullspace
 
-<img src="http://habrastorage.org/files/11e/4ad/d32/11e4add32dbe4ba0a4aa6ba8adb9b456.png" alt="Image">
+<img src="/assets/images/habrastorage/11e4add32dbe4ba0a4aa6ba8adb9b456.png" alt="Image">
 
 They are orthogonal for exactly the same reason 
 - just transpose $A$ and go through the same argument as for row space and nullspace

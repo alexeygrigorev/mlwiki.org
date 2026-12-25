@@ -41,12 +41,12 @@ Examples
 - withdrawal in an ATM 
   - not instant - it takes some time for changes to propagate to every [database](Database) 
   - so it's not consistent during some period of time until changes are eventually propagated
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-replication-2.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/ad-replication-2.png" alt="Image">
 - suppose we have a network
   - and in for one server the net goes down
   - this branch still continue working with database: updates are performed locally
   - when the network is restored, the changes are propagated
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-replication.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/ad-replication.png" alt="Image">
 
 
 ## Ways of Replicating

@@ -26,7 +26,7 @@ text(x=bp, y=r+0.03, labels=as.character(r), xpd=TRUE, cex=0.7)
 ```
 Code [[link](https://stat.ethz.ch/pipermail/r-help/2003-November/041967.html)(http://stackoverflow.com/a/14264451/861423])
 
-<img src="http://habrastorage.org/files/226/4f4/847/2264f48471de4f249b0db00035fd3261.png" alt="Image">
+<img src="/assets/images/habrastorage/2264f48471de4f249b0db00035fd3261.png" alt="Image">
 
 
 {% include distribution-calculator.html type="normal" title="Normal Distribution Calculator" defaults='{"mean":1500,"sd":300,"x":1800}' %}
@@ -36,7 +36,7 @@ Code [[link](https://stat.ethz.ch/pipermail/r-help/2003-November/041967.html)(ht
 ### 68-95-99.7 rule
 Also referred as the "rule of 3 sigmas" 
 - most of the data lay within 3 $\sigma$s from $\mu$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/b/openintrostat/normal-3-sigmas.png" alt="Image">
+- <img src="/assets/images/wiki-figures/b/openintrostat/normal-3-sigmas.png" alt="Image">
 
 
 ### $Z$-score
@@ -64,7 +64,7 @@ Example:
 
 
 Ann's *percentile* - percent of people who earned lower SAT score 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/b/openintrostat/normal-ex-percentile.png" alt="Image">
+- <img src="/assets/images/wiki-figures/b/openintrostat/normal-ex-percentile.png" alt="Image">
 - shaded - individuals who scored below Ann
 - so knowing the $z$-score we can calculate the percentile 
   - Ann is the 84th percentile of SAT takers 
@@ -97,9 +97,9 @@ But need to check if it's reasonable to use the normal approximation
 
 2 visual methods for checking the assumption of normality 
 1. simple [histogram](Histogram) + best fit of normal shape
-  - <img src="http://habrastorage.org/files/dd4/cda/bcd/dd4cdabcdf864de594a2d46d760ee067.png" alt="Image">
+  - <img src="/assets/images/habrastorage/dd4cdabcdf864de594a2d46d760ee067.png" alt="Image">
 1. [Q-Q Plot](Q-Q_Plot) (or Normal Probability Plot)
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/b/openintrostat/normal-prob-plot-ex.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/b/openintrostat/normal-prob-plot-ex.png" alt="Image">
 
 
 Code to produce the first figure:

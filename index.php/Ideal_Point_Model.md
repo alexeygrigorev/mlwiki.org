@@ -12,7 +12,7 @@ The *ideal point* (or *datum point*) is a solution that is not feasible, but mos
 - we take all the extreme solutions
 - and take the values of criteria at which they are best
 - from these criteria we form the ideal point $i$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/ideal-point.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/ideal-point.png" alt="Image">
 
 Then we use the weighted [distance](Distance_Functions) to compute a point which is closest to the ideal
 
@@ -40,7 +40,7 @@ Compute
 
 
 First we construct the solution space:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/ideal-point-ex1-solset.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/ideal-point-ex1-solset.png" alt="Image">
 - the efficient solution set is the one that maximizes everything
 - we select the following points: $A(1, 2), B(2, 1), C(2, 0)$
 - values that lay on line $ABC$ form the efficient set of solutions
@@ -53,7 +53,7 @@ Now we draw the criteria space
 - $C(2, 0) \to C(2, 2)$
 - the ideal point is $D$: a virtual point that would be best for both criteria
 - $D(5, 2)$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/ideal-point-ex1-datum.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/ideal-point-ex1-datum.png" alt="Image">
 
 Now we calculate which solutions are closest to $D$:
 - for $L_1$: all values on the line $AB$

@@ -20,7 +20,7 @@ Taken as columns of a [matrix](Matrix) $A$, vectors are independent exactly when
 ### Examples
 Example 1
 - suppose we have a vector $v_1$ and a vector $v_2 = c \cdot v_1$
-- <img src="http://habrastorage.org/files/807/633/b50/807633b501c745a595e6a0a12277cedb.png" alt="Image">
+- <img src="/assets/images/habrastorage/807633b501c745a595e6a0a12277cedb.png" alt="Image">
 - this system is dependent 
 
 Zero vector always means a dependence 
@@ -30,9 +30,9 @@ Zero vector always means a dependence
 
 Example 2 
 - suppose we have a system of two independent vectors $v_1$ and $v_2$ in $\mathbb R^2$ 
-- <img src="http://habrastorage.org/files/946/d4f/5d4/946d4f5d4d424e449407115d672c2a69.png" alt="Image">
+- <img src="/assets/images/habrastorage/946d4f5d4d424e449407115d672c2a69.png" alt="Image">
 - what happens if we add 3rd vectors $v_3$? 
-- <img src="http://habrastorage.org/files/13e/fdc/9f5/13efdc9f56154152b8a62bcc7061f8d6.png" alt="Image">
+- <img src="/assets/images/habrastorage/13efdc9f56154152b8a62bcc7061f8d6.png" alt="Image">
 - the system is no longer dependent - we always can express $v_3$ in terms of $v_1$ and $v_2$ and when we add them, we'll have 0
 - so if the number of vectors is greater than the dimensionality of these vectors, the system cannot be independent
 

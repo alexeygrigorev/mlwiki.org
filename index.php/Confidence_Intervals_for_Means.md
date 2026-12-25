@@ -38,15 +38,15 @@ If these conditions are met, can use Normal Model to find the confidence interva
 
 #### Example
 We have this data set that contains data about the whole population
-- <img src="http://habrastorage.org/files/046/7ff/4d0/0467ff4d079546afb8acf7e0b669cbd0.png" alt="Image">
+- <img src="/assets/images/habrastorage/0467ff4d079546afb8acf7e0b669cbd0.png" alt="Image">
 
 
 Suppose we take 10k samples 
 - and for each sample we calculate the mean
 - and then draw the [histogram](Histogram) of this data - thus we'll get the sampling distribution
-- <img src="http://habrastorage.org/files/8fd/562/12b/8fd56212b94641918e49649673a26113.png" alt="Image">
+- <img src="/assets/images/habrastorage/8fd56212b94641918e49649673a26113.png" alt="Image">
 - we see that it's normal, but can also try to draw the Normal Probability Plot to see that it's indeed the case
-- <img src="http://habrastorage.org/files/8a1/8f9/d42/8a18f9d42fb74957acb26f859b51c289.png" alt="Image">
+- <img src="/assets/images/habrastorage/8a18f9d42fb74957acb26f859b51c289.png" alt="Image">
 
 
 <details>

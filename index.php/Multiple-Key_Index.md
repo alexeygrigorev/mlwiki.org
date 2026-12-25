@@ -15,14 +15,14 @@ The main idea is a nested index:
 - the index on indexes
 - index could be anything: [B-Tree](B-Tree) or Hash-Based one-dimensional index
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/mult-key-ind-ex1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/mult-key-ind-ex1.png" alt="Image">
 - in this case we have a [tree](Tree) 
 - nodes at each level of this tree are also indexes 
 - so for this example we have an index on the first attribute that points to an index on 2nd attribute
 
 
 ### Example
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/mult-key-ind-ex2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/mult-key-ind-ex2.png" alt="Image">
 
 
 ## Types of Queries

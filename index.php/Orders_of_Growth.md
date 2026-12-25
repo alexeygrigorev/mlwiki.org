@@ -37,7 +37,7 @@ We have the following hierarchy of growth:
 
 
 Let's illustrate it on some monomials:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/orders-of-growth.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/orders-of-growth.png" alt="Image">
 - so we see that higher order monomials grow faster than lower order monomials
 
 Example:
@@ -52,7 +52,7 @@ Factorial Growth beats Exponential Growth
 ### $x \to 0$
 It's the opposite for $x \to 0$
 - let's consider $x < 1$:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/orders-of-growth-0.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/orders-of-growth-0.png" alt="Image">
 - linear function is biggest here
 - so as $x \to 0$, $x^{n+1} < x^n$ - opposite of $x \to \infty$
 
@@ -117,7 +117,7 @@ $x\, \sqrt{x^2 + 3\, x + 5} = x^2 + O(x) = x^2 + \cfrac{3}{2}\, x + O(1)$
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/orders-of-growth-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/orders-of-growth-ex.png" alt="Image">
 
 ## Examples
 ### Case $x \to 0$

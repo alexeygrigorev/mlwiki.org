@@ -82,12 +82,12 @@ It is possible to represent automata as [Graphs](Graphs)
 - nodes = states of automaton
 - arcs $(p, q)$  represent transitions, they are labeled by symbols that lead from $p$ to $q$ 
 - arrow labeled with "start" denotes the start state 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/transition-ex.png" alt="Image">  $\iff$ $\delta(p,a) = \delta(p,b) = q$
+- <img src="/assets/images/wiki-figures/crs/automata/transition-ex.png" alt="Image">  $\iff$ $\delta(p,a) = \delta(p,b) = q$
 
 
 #### Example 1
 - recognizing if a word ends with "ing"
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/automaton-ing.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/automaton-ing.png" alt="Image">
 - "nothing" represents a state where we've made no progress towards "ing"
   - $i$ in input - go to "saw i", otherwise stay 
 - "saw i" means that $i$ was the last seen symbol
@@ -103,7 +103,7 @@ It is possible to represent automata as [Graphs](Graphs)
 #### Example 2
 - $\Sigma = \{0, 1\} $
 - recognizes strings with no 11
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/automaton-no11.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/automaton-no11.png" alt="Image">
 - $C$ is a dead state: once saw 11 - we are not going to accept this string
 
 
@@ -118,7 +118,7 @@ Symbols:
 - $s$ = "server wins a point"
 - $o$ = "opponent wins a point"
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/tennis-example-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/automata/tennis-example-1.png" alt="Image">
 
 Game:
 - it starts from the *love* state: both players have 0-0
@@ -135,7 +135,7 @@ Game:
 Consider this sequences of points:
 - $sosososososs$
 - we'll obtain the following run:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/tennis-example-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/tennis-example-2.png" alt="Image">
 
 
 ### Representation: Table
@@ -146,7 +146,7 @@ It is also possible to represent an automaton with a table
 - columns are input symbols 
 - the cells shows transitions
 
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/automaton-no11.png" alt="Image"> $\Huge \equiv \ $ ||   |     |   |   |   |    |  0  |  1 |      |  $\to$  |  $*$  |  A |   | A  |  B |      |   |   |   $*$   |  B  |   | A  |  C |      |   |   |   |   C  |   | C  |  C |   
+|  <img src="/assets/images/wiki-figures/crs/automata/automaton-no11.png" alt="Image"> $\Huge \equiv \ $ ||   |     |   |   |   |    |  0  |  1 |      |  $\to$  |  $*$  |  A |   | A  |  B |      |   |   |   $*$   |  B  |   | A  |  C |      |   |   |   |   C  |   | C  |  C |   
 
 ## [Language](Formal_Languages) of DFA
 Automata define [Formal Languages](Formal_Languages)

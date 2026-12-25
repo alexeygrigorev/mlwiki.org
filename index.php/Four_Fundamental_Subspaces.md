@@ -13,7 +13,7 @@ A [matrix](Matrix) $A$ has four subspaces:
 - Nullspace of $A^T$ (also called "Left Nullspace")
 
 
-<img width="40%" src="<img src="http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram0.svg" alt="Image">" />
+<img width="40%" src="/assets/images/alexeygrigorev.com/diagram0.svg" alt="Image" />
 
 
 ## Some Properties
@@ -60,7 +60,7 @@ SVD finds these bases:
 - $\mathbf u_{r+1}, \ ... \ , \mathbf u_{m}$ is the basis for the left nullspace $N(A^T)$
 
 
-<img width="50%" src="<img src="http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram3-svd.svg" alt="Image">" />
+<img width="50%" src="/assets/images/alexeygrigorev.com/diagram3-svd.svg" alt="Image" />
 
 ## Worked Example
 **Example**. Consider a system with $A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 3 & 4 \end{bmatrix}$ and $\mathbf b = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix}$.

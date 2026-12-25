@@ -11,7 +11,7 @@ The goal:
 - find clusters of different shapes, sizes and densities in high-dimensional data
 - [DBSCAN](DBSCAN) is good for finding clusters of different shapes and sizes, but it fails to find clusters with different densities 
 - it will find only one cluster:
-- <img src="http://habrastorage.org/files/ff4/b40/6fc/ff4b406fc5d948d7bf3b2d4e3c18a71d.png" alt="Image">
+- <img src="/assets/images/habrastorage/ff4b406fc5d948d7bf3b2d4e3c18a71d.png" alt="Image">
 - (figure source: Ertöz2003)
 
 
@@ -46,7 +46,7 @@ Step 4: Clusters
 
 
 Illustration
-- <img src="http://habrastorage.org/files/b2b/174/cd8/b2b174cd84e3488a8d1dad51687bf194.png" alt="Image">
+- <img src="/assets/images/habrastorage/b2b174cd84e3488a8d1dad51687bf194.png" alt="Image">
 - (figure source: Ertöz2003)
 - note that this procedure removed the noise
 - and clusters are of uniform density: it breaks the links in the transition regions

@@ -21,7 +21,7 @@ Differences with [YAWL](Workflow_Language_(YAWL)) and [Workflow Nets](Workflow_N
 Activities are things that are performed as a part of the process 
 
 They can be:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-activities.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-activities.png" alt="Image">
 - task: a single business action
 - look: an action that repeats over time
 - sub-process that contains other process inside
@@ -32,7 +32,7 @@ They can be:
 Gateways are needed for routing purposes
 
 There are the following gateways
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-gateways.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-gateways.png" alt="Image">
 - AND-split and AND-join
 - XOR-split and XOR-join
 - Event-based (which is [Deferred Choice](Deferred_Choice))
@@ -41,11 +41,11 @@ There are the following gateways
 
 Note that activities can be connected to multiple activities without any gateways 
 - but these gateways are implicitly assumed in this case 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-activities-impl-gateways.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-activities-impl-gateways.png" alt="Image">
 - so be careful with the following construction:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-activities-impl-gateways-careful1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-activities-impl-gateways-careful1.png" alt="Image">
 - because it will implicitly assumed to be something like the following
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-activities-impl-gateways-careful2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-activities-impl-gateways-careful2.png" alt="Image">
 
 
 ### Events
@@ -54,7 +54,7 @@ Events represent actions that take place
 - when something happens on the way from start to end 
 - it is also possible to add some decorations to express meaning of some events
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-events.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-events.png" alt="Image">
 
 
 During the flow some exceptions can occur
@@ -65,13 +65,13 @@ There are 2 types of events for that:
 
 
 Exceptions:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-exceptions.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-exceptions.png" alt="Image">
 - something inside a subflow can throw an exception
 - and there are "guarding" listeners that are triggered when such exceptions are thrown
 
 
 Consider this example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-exceptions-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-exceptions-ex.png" alt="Image">
 - there's one throwing event that interrupts the flow 
   - *throwing event*
   - produces some events 
@@ -84,15 +84,15 @@ Consider this example:
 
 
 Also note that in this example there are two blocking intermediate events
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-events-receive.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-events-receive.png" alt="Image">
 - these events stop the flow and resume when a message is received
 - note that in this case such events keep tokens inside
 - so we need a concept of [Cancellation Regions](Cancellation_Regions) to be able to terminate all subprocess 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-events-bullseye.png" alt="Image"> terminates all the processes and stops the flow 
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-events-bullseye.png" alt="Image"> terminates all the processes and stops the flow 
 
 
 Here's a list of decorations for events:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-events-all.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-events-all.png" alt="Image">
 
 
 
@@ -116,7 +116,7 @@ External actors
 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-external.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-external.png" alt="Image">
 - a student is an external actor: they generate events but do not execute any business process themselves
 - student is "abstract" - there are no actions in this pool
 
@@ -135,19 +135,19 @@ Walk-through example:
 
 ## Examples
 Example 1: 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-ex1.png" alt="Image">
 
 
 Example 2:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-exceptions-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-exceptions-ex.png" alt="Image">
 
 
 Example 3:
 - booking a trip
 - [YAWL](Workflow_Language_(YAWL)) diagram:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-travel-agency.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-travel-agency.png" alt="Image">
 - converting it to BPMN:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-insurance-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-insurance-ex.png" alt="Image">
 
 
 

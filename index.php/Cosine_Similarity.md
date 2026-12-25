@@ -57,7 +57,7 @@ There's a connection between Cosine Distance end Euclidean Distance
 - $\|  \mathbf x_1 - \mathbf x_2 \|^2 = 2 \, (1 -  \mathbf x_1^T \mathbf x_2) = 2 \, \big(1 - \text{cosine}(x_1, x_2)\big) = 2 \, d_c(x_1, x_2)$
 
 It can also make some sense visually: 
-- <img src="https://habrastorage.org/files/f73/289/979/f732899792f246358649e89765cd88da.png" alt="Image">
+- <img src="/assets/images/habrastorage/f732899792f246358649e89765cd88da.png" alt="Image">
 - recall the Cosine Theorem: $a^2 = b^2 + c^2 - 2 bc \cos \theta$
 - $b = c = 1$, so we have $a^2 = 2 \, (1 - \cos \theta)$
 
@@ -70,7 +70,7 @@ Thus we can use Euclidean distance and interpret it as Cosine distance
 For [PCA](PCA) we usually do mean-correction
 - but mean-correction affects the angle between documents
 - can show that visually: the angle between two vectors are not translation-resistant
-- <img src="https://habrastorage.org/files/60e/825/3b3/60e8253b34ba496da20ed47df2e21bf2.png" alt="Image">
+- <img src="/assets/images/habrastorage/60e8253b34ba496da20ed47df2e21bf2.png" alt="Image">
 - i.e. if we have two vectors $\mathbf x_1$ and $\mathbf x_2$ and with $\theta$ being the angle between them, when we translate the space by $m$, we get a new angle $\theta'$ s.t. $\theta \ne \theta'$ 
 - also note that when we translate, some elements may become negative
 

@@ -88,7 +88,7 @@ result $\to$
 
 ### Example 2
 Consider this RDF graph [link](http://cs-www.cs.yale.edu/homes/dna/papers/sw-graph-scale.pdf)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-graph-ex3-sparql.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-graph-ex3-sparql.png" alt="Image">
 
 ```verilog
 SELECT ?player ?club
@@ -101,7 +101,7 @@ WHERE {
 
 
 the query itself is also a graph
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-graph-ex3-q.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-graph-ex3-q.png" alt="Image">
 - now we match this graph with the data graph
 - this query will select only Messi, because he's a striker 
 
@@ -301,10 +301,10 @@ WHERE {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/sparql-transitive-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/sw/sparql-transitive-1.png" alt="Image">
 
 But what if we want to follow <code>:hasParent</code> as long as it's there?
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/sparql-transitive-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/sparql-transitive-2.png" alt="Image">
 - use <code>*</code> for that (only SPARQL 1.1)
 
 ```
@@ -449,7 +449,7 @@ WHERE {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/sparql-construct-ex1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/sw/sparql-construct-ex1.png" alt="Image">
 
 
 Can use these queries for 

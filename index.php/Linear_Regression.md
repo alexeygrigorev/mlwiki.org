@@ -63,7 +63,7 @@ Regression is not symmetric:
 ### Example
 This is an example of best linear fit:
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/regression-line.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/regression-line.png" alt="Image" />
 
 
 

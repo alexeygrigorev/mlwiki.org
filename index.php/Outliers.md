@@ -19,11 +19,11 @@ Can detect by
 Modified box plot
 - is a variation of the box plot
 - can be used to find outliers 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/boxplot-modified.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/boxplot-modified.png" alt="Image">
 
 ### [Scatter Plot](Scatter_Plot)
 Also if we just draw the values, it'll be possible to see the outliers 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/outliers-regression.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/outliers-regression.png" alt="Image">
 
 
 ## Models and Outliers

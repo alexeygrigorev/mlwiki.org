@@ -319,7 +319,7 @@ In the domain space the vector representation of terms and documents is "augment
 
 
 Geometrically: 
-- <img src="http://habrastorage.org/files/0fe/98c/f82/0fe98cf82f2b4e369c5043c522b283a6.png" alt="Image">
+- <img src="/assets/images/habrastorage/0fe98cf82f2b4e369c5043c522b283a6.png" alt="Image">
 - source: [Semantic Domains in Computational Linguistics (book)](Semantic_Domains_in_Computational_Linguistics_%28book%29), Fig 3.2
 - both terms and texts are represented in common vector space 
 - so comparison between terms and texts are possible

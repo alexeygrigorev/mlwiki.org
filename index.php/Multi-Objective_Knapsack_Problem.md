@@ -23,7 +23,7 @@ For example
 - $P_3 + P_4 \leqslant 900$, can employ 11 people
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/knapsack.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/moo/knapsack.png" alt="Image">
 
 We see that there are only two interesting solutions
 - all other solutions are [dominated](Dominance) by these two

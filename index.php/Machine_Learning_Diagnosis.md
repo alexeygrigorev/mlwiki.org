@@ -45,7 +45,7 @@ We can plot the cost function errors vs degree of polynomial $d$ for
 - the training set $J_{\text{train}}(\theta)$
 - the cross-validation (or test) set $J_{\text{cv}}(\theta)$
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/diagnosis-bias-variance.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/diagnosis-bias-variance.png" alt="Image">
 
 in case of bias (underfit) we have 
 - both $J_{\text{train}}(\theta)$ and $J_{\text{cv}}(\theta)$ are high 
@@ -58,7 +58,7 @@ in case of variance (overfit)
 
 ### Fitting Regularization Parameter
 When we try to find the best Regularization parameter for a hypothesis we get similar curves:
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/diagnosis-regularization-curve.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/diagnosis-regularization-curve.png" alt="Image">
 - with small $\lambda$ we have high variance
 - with large $\lambda$ we have high bias
 

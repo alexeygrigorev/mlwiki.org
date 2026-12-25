@@ -51,7 +51,7 @@ Best way to use these restrictions:
 - the selection of some answers precludes other questions
 
 Schema (namespace <code>q</code>):
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/owl-rest-quest1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/owl-rest-quest1.png" alt="Image">
 
 ```
 q:optionOf a owl:ObjectProperty; 

@@ -7,7 +7,7 @@ title: Logical Query Plan Optimization
 last_updated: 2026-09-23
 ---
 ## [Logical Query Plan](Query_Plan#logical-query-plan) Optimization
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/query-processing-1st.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/query-processing-1st.png" alt="Image">
 
 Translating SQL to RA expression is the first step in [Query Processing](Query_Processing) Pipeline
 - Input: SQL
@@ -25,11 +25,11 @@ WHERE x.pid = y.pid AND y.cid = z.cid AND
 ```
 
 We translate it to the following expression:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/logical-query-plan-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/logical-query-plan-ex2.png" alt="Image">
 
 
 But there is a more optimal way to obtain the same results 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/logical-query-plan-ex2-opt.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/logical-query-plan-ex2-opt.png" alt="Image">
 
 The process of finding a cheaper equivalent expression is called (logical) *query [optimization](Optimization)*
 

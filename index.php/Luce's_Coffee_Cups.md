@@ -14,11 +14,11 @@ Suppose we have 402 cups of coffee:
 - $c_2$ with 2 grains of coffee, $c_1 \ I \ c_2$
 - ...
 - $c_{401}$ with 401 grain of coffee, $c_{400} \ I \ c_{401}$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/luce-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/luce-1.png" alt="Image">
 
 But we cannot say that there's no difference in $c_0$ and $c_{401}$
 - $c_0 \ \not I \ c_{401}$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/luce-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/luce-2.png" alt="Image">
 
 
 It shows that $I$ is not transitive:

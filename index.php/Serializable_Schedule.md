@@ -86,11 +86,11 @@ construct a *precedence [graph](Graph)*:
 
 Example 1:
 - $S_1 = {\color{red}{r_2(A)}}, {\color{blue}{r_1(B)}}, w_2(A), r_3(A), w_1(B), {\color{red}{w_3(A)}}, r_2(B), {\color{blue}{w_2(B)}}$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/pred-graph-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/pred-graph-1.png" alt="Image">
 
 Example 2:
 - $S_2 = w_1(Y), w_2(y), w_2(X), w_1(X), w_3(X)$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/pred-graph-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/pred-graph-2.png" alt="Image">
 
 
 *Thm* If the precedence graph $G$ of a schedule $S$ is a [DAG](Graphs#directed-acyclic-graph) then

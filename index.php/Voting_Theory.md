@@ -27,7 +27,7 @@ For this notation we define the following relations ([Voting Theory Relations](V
 ## Voting Mechanisms and Principles
 A *voting mechanism* (or *voting procedure* or *voting method*) takes a collection of votes (individual preferences of the candidates from set $A$) and forms the global ranking. Usually it choses a single candidate from the set $A$.
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/voting-mechanism.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/vt/voting-mechanism.png" alt="Image">
 
 There are several voting procedures:
 - [Plurality Voting](Plurality_Voting)

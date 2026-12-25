@@ -13,7 +13,7 @@ This is a first blog post in the series ["Fundamental Theorem of Linear Algebra"
 
 In this post, we will go through the first two parts of the Fundamental Theorem: the **dimensionality** and the **orthogonality** of the Fundamental Subspaces.  
 
-![](http://habrastorage.org/files/3b0/9ba/cea/3b09bacea4eb4987a900c4ab7d65114f.png)
+![](/assets/images/habrastorage/3b09bacea4eb4987a900c4ab7d65114f.png)
 <small>Original Strang's Diagram from the paper.</small>
 
 But first, let's start with defining the notation we will use. Greek lower case letter $\alpha, \beta, \ ...$ are used for scalars, bold letters $\mathbf b, \mathbf x, \ ...$ – vectors, lowercase indexed letters $x_1, x_2, \ ...$ – components of vectors, capital letters $A$ – matrices, indexed bold letters $\mathbf a_1, \mathbf a_2, \ ... \ , \mathbf r_1, \mathbf r_2, \ ...$ –
@@ -63,7 +63,7 @@ Let's check it: apply [Gaussian elimination](http://en.wikipedia.org/wiki/Gaussi
 
 A matrix is in the echelon form when the leading zero elements of each row form a "staircase":
 
-![](http://habrastorage.org/files/fd6/13b/c5b/fd613bc5b9354ddd8856d5ee1a30cfeb.png)
+![](/assets/images/habrastorage/fd613bc5b9354ddd8856d5ee1a30cfeb.png)
 
 The first non-zero element of each row is called *pivot*, and the corresponding columns are called *pivot columns*. In RREF, the pivot elements must be equal to $1$ and all other elements of the pivot column must be equal to $0$. Other non-pivot columns are called *free columns*. 
 
@@ -118,7 +118,7 @@ The same is true for $C(A)$ and $N(A^T)$: all we have to do is to transpose the 
 If two spaces are orthogonal and they together span the entire vector space, they are called *orthogonal complements*. $C(A^T)$ and $N(A)$ are
 orthogonal complements, and the same is true for $C(A)$ and $N(A^T)$. We can illustrate this with a picture: 
 
-![](http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram0.svg)
+![](/assets/images/alexeygrigorev.com/diagram0.svg)
 
 On the left part of the diagram we have the row space $C(A^T)$ and the nullspace $N(A)$. They are orthogonal, meet only in the origin, and they together span the space $\mathbb R^n$. On the right we have $C(A)$ and $N(A^T)$: they are also orthogonal and they together span $\mathbb R^m$.
 

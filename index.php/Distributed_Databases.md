@@ -16,7 +16,7 @@ Logical multi-processor [database](Database) design:
 - Shared disks (easier)
 - Shared nothing (hard: [MapReduce](MapReduce), etc)
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/parallel-arhitectures.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/parallel-arhitectures.png" alt="Image">
 
 ### Shared Nothing Architecture
 - each processing unit (node, process, thread) is independent and self-sufficient

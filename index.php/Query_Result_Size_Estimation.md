@@ -12,7 +12,7 @@ Choosing a [physical operator](Physical_Operators_%28databases%29) for a [Relati
 - note that this data is kept only for base relations, not for sub-results
   - but we need to be able to estimate them for sub-results as well
  |
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/plan-selection-int-res.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-int-res.png" alt="Image">
 - note that these measures depend only on
   - statistics 
   - and [Logical Query Plan](Query_Plan#logical-query-plan) and not on Physical Query Plan (no matter what physical algorithm we apply we will end with exactly same result)

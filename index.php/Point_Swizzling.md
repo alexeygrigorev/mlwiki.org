@@ -14,7 +14,7 @@ Translation table
 - but when we load it into memory, it remains in this form 
 - to convert the physical address to the main memory address we use the same idea as for *map table*:
 - we keep a *translation table* to do that
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/translation-table.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/translation-table.png" alt="Image">
 
 
 When following a pointer,
@@ -33,7 +33,7 @@ So in memory with these techniques a pointer consists of
 
 
 ### Example
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/point-swizzling.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/point-swizzling.png" alt="Image">
 
 - At the beginning both records are on disk 
 - Then we load the first one to memory 
@@ -88,7 +88,7 @@ Possible approaches
   - the swizzled pointer
   - another pointer to the next occurrence of usage of this pointer 
   - together they will form a linked list of all pointer occurrences 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/translation-table-unswizzling.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/translation-table-unswizzling.png" alt="Image">
 
 
 ## See also

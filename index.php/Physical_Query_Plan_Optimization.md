@@ -9,7 +9,7 @@ tags:
 title: Physical Query Plan Optimization
 ---
 ## [Physical Query Plan](Query_Plan#physical-query-plan) Optimization
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/query-processing-3rd.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/query-processing-3rd.png" alt="Image">
 
 Translating SQL to RA expression is the first step in [Query Processing](Query_Processing) Pipeline
 - Input: Optimized Logical [Query plan](Query_Plan) - expression in Extended [Relational Algebra](Relational_Algebra)
@@ -40,7 +40,7 @@ Bottom-up approach:
 Doesn't take into account the properties of the output of an operator
 
 Consider this example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/plan-selection-bad.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-bad.png" alt="Image">
 - suppose optimized sort-merge join is not available - not enough memory
 - so the Greedy algorithm decides to use hash-based join (recall that its output is not sorted)
 - we could've taken slightly more expensive sort-merge join 

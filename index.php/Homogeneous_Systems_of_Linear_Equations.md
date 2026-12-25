@@ -49,7 +49,7 @@ Let's do it:
 \end{bmatrix} = U$
 - it's not really an upper-triangular matrix, but we still can call it $U$
 - this $U$ is in the *echelon form* (or "staircase" form)
-- <img src="http://habrastorage.org/files/fff/873/751/fff8737512334debaf8ae3f1878cd8b3.png" alt="Image">
+- <img src="/assets/images/habrastorage/fff8737512334debaf8ae3f1878cd8b3.png" alt="Image">
 
 
 *rank* $r$ of a matrix is the number of Pivot variables in the echelon form
@@ -59,7 +59,7 @@ During the elimination the nullspace $N(A)$ of $A$ doesn't change
 - so systems $A\mathbf x = \mathbf 0$ and $U \mathbf x = \mathbf 0$ have the same solutions $\mathbf x$
 - the column with pivot variables are called *pivot columns*, there are $r$ of them 
 - the rest of the columns are called *free columns*, there are $n - r$ of them 
-- <img src="http://habrastorage.org/files/fcb/1dc/c9e/fcb1dcc9e07345df9fd4c6624d8038a7.png" alt="Image">
+- <img src="/assets/images/habrastorage/fcb1dcc9e07345df9fd4c6624d8038a7.png" alt="Image">
 
 
 Now let's try to solve this system 
@@ -119,7 +119,7 @@ Suppose we have matrix $A$ that we reduced to $U = \begin{bmatrix}
 0 & 0 & 0 & 0 \\
 \end{bmatrix} = R$
 - $R$ is a *Row Reduced Echelon Form* (RRFR) of $A$ 
-- <img src="http://habrastorage.org/files/d02/b71/666/d02b7166629a482fa5e29591cf5d6baf.png" alt="Image">
+- <img src="/assets/images/habrastorage/d02b7166629a482fa5e29591cf5d6baf.png" alt="Image">
 - note that if we consider only the pivot rows and columns, we see that we have the identity matrix $\begin{bmatrix}
 1 & 0 \\
 0 & 1 \\
@@ -141,10 +141,10 @@ Let's rearrange columns in $R$ so first we have the pivot columns, and then the 
 0 & 0 & 0 & 0 \\
 \end{bmatrix}$
 - now can distinguish the $I$ part (identity) and the $F$ part (free)
-- <img src="http://habrastorage.org/files/13b/2e5/439/13b2e543918546ee99bb2ee4de2b5c9a.png" alt="Image">
+- <img src="/assets/images/habrastorage/13b2e543918546ee99bb2ee4de2b5c9a.png" alt="Image">
 - these $I$ and $F$ appear in the "special" solutions of the $U \mathbf x = \mathbf 0$
 - only $F$ comes with the minus sign:
-- <img src="http://habrastorage.org/files/e62/6bf/0a7/e626bf0a7f1946e2a60df299631aee40.png" alt="Image">
+- <img src="/assets/images/habrastorage/e626bf0a7f1946e2a60df299631aee40.png" alt="Image">
 
 
 Why does it happen?

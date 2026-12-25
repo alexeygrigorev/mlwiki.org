@@ -171,7 +171,7 @@ we approximate each $\mu$ by $\bar{x}$
 
 |    |  OF  |  IF  |  DH  |  C  | + [Summary statistics](Summary_Statistics) (source: table 5.27, [OpenIntro](OpenIntro_Statistics_%28book%29)) ||   Sample size ($n_i$)   |  120  |  154  |  14  |  39 ||   Sample mean ($\bar{x}_i$)   |  0.334  |  0.332  |  0.348  |  0.323 ||   Sample SD ($s_i$)   |  0.029  |  0.037  |  0.036  |  0.045 |
 
-<img src="http://habrastorage.org/files/05a/241/ce5/05a241ce52204838a53ad13554c3372d.png" alt="Image">
+<img src="/assets/images/habrastorage/05a241ce52204838a53ad13554c3372d.png" alt="Image">
 (source: fig 5.28, OpenIntro)
 
 
@@ -193,7 +193,7 @@ Calculate:
 
 P-value
 - $p$-value is 0.115 > 0.05
-- <img src="http://habrastorage.org/files/08a/9f7/d43/08a9f7d43c8c4d94a17e1512b49294f4.png" alt="Image">
+- <img src="/assets/images/habrastorage/08a9f7d43c8c4d94a17e1512b49294f4.png" alt="Image">
 - so we fail to reject $H_0$ at the significance level $\alpha=0.05$
 
 
@@ -206,7 +206,7 @@ Test:
 - $H_0: \mu_A = \mu_B = \mu_C$
 - $H_A:$ scores may vary on average
 
-<img src="http://habrastorage.org/files/b24/e9f/d27/b24e9fd275934951b45bc6114662b2db.png" alt="Image">
+<img src="/assets/images/habrastorage/b24e9fd275934951b45bc6114662b2db.png" alt="Image">
 
 
 |   Group  |  $n$  |  Min.  |  Mean  |  Max.  |  Std  |  $A$  |  58  |  44  |  75.10  |  100  |  13.86867 ||  $B$  |  55  |  38  |  71.96  |  100  |  13.77056 ||  $C$  |  51  |  45  |  78.94  |  100  |  13.12008 |
@@ -267,7 +267,7 @@ Example from [link](http://courses.statistics.com/software/R/R1way.htm)
 The data:
 
 |   Fat1  |  Fat2  |  Fat3  |  Fat4  |  164  |  178  |  175  |  155 ||  172  |  191  |  193  |  166 ||  168  |  197  |  178  |  149 ||  177  |  182  |  171  |  164 ||  156  |  185  |  163  |  170 ||  195  |  177  |  176  |  168 |
-<img src="http://habrastorage.org/files/f46/d8c/e0d/f46d8ce0d0e14e4795e96c2ca69760a1.png" alt="Image">
+<img src="/assets/images/habrastorage/f46d8ce0d0e14e4795e96c2ca69760a1.png" alt="Image">
 
 
 We run ANOVA analysis and get the following:
@@ -316,7 +316,7 @@ p = 1 - pf(F.stat, df1=df.g, df2=df.e)
 p
 ```
 
-<img src="http://habrastorage.org/files/27f/dce/c86/27fdcec86c774679a8146a1ba4147b41.png" alt="Image">
+<img src="/assets/images/habrastorage/27fdcec86c774679a8146a1ba4147b41.png" alt="Image">
 
 ```carbon
 x = seq(0, 6, 0.05)

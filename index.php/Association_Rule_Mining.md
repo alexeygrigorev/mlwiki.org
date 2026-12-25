@@ -29,7 +29,7 @@ Association rules
 ### Motivation
 Consider this example
 - we data with customers and their purchases
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/as-rules-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/as-rules-ex1.png" alt="Image">
 
 
 |     |  pasta  |  t.souse  |  red wine  |  seafood  |  white wine  |  salami  |   1   |  Yes  |  Yes  |  Yes  |    |    |    ||   2   |  Yes  |    |  Yes  |  Yes  |  Yes  |  Yes ||   3   |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  ||   4   |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  ||   5   |    |    |    |  Yes  |  Yes  |    |

@@ -8,7 +8,7 @@ title: Separability
 ## Separability
 The [monotonicity](Monotonicity) is a [Voting Theory](Voting_Theory) principle that characterizes voting methods for choosing the winner. 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/separability.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/vt/separability.png" alt="Image">
 
 The *separability* principle is satisfied if
 - when we split a region $\Omega$ into subregions $B$ and $\Omega - B$ and run the election in both

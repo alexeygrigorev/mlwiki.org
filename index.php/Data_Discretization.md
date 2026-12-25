@@ -14,7 +14,7 @@ Also called *[distance](Distance_Functions) partitioning*
 - want to divide $X = (x_1, ..., x_m)$ into $N$ equal intervals
 - let $A = \min X$ and $B = \max X$
 - width: $W = \cfrac{B - A}{N}$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/discretization-equal-width.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/discretization-equal-width.png" alt="Image">
 - suppose that in one such partition you have all your data
 - you'll lose a lot of information
 - so it's sensible to [Outliers](Outliers)
@@ -26,7 +26,7 @@ Also called *frequency partitioning*
 - with each interval containing approximately same number of samples
 - not sensible to outliers
 - [distribution](Distributions) of values is taken into account
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/discretization-equal-depth.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/discretization-equal-depth.png" alt="Image">
 
 
 ## Entropy-Based Discretization

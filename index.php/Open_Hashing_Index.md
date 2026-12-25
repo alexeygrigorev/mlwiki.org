@@ -11,14 +11,14 @@ title: Open Hashing Index
 Idea: 
 - apply [Open Hashing](Hash_Tables) to [Secondary Storage](Secondary_Storage) to build an [index](Indexing_%28databases%29)
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-idea.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-idea.png" alt="Image">
 
 Given:
 - We have $n$ hashing buckets (each bucket is typically one disk block)
 - a [Hash Function](Hash_Function) $h$ that maps a key $k$ to a bucket: an integers $\in [0 .. n - 1]$
 
 ### Examples
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-example.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-example.png" alt="Image">
 - assume we have 2 records per bucket
 - hash function: $h(a) = 1, h(b) = 2, h(c) = 1, h(d) = 0$
 
@@ -27,7 +27,7 @@ Given:
 Two options 
 - store records themselves in the buckets (clustered index) 
 - store only pointers to actual records (the only option for [secondary index](Secondary_Index)) (unclustered index)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
 - also see (Clustered Index#Clustered_Index))
 
 Do we sort records by key withing buckets
@@ -38,7 +38,7 @@ Do we sort records by key withing buckets
 ## Overflow Blocks
 We allow overflow blocks
 - when we want to insert something, but there's no room in the bucket
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-example-overflow.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-example-overflow.png" alt="Image">
 
 
 ## Operations
@@ -50,11 +50,11 @@ We allow overflow blocks
 
 
 ### Insert
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-example.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-example.png" alt="Image">
 - suppose we want to insert $e, h(e) = 1$
 - but bucket 1 is already full 
 - we create an overflow block and put it there 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-example-overflow.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-example-overflow.png" alt="Image">
 
 Algorithm
 - calculate $h(k)$ to locate bucket $B$ to use

@@ -53,7 +53,7 @@ We need to make sure that all the replicas contain the same data (i.e. they are 
 - Because the architecture relies on the main replica for deciding the order in which multiple append requests are processed, the data is always consistent
 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/DFS.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/DFS.png" alt="Image">
 
 
 ## Worked example

@@ -72,7 +72,7 @@ An *index* is any [secondary memory](Secondary_Storage) data structure that
 Index can be clustered or unclustered
 - When index is clustered it means the records themselves are stored in index, not pointers
 - I.e. a clustered index ensures that all data is stored in some order 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/hash-ways-to-store.png" alt="Image">
 - Usually there is only one clustered index per relation (otherwise the data will be duplicated)
 
 If an index (say, B-Tree) is not clustered, then instead of following each pointer other techniques can be used, such as [Bitmap Heap Scan](Bitmap_Heap_Scan)

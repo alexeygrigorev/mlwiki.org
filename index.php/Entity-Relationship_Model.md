@@ -61,26 +61,26 @@ A *candidate key* of an entity set is a minimal possible super key
 
 ## E-R Diagrams
 ### Basic Notation
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example1.png" alt="Image">
 - rectangles represent entity [sets](Sets) 
   - attributes are listed inside
   - primary key attributes are underlined 
 - diamonds represent relationship sets 
   - a relationship set may have attributes 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example2.png" alt="Image">
 - complex attributes are shown with indent 
 - <code>{}</code> is used to show multivalued attributes 
 - <code>()</code> shows that an attribute is derived
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-3.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example-3.png" alt="Image">
 - directed line shows relationship with cardinality "one"
 - undirected line - cardinality "many"
 - alternatively, we can use cardinality [limits](Limits) 
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-4.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example-4.png" alt="Image">
 - this is called "total participation"
   - indicated by a double line 
   - means: every entity set participates in at least one relationship
@@ -100,7 +100,7 @@ So the primary key of such entities is formed by:
 - the primary key of the strong entity (on which the weak one depends)
 - the discriminator of the weak entity
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-5.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example-5.png" alt="Image">
 - discriminator is underlined with a dashed line
 - identifying relationship is shown with a double diamond
 - in this case the primary key for section is (<code>course_id, sec_id, semester, year</code>)
@@ -115,14 +115,14 @@ Note:
 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-7.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/er-example-7.png" alt="Image">
 
 
 ## Reduction to [Relational](Relational_Databases) Schema
 Entity sets and relationship sets can be expressed as relational schemas
 - attributes of each schema typically correspond to attributes of entities and relationships 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-6.png" alt="Image"> 
+<img src="/assets/images/wiki-figures/ulb/adb/er-example-6.png" alt="Image"> 
 
 Translation
 - strong entity becomes a schema with the same attributes
@@ -150,7 +150,7 @@ Car insurance company
 - each payment is for particular period of time and has a due date and the date when payment is received
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/er-example-8.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/er-example-8.png" alt="Image">
 
 
 

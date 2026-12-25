@@ -19,7 +19,7 @@ A process mining algorithm is a function that
 
 play-in = process discovery 
 - event logs $\to$ workflow model
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/process-discovery.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/process-discovery.png" alt="Image">
 
 
 the *ability to rediscover*
@@ -47,7 +47,7 @@ There are four conflicting criteria
   - it should be as simple as possible
   - too simple $\to$ low fitness
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-criteria.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-criteria.png" alt="Image">
 - The main challenge of [Process Mining](Process_Mining) is that all these criteria are conflicting:
 - It's really hard to simultaneously satisfy all of them
 - this makes Process Mining to be a [Multi-Objective Optimization](Multi-Objective_Optimization) problem
@@ -84,7 +84,7 @@ The simpler the model - the better
 
 ### Examples
 #### The Flower Model
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-flower.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-flower.png" alt="Image">
 - this model in at the one end of spectrum
 - very simple
 - good fitness: every possible trace can be reproduced
@@ -93,7 +93,7 @@ The simpler the model - the better
 
 
 #### The Enumerating Model
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-enum.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-enum.png" alt="Image">
 - another end of the spectrum
 - behavior only seen in the logs: not more, not less
 - good fitness and good precision

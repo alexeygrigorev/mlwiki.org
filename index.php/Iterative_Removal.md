@@ -47,7 +47,7 @@ Recall that a profile $(s^*_1, s^*_2)$ is a Nash Equilibrium if
   - it happened because either 
   - (1) $p_1$ removed $s_1$ (the row was eliminated) or 
   - (2) $p_2$ removed $s_2$ (the column was eliminated)
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/de/gt/dominance-gives-nash.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/gt/dominance-gives-nash.png" alt="Image">
 - (1) suppose $p_1$ removed $s_1$
   - he removed the whole row along with the profile $(s_1, s^*_2)$
   - $\Rightarrow (s_1, s^*_2)$ was dominated by some other strategy profile, say $(s'_1, s^*_2)$

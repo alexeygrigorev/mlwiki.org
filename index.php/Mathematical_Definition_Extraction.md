@@ -56,8 +56,8 @@ The typical pipeline is the following:
 
 For example:
 
-- <img src="http://habrastorage.org/files/025/1f5/4fa/0251f54fa7a248faa6718839ee060b53.png" alt="Image">
-- <img src="http://habrastorage.org/files/99a/bff/9f0/99abff9f0b81438bac258c9c286d9950.png" alt="Image">
+- <img src="/assets/images/habrastorage/0251f54fa7a248faa6718839ee060b53.png" alt="Image">
+- <img src="/assets/images/habrastorage/99abff9f0b81438bac258c9c286d9950.png" alt="Image">
 - add MLP flow
 
 

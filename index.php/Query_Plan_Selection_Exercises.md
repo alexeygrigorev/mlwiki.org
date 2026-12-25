@@ -59,7 +59,7 @@ F
 \big]
 $
 - logical query plan:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/plan-selection-ex-lqp.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-ex-lqp.png" alt="Image">
 
 
 ### Solution Plan
@@ -129,7 +129,7 @@ ways to get the result
 
 ### [Join Ordering](Join_Ordering)
 Result so far:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/plan-selection-ex-cost1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-ex-cost1.png" alt="Image">
 - now need to determine in what order we will execute the joins
 
 Pair-wise comparison:
@@ -198,7 +198,7 @@ Last join: $(s_E \Join F) \Join s_D$
 The last projection also can be done on the fly - without materializing anything
 
 ### Result
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/plan-selection-ex-pqp.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-ex-pqp.png" alt="Image">
 - note that we did not materialize anything:
 - everything was done on the fly
 

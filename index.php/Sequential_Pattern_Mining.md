@@ -54,7 +54,7 @@ Sequence containment:
 Example:
 - $\langle (a)(bc)(d)(c) \rangle \sqsubseteq \langle (a)(abc)(ac)(d)(cf) \rangle$
 - $\langle (a)(b)(cd)(c) \rangle \not \sqsubseteq \langle (a)(abc)(ac)(d)(cf) \rangle$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/seq-containment.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/seq-containment.png" alt="Image">
 
 
 ## Sequential Pattern Mining
@@ -91,7 +91,7 @@ Which of the following patterns are frequent?
 Frequency is an anti-monotonic property of a [Lattice](Lattice)
 - it's sometimes called "[Apriori](Apriori) Property"
 - it forms the down-wards closure
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/downward-closure.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/downward-closure.png" alt="Image">
 
 
 Downwards Closure property

@@ -9,7 +9,7 @@ title: Exponential
 ## Exponential Functions
 - $e^x$, or $\exp x$ is the exponential function
 - Logarithm is inverse of exponent
-- https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/exp-log.png
+- /assets/images/wiki-figures/crs/calc/exp-log.png
 
 Base
 - "Natural" base is $e = 2.718281828...$, where $e$ is the Euler's Number

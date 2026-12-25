@@ -68,10 +68,10 @@ Triggers are usually a part of transaction
 Levels of granularity
 - statement-level
   - executed once per statement 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-statement-level.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/ad-statement-level.png" alt="Image">
 - row-level (or tuple-level)
   - a rule is triggered line-by-line
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-granularity.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/ad-granularity.png" alt="Image">
 
 Triggering types:
 - Before triggers
@@ -88,7 +88,7 @@ Execution mode:
 - deferred 
   - all triggered rules are put in a conflict set 
   - once a transaction finishes, the triggers are executed 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-deferred-ex.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/adb/ad-deferred-ex.png" alt="Image">
 - immediate 
   - just after the modification
 
@@ -111,11 +111,11 @@ Rule processing algorithm
 - the modification may trigger another rules 
   - then the execution of the current statement is suspended
   - the maximum number of active triggers in a chain is 32
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-execution-oracle.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/ad-execution-oracle.png" alt="Image">
 
 Partial rollback
 - it's possible to rollback only one statement instead of the whole transaction 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-perstatement-rollback.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/adb/ad-perstatement-rollback.png" alt="Image">
 
 
 ## MS SQL Server Triggers
@@ -144,7 +144,7 @@ Special tables that can be used inside triggers:
 ### Examples
 #### Example 1
 consider the following schema:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-example-schema.png" alt="Image"> 
+- <img src="/assets/images/wiki-figures/ulb/adb/ad-example-schema.png" alt="Image"> 
 
 Constraint:
 - PhD Students must work in the same laboratory as their supervisors
@@ -206,7 +206,7 @@ Event (d)
 
 
 #### Example 2
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/adb/ad-example-schema-2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/adb/ad-example-schema-2.png" alt="Image">
 
 ; The age of employees must be greater than 18
 - this can be done with <code>CHECK</code> constraint

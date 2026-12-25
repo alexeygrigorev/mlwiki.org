@@ -18,7 +18,7 @@ Example:
 - suppose you want to buy a flat 
 - there are 2 criteria: cost and comfort
 - you want to minimize the cost and maximize the comfort 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/moo-illustration.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/moo-illustration.png" alt="Image">
 - note that you cannot say that $d$ is better than $b$ or better than $a$ 
 - but $c$ is clearly [dominated](Dominance) by $b$: it's as comfortable as $c$, but cheaper
 - the set of the best alternatives is called the *Pareto-optimal* set of alternatives

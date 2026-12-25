@@ -76,7 +76,7 @@ class *ClockEntry*
 
 
 ## Example
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/vector-clock-ex.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/vector-clock-ex.png" alt="Image">
 
 Suppose we have 3 servers: $S_x$, $S_y$, $S_z$
 1. a client writes $D_1$ at $S_x$: $D_1([S_x, 1])$

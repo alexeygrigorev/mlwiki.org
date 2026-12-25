@@ -74,7 +74,7 @@ Now all of a sudden $a$ becomes better
 With weighted sum not all the solutions can be found
 - With weighted sum approach we cannot find all the efficient solutions just by maximizing the sum
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/weighted-sum-non-convex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/weighted-sum-non-convex.png" alt="Image">
 - (a) this solution can be found: this frontier is convex
 - (b) cannot be found: only the convex part is discovered
 

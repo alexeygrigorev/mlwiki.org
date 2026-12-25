@@ -55,7 +55,7 @@ For two classes:
 Entropy is maximal when $p_1 = p_2 = 0.5$
 - when $p_1 = 0$ and $p_2 = 1$ (or vise versa), there's no entropy
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/entropy.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/entropy.png" alt="Image">
 
 
 ### Splitting
@@ -73,7 +73,7 @@ $I(S, \alpha) = I(S) - E[I(\{S_1, S_2\})] = I(S) - p_1 \cdot I(S_1) - p_2 \cdot 
 What is the best  $\alpha$:
 - we want to select a boundary $\alpha$ that maximizes the information gain 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/discretization-entropy.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/discretization-entropy.png" alt="Image">
 
 
 So for all possible values of $\alpha$
@@ -98,7 +98,7 @@ This is important measure for splitting in [Decision Trees](Decision_Tree_%28Dat
 Suppose we have a data set of customers
 - class $C_1$ - drinks milk and $C_2$ - doesn't drink
 - what's the best boundary to split the age variable? 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/discretization-entropy-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/discretization-entropy-ex.png" alt="Image">
 
 
 ## Advantages and limitations

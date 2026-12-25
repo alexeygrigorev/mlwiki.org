@@ -21,7 +21,7 @@ Example:
 - cost of utilization: $I_1: 2, I_2: 1$
 - capacities of $I_1$ and $I_2$ are 150
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/waste-utilization.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/moo/waste-utilization.png" alt="Image">
 
 Define the following variables:
 - $XI_1, XI_2$ - garbage sent from $X$ to $I_1$ and $I_2$ respectively
@@ -45,17 +45,17 @@ So we have the following objectives:
 
 We evaluate all feasible solutions against $z_1$ and $z_2$
 - and get something similar to this 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/waste-utilization-solutions.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/waste-utilization-solutions.png" alt="Image">
 - the Pareto-optimal solutions [dominate](Dominance) all other feasible solutions
 
 
 How to select the best one?
 - Weighed Sum
   - will select only 4 solutions, the rest is ignored
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/waste-utilization-solutions-weighted-sum.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/moo/waste-utilization-solutions-weighted-sum.png" alt="Image">
 - Ideal Point
   - we find the closest point to the ideal
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/ideal-point.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/moo/ideal-point.png" alt="Image">
 
 
 ## Links

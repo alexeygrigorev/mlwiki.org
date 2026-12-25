@@ -29,7 +29,7 @@ digraph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/5f9/02c/cbd/5f902ccbdb4243f0b8ded50791a67159.png" alt="Image">
+<img src="/assets/images/habrastorage/5f902ccbdb4243f0b8ded50791a67159.png" alt="Image">
 
 
 ## Nodes Alignment
@@ -58,7 +58,7 @@ digraph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/2b5/6cf/d24/2b56cfd24a924d05b6e4d823971535cd.png" alt="Image">
+<img src="/assets/images/habrastorage/2b56cfd24a924d05b6e4d823971535cd.png" alt="Image">
 
 
 ## Red Color and Alignment
@@ -87,7 +87,7 @@ digraph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/aa7/b07/5fe/aa7b075fe4984ae7af0640a62e52f285.png" alt="Image">
+<img src="/assets/images/habrastorage/aa7b075fe4984ae7af0640a62e52f285.png" alt="Image">
 
 
 ## Clusters
@@ -118,7 +118,7 @@ digraph G1 {
 }
 ```
 
-<img src="http://habrastorage.org/files/719/a01/946/719a019467fa4637b85191631e22abe4.png" alt="Image">
+<img src="/assets/images/habrastorage/719a019467fa4637b85191631e22abe4.png" alt="Image">
 
 
 ## Records
@@ -147,7 +147,7 @@ digraph G1 {
 }
 ```
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/not-allowed-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/not-allowed-1.png" alt="Image">
 
 ```
 digraph G2 {
@@ -174,7 +174,7 @@ digraph G2 {
 }
 ```
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/not-allowed-2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/not-allowed-2.png" alt="Image">
 
 ## Candy Storage (neato)
 ```
@@ -201,7 +201,7 @@ digraph G {
 ```
 
 
-<img src="http://habrastorage.org/files/69c/8b7/2b4/69c8b72b47f540399701f3a4ed6b6b9f.png" alt="Image">
+<img src="/assets/images/habrastorage/69c8b72b47f540399701f3a4ed6b6b9f.png" alt="Image">
 
 
 ## [Reachability Graph](Reachability_Graph)
@@ -241,4 +241,4 @@ digraph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/904/16d/d88/90416dd883c54d8c8412b31da4fe7274.png" alt="Image">
+<img src="/assets/images/habrastorage/90416dd883c54d8c8412b31da4fe7274.png" alt="Image">

@@ -23,11 +23,11 @@ An university thinks whether to hold a company to promote their football team
 We can create a simple lottery that describes the process:
 - $W$ - win, $p(W) = 0.6$
 - $L$ - lose, $p(L) = 1 - 0.6 = 0.4$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex1-simple-lot1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex1-simple-lot1.png" alt="Image">
 
 Now we need to compare this lottery with another one:
 - no campaign, no losses
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex1-simple-lot2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex1-simple-lot2.png" alt="Image">
 
 How we compare these two lotteries?
 - with [Expected Values for Lotteries](Expected_Values_for_Lotteries)
@@ -52,7 +52,7 @@ Oracle
 
 
 So we get this perfect information [tree](Tree)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex1-decision-tree1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex1-decision-tree1.png" alt="Image">
 
 Now we can calculate the expected gain from having the perfect information:
 - $E(PI) = 0.6 \cdot 1 \cdot 3 + 0.6 \cdot 1 \cdot (-2) +  0.4 \cdot 0 \cdot 0 + 0.4 \cdot 1 \cdot 0$
@@ -75,7 +75,7 @@ Model:
   - but we can calculate them 
 
 Here's our [decision tree](Decision_Tree):
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex1-decision-tree2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex1-decision-tree2.png" alt="Image">
 - need to calculate the probabilities 
 
 Calculating the probabilities
@@ -98,7 +98,7 @@ Calculating the probabilities
 
 
 Now we can compute the expected value:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex1-decision-tree3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex1-decision-tree3.png" alt="Image">
 - $E(C) = 3 \cdot 0.8491 - 2 \cdot 0.1509 = 2.2455$
 - $E(G) = 0.53 \cdot 2.2455 = 1.1901$
 - so this is the expected outcome if we pay the guru
@@ -182,7 +182,7 @@ We want to minimize it, so
 
 
 ### Perfect Information
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex2-decision-tree1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/ru/ex2-decision-tree1.png" alt="Image">
 
 Suppose we have the perfect information
 - so if we know that $G$ happens, we choose $M$ 
@@ -215,7 +215,7 @@ We create a decision tree based on that
 - note that if report is good, then the best is to take $M$ (it dominates all the other alternatives)
 - the same for bad: $E$ dominates all the other
 - therefore we need to include only there alternatives 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/ex2-decision-tree2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/ex2-decision-tree2.png" alt="Image">
 
 
 Now we can calculate the expected value when hiring a consultant

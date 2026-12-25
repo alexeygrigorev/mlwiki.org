@@ -11,13 +11,13 @@ This is [Hash-Based](Hash_Function) [Multi-Dimensional](Multi-Dimensional_Indexe
 
 ## Main Idea
 In each dimension, using *Grid Lines*, we divide our key space into *stripes*
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/grid-files-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/grid-files-ex1.png" alt="Image">
 - lines divide the space into subspaces that are large enough to store *one block*
 - if needed, overflow blocks may be used 
 
 ### Representation
 Each stripe points to some block on [disk](Secondary_Storage)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/grid-files-repr.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/grid-files-repr.png" alt="Image">
 - note that we have two empty buckets there, and don't have any pointers to actual blocks
 - may allow for overflow blocks
 
@@ -40,9 +40,9 @@ Splitting
 - causes additional problems:
 - content of blocks is linked across dimensions
 - so adding a grid line will split all the buckets along this line
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/grid-files-split.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/grid-files-split.png" alt="Image">
 - for $n$ dimensions we may choose which dimension to split
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/grid-files-split-ndim.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/grid-files-split-ndim.png" alt="Image">
 
 ### Delete
 - Find the corresponding bucket

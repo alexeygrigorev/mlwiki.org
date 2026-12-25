@@ -8,7 +8,7 @@ title: Fundamental Theorem of Linear Algebra
 
 ## Fundamental Theorem of Linear Algebra
 
-<a href="http://www-math.mit.edu/~gs/">![](http://habrastorage.org/files/a2b/4d7/a13/a2b4d7a131ab4a58a4b3dcae1b0a930a.jpg)</a>
+<a href="http://www-math.mit.edu/~gs/">![](/assets/images/habrastorage/a2b4d7a131ab4a58a4b3dcae1b0a930a.jpg)</a>
 
 This is a series of articles devoted to Gilbert Strang's Paper "The fundamental theorem of linear algebra." published by American Mathematical Monthly in 1993 ([pdf](http://www.engineering.iastate.edu/~julied/classes/CE570/Notes/strangpaper.pdf)).
 

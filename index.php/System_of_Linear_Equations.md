@@ -81,7 +81,7 @@ We have two lines:
 - $2x - y = 0$, $-x + 2y = 3$
 - plot them, and the point where they cross is the solution $\mathbf{x}$ 
 
-<img src="http://habrastorage.org/files/124/fc0/33a/124fc033acc3431f92e7749f19484e6e.png" alt="Image">
+<img src="/assets/images/habrastorage/124fc033acc3431f92e7749f19484e6e.png" alt="Image">
 
 The solution is $[x, y]^T = [1, 2]^T$
 
@@ -115,7 +115,7 @@ We need to combine first two vectors $v = \begin{bmatrix}
 
 I.e. we want to find a Linear Combination of these columns.
 - From the vector picture we know that the solution is $[1, 2]^T$, so let's take 
-- <img src="http://habrastorage.org/files/b17/368/e5e/b17368e5e7774f8ca58e054c7b98183e.png" alt="Image">
+- <img src="/assets/images/habrastorage/b17368e5e7774f8ca58e054c7b98183e.png" alt="Image">
 - so we take 1 of vector $\mathbf u$ and 2 of vector $\mathbf v$ and end up at exactly $\mathbf b$
  |
 
@@ -215,7 +215,7 @@ Full rank = $r$ is as big as it can be
 - so full column rank matrix = $r = n$
 - there's a pivot in every column, $n$ pivots $\Rightarrow$ no free variables
 
-<img src="http://habrastorage.org/files/765/fc6/d10/765fc6d1001040cd977ae72c239a1430.png" alt="Image">
+<img src="/assets/images/habrastorage/765fc6d1001040cd977ae72c239a1430.png" alt="Image">
 
 
 Nullspace $N(A)$?
@@ -233,7 +233,7 @@ Solution to $A \mathbf x = \mathbf b$:
 - so every row has a pivot, but only $r$ columns have pivots, the remaining $n - r$ don't
 - so there are $r$ pivot columns, and $n - r$ free columns
 
-<img src="http://habrastorage.org/files/67d/5e5/d6f/67d5e5d6f8424d0ebd2ec310c4ed8ef4.png" alt="Image">
+<img src="/assets/images/habrastorage/67d5e5d6f8424d0ebd2ec310c4ed8ef4.png" alt="Image">
 
 
 for which $\mathbf b$ we can solve $A \mathbf x = \mathbf b$?
@@ -247,7 +247,7 @@ for which $\mathbf b$ we can solve $A \mathbf x = \mathbf b$?
 
 
 ### $r < m$ and $r < n$
-<img src="http://habrastorage.org/files/d2a/f16/064/d2af160643b24017846c05381c600fe6.png" alt="Image">
+<img src="/assets/images/habrastorage/d2af160643b24017846c05381c600fe6.png" alt="Image">
 
 - $A \mathbf x = \mathbf 0$ always have a solution - there's always something in the Nullspace $N(A)$ of $A$ apart from the zero-vector
 - reason: there are always free variables and we can assign any non-zero values to them and solve the homogeneous system

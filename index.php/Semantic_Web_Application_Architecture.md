@@ -42,7 +42,7 @@ Closely related to [#RDF Store](#rdf-store)
 - SPARQL is not only a query language, but also a protocol
 - so a query engine can be a web service 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-app.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-app.png" alt="Image">
 
 
 

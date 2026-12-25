@@ -38,7 +38,7 @@ Example
 - it includes the true value $\mu=10$
 
 
-<img src="http://habrastorage.org/files/a76/ac7/b68/a76ac7b689e64323af65a6d4d0df5f9c.png" alt="Image">
+<img src="/assets/images/habrastorage/a76ac7b689e64323af65a6d4d0df5f9c.png" alt="Image">
 
 <details>
 <summary>R code</summary>
@@ -87,7 +87,7 @@ A confidence interval consists of two parts
 "95% confident" means that if we took many many samples from the SD and build a CI from each, then about 95% of these CIs should contain the actual parameter being estimated (e.g. $p$ for binom, $\mu$ for mean)
 
 
-<img src="http://habrastorage.org/files/2ab/3aa/77c/2ab3aa77ce294aa691b07d98778052f1.png" alt="Image">
+<img src="/assets/images/habrastorage/2ab3aa77ce294aa691b07d98778052f1.png" alt="Image">
 
 So we see indeed that sometimes the CI doesn't include the true value
 but we're 95% confident that a CI calculated from one sample will include it 

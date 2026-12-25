@@ -15,7 +15,7 @@ Given:
   - maximize expected return (average of past returns)
   - minimize risk ([variance](Variance))
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/portfolio-mgmt.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/moo/portfolio-mgmt.png" alt="Image">
 
 We see that the solutions showed with a red line are the best alternatives:
 - they are called the pareto-optimal set of alternatives

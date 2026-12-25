@@ -11,7 +11,7 @@ title: Kernel Linear Regression
 
 First of all, a usual Least Squares Linear Regression tries to fit a straight line to the set of data points in such a way that the sum of squared errors is minimal. 
 
-![enter image description here](http://i.stack.imgur.com/cj8j6.png)
+![enter image description here](/assets/images/i.stack.imgur.com/cj8j6.png)
 
 We parametrize the best fit line with $\mathbb w$ and for each data point $(\mathbf x_i, y_i)$ we want $\mathbf w^T \mathbf x_i \approx y_i$. Let $e_i = y_i - \mathbf w^T \mathbf x_i$ be the error - the distance between predicted and true values. So our goal is to minimize the sum of squared errors $\sum e_i^2 =  \| \mathbf e \|^2 = \| X \mathbf w - \mathbf y \|^2$ where $X = \begin{bmatrix}
 — \mathbf x_1 \,— \\ 
@@ -28,7 +28,7 @@ For a new unseen data point $\mathbf x$ we predict its target value $\hat y$ as 
 
 What if we have outliers? 
 
-![enter image description here](http://i.stack.imgur.com/wMEaT.png)
+![enter image description here](/assets/images/i.stack.imgur.com/wMEaT.png)
 
 They can change the best fit line drastically. One of the solution to this problem is to restrict weights $\mathbf w$ - to use $L_2$-regularization, also known as "weight decay". The objective now becomes $J(\mathbf w ; \lambda) = \| Xw - y \|^2 + \lambda \, \| w \|^2$, with $\lambda$ being the regularization parameter. If we go through the math, you'll obtain the following solution: $\mathbf w = (X^T X +  \lambda \, I )^{-1} X^T y$. It's very similar to the usual linear regression, but here we subtract $\lambda$ from the diagonal elements of $X^T X$
 

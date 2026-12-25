@@ -53,7 +53,7 @@ To model this in [Petri Nets](Petri_Nets), [PNEditor](http://www.pneditor.org/) 
 
 Obtained model:
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-housing-agency.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-housing-agency.png" alt="Image">
 
 Bad sides of the model:
 - lack of parallelism
@@ -62,19 +62,19 @@ Bad sides of the model:
 
 ## [YAWL](Workflow_Language_(YAWL)) Model
 The main flow:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-housing-agency1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-housing-agency1.png" alt="Image">
 - there are 2 [Cancellation Regions](Cancellation_Regions)
 - note that for "initiate eviction process" this activity is also included to the cancellation regions of itself (for the reasons described in Cancellation Regions)
 
 
 Initiate Renting flow:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-housing-agency3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-housing-agency3.png" alt="Image">
 
 Check Payment flow
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-housing-agency4.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-housing-agency4.png" alt="Image">
 
 Annual Check flow:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-housing-agency2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-housing-agency2.png" alt="Image">
 
 In this model:
 - the issue with the lack of parallelism was fixed
@@ -86,14 +86,14 @@ Using the [$\alpha^+$ algorithm](Alpha_Algorithm)
 
 Steps
 - first of all, the transitions were renamed to letters
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-housing-agency-ren.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-housing-agency-ren.png" alt="Image">
 - to obtain the possible sequences  we construct the following [graph](Graph):
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-housing-agency-firing.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-housing-agency-firing.png" alt="Image">
 - then we execute [Breadth-First Search](Breadth-First_Search) restricting the traversal of each node to 2 visits
 - and get a log with the following possible firing sequences: http://pastebin.com/kSyhR9uK
 - then the $\alpha^+$ algorithm is applied to these sequences using [EMiT](http://www.processmining.org/discontinued/emit) 
 - and the following workflow net is rediscovered:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-housing-agency-redisc.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-housing-agency-redisc.png" alt="Image">
 
 
 

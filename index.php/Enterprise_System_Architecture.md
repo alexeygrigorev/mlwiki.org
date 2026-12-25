@@ -11,7 +11,7 @@ This is a motivation why workflow management systems are needed
 
 ## Evolution of Integration
 ### No Integration
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/esa-no-integration.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/esa-no-integration.png" alt="Image">
 
 There are 3 systems:
 - HR: human resources 
@@ -28,7 +28,7 @@ No integration:
 ### Central ERP System
 This is also called 2-tier client-server architecture 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/esa-central-erp.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/esa-central-erp.png" alt="Image">
 - there's a central ERP system that explicitly integrates all the data into one source 
 - but there are performance issues
 - and what if the ERP server goes down?
@@ -38,12 +38,12 @@ This is also called 2-tier client-server architecture
 There are several ways to integrate different application
 
 #### Point-To-Point
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/esa-central-p2p.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/esa-central-p2p.png" alt="Image">
 - every system communicated with all other systems 
 - $N^2$ connections for $N$ systems - a lot
  |
 #### Message-Oriented Middleware
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/esa-mom.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/esa-mom.png" alt="Image">
 - each client connects to the Integration Application 
 - IA dispatches the messages to the receivers 
 - this approach takes away the burden of implementing all the connectors
@@ -52,7 +52,7 @@ There are several ways to integrate different application
 
 
 #### Application Integration
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/esa-central-hub.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/esa-central-hub.png" alt="Image">
 - now there's a hub: a centralized integration middleware: it orchestrates the flow
 - the hub acts as a message broker: it defines the rules for communication and transformation
 - system no longer need to know about each other 

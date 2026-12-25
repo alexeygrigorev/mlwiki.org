@@ -19,9 +19,9 @@ In [Multi-Objective Optimization](Multi-Objective_Optimization) and [Multi-Crite
 
 
 Consider this example: 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/knapsack.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/knapsack.png" alt="Image">
   - the two alternatives along the blue line form the pareto-optimal set 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/moo-illustration.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/moo-illustration.png" alt="Image">
   - the solutions in blue circles also form the pareto-optimal set
 
 Dominance
@@ -38,7 +38,7 @@ Dominance
 This is not always good. Consider this example
 - you're looking for an apartment to rent 
 - you consider price and [distance](Distance_Functions) to work (want to minimize both)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/moo/dominance-bad-case.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/moo/dominance-bad-case.png" alt="Image">
 - in this case $c$ is dominated by $a$ and $b$: 
   - $b$ is very cheap, $a$ is very close
   - $c$ is a good compromise, but it's dominated

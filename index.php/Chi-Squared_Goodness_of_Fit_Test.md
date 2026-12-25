@@ -61,7 +61,7 @@ Test [statistics](Statistics)
 - typically need only upper-tail values 
 - because the larger values correspond to stronger evidence against $H_0$
 
-<img src="http://habrastorage.org/files/3d7/3c4/567/3d73c4567229481585119a0829fd4165.png" alt="Image">
+<img src="/assets/images/habrastorage/3d73c4567229481585119a0829fd4165.png" alt="Image">
 
 
 ### Conditions
@@ -100,7 +100,7 @@ Test:
 
 Calculation:
 - $X^2 = \cfrac{(205 - 198)^2}{198} +  \cfrac{(26 - 19.25)^2}{19.25} +  \cfrac{(25 - 33)^2}{33} +  \cfrac{(19 - 24.75)^2}{24.75} \approx 5.8$ 
-- <img src="http://habrastorage.org/files/be8/8a1/b89/be88a1b895de4380963547530e9c6899.png" alt="Image">
+- <img src="/assets/images/habrastorage/be88a1b895de4380963547530e9c6899.png" alt="Image">
 - $p$-values is quite big: 0.11 - so we can't reject $H_0$
 
 
@@ -142,7 +142,7 @@ Idea
 
 |   Days  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |  7+  |   Expected   |  540.5  |  270.25  |  135.13  |  67.56  |  33.78  |  16.89  |  8.45  |  7.39 ||   Actual |  |  450.0  |  298.00  |  150.00  |  85.00  |  53.00  |  22.00  |  13.00  |  10.00 |
 
-<img src="http://habrastorage.org/files/6a9/7b6/ace/6a97b6acefca4480a96660a7dd0ac6f4.png" alt="Image">
+<img src="/assets/images/habrastorage/6a97b6acefca4480a96660a7dd0ac6f4.png" alt="Image">
 
 
 Test:
@@ -158,7 +158,7 @@ Calculations:
 - so we reject $H_0$ and conclude that the market days are not independent from each other
 
 
-<img src="http://habrastorage.org/files/bb9/c3c/ba9/bb9c3cba91844b3facdf9e0d37e35bc2.png" alt="Image">
+<img src="/assets/images/habrastorage/bb9c3cba91844b3facdf9e0d37e35bc2.png" alt="Image">
 
 
 <details>

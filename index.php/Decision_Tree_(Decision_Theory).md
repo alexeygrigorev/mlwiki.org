@@ -25,7 +25,7 @@ A *simple lottery* $l$ on $X$ is
 
 
 Visual representation:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/simple-lottery.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/simple-lottery.png" alt="Image">
 
 
 ### Set of Lotteries

@@ -83,7 +83,7 @@ So, Answer set evaluation:
   - execute $q_i$ against the ABox
   - (simply evaluating $q$ will give us an incomplete result)
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rewriting.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/sw/rewriting.png" alt="Image">
 
 
 #### Example
@@ -154,7 +154,7 @@ Reference:
 
 
 ## ODBA Architecture
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/semantic-web-data-access.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/sw/semantic-web-data-access.png" alt="Image">
 
 There are 3 main components
 - Ontology - unified conceptual view of managed information
@@ -204,7 +204,7 @@ ONTOP: http://ontop.inf.unibz.it
 ONTOP:
 - Translates SPARQL to SQL
 - Can work as a SPARQL endpoint
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/ontop.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/ontop.png" alt="Image">
 - Quest [link](http://ontop.inf.unibz.it/?page_id=7) is a component that does the translation
 
 

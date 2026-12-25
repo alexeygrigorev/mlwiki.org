@@ -13,7 +13,7 @@ The *scheduler* determines the order of execution of these requests
 - Given some transactions,  
 - Find a [conflict-serializable schedule](Serializable_Schedule) to execute them
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/transaction-manager.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/transaction-manager.png" alt="Image">
 
 Problem:
 - Read/Write requests arrive continuously and the scheduler never knows the whole transaction

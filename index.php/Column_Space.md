@@ -14,14 +14,14 @@ A column space $C(A)$ of a [matrix](Matrix) $A$ is a subspace formed by columns 
 Let $A$ be $m \times n$ matrix:
 - $A = \left[ \mathop{a_1}\limits_| ^| \, \mathop{a_2}\limits_|^| \ \cdots \  \mathop{a_n}\limits_|^| \right]$
 - the columns of $A$ form a subspace - a hyperplane through the origin 
-- <img src="http://habrastorage.org/files/577/050/70e/57705070eeef45ee91d525a65ba2ea75.png" alt="Image">
+- <img src="/assets/images/habrastorage/57705070eeef45ee91d525a65ba2ea75.png" alt="Image">
 - $C(A)$ is in $\mathbb R^r$ space where $r \leqslant n$ is the $A$'s Rank 
 - so the dimensionality is at most the number of columns, and at least the rank of the matrix 
 
 
 It's a subspace:
 - if we take any vectors from $C(A)$, the linear combination will still be $C(A)$ (by definition)
-- <img src="http://habrastorage.org/files/f51/d03/568/f51d03568a64453d91ca9e198318de93.png" alt="Image">
+- <img src="/assets/images/habrastorage/f51d03568a64453d91ca9e198318de93.png" alt="Image">
 
 
 ### Example
@@ -38,7 +38,7 @@ Subspace from columns - $C(A)$ - the [Column Space](Column_Space) of $A$:
 - it also must include all linear [combinations](Combinations) of these columns
 - these linear combinations of two vectors form a plane - a subspace $\mathbb R^2$ in the space $\mathbb R^3$
 - since we include all possible combinations, we're guaranteed to have a subspace 
-- <img src="http://habrastorage.org/files/cf5/432/f56/cf5432f561ec4f14888e8b376c5f438b.png" alt="Image">
+- <img src="/assets/images/habrastorage/cf5432f561ec4f14888e8b376c5f438b.png" alt="Image">
 - $v_1$ and $v_2$ are 1st and 2nd columns of $A$ - they form a plane through the origin
 
 

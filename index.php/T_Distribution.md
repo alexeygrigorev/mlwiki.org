@@ -26,7 +26,7 @@ Origin (and usage):
 - for large $\text{df}$ ($\geqslant 100$) $t$-dist closely follows $N(0,1)$
 - but even for $\text{df} \geqslant 30$ it's already almost indistinguishable
 
-<img src="http://habrastorage.org/files/2d3/6f1/963/2d36f1963cc54cd5be3534c691f68c1c.gif" alt="Image">
+<img src="/assets/images/habrastorage/2d36f1963cc54cd5be3534c691f68c1c.gif" alt="Image">
 
 - for $t$ tails are thicker 
   - so observations are more likely to fall beyond 2$\sigma$ from the mean (than under $N(0,1)$)
@@ -34,7 +34,7 @@ Origin (and usage):
   - the thick tails are exactly the correction to deal with poorly estimated [Standard Error](Standard_Error)
 
 
-<img src="http://habrastorage.org/files/502/05d/b61/50205db619254cd9a7eded5d7579cabe.png" alt="Image">
+<img src="/assets/images/habrastorage/50205db619254cd9a7eded5d7579cabe.png" alt="Image">
 - here, $\text{df}$ is the lowest, and it approaches the normal curse as $\text{df}$ grows
 
 <details><summary>R code to produce the figure</summary>

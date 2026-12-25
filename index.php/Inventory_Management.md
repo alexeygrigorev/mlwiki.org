@@ -12,7 +12,7 @@ The idea behind all these Inventory Management models is to
 
 ### Wilson Model (EOQ Model)
 EOQ = Economic Order Quantity model
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-basic-eoq.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/im/em-basic-eoq.png" alt="Image">
 - This is the simplest model
   - we start with some level of stock
   - every day the stock decreases at the same number $\lambda$ (the *demand* is constant)
@@ -23,7 +23,7 @@ EOQ = Economic Order Quantity model
 - we need to find the optimal solution: variables $n$
   - if $n$ is big, we'll have one strategy (a)
   - if $n$ is small, we'll have another (b)
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-basic-eoq-var.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/im/em-basic-eoq-var.png" alt="Image">
 - parameters of the model:
   - $c_f$ - fixed cost of ordering (and delivering) goods 
   - $c_s$ - storage cost per day per item 
@@ -39,7 +39,7 @@ Costs:
 - *daily storage cost*: how much we pay on average *per day* for keeping items
   - this is the total # of items we store divided by $T$
   - total # of items is the square of our triangle 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-basic-eoq-dailycos.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/im/em-basic-eoq-dailycos.png" alt="Image">
   - $\text{dsc}(n) = \underbrace{\{\color{red}\{S_{\triangle}\}\} \cdot \cfrac{1}{T}}_\text{avg items per day} \cdot c_s$
   - $\text{dsc}(n) = \{\color{red}\{\cfrac{n \cdot T}{2}\}\} \cdot \cfrac{1}{T} \cdot c_s = \cfrac{n}{2} \cdot c_s$
 - total cost:
@@ -56,7 +56,7 @@ Costs:
 
 ### EOQ with Gradual Replenishment
 Now consider a model where stock is not replenished immediately:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-grad.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/im/em-grad.png" alt="Image">
 - new parameters:
   - $V$ - speed of filling the stock, items per day ($V > \lambda$)
   - so the order is fulfilled in $\cfrac{n}{V}$ days
@@ -76,7 +76,7 @@ Calculations
 - *daily storage cost*
   - this is the total # of items we store divided by $T$
   - total # of items is the square of our triangle 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-basic-stcost.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/im/em-basic-stcost.png" alt="Image">
   - the peak is $n - \cfrac{n}{V} \cdot \lambda = n \cdot \cfrac{V - \lambda}{V}$
   - $S_{\triangle} = T \cdot \cfrac{V - \lambda}{V} \cdot {n}{2}$
   - $\text{dsc}(n) = c_s \cdot \cfrac{S_{\triangle}}{T} = c_s \cdot \cfrac{V - \lambda}{V} \cdot \cfrac{n}{2}$
@@ -95,7 +95,7 @@ Optimization
 
 ### EOQ with Planned Storage
 Suppose now there's a delay with refilling: $T_s$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-plst.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/im/em-plst.png" alt="Image">
   - refill itself happens immediately, but there's some delay before it can happen 
   - so customers come and say that "we will buy these items when you have them" 
   - which is why the number of items can go down 0 - they are still sold
@@ -122,7 +122,7 @@ Calculations
   - the same as before
   - $\text{doc}(n) = \cfrac{c_f}{T} = c_f \cdot \cfrac{\lambda}{n}$
 - *daily storage cost*
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/im/em-plst-sim-triangles.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/im/em-plst-sim-triangles.png" alt="Image">
   - the store items only during $T_s$, when we at $T_p$ there's nothing to store
   - $S_{\color{blue}{\blacktriangle}} = \cfrac{(n - p) \cdot T_s}{2}$ 
   - $\text{dsc}(n, p) = S_{\color{blue}{\blacktriangle}} \cdot \cfrac{1}{T}$

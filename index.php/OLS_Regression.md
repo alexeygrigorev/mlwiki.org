@@ -112,7 +112,7 @@ w_0 \\ w_1
 - thus the best line is $h(t) = w_0 + w_1 t = 2/3 + 1/2 t$
 
 
-<img src="http://habrastorage.org/files/ae0/b63/5a2/ae0b635a2e81493bb363d898b0e6369c.png" alt="Image">
+<img src="/assets/images/habrastorage/ae0b635a2e81493bb363d898b0e6369c.png" alt="Image">
 
 
 

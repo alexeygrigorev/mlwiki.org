@@ -45,7 +45,7 @@ Logistic Regression cost function is
   - $- \log \cfrac{1}{1 + e^{-z}}$: if $y = 1$, it gives $\theta^T x \gg 0$
   - $- \log \left(1 - \cfrac{1}{1 + e^{-z}} \right)$: if $y = 0$, it gives $\theta^T x \ll 0$
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-vs-lr-cost.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/svm-vs-lr-cost.png" alt="Image">
 
 Let's change that function onto 2 straight lines: 
 - one with some slope, 
@@ -80,7 +80,7 @@ The final difference is that
 
 ## Large Margin
 Here's the SVM cost functions:
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-cost.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/svm-cost.png" alt="Image">
 
 Large margin means that 
 - when $y = 1$ we want $\theta^T x \geqslant 1$, not just $\geqslant 0$
@@ -92,12 +92,12 @@ That gives larger margin for SVM
 ### SVM Decision Boundary
 - SVM sometimes is referred as Large Margin classifier 
 - The reason for that is SVM tries to find a decision boundary that has the widest [distance](Distance_Functions) (*margin* from the dataset samples)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-margin.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-margin.png" alt="Image">
 - here we see the margin
 
 
 When $C$ is big, the algorithm becomes sensitive to [outliers](Outliers), decreasing $C$ makes it less sensitive
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-outliers.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-outliers.png" alt="Image">
 
 
 ### Math Behind It
@@ -114,7 +114,7 @@ For SVM, suppose our cost function is
 Next, let's have a look at  $\theta^T \cdot x^{(i)}$
 - this is Inner Product as well
 - let $p^{(i)}$ be projection from $x^{(i)}$ to $\theta$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-vectors-projection_training.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-vectors-projection_training.png" alt="Image">
 - $\theta^T \cdot x^{(i)} = \theta_1 x_1^{(i)} + \theta_2 x_2^{(i)} $
 - It means that we can replace the constraints $\theta^T x^{(i)} \geqslant 1$ on $p^{(i)} \|  \theta \|  \geqslant 1$
 Thus we get the following optimization objective: 
@@ -124,7 +124,7 @@ Thus we get the following optimization objective:
 
 Suppose we have the following decision boundary
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-decision-boundary-bad.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/svm-decision-boundary-bad.png" alt="Image">
 
 But SVM will never give us such line
 - both $p^{(1)}$ and $p^{(2)}$ are small numbers (see the picture)
@@ -133,7 +133,7 @@ But SVM will never give us such line
 Let's now imagine that SVM chooses 
 - $OY$ axis as a decision boundary and 
 - vector $\theta$ is orthogonal - goes along $OX$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-decision-boundary-good.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-decision-boundary-good.png" alt="Image">
 
 Here again we have 
 - $p^{(1)} > 0$ and $p^{(2)} < 0$, but they are much bigger now 
@@ -150,7 +150,7 @@ As a simplification, we assumed $\theta_0 = 0$
 *Kernels* is a technique for using a SVN as a complex, non-linear classifier 
 
 Suppose we have the following data
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-kernels-nonlinear.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-kernels-nonlinear.png" alt="Image">
 - The decision boundary is non linear 
 - so we predict $y = 1$ if 
   $\theta_0 + \theta_1 x_1 + \theta_2 x_2 + \theta_3 x_1 x_2 + \theta_4 x_1^2 + + \theta_5 x_2^2 + ... \geqslant 0$
@@ -166,7 +166,7 @@ Is there a different / better choice of features $f_1, f_2, f_3, ...$?
 ### Similarity
 Say our $x \in \mathbb{R}^2$
 - We may pick up 3 data points, or *landmarks*: $l^{(1)}, l^{(2)}, l^{(3)}$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-kernels-landmarks.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/svm-kernels-landmarks.png" alt="Image">
 - So given a new $x$ we compute new features as proximity to these $l^{(1)}$, $l^{(2)}$ and $l^{(3)}$
 
 We compute $f_1$, $f_2$ and $f_3$ as follows: 
@@ -204,7 +204,7 @@ Suppose we have the following model:
 - let's say we have the following $\theta$:
   $\theta_0 = -0.5, \theta_1 = 1, \theta_2 = 1, \theta_3 = 0$
 - which gives us the following contour:
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-kernels-landmarks-with.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/svm-kernels-landmarks-with.png" alt="Image">
 
 
 Say we have a $x$ near $l^{(1)}$ (green one on the left)

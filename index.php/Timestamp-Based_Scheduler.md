@@ -15,7 +15,7 @@ This scheduler is optimistic:
 
 
 Assume we execute 3 transactions $T_1, T_2, T_3$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/timestamp-scheduler.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/timestamp-scheduler.png" alt="Image">
 - we allow arbitrary reordering of actions from these transactions
 - but we also consistently check if the reordering is equivalent to the [serial schedule](Serializable_Scheduling) $(T_1, T_2, T_3)$
 - if not - some transactions are aborted and restarted 

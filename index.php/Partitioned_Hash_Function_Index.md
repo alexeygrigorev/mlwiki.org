@@ -31,13 +31,13 @@ Example
   - $f(x)$ reserves 2 bits, 
   - $g(y)$ gets 5 bits and
   - $h(z)$ - last 3 bits
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/part-hash-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/part-hash-ex1.png" alt="Image">
 
 By partition a hash function this way we can query only for some attributes 
 - suppose we want to query for $x = 10$ and $y = 20$
 - calculate hash for there two values
 - then we enumerate all possible values for $h(z)$ - and go through them
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/part-hash-ex-enum.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/part-hash-ex-enum.png" alt="Image">
 
 
 ## Queries

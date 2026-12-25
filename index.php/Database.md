@@ -35,7 +35,7 @@ A Database Management System (DBMS) is expected to (by Data Model Enforcement)
 
 
 ## Classical DBMS Architecture
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/db-architecture.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/db-architecture.png" alt="Image">
 
 
 ### Recovery Manager
@@ -72,7 +72,7 @@ Main Responsibility: Partitioning main memory into buffers
 - disk blocks are brought into memory per request
   - sometimes it may allocate more blocks when asked - in anticipation that some blocks will be needed
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/db-architecture-buffermanager.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/db-architecture-buffermanager.png" alt="Image">
 
 A *replacement policy* decides which block gets evicted when the buffer pool is full
 - popular policies" FIFO, Least Recently Used, Clock, etc

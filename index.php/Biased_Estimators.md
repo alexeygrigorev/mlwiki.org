@@ -44,11 +44,11 @@ Standard Deviation is biased estimate of the true standard deviation of the prop
 
 Can simulate it to see that it's true
 - suppose that we have the following population
-  - <img src="http://habrastorage.org/files/d6f/7d4/88b/d6f7d488b10e4e819d77def52d4bd26d.png" alt="Image">
+  - <img src="/assets/images/habrastorage/d6f7d488b10e4e819d77def52d4bd26d.png" alt="Image">
 - we sample with sample size 25 many times (e.g. 5000) 
   - each time calculate biased std as well as corrected std
 - then plot the sampling distributions
-  - <img src="http://habrastorage.org/files/a33/440/4ea/a334404ea02a4ffd877dc57c7f0636b9.png" alt="Image">
+  - <img src="/assets/images/habrastorage/a334404ea02a4ffd877dc57c7f0636b9.png" alt="Image">
   - we see that the corrected std is closer to the real population std
   - note that the real population std should not be corrected
 

@@ -17,7 +17,7 @@ hist(pData$AGEP, breaks=12, col="red", prob=T)
 dens = density(pData$AGEP, adjust=2) 
 lines(dens, col="blue", lwd=2)
 ```
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/density-hist.png" alt="Image"> [link](http://stackoverflow.com/q/1497539/861423)
+- <img src="/assets/images/wiki-figures/crs/da/density-hist.png" alt="Image"> [link](http://stackoverflow.com/q/1497539/861423)
 
 
 ### Without Histogram
@@ -26,12 +26,12 @@ dens = density(pData$AGEP)
 plot(dens, lwd=3, col="blue")
 ```
 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/density-plots.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/density-plots.png" alt="Image">
 
 
 ## Bivariate Analysis
 - this plot can also be used with two variables
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/density-2vars.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/da/density-2vars.png" alt="Image">
 - it is more convenient than Histograms for doing that 
 - since it uses plot, not bars
 

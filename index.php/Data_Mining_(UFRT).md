@@ -17,7 +17,7 @@ Taught by
 ### [Data Mining](Data_Mining)
 [Data Mining Process](CRISP-DM)
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/datamining-process.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/datamining-process.png" alt="Image">
 
 
 Data Understanding 

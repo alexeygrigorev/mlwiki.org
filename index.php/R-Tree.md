@@ -15,7 +15,7 @@ This is [Tree-Based](Binary_Search_Trees) [Multi-Dimensional](Multi-Dimensional_
 
 ### B-Tree
 In a B-Tree we can view a node as a line (1-dimensional space)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/rtree-1dim-btree.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/rtree-1dim-btree.png" alt="Image">
 - and it divides a line into *segments*
 
 ### R-Tree
@@ -32,13 +32,13 @@ Same, but for 2D and more
 ## Example
 Suppose we have a region
 - it fits in one block
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/rtree-ex1.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/rtree-ex1.png" alt="Image">
 - but we insert an new object - and it no longer fits
   - need to split the block into two regions
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/rtree-ex2.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/rtree-ex2.png" alt="Image">
   - note that (a) the blocks overlap and (b) how we represent these blocks in out [database](Database)
 - when we insert next time, a new object can be added to an existent block
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/rtree-ex3.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/rtree-ex3.png" alt="Image">
   - note that we have to adjust regions boundaries to include the new object
 
 

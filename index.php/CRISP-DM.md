@@ -10,7 +10,7 @@ last_updated: 2026-09-23
 ## Data Mining Process
 CRISP-DM [link](http://en.wikipedia.org/wiki/Cross_Industry_Standard_Process_for_Data_Mining)
 - CRISP-DM (CRoss Industry Standard Process for Data Mining)
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/datamining-process.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/datamining-process.png" alt="Image">
 - there are 6 steps 
 
 CRISP-DM: four levels of abstraction 

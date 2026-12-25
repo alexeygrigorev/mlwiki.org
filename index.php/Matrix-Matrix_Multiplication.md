@@ -47,14 +47,14 @@ All of them are equivalent and lead to the same result
 ### Row By Columns
 This is usual [dot product](Dot_Product) multiplication: 
 - for each row of matrix $A$ we calculate a dot product with each column of matrix $B$
-- <img src="http://habrastorage.org/files/bad/3a8/b38/bad3a8b38db64a918543146979adcea0.png" alt="Image">
+- <img src="/assets/images/habrastorage/bad3a8b38db64a918543146979adcea0.png" alt="Image">
 - $`c_{ij} = (\text{row $i$ of $A$})^T \times (\text{col $j$ of $B$}) = \sum\limits_{k=1}^{n} a_{ik} b_{kj}`$
 
 
 ### Column at a Time
 For each column $\mathbf{b}_j$ of $B$ 
 - we multiply each column of $A$ with $\mathbf{b}_j$ - like in column at a time for matrix by vector
-- <img src="http://habrastorage.org/files/fe8/ffb/fb9/fe8ffbfb9ede4ad18a868024f8e791a1.png" alt="Image">
+- <img src="/assets/images/habrastorage/fe8ffbfb9ede4ad18a868024f8e791a1.png" alt="Image">
 - $`\mathbf{c}_j = \begin{bmatrix} | & | & & | \\ \mathbf{a}_1 & \mathbf{a}_2 & \cdots & \mathbf{a}_n \\ | & | & & | \end{bmatrix} \times \mathbf{b}_j`$
 - so each $\mathbf{c}_j$ is a combination of columns of $A$
 
@@ -62,7 +62,7 @@ For each column $\mathbf{b}_j$ of $B$
 ### Row at a Time
 For each row $\mathbf{a}^T_i$ of $A$
 - multiply $\mathbf{a}^T_i$ with each rows of $B$ - like for left vector multiplication
-- <img src="http://habrastorage.org/files/9ac/c1a/b9d/9acc1ab9d7784a96b3e42f72fe4f1882.png" alt="Image">
+- <img src="/assets/images/habrastorage/9acc1ab9d7784a96b3e42f72fe4f1882.png" alt="Image">
 - $\mathbf{c}^T_i = \mathbf{a}^T_i \times B$
 - Note that we can see this as Column at a Time case, but transposed:
   - row at a time in $A\times B = C$ is the same as column at a time in $B^T \times A^T = C^T$
@@ -73,7 +73,7 @@ For $i$ from 1 to $n$,
 - multiply column of $A$ $\mathbf{a}_i$ by row of $B$ $\mathbf{b}^T_i$
 - it gives us a rank-1 matrix - an outer product
 - then sum over all $i$
-- <img src="http://habrastorage.org/files/c8c/6b7/90c/c8c6b790cafc4240b41015c484fdb4f2.png" alt="Image">
+- <img src="/assets/images/habrastorage/c8c6b790cafc4240b41015c484fdb4f2.png" alt="Image">
 - $C = AB = \sum\limits_{i=1}^n \mathbf{a}_i \mathbf{b}^T_i$
 
 
@@ -124,7 +124,7 @@ $C(A\, B) \subseteq C(A)$
 - let $A$ be an $m \times n$ matrix and $B$ be an $n \times k$
 - $A \, B$ corresponds to linear transformation $T_A \circ T_B$
 - so need to show that $\text{image}(T_A \circ T_B) \subseteq \text{image}(T_A)$
-- <img src="http://habrastorage.org/files/693/fc9/9de/693fc99de6f7493d97e571e0a3b3e0c8.png" alt="Image"> <|  -- etc\alg\matrix-mult-image.png --> 
+- <img src="/assets/images/habrastorage/693fc99de6f7493d97e571e0a3b3e0c8.png" alt="Image"> <|  -- etc\alg\matrix-mult-image.png --> 
 
 What about $R(A \, B) \subseteq R(B)$?
 - $R(A \, B) = C(B^T A^T) \subseteq C(B^T) = R(B)$

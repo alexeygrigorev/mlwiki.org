@@ -100,7 +100,7 @@ Suppose now we're fitting a model with high-order polynomial
 - $J(\theta) = \cfrac{1}{m} \sum \text{cost}(h_{\theta}(x^{(i)}), y^{(i)}) + \cfrac{\lambda}{2m} \sum_{j=1}^{m} \theta_j^2$
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/diagnosis-regularization.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/diagnosis-regularization.png" alt="Image">
 - (a) If $\lambda$ if large (say $\lambda = 10000$), all $\theta$ are penalized and $\theta_1 \approx \theta_2 \approx ... \approx 0$, $h_{\theta}(x) \approx \theta_0$
 - (b) if $\lambda$ is intermediate, we fit well
 - (c) if $\lambda$ is small (close to 0) we fit too well, i.e. we overfit
@@ -137,7 +137,7 @@ We're given a dataset $S$ sampled from the population $D$
 - let $\delta^* = \cfrac{1}{K} \sum_{k = 1}^K \delta_k$
   - this is the expected error rate 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/k-fold-cv.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/k-fold-cv.png" alt="Image">
 - note that there's only two subsets at each iteration
   - and they are used to estimate the true error 
 
@@ -156,7 +156,7 @@ Choosing best value for parameter $\gamma$ with $K$-Fold Cross-Validation
 ### Stratified K-Fold Cross-Validation
 What if we want to preserve the class [distribution](Distributions) over $K$ runs?
 - then for each $T_i$ pick up the same proportion of labels as in the original dataset
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/k-fold-cv-strat.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/k-fold-cv-strat.png" alt="Image">
 - it's very important if the test distribution is not uniform 
 
 

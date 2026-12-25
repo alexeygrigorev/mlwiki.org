@@ -24,7 +24,7 @@ An operator that cannot be pipelined is called *blocking*
 
 
 ### Example
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/pipelining-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/pipelining-ex.png" alt="Image">
 - output from index scan on $R$ can be pipelined to filter
 - filter output can be pipelined to union
 - union result can be pipelined to projection
@@ -34,7 +34,7 @@ An operator that cannot be pipelined is called *blocking*
 ## Materialization
 When we cannot pipeline, we have to *materialize* everything. It means we have to write all the intermediate sub-results to disk. 
 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/materialization.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/materialization.png" alt="Image">
 - also the next operator cannot start working until everything is materialized
 
 

@@ -340,7 +340,7 @@ human.dot(user) / (la.norm(human) * la.norm(user))
 LSA and [Principal Component Analysis](Principal_Component_Analysis) are related via SVD
 - but for PCA we often do mean centering. Why not here? 
 - Angle (and cosine) is not preserved when doing mean-correction, so it may affect pair-wise similarities 
-- <img src="https://habrastorage.org/files/60e/825/3b3/60e8253b34ba496da20ed47df2e21bf2.png" alt="Image">
+- <img src="/assets/images/habrastorage/60e8253b34ba496da20ed47df2e21bf2.png" alt="Image">
 - Term-Document matrices are typically very sparse, and if we mean-center, we'll lose the sparsity
 - because of the sparsity, the mean of rows is very close to 0 anyway
 - also, see here: http://stats.stackexchange.com/questions/152879/latent-semantic-indexing-and-data-centering

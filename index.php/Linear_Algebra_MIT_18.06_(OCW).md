@@ -11,7 +11,7 @@ title: Linear Algebra MIT 18.06 (OCW)
 ## Linear Algebra MIT 18.06 (OCW)
 Lectures by G. Strang, 2005
 
-<img src="http://habrastorage.org/files/f79/611/ba1/f79611ba168d48008d8b3837bc157054.jpg" alt="Image">
+<img src="/assets/images/habrastorage/f79611ba168d48008d8b3837bc157054.jpg" alt="Image">
 
 
 ### List of Topics

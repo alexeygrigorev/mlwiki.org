@@ -13,7 +13,7 @@ In mathematics, a function $f(\cdot)$ is a set of pairs $x, f(x)$, where
 - all possible inputs $x$ that a function can take is the *domain* of $f$
 - all possible outputs $f(x)$ of a function $f(\cdot)$ is the *range* of $f$
 
-<img src="http://alexeygrigorev.com/wiki-figures/crs/calc/function.svg" alt="Image" />
+<img src="/assets/images/alexeygrigorev.com/function.svg" alt="Image" />
 
 ## Operations on Functions
 ### Composition
@@ -21,7 +21,7 @@ For two functions $f$ and $g$, composition is $f \circ g$
 - $(f \circ g) (x) = f(g(x))$
 - $g$ is applied first, then $f$ 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/composite.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/composite.png" alt="Image">
 
 
 For example, 
@@ -55,7 +55,7 @@ That's the simplest type of functions: they have one input and one output
 ## Multi Variable Functions
 These functions are more complex:
 - they can have multiple inputs and multiple outputs
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/function-multi.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/function-multi.png" alt="Image">
 
 ## [Function Spaces](Function_Spaces)
 Functions, like Vectors, can form [Vector Spaces](Vector_Spaces)

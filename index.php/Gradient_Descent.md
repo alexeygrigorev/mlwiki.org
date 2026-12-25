@@ -47,18 +47,18 @@ let's have a look at the partial derivative:
 - $\beta = \alpha \cfrac{d}{d \theta_1} J(\theta_1)$
 
 if the derivative is positive
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/gradient-descent-right-deriv.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/gradient-descent-right-deriv.png" alt="Image" />
 - we're moving left: 
   $\theta_1 = \theta_1 - \beta$
 
 if the derivative is negative
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/gradient-descent-left-deriv.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/gradient-descent-left-deriv.png" alt="Image" />
 - we're moving right:
   $\theta_1 = \theta_1 + \beta$
 
 
 For two variables the cost function would look like that:
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/gradient-descent-2vars.png" alt="Image" />
+  <img src="/assets/images/wiki-figures/legacy/gradient-descent-2vars.png" alt="Image" />
 
 
 ### Learning Rate

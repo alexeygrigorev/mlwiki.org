@@ -15,15 +15,15 @@ A *topological ordering* for a directed [graph](Graph) $G$ is a labelling $f$ of
 - all edges go forward
 
 Example:
-- graph <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/30n9ocu0akrqskcbbemhfamnld.png" alt="Image" />
-- possible orderings <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/1g0c9hkcn6db8rsd4somiag97q.png" alt="Image" />
+- graph <img src="/assets/images/wiki-figures/legacy/30n9ocu0akrqskcbbemhfamnld.png" alt="Image" />
+- possible orderings <img src="/assets/images/wiki-figures/legacy/1g0c9hkcn6db8rsd4somiag97q.png" alt="Image" />
 
 Motivation:
 - sequence tasks while respecting all constains
   - [courses](Courses) at uni with prerequisites
 
 ## Straightforward solution
-- every directed graph has a *sink* vertex  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/4ptua7u63ola9kq942q7f108s8.png" alt="Image" />
+- every directed graph has a *sink* vertex  <img src="/assets/images/wiki-figures/legacy/4ptua7u63ola9kq942q7f108s8.png" alt="Image" />
 - compute backwards, finding a sink on each iteration
 
 Idea:

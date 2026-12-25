@@ -32,7 +32,7 @@ There are several ways to represent an address in the secondary memory
 ### Logical (Structured) Address
 - arbitrary string of some fixed length
 - a *map table* knows how to translate logical address to physical 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/map-table.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/map-table.png" alt="Image">
 
 Logical table and map table give us flexibility
 - may move data around as we want
@@ -80,11 +80,11 @@ CREATE TABLE MovieStar (
 - gender: either M or F, 4 bytes
 - birthday: 10 bytes, allocate 12 bytes
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/layout-fixed-record.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/layout-fixed-record.png" alt="Image">
 
 Blocks
 - There records are stored in blocks of the disk and moved into the main memory along with the entire block
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/layout-fixed-block.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/layout-fixed-block.png" alt="Image">
 - we pack as much as possible to the block, and leave the remaining space unused 
 
 A *block header* may hold
@@ -96,7 +96,7 @@ A *block header* may hold
 ### Offset Table
 Another way to organize records within a block is to keep an *offset table* in the header
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/offset-table.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/offset-table.png" alt="Image">
 
 The block is populated with records from the end
 - useful when records can be of different length 
@@ -127,7 +127,7 @@ When there are fields whose length can vary we should locate them in such a way 
 To represent a NULL value we just put a null-pointer value to the pointer
 
 Example 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/var-len-records-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/var-len-records-1.png" alt="Image">
 
 #### Repeating Fields
 Say we have a fixed-length field $F$ but it can repeat a number of times
@@ -139,7 +139,7 @@ Say we have a fixed-length field $F$ but it can repeat a number of times
 Example
 - one movie star can have several movies
 - we can represent it by pointers to movie records 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/var-len-fixed-len.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/var-len-fixed-len.png" alt="Image">
 
 #### Alternative Approach
 Alternatively to [#Put Fixed-Length Fields Ahead](#put-fixed-length-fields-ahead)
@@ -154,7 +154,7 @@ So in records we keep
 
 Example
 - address + len, name + len, movies + number of references
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/var-len-alt1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/var-len-alt1.png" alt="Image">
 
 Advantages
 - keeping records fixed-sized allows for more efficient serach 
@@ -182,7 +182,7 @@ To store a record fragment we need some extra information in the header
 - if there's a next or previous fragment we need a pointer to them 
 
 Example of a record spanning 2 blocks:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/spanned-record.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/spanned-record.png" alt="Image">
 
 
 ### BLOBs
@@ -238,7 +238,7 @@ We can create *an overflow block*
 - by "additional" we mean records that theoretically belong to $B$, but don't fit in 
 - these blocks are called *overflow* blocks 
 - in such a way we can link blocks together to have a list of overflow blocks
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/overflow-blocks.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/dbsa/overflow-blocks.png" alt="Image">
 
 
 ### Deletion
@@ -246,7 +246,7 @@ When we delete a record, we may want to reclaim the freed space
 
 If we use an [offset table](#offset-table), and can move records around the block, 
 - then we can compact the space 
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/offset-table.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/dbsa/offset-table.png" alt="Image">
 - note the unused space: we can just shift all the remaining records a bit 
 
 If we cannot move records, 
@@ -273,7 +273,7 @@ If we need to replace records by tombstones,
 - only this bit (or byte) must remain untouched
 - the rest can be reused safely 
 - example
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/tombstones.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/dbsa/tombstones.png" alt="Image">
 
 
 ### Update

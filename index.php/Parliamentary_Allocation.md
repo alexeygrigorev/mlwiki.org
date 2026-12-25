@@ -25,7 +25,7 @@ For example,
 - suppose we have some area that suffers from fire 
 - we have only 10 medical units
 - how to allocate them between the regions in that area? 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/area-medicalunits.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/vt/area-medicalunits.png" alt="Image">
 - can allocate as follows: the number of voters $p_i$ - density of a region, $n$ - all people of the area
 - $S$ is the number of medical units 
 - $q_i$ the number of medical units sent to region $i$ 

@@ -90,7 +90,7 @@ Note that this relation gives us partial order:
 It is possible to express the outranking relation $S$ in form of a directed [graph](Graph) 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-graph.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-graph.png" alt="Image">
 - $a$ is better than $e$ and $d$
 - $d$ is better than $f$ and $c$ 
 - etc
@@ -106,11 +106,11 @@ A *kernel* of a graph $K \subset A$ is
 
 For the example above:
 - $K = \{b, d, e\}$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-graph-kernel1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-graph-kernel1.png" alt="Image">
 
 
 Another example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-graph-kernel2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-graph-kernel2.png" alt="Image">
 
 
 Remarks:
@@ -147,13 +147,13 @@ The following tables shows what veto we define
 #### Graph
 So the establish the following relation $S$ and the following graph:
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-ex1-graph.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/electree-ex1-graph.png" alt="Image">
 
 There are two kernels in this case:
 - 2, 4, 7
-- : <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-ex1-graph-kernel1.png" alt="Image">
+- : <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-ex1-graph-kernel1.png" alt="Image">
 - 2, 5, 7
-- : <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-ex1-graph-kernel2.png" alt="Image">
+- : <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-ex1-graph-kernel2.png" alt="Image">
 
 Kernel:
 - 6 is dominated - remove it
@@ -207,7 +207,7 @@ Let's compare $A$ with $B$ and $A$ with $C$:
 #### Graph
 Based on the Concordance and Discordance we define the outranking relation $S$
 - this relation can be depicted as a graph
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/electree-ex2-graph.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/electree-ex2-graph.png" alt="Image">
 
 
 

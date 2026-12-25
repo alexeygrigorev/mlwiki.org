@@ -12,7 +12,7 @@ title: Non-Deterministic Finite Automata
   - [Deterministic Finite Automata](Deterministic_Finite_Automata) can go only to one state in such situations
 - so there are several transitions that are labeled $a$ 
 - this is why it's called non-deterministic 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/transition-non-det.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/transition-non-det.png" alt="Image">
 - it also has one start state and several final states 
 - it accepts a sequence if any of the choices lead to one of the final states
 - so when there are choices where to go, a NFA tries all
@@ -50,16 +50,16 @@ Extension to strings (i.e. Extended $\delta$) is a bit more complex than for DFA
 - induction
   - $\delta(q, w . a) = \bigcup_{p \in \delta(q, w)} \delta(p, a)$
   - i.e. union of all $\delta(p, a)$ for all $p$ reachable with a word $w$  
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-ext-delta.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/crs/automata/nfa-ext-delta.png" alt="Image">
 
 
 ### Example 1
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-ex.png" alt="Image"> ||  |    |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | dead  |  $\{ k \}$ |    |  |  |   $k$ |  | dead  |  dead |    |  |  |   dead  |  | dead  |  dead |  
+|  <img src="/assets/images/wiki-figures/crs/automata/nfa-ex.png" alt="Image"> ||  |    |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | dead  |  $\{ k \}$ |    |  |  |   $k$ |  | dead  |  dead |    |  |  |   dead  |  | dead  |  dead |  
 - in $q$ on 0 it can stay in $q$ or go to $p$ 
 
 
 Suppose the word is $w = 0001$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-ex-run.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/nfa-ex-run.png" alt="Image">
 - the only possible run is $qqqpk$
 
 
@@ -68,7 +68,7 @@ But since NDA are non-deterministic
 - so we don't need "dead" transitions - we can just reject strings when there's nothing to go next 
 - and we can have something like the following 
 
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-ex-empty-trans.png" alt="Image"> ||  |   |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | $\varnothing$  |  $\{ k \}$ |    |  |  |   $k$ |  | $\varnothing$  |  $\varnothing$ |  
+|  <img src="/assets/images/wiki-figures/crs/automata/nfa-ex-empty-trans.png" alt="Image"> ||  |   |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | $\varnothing$  |  $\{ k \}$ |    |  |  |   $k$ |  | $\varnothing$  |  $\varnothing$ |  
 
 the alphabets of these two automata are the same 
 
@@ -77,7 +77,7 @@ the alphabets of these two automata are the same
 
 ### Example 2
 - consider this chessboard of size 3 $\times$ 3
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/dna-ex1-cb.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/dna-ex1-cb.png" alt="Image">
 - states = squares of the chessboard
   - $Q = \{1, 2, 3, 4, 5, 6, 7, 8, 9\}$
 - $\Sigma = \{ r, b \}$
@@ -91,7 +91,7 @@ the alphabets of these two automata are the same
 Consider this sequence: $rbb$
 - there are many possible ways to execute this sequence
 - try each 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/dna-ex1-cb-run.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/dna-ex1-cb-run.png" alt="Image">
 - we see that the final state is reached - so this sequence is accepted
 
 
@@ -142,7 +142,7 @@ Problem:
 #### Example
 Recall the chessboard NFA 
 
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/dna-ex1-cb.png" alt="Image"> ||   |    |   |  State |  |   $r$  |  $b$ |    | $\to$  |  1  |  $\{ 2,4 \}$  |  $\{ 5 \}$ |    |   |  2  |  $\{ 4,6 \}$  |  $\{ 1,3,5 \}$ |    |   |  3  |  $\{ 2,6 \}$  |  $\{ 5 \}$ |    |   |  4  |  $\{ 2,8 \}$  |  $\{ 1,5,6 \}$ |    |   |  5  |  $\{ 2,4,6,8 \}$  |  $\{ 1,3,7,9 \}$ |    |   |  6  |  $\{ 2,8 \}$  |  $\{ 3,5,9 \}$ |    |   |  7  |  $\{ 4,8 \}$  |  $\{ 5 \}$ |    |   |  8  |  $\{ 4,6 \}$  |  $\{ 5,7,9 \}$ |    |  $*$  |  9  |  $\{ 6,9 \}$  |  $\{ 5 \}$ |  
+|  <img src="/assets/images/wiki-figures/crs/automata/dna-ex1-cb.png" alt="Image"> ||   |    |   |  State |  |   $r$  |  $b$ |    | $\to$  |  1  |  $\{ 2,4 \}$  |  $\{ 5 \}$ |    |   |  2  |  $\{ 4,6 \}$  |  $\{ 1,3,5 \}$ |    |   |  3  |  $\{ 2,6 \}$  |  $\{ 5 \}$ |    |   |  4  |  $\{ 2,8 \}$  |  $\{ 1,5,6 \}$ |    |   |  5  |  $\{ 2,4,6,8 \}$  |  $\{ 1,3,7,9 \}$ |    |   |  6  |  $\{ 2,8 \}$  |  $\{ 3,5,9 \}$ |    |   |  7  |  $\{ 4,8 \}$  |  $\{ 5 \}$ |    |   |  8  |  $\{ 4,6 \}$  |  $\{ 5,7,9 \}$ |    |  $*$  |  9  |  $\{ 6,9 \}$  |  $\{ 5 \}$ |  
 
 Let's construct a DFA for it
 - we'll do a *lazy* construction of DFA states:
@@ -178,7 +178,7 @@ Proof by induction on $|  w |$
   - let $w = x.a$, the IH holds for $x$ (by induction)
   - let $S = \delta_N(q_0, x) \equiv \delta_D( \{q_0\}, x)$
   - and let $T$ be $T = \bigcup_{p \in S} \delta_N (p, a)$
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-subset-construction-eq.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/crs/automata/nfa-subset-construction-eq.png" alt="Image">
   - then by construction of $A_D$ we see that 
     - $\delta_N(q_0, w) \equiv \delta_D( \{q_0\}, w) \equiv T$
     - (refer to Subset Construction and the extension rule of NDA)
@@ -200,7 +200,7 @@ Consider this example
 - but $\epsilon$ is not an input symbol, and $\epsilon \not \in \Sigma$
 
 
-|   <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |   |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
+|   <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |   |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
 
 Have a look on $E$:
 - there are two $\epsilon$-transitions to $B$ and $C$
@@ -216,7 +216,7 @@ The closure of a state $q$, denoted $\text{CL}(q)$, is
 - the set of all states that you can get from $q$
 - following only $\epsilon$-transitions
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-trans-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image">
 - in this example, $CL(E) = \{ B, C, D, E \}$
   - from $E$ you can get to $B$ and $C$, and from $B$ to $D$
 - for $A$ there are no $\epsilon$-transitions, so $\text{CL}(A) = \{ A\} $
@@ -244,7 +244,7 @@ Definition of $\hat{\delta}(q_0, w)$
 
 Illustration
 - suppose $x \equiv bc$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-ext-delta.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-ext-delta.png" alt="Image">
 - we start from $q_0$
   - then follow all $\epsilon$-transitions
   - then follow $b$
@@ -258,7 +258,7 @@ Illustration
 
 
 Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-trans-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image">
 - $\hat\delta(A, \epsilon) = \text{CL}(A) = \{ A \} $ (the basis rule)
 - $\hat\delta(A, 0) = \text{CL}(\{ E \}) = \{ B,C,D,E \} $
   - the only place we can get from $A$ on 0 is $\{ E \}$
@@ -294,7 +294,7 @@ Algorithm
 - and define $F'$ as 
   - it's a set of states $q$ s.t. $\text{CL}(q) \cap F \not \equiv \varnothing$
   - if the $\epsilon$-NFA can get to a final state by following an $\epsilon$-transitions, we make such state final in the NFA as well
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-remove-eps.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/automata/nfa-remove-eps.png" alt="Image">
 
 
 These construction gives an equivalent NFA
@@ -305,11 +305,11 @@ These construction gives an equivalent NFA
 ### Example
 Consider again this $\epsilon$-NFA:
 
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |    |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
+|  <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |    |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
 
 The equivalent NFA without $\epsilon$-transitions is the following:
 
-|  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/crs/automata/nfa-epsilon-trans-ex-noeps.png" alt="Image"> ||  |    |     |   |  0  |  1 |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |    |  ${\color{blue}{*}}$ |  |   $B$  |  | $\varnothing$  |  $\{ C \}$ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |    |  ${\color{blue}{*}}$ |  |   $E$  |  | $\{ F \}$  |  $\{ C, D \}$ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$ |  
+|  <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex-noeps.png" alt="Image"> ||  |    |     |   |  0  |  1 |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |    |  ${\color{blue}{*}}$ |  |   $B$  |  | $\varnothing$  |  $\{ C \}$ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |    |  ${\color{blue}{*}}$ |  |   $E$  |  | $\{ F \}$  |  $\{ C, D \}$ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$ |  
 
 Transformation
 - Here are two interesting closures:

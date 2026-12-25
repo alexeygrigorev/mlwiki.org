@@ -15,7 +15,7 @@ Let $\vec v \cdot \vec w$ denote the *dot product* between vectors $\vec v$ and 
 - if two vectors are perpendicular, then $\cos \theta = 0$ and thus $\vec v \cdot \vec w = 0$
 - if they co-directional, then $\theta = 0$ and $\vec v \cdot \vec w = \|  \vec v \| \cdot \| \vec w \|$
 - consequently, we have $\vec v \cdot \vec v = \|  \vec v \|^2$
-<img src="http://habrastorage.org/files/4a7/cd6/a98/4a7cd6a988b24d629f728b7216536b07.png" alt="Image">
+<img src="/assets/images/habrastorage/4a7cd6a988b24d629f728b7216536b07.png" alt="Image">
 
 
 ### Projections
@@ -35,7 +35,7 @@ $p = \text{proj}_{\vec u} (\vec v) = \vec v \cdot \hat u = \|  \vec v \| \cos \t
 - positive when angle between vectors is less than $90^o$
 - negative when angle between vectors is greater than $90^o$
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/svm-vectors-projection.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/svm-vectors-projection.png" alt="Image">
 
 
 
@@ -44,7 +44,7 @@ Why does this geometric definition make sense?
 
 - consider vectors $\vec u$, $\vec v$ and $\vec w$
 - let $\vec v + \vec u = \vec w$ or $\vec u = \vec w - \vec v$
-- <img src="http://habrastorage.org/files/d9f/8b1/073/d9f8b10734864b92bdcf9cf5ac92a0dc.png" alt="Image">
+- <img src="/assets/images/habrastorage/d9f8b10734864b92bdcf9cf5ac92a0dc.png" alt="Image">
 - $\|  \vec u \|^2 =  \| \vec w - \vec v \|^2 = (\vec w - \vec v) \cdot (\vec w - \vec v) = \| \vec w \|^2 + \| \vec v \|^2 - 2 \cdot \vec w \vec v$
 - by the Cosine Theorem we know that 
   - $\|  \vec u \|^2 =  \| \vec w - \vec v \|^2 = \| \vec w \|^2 + \| \vec v \|^2 - 2 \cdot \| \vec w \| \cdot \| \vec v \| \cdot \cos \theta$

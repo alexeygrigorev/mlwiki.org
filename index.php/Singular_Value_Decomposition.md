@@ -22,7 +22,7 @@ SVD is a decomposition of rectangular $m \times n$ [matrix](Matrix) $A$ as
 But it's not only a decomposition, but a way of finding the bases for the [Four Fundamental Subspaces](Four_Fundamental_Subspaces) of $A$:
 
 
-<img width="50%" src="http://web.archive.org/web/20210316070803/http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/diagram3-svd.svg" alt="Image">
+<img width="50%" src="/assets/images/alexeygrigorev.com/diagram3-svd.svg" alt="Image">
 
 
 - Singular vectors $\mathbf v_1, \ ... \ , \mathbf v_r$ are in the [row space](Row_Space) of $A$ 
@@ -194,14 +194,14 @@ So $A$ maps the unit sphere in $\mathbb R^n$ to some $r$-dimensional ellipsoid i
 - So first it collapses $n - r$ dimensions of the domain 
 - then it distorts the remaining dimensions stretching and squeezing the $r$-dim unit sphere into an ellipsoid
 - finally it embeds the ellipsoid into $\mathbb R^m$ 
-- <img src="http://habrastorage.org/files/b78/2d1/d28/b782d1d2846a44e5bd58780eb89589a0.png" alt="Image">
+- <img src="/assets/images/habrastorage/b782d1d2846a44e5bd58780eb89589a0.png" alt="Image">
 - From (Kalman96)
 - $n = m = 3$, $r = 2$
 
 
 
 Another way:
-- <img src="http://habrastorage.org/files/3ca/397/588/3ca39758812f4e159a9785ef44e92fe1.png" alt="Image">
+- <img src="/assets/images/habrastorage/3ca39758812f4e159a9785ef44e92fe1.png" alt="Image">
 - From (Strang93)
 
 
@@ -404,7 +404,7 @@ It's like Discrete [Fourier Transformation](Fourier_Transformation):
 
 Image Compression
 - images can be represented as Matrices, so we can apply SVD and PCA to them
-- <img src="http://habrastorage.org/files/855/a65/c62/855a65c624dc4174b526fb5e03b98555.png" alt="Image">
+- <img src="/assets/images/habrastorage/855a65c624dc4174b526fb5e03b98555.png" alt="Image">
 - source: SVD at work [from [link](http://web.mit.edu/18.06/www/extras.shtml)(http://web.mit.edu/18.06/www/Fall03/svd.pdf])
 
 

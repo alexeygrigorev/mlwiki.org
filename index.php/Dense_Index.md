@@ -10,7 +10,7 @@ title: Dense Index
 A dense [index](Indexing_%28databases%29) is a sequence of blocks that can hold only keys and pointers.
 - here all records have a record in the index that point to them
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind1.png" alt="Image">
 
 
 Assumptions
@@ -32,16 +32,16 @@ Unlike [Sparse Index](Sparse_Index), we cannot stack dense indexes on top of eac
 - we locale a record in the index with $k = 20$
 - follow the pointer: read the block where it points to
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind-lookup.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind-lookup.png" alt="Image">
 
 
 ### Deletion
 Suppose we want to delete $k = 30$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind-delete-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind-delete-1.png" alt="Image">
 - we follow the pointer for $k = 30$ 
 - then remove the record and the pointer from the index
 - we leave a tombstone and reorganize if needed
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind-delete-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind-delete-2.png" alt="Image">
 
 
 ### Insertion
@@ -55,11 +55,11 @@ Suppose we want to delete $k = 30$
 Suppose we have duplicate keys in our [database](Database). How to build index?
 
 ### Option 1
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind-dup-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind-dup-1.png" alt="Image">
 - still like the original dense index: each record has it's pointer in the index
 
 ### Option 2
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/dense-ind-dup-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/dense-ind-dup-2.png" alt="Image">
 - or we may record only the first occurrence of the key
 - assuming the file is sequential, we are sure that the rest will follow
 - of course it won't work if the file is not sequential

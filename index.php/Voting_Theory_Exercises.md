@@ -38,7 +38,7 @@ Now calculate the $B$ relationship:
 - $c \ B \ a$ since $n_{ca} = 7$
 
 We have a cycle:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-monotonicity-2.png" alt="Image"> 
+- <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-monotonicity-2.png" alt="Image"> 
 
 
 ### Exercise 4.1
@@ -52,7 +52,7 @@ Consider the following example:
 - $3: b > c > a$
 - $3: c > a > b$
 - in this case there are not enough votes to have an edge $c \to a$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/ex-not-completeness.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/vt/ex-not-completeness.png" alt="Image">
 - note that his shows that the relation $B$ is not complete (this can also be the case for the previous exercise)
 
 And there can be no cycles: too few voters for this 

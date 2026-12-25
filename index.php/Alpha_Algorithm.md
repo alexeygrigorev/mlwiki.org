@@ -24,9 +24,9 @@ One important caveat: implicit places. A place is *implicit* if adding or removi
 
 Example
 - This workflow does not contain any implicit places
-- : <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/impl-places-no.png" alt="Image">
+- : <img src="/assets/images/wiki-figures/ulb/bpm/pm/impl-places-no.png" alt="Image">
 - but if we connect $a$ and $d$ with a new place - this place will be implicit
-- : <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/implicit-places.png" alt="Image">
+- : <img src="/assets/images/wiki-figures/ulb/bpm/pm/implicit-places.png" alt="Image">
 
 
 These places cannot be seen from the logs since they have no affect on the behavior 
@@ -42,7 +42,7 @@ A log of a workflow net $N$ is *complete* if
 
 
 For example,
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/impl-places-no.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/impl-places-no.png" alt="Image">
 - for this workflow the complete log is $[abcd, acbd, ef]$ - it covers all possible traces 
 
 
@@ -76,7 +76,7 @@ The set of all relations for a log $L$
 
 #### Example
 For example,
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/impl-places-no.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/impl-places-no.png" alt="Image">
 - the log is $L_1 = [abcd, acbd, ef]$
 - $a > b, a > c, b > c, b > d, c > b, c > d, e > f$
 - $a \to b, a \to c, b \to d, c \to d, e \to f$
@@ -100,7 +100,7 @@ $\alpha(L):$
   - $t_A \in A$ should be connected to all $t_B \in B$ via some place $p$ 
   - $\forall a \in A$ and $\forall b \in B$ holds that $a \to b$
   - $\forall a_1, a_2 \in A: a_1 \ \# \ a_2$ and $\forall b_1, b_2 \in B: b_1 \ \# \ b_2$
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/alpha-4-AB.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/bpm/pm/alpha-4-AB.png" alt="Image">
   - in this example: $a \ \# \ b, c \ \# \ d, a \to c, a \to d, b \to c, b \to d$
   - in other words: all transitions from $A$ put tokens to the place $p$, and transitions of $B$ take tokes from $p$
 - once found all such sets, we retain only the maximal ones
@@ -125,7 +125,7 @@ for the log $L_2 = [abcd, acbd, aed]$ the footprint is
   - $T_O = \{d\}$
 
 With this table, using $\to$ and $| |$ relations we can draw the following graph:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-graph.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-graph.png" alt="Image">
 - (a directed edge represents $\to$ relation, undirected double edge represents $| |$)
 Now with this graph can enumerate the maximal sets $A$ and $B$ 
 - recall that for sets $A$ and $B$ 
@@ -142,9 +142,9 @@ Based on these sets
 - and we add 2 more places: the start place $i$ and the final state $o$
 
 
-|    |  $A$  |  $B$  |   |   $p_1$   |  $\{a\}$  |  $\{b, e\}$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-pl1.png" alt="Image"> ||    $p_2$   |  $\{a\}$  |  $\{c, e\}$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-pl2.png" alt="Image"> ||   $p_3$   |  $\{b,e\}$  |  $\{d\}$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-pl3.png" alt="Image"> ||   $p_4$    |  $\{c,e\}$  |  $\{d\}$  |  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-pl4.png" alt="Image"> |
+|    |  $A$  |  $B$  |   |   $p_1$   |  $\{a\}$  |  $\{b, e\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl1.png" alt="Image"> ||    $p_2$   |  $\{a\}$  |  $\{c, e\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl2.png" alt="Image"> ||   $p_3$   |  $\{b,e\}$  |  $\{d\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl3.png" alt="Image"> ||   $p_4$    |  $\{c,e\}$  |  $\{d\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl4.png" alt="Image"> |
 So we have:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/pm-alpha-ex-complete.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-complete.png" alt="Image">
 
 
 
@@ -157,10 +157,10 @@ If there are short loops of length one, $\alpha$ cannot re-discover them.
 suppose we have the following log
 - $[ac, abc, abbc, abbbc]$
 - model that generated this log:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop-1-orig.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop-1-orig.png" alt="Image">
 
 but here is what $\alpha$ finds:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop-1-res.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop-1-res.png" alt="Image">
 
 reason
 - the step for finding sets $A$ and $B$
@@ -174,10 +174,10 @@ If there are short loops of length two, $\alpha$ cannot re-discover them either.
 suppose we have the following log
 - $[abd, abcbd, abcbcbd]$
 - model that generated this log:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
 
 but here is what $\alpha$ finds:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-res.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-res.png" alt="Image">
 
 reason
 - here we think that $b \ | | \ c$, since $b > c$ and $c > b$
@@ -195,7 +195,7 @@ Non-Local dependencies results from some process constraints.
 - (It's actually the problem of many [Process Mining](Process_Mining) algorithms, not just $\alpha$)
 
 For example, 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/non-local-dependencies.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/non-local-dependencies.png" alt="Image">
 - log: $[acd, bce]$
 - If I came to work by car ($p_1$) - I will leave by car 
 - If I came to work by train ($p_2$) - I will leave by train
@@ -203,8 +203,8 @@ For example,
 
 
 In general, the constraints the difficult constraints are:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/not-allowed-1.png" alt="Image">
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/not-allowed-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/not-allowed-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/not-allowed-2.png" alt="Image">
 
 We want to avoid such constructs in out workflow nets because they cannot be discovered.
 
@@ -224,9 +224,9 @@ $\alpha^+$ handles short loops
 First, let's have a look at loops of length 2. 
 
 Recall our example: 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
 - $[abd, abcbd, abcbcbd]$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-res.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-res.png" alt="Image">
 
 We see that the problem with these loops is incorrect assumption that $b | | c$.
 - because from the logs we see that $b > c$ and $c > b$, therefore we cannot cay $b \to c$ based on the defined relations
@@ -240,7 +240,7 @@ for a workflow net $N$ a log is loop-complete if
 - there's enough information to detect loops of length two (i.e. we see sequences of $...t_1 t_2 t_1...$ s.t. $t_1 \ne t_2$)
 
 Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-2-orig.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-2-orig.png" alt="Image">
 - a loop-compete log in this case contain one or more traces with $...cdc...$ and $...dcd...$
 
 
@@ -264,7 +264,7 @@ And we redefine the relations that cause the error
 
 
 However, there's one caveat. Short loops of length one also can produce such sequences  
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop1-problem-for2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop1-problem-for2.png" alt="Image">
 - therefore at this step we assume that the net is *one-loop-free* - i.e. it does not contain loops of length 1
 - if it's not the case, we can turn our worflow net into *one-loop-free* by removing all transitions that create these loops. we discuss below why it is possible.  
 - we will address this problem during pre-procession step
@@ -276,18 +276,18 @@ a transition is *one-loop* transition if it participates in a loop of length 1
 
 Properties 
 - one-loop transition cannot be connected to the input or output places (otherwise such a network would not be a workflow net) 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop1-output-not-wf.png" alt="Image"> <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop1-input-not-wf.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop1-output-not-wf.png" alt="Image"> <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop1-input-not-wf.png" alt="Image">
 
 
 We can safely remove such a transition from a workflow net
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop1-can-remove.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop1-can-remove.png" alt="Image">
 - it will clearly not affect other transitions and the net will remain sound
 - we can proof this statement by checking the reachability graph of the net with these transitions and without them - in both cases the states of a graph will be the same
 
 For example:
 - consider the net above
 - if we remove transition $a$, we will get the following [Reachability Graph](Reachability_Graph)
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/alpha-one-loop-remove-rg.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/alpha-one-loop-remove-rg.png" alt="Image">
 
 
 Idea: 
@@ -324,9 +324,9 @@ $\alpha^+(W)$:
 
 ### Examples of Petri Nets
 Examples of petri-nets that $\alpha^+$ can re-discover (and $\alpha$ cannot):
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop1-problem-for2.png" alt="Image">
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/short-loop-can-mine.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop1-problem-for2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-orig.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop-can-mine.png" alt="Image">
 
 
 

@@ -16,7 +16,7 @@ So it's
 - what actually happens vs
 - what we think happens
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/conformance-checking.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/conformance-checking.png" alt="Image">
 
 
 ### Play In
@@ -25,7 +25,7 @@ Suppose we have some logs that were captured during the process execution
 - and see if any of them fails 
 - if yes - then we have no conformance 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/play-in.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/play-in.png" alt="Image">
 
 This is very helpful in
 - finding tasks that are not automated and performed outside of the engine
@@ -52,7 +52,7 @@ So given the statistics
 - it basically traverses the [Reachability Graph](Reachability_Graph) of a model
 - and emulates the delays, etc
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/play-out.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/play-out.png" alt="Image">
 
 After the execution we can see:
 - avg execution time

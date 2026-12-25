@@ -362,7 +362,7 @@ a_{21} & a_{22} & a_{23}\\
 a_{31} & a_{32} & a_{33}\\
 \end{vmatrix} = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} +  a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31}$
 - or, schematically: 
-- <img src="http://habrastorage.org/files/56e/046/165/56e046165e374bb99b0a48d859543370.png" alt="Image">
+- <img src="/assets/images/habrastorage/56e046165e374bb99b0a48d859543370.png" alt="Image">
 
 
 ### $n \times n$ case: "Big Formula"
@@ -471,7 +471,7 @@ a_{31} & a_{32} & a_{33}\\
 - $\mathbf r_3 = \Big[a_{31} \ \  a_{32} \ \  a_{33} \Big]$
 
 
-<img src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Determinant_parallelepiped.svg" alt="Image">/285px-Determinant_parallelepiped.svg.png
+<img src="/assets/images/upload.wikimedia.org/Determinant_parallelepiped.svg" alt="Image">/285px-Determinant_parallelepiped.svg.png
 
 $|  \text{det } A|$ is the volume of the box formed by vectors $\mathbf r_1, \mathbf r_2, \mathbf r_3$
 To check if this is indeed true, we need to verify that the volume obeys the 3 defining properties
@@ -480,7 +480,7 @@ To check if this is indeed true, we need to verify that the volume obeys the 3 d
 - linearity:
   - 3a. suppose we double one edge: the volume double
   - 3b. see pictorially 
-  - <img src="http://habrastorage.org/files/43b/489/693/43b489693fac472ea3640dbbbc58644f.png" alt="Image">
+  - <img src="/assets/images/habrastorage/43b489693fac472ea3640dbbbc58644f.png" alt="Image">
 
 
 ### Area of Triangle
@@ -490,10 +490,10 @@ We know how to compute the area of a square
 a_{21} & a_{22} \\
 \end{bmatrix}$
 - the area of a triangle that starts in origin is $\cfrac{1}{2} \text{det } A = \cfrac{1}{2} (a_{11} \, a_{22} - a_{12} \, a_{21}) $
-- <img src="http://habrastorage.org/files/98a/35d/d61/98a35dd612914966865302c82cbd6524.png" alt="Image">
+- <img src="/assets/images/habrastorage/98a35dd612914966865302c82cbd6524.png" alt="Image">
 
 What is it doesn't start in origin?
-- <img src="http://habrastorage.org/files/c37/e3f/538/c37e3f53894b4f65a936714a1dfa8cf8.png" alt="Image">
+- <img src="/assets/images/habrastorage/c37e3f53894b4f65a936714a1dfa8cf8.png" alt="Image">
 - then we calculate it by taking the following determinant:
 - $\begin{vmatrix}
 x_1 & y_1 & 1 \\ 

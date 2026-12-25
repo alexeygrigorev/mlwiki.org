@@ -85,7 +85,7 @@ Simulation
 
 
 This is the histogram of the Sampling Distribution we obtained:
-- <img src="http://habrastorage.org/files/3d9/618/2be/3d96182be8a746c29217bee8274b6c33.png" alt="Image">
+- <img src="/assets/images/habrastorage/3d96182be8a746c29217bee8274b6c33.png" alt="Image">
 
 
 From 10k draws 487 turned out to be below $\hat{p}$

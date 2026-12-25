@@ -49,7 +49,7 @@ BPM is more than just modeling:
 - Process Simulation - after creating a model we try to see what would happen if we used it
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpm-lifecycle.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/bpm-lifecycle.png" alt="Image">
 
 $(1) \to (2) \to (3) \to (4) \to (1)$
 - is a BPM lifecycle

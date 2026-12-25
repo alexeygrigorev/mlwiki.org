@@ -25,7 +25,7 @@ Taylor Series of $f(x)$ at $x = a$ is
 ### Expansion as an Operator
 Taylor Expansion is the process of turning a function to a Taylor Series
 - can think of it as an operator that takes a function and returns a Series
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-expansion.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/taylor-expansion.png" alt="Image">
 
 
 ### Examples
@@ -41,13 +41,13 @@ Taylor Series are used for approximations
 
 Exponential
 - as we add more terms, we are closer and closer to the function
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-exp.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=e%5Ex+series))
+- <img src="/assets/images/wiki-figures/crs/calc/taylor-exp.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=e%5Ex+series))
 - order $n$ approximation is shown with $n$ dots
 
 
 Trigonometric Functions:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-cos.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=cos+x+series))
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-sin.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=sin+x+series))
+- <img src="/assets/images/wiki-figures/crs/calc/taylor-cos.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=cos+x+series))
+- <img src="/assets/images/wiki-figures/crs/calc/taylor-sin.png" alt="Image"> (source: [link](http://www.wolframalpha.com/input/?i=sin+x+series))
 - by taking only polynomials of odd (even) powers, we get cosines or sines 
 
 Approximation near the expansion point 0:
@@ -104,7 +104,7 @@ Series = adding an infinite number of terms
 - Problem: not all functions can be expressed as sum of Polynomial Functions, i.e. as $f(x) = \sum c_k x^k$ 
 
 for example, natural Logarithm:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/log.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/log.png" alt="Image">
 - $\ln x$ is not even defined at $x=0$
 - polynomials are too simple to capture all the complexity of $\ln x$ 
 
@@ -133,7 +133,7 @@ For example, $\ln (1 + x)$
 - we used Geometric Series here, so we must be in the domain of convergence of this series 
 - which is $| x| < 1$
 - Taylor Series approximates well only on the domain of convergence 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/log-domain-of-conv.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/log-domain-of-conv.png" alt="Image">
 - outside of the domain, we don't get better approximation when we add more terms
  |
 Another example: $\arctan x$
@@ -144,7 +144,7 @@ Another example: $\arctan x$
   - $... \ = \sum\limits_{k=0}^\infty \cfrac{(-1)^k}{2k + 1}\, x^{2k + 1} + C$
 - $C = 0$ because $\arctan 0 = 0$
   - so $\arctan x = x - \cfrac{1}{3}\, x^3 + \cfrac{1}{5}\, x^5 - \cfrac{1}{7}\, x^7 + \ ...$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/arctan-domain-of-conv.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/arctan-domain-of-conv.png" alt="Image">
 - the domain of convergence is also $| x| < 1$
 
 
@@ -157,7 +157,7 @@ Taylor Series of $f(x)$ at $x = a$ is
 - $f(x) = \sum\limits_{k=0}^\infty \cfrac{f^{(k)}(a)}{k!}\, (x - a)^k = f(a) + \cfrac{df}{dx}|_{a} (x - a) + \cfrac{1}{2!}\, \cfrac{d^2f}{dx^2}|_{a} (x - a)^2 + \cfrac{1}{3!}\, \cfrac{d^3f}{dx^3}|_{a} (x - a)^3 + \ ...$
 - this is polynomial in $(x - a)$ instead of just $x$
 ### Approximation
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-approx.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/taylor-approx.png" alt="Image">
 - The bigger $| a - x|$ is, the more high-order terms we need to have good approximation
 - Taylor Series converge only within the domain of convergence - so need to stay within the domain
 
@@ -178,7 +178,7 @@ Example:
 ### Taylor Expansion via Decomposition
 Be careful with expansion points when doing Taylor Expansion via decomposition
 Expand about the correct value
- |<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/taylor-expansion-composition.png" alt="Image">
+ |<img src="/assets/images/wiki-figures/crs/calc/taylor-expansion-composition.png" alt="Image">
 
 For example, compute expansion for $e^{\cos x}$ about $x = 0$
 - we have: $0 \to \cos (\cdot) \to e^{(\cdot)} \to$

@@ -76,7 +76,7 @@ This is called *multivariate linear regression*
   - ($x = \text{height} \cdot \text{width}$)
 
 Next, suppose we have the following relationship between data 
-  <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/regression-poly.png" alt="Image">
+  <img src="/assets/images/wiki-figures/legacy/regression-poly.png" alt="Image">
 - we may try to use 
 - $\theta_0 + \theta_1 x + \theta_2 x^2 $
 - or even 

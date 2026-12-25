@@ -43,8 +43,8 @@ And some labels may repeat
 
 Graphical representation
 - can graphically represent as [Tree](Tree)s
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/semi-structured-ex1.png" alt="Image">
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/semi-structured-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/semi-structured-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/semi-structured-ex2.png" alt="Image">
 - the [XML](XML) Data Model adopts this representation
 
 

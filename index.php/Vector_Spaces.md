@@ -67,7 +67,7 @@ $\begin{bmatrix}
 e
 \end{bmatrix}$, ...
 - there's a picture that goes with $\mathbb R^2$
-- <img src="http://habrastorage.org/files/774/a1e/4ef/774a1e4efbfb4ee9996aa4a14d184659.png" alt="Image">
+- <img src="/assets/images/habrastorage/774a1e4efbfb4ee9996aa4a14d184659.png" alt="Image">
 - so, we can picture every vector in the space 
 - (same for $\mathbb R^3$)
 
@@ -77,7 +77,7 @@ A subspace of a vector space should form a space on it's own.
 
 
 Any line through the origin:
-- <img src="http://habrastorage.org/files/366/809/70e/36680970ea4e49dd8690c9ae3b9f8e84.png" alt="Image">
+- <img src="/assets/images/habrastorage/36680970ea4e49dd8690c9ae3b9f8e84.png" alt="Image">
 - is it a vector space? 
 - yes. We can take any scalar, and the result will still be on the line 
 - if the line is not through the origin, then multiplying by 0 will bring us out of the space - so the origin must be included 

@@ -43,7 +43,7 @@ Disk drives are controlled by a *disk controller* (DC): a small processor that
 
 It communicates with the main memory via the *data bus*
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/disk-controller.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/disk-controller.png" alt="Image">
 
 
 ### Accessing
@@ -78,7 +78,7 @@ divide data among several smaller disks (rather than one large one)
 - in result, you'll have more independent head assemblies
 - increases the number of block accesses per unit of time
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/disk-controller-ndisks.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/disk-controller-ndisks.png" alt="Image">
 - As long as DC, bus, memory can handle $n$ times the data-transfer rate,
 - then $n$ disks will have approximately the performance of 1 disk operating $n$ times faster
 - but if the system is overloaded, when requests are delayed (or even cancelled)
@@ -91,7 +91,7 @@ Idea:
 - then we can "stripe" this relation by dividing it among the 4 disks:
   - 1 disk receives blocks 1, 5, 9, ...
   - 2 disk received blocks 2, 6, 10, ...
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/disk-controller-striping.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/disk-controller-striping.png" alt="Image">
 
 ### Mirroring
 "Mirror" a disk

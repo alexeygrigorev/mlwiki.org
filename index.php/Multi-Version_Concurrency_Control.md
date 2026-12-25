@@ -15,7 +15,7 @@ MVCC, Multi-Version Concurrency Control, is one of the [Concurrency Control](Con
 - it is used to manage concurrent access to the data 
 - it runs effectively even under high load, without worrying about queuing requests
 
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/couchdb-concurrency.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/couchdb-concurrency.png" alt="Image">
 
 (figure source: [link](http://guide.couchdb.org/draft/consistency.html#figure/3))
 

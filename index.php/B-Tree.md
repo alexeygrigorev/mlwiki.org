@@ -12,7 +12,7 @@ A [search tree](Binary_Search_Trees) is a way to organize data to allow efficien
 - *B-Tree* - same idea, but for secondary memory, for blocks
 - A *B+ Tree* variation of B-Tree. Here if B-Tree is mentioned, it's usually referred to B+ Tree
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-ex.png" alt="Image">
 - consists of *leaf nodes* and *intermediate nodes*
 
 
@@ -58,7 +58,7 @@ What if blocks are half-full?
 
 
 ### Non-Leaf Node
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-leaf-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-leaf-ex.png" alt="Image">
 - $n$ search keys, $n + 1$ pointers
 - first pointer points to keys that are strictly less than the first key
 - last pointer points to keys that are greater or equal to the last key
@@ -66,7 +66,7 @@ What if blocks are half-full?
 
 
 ### Leaf Node
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-non-leaf-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-non-leaf-ex.png" alt="Image">
 - $n$ keys, 
 - $n$ pointers to actual records, 1 extra pointer to the next leaf in the sequence
 
@@ -89,7 +89,7 @@ nodes are half-full:
 - the only exception is root: it can contain any number of pointers
 
 for example 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-invariants-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-invariants-ex.png" alt="Image">
 - note that for leaf nodes a pointer to the next node counts as well
 
 |    |   max # pointers  |   max # keys  |   max # pointers to data  |   min # keys  |   non-leaf  |  $n + 1$  |  $n$  |  $\left\lceil \cfrac{n + 1}{2} \right\rceil$  |  $\left\lceil \cfrac{n + 1}{2} \right\rceil - 1$ ||   leaf  |  $n + 1$  |  $n$  |  $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$  |  $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$ ||   root  |  $n + 1$  |  $n$  |  2  |  1 |
@@ -99,14 +99,14 @@ Cost of operations are expressed in [I/O Model of Computation](I_O_Model_of_Comp
 
 ### Lookup
 suppose we are looking for $k = 35$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-ex.png" alt="Image">
 
 Algorithm
 - start at the root
 - follow the suitable pointer (as described in [#Leaf Node](#leaf-node)) - this is the left root pointer
 - for the next, take the last ($k \geqslant 35$)
 - and finally read the block 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-ex-lookup.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-ex-lookup.png" alt="Image">
 
 #### I/O Cost
 - head of the tree + 1 I/O to read
@@ -133,13 +133,13 @@ Algorithm
 - new root
 
 #### Simple Case
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-insert-case1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-insert-case1.png" alt="Image">
 - add $k = 32$
 - look up $k$ to identify the block where it should be stored
 - we have some room there - so just add the record there
 
 #### Leaf Overflow
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-insert-case2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-insert-case2.png" alt="Image">
 - add $k = 7$
 - look up the block for 7, but it's fyll 
 - so we *split* this block
@@ -148,7 +148,7 @@ Algorithm
 - then in the new block we have some space (Simple Case) and we can put this record there
 
 #### Intermediate Node Overflow
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-insert-case3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-insert-case3.png" alt="Image">
 - add $k = 160$ ($n = 3$)
 - there's no room in $\fbox{150, 156, 179}$ to add $160$ (Leaf Overflow case)
   - so we create a new block and re-distribute the keys between them
@@ -158,7 +158,7 @@ Algorithm
 
 #### New Root
 - sometimes we need to create a new root 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-insert-case4.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-insert-case4.png" alt="Image">
 - add $k = 45$ ($n = 3$)
 - we cannot add it to $\fbox{30, 32, 40}$ (Leaf Overflow case)
   - split it to 2 nodes, need to add the pointer to the new node
@@ -187,7 +187,7 @@ Again 4 cases
 - Intermediate Nodes Coalescing
 
 #### Coalesce Leaf With Siblings
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-delete-case2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-delete-case2.png" alt="Image">
 - we delete $k = 50$ ($n = 4$)
 - we locate the block with 50 and remove this record from it
 - now the block becomes too empty (recall [#Size Invariants](#size-invariants))
@@ -196,7 +196,7 @@ Again 4 cases
 - additional bookkeeping: need to make sure the next pointer point to the record the old block pointed to
 
 #### Redistribute Keys
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-delete-case3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-delete-case3.png" alt="Image">
 - we delete $k = 50$ ($n = 4$)
 - when we delete 50, the block that contained it becomes almost empty
 - cannot coalesce with $\fbox{10, 20, 30, 35}$ because it's full
@@ -204,7 +204,7 @@ Again 4 cases
 - and update the parents accordingly
 
 #### Intermediate Nodes Coalescing
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/btree-delete-case4.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-delete-case4.png" alt="Image">
 - we delete $k = 37$ ($n = 4$)
 - first we locate the block with 37 and remove the record from it (Coalesce Leaf With Sibling case)
   - since this block $\fbox{30}$ becomes too small we coalesce it with $\fbox{25, 26}$ 

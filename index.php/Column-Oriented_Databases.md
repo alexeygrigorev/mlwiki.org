@@ -19,7 +19,7 @@ Are better for storing large amounts of data, especially when the number of colu
 
 
 ## BigTable (HBase)
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/Hbase.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/Hbase.png" alt="Image">
 
 
 - Tables are distributes across different servers 
@@ -42,7 +42,7 @@ Search:
 
 
 ## Example
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/col-oriented-db-example.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/col-oriented-db-example.png" alt="Image">
 
 - The row is indexed by a key (*transaction ID*)
 - Column families have multiple columns, and columns are stored within single chunks 

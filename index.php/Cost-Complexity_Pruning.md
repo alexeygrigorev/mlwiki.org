@@ -25,7 +25,7 @@ Post-pruning algorithm for [Decision Trees](Decision_Tree_%28Data_Mining%29)
 
 ### Pruning Subtrees
 Subtrees:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-subtrees.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-subtrees.png" alt="Image">
 
 Pruning a subtree $T_{t}$
 - $R_\alpha(T - T_t) - R_\alpha(T)$ - variation of the cost-complexity function
@@ -73,7 +73,7 @@ How to choose $\alpha$
 ## Example
 ### Example 1
 Suppose we have the following tree:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-pruning-ex1-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-pruning-ex1-1.png" alt="Image">
 - we want to prune it 
 - we have 3 inner nodes where we can prune: $t_1 \equiv \text{root}, t_2, t_3$
 
@@ -98,7 +98,7 @@ We want to find the minimal $g(t)$
 - so prune at $t_3$
 - let $\alpha^{(2)} = 1/8$ (the min $g(t)$)
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-pruning-ex1-2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-pruning-ex1-2.png" alt="Image">
 
 
 
@@ -112,7 +112,7 @@ Find minimal $g(t)$:
 - it's $g(t_2) = 1/8$
 - let $\alpha^{(3)} = 1/8$
 - prune at $t_2$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/decision-tree-pruning-ex1-3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-pruning-ex1-3.png" alt="Image">
 
 
 

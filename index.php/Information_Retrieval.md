@@ -16,7 +16,7 @@ Information Retrieval is about quickly finding materials in a large collection o
 IR system:
 - A user of an Information Retrieval system has some information need which he wants to satisfy by sending it a query
 - The system returns a list of results ranked by relevance
-- <img src="https://habrastorage.org/files/ed7/5b0/353/ed75b03538e34051afb9a998ee5b4567.png" alt="Image">
+- <img src="/assets/images/habrastorage/ed75b03538e34051afb9a998ee5b4567.png" alt="Image">
 
 
 So, 
@@ -77,7 +77,7 @@ Which documents are relevant?
 
 
 ## Retrieval Process
-<img src="https://habrastorage.org/files/4b9/a9b/1a6/4b9a9b1a60d041b2b4dfeca4b7989586.png" alt="Image">
+<img src="/assets/images/habrastorage/4b9a9b1a60d041b2b4dfeca4b7989586.png" alt="Image">
 - source: [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)  L01-introduction.pdf
 
 

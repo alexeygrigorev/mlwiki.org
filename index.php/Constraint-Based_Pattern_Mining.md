@@ -23,7 +23,7 @@ Example:
   - $(f \to 4), (ab \to 3), (ac \to 6), (ad \to 5), (ae \to 7), (af \to 5),$
   - $(bc \to 7), (bd \to 6), (be \to 8), (bf \to 6), (df \to 8), (abc \to 8),$
   - $(abd \to 7), (abf \to 7)$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/lattice-price.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/lattice-price.png" alt="Image">
 - note that here when we add an item the price always increases
  |
 ## Properties
@@ -72,8 +72,8 @@ Since it's anti-monotone, can use [Apriori](Apriori) to find all itemsets that s
 	<th>Downward Closure</th><th>Upward Closure</th>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/downward-closure.png" alt="Image"></td>
-	<td><img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/upward-closure.png" alt="Image"></td>
+	<td><img src="/assets/images/wiki-figures/ufrt/kddm/downward-closure.png" alt="Image"></td>
+	<td><img src="/assets/images/wiki-figures/ufrt/kddm/upward-closure.png" alt="Image"></td>
 </tr>
 <tr>
 	<td>

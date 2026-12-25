@@ -12,7 +12,7 @@ This is an algorithm for [Frequent Pattern Mining](Frequent_Pattern_Mining) base
 
 ### Downward Closure
 This method uses the property of this Lattice: 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/downward-closure.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/downward-closure.png" alt="Image">
 - $X \subseteq Y, \text{supp}(Y) = t \Rightarrow \text{supp}(X) \geqslant t$
 - $X \supseteq Y, \text{supp}(X) < \text{min_t} \Rightarrow \text{supp}(Y) < \text{min_t}$
 
@@ -68,7 +68,7 @@ There's no need to store all the frequent itemsets
 
 Consider the result obtained by the algorithm:
 - $\{a, b, c, d, e, bc, ac, ab, de, abc\}$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/apriori-max-itemsets.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/apriori-max-itemsets.png" alt="Image">
 - there are two maximal sets: \text{de} and \text{abc}
 - so, if we generate all subsets of these two, we'll get all the frequent itemsets 
 
@@ -108,7 +108,7 @@ step 4
 
 final result:
 - $\{a, b, c, d, e, bc, ac, ab, de, abc\}$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/apriori-ex-solution.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/apriori-ex-solution.png" alt="Image">
 - note that for $abc$ to be selected, all $ab$, $ac$, $bc$ have to be frequent itemsets
 
 
@@ -137,7 +137,7 @@ step 2
 - step 4
   - $F: []$
 - final result: $[A, B, C, D, E, F, DF, BF, AD, BD, AB, CF, BDF, ABD]$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/apriori-tut-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/apriori-tut-ex.png" alt="Image">
 
 
 Note the step 2:

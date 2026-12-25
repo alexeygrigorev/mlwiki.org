@@ -60,7 +60,7 @@ Pair-wise comparisons:
 - $b \text{ vs } c$: $n_{bc} = 19, n_{cb} = 2 \Rightarrow b > c$
 
 The Preference Graph for this example is
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-ex1.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-ex1.png" alt="Image">
 
 
 ## Condorcet Paradox
@@ -78,7 +78,7 @@ Individual rankings:
 - 8:  $z > y > x$
 
 The preference graph has a cycle:
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-paradox.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-paradox.png" alt="Image">
 
 
 ## Criteria
@@ -101,7 +101,7 @@ Let's build the preference graph:
 - $a$ vs $b$: $n_{ab} = 2, n_{ba} = 1 \Rightarrow a > b$
 - $a$ vs $c$: $n_{ac} = 2, n_{ca} = 1 \Rightarrow a > c$
 - $b$ vs $c$: $n_{bc} = 2, n_{cb} = 1 \Rightarrow b > c$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-monotonicity-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-monotonicity-1.png" alt="Image">
 
 Suppose now $c$ improves his position:
 - 1 vote: $a > b > c$
@@ -112,7 +112,7 @@ We have the following preference graph:
 - $a$ vs $b$: $n_{ab} = 2, n_{ba} = 1 \Rightarrow a > b$
 - $a$ vs $c$: $n_{ac} = 1, n_{ca} = 2 \Rightarrow {\color{blue}{c > a}}$
 - $b$ vs $c$: $n_{bc} = 2, n_{cb} = 1 \Rightarrow b > c$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-monotonicity-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-monotonicity-2.png" alt="Image">
 - no one is the winner now - there is no solution
 
 So by improving his position $c$ should stay in at least the same position

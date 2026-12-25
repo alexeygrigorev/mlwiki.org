@@ -14,7 +14,7 @@ In this case the relation $P$ is not binary
 - instead of saying $a \ P \ b$ or $b \ P \ a$ we express the intensity of preference:
 - $v(a, b)$ is valued preference of $a$ to $b$ 
 - $v(b, a)$ is valued preference of $b$ to $a$ 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/valued-pref.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/valued-pref.png" alt="Image">
 
 ### [Voting Theory](Voting_Theory) Analog
 We can see the valued preference function as the proportion voters:
@@ -24,7 +24,7 @@ We can see the valued preference function as the proportion voters:
 This is quite similar to [Condorcet's Rule](Condorcet's_Rule):
 - $v(a, b) = \cfrac{N(a > b)}{N}$ and $v(b, a) = \cfrac{N(b > a)}{N}$
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/graph-3.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/graph-3.png" alt="Image">
 
 
 

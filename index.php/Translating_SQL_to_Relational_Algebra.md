@@ -9,7 +9,7 @@ title: Translating SQL to Relational Algebra
 \(\newcommand{\AntiJoin}{ \ \bar{\Join} \ } \)
 
 ## Translating SQL to [Relational Algebra](Relational_Algebra)
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/query-processing-1st.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/query-processing-1st.png" alt="Image">
 
 Translating SQL to RA expression is the second step in [Query Processing](Query_Processing) Pipeline
 - Input: Logical [Query Plan](Query_Plan) - expression in Extended [Relational Algebra](Relational_Algebra)
@@ -144,7 +144,7 @@ Hence we can assume that all queries are in this form
 
 Example:
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/correlated-subqueries-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/correlated-subqueries-1.png" alt="Image">
 
 here
 - the subquery refers to S.starName, so it's correlated

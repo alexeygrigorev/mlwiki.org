@@ -8,7 +8,7 @@ title: "Apache Mahout Samsara: The Quick Start"
 ---
 
 
-<a href="https://mahout.apache.org/"><img src="http://habrastorage.org/files/acf/77c/9c5/acf77c9c55b94e42b0ed2ecd2435c70a.png" alt="Mahout"></a>
+<a href="https://mahout.apache.org/"><img src="/assets/images/habrastorage/acf77c9c55b94e42b0ed2ecd2435c70a.png" alt="Mahout"></a>
 
 Last week the newest [Apache Mahout](https://mahout.apache.org/) 0.10 [was released](http://mail-archives.us.apache.org/mod_mbox/www-announce/201504.mbox/%3CCAOtpBjhD7kG_JSdTkZDQwrQSh7xwMnnQqUYMzp-Ct5qFSBe=GQ@mail.gmail.com%3E). One of the new features it has is a new math environment called "Samsara", or Mahout Scala/Spark Bindings. 
 
@@ -52,13 +52,13 @@ $$\mathbf X = \begin{bmatrix}
 
 If we index it by rows, and then store one row at a time, we will have the following representation: 
 
-![](http://habrastorage.org/files/d75/076/3ad/d750763ad90840f7904680e92e42fe5c.png)
+![](/assets/images/habrastorage/d750763ad90840f7904680e92e42fe5c.png)
 
 So, here it's a distributed collection of `(Int, Vector)` pairs. 
 
 But we can also take blocks of the matrix - i.e. several rows at a time:
 
-![](http://habrastorage.org/files/7bc/a99/e55/7bca99e55fa64a59911218f934e84c55.png)
+![](/assets/images/habrastorage/7bca99e55fa64a59911218f934e84c55.png)
 
 In this representation, it's a distributed collection of `(Array[Int], Matrix)` pairs. 
 

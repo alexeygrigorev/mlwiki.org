@@ -128,15 +128,15 @@ Some properties (especially 3 and 6) are very easily proved using the [Binomial 
 Binomial coefficients can be computed using Property 2: $C_n^k = C_{n - 1}^{k - 1} + C^k_{n - 1}$.
 If we place $C_n^k$ in the middle below $C_{n - 1}^{k - 1}$ and $C^k_{n - 1}$, the numbers form a triangle
 
-<img src="http://allmatematika.ru/images/kombib8.GIF" />
+<img src="/assets/images/allmatematika.ru/kombib8.GIF" />
 
 
 ### Problem
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/pascal-triangle-problem.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/pascal-triangle-problem.png" alt="Image" />
 
 In how many ways can one get from vertex $A$ to vertex $B$, if movement is allowed only "right" and "up"?
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/pascal-triangle-problem-solution.png" alt="Image" />
+<img src="/assets/images/wiki-figures/legacy/pascal-triangle-problem-solution.png" alt="Image" />
 
 - If we write the number of ways to reach a particular node, we see Pascal's Triangle.
 - Indeed, the $k$-th node in the $n$-th row can be reached either from the $(k-1)$-th or from the $k$-th node

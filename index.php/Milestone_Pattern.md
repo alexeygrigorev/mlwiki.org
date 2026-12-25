@@ -13,7 +13,7 @@ Consider the following example:
 - at the airport, you can check in only 24h before the flight 
 - so we need to trigger this process only when appropriate
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-milestone.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-milestone.png" alt="Image">
 
 
 

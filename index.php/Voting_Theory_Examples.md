@@ -69,7 +69,7 @@ Pairwise comparison:
 - $t,z: n_{tz} = 10, n_{zt} = 17 \Rightarrow z > t$
 
 We build the preference [graph](Graph) for this:
-  <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/condorcet-ex2.png" alt="Image">
+  <img src="/assets/images/wiki-figures/ulb/de/vt/condorcet-ex2.png" alt="Image">
 
 We see that $z$ is the winner 
 

@@ -76,7 +76,7 @@ Test:
 - $H_0: p_0 = 0.5, H_A: p_0 > 0.5$ - one-sided test
 - $\text{SE}_{\hat{p}} = \sqrt{ \cfrac{0.5 \cdot (1 - 0.5)}{500} } \approx 0.022$
 - $Z = \cfrac{\hat{p} - p_0}{ \text{SE}_{\hat{p}} }  = \cfrac{0.52 - 0.5}{0.022} \approx 0.89$
-- <img src="http://habrastorage.org/files/56e/b12/500/56eb125008354212b8ffdfcf4e84e815.png" alt="Image">
+- <img src="/assets/images/habrastorage/56eb125008354212b8ffdfcf4e84e815.png" alt="Image">
 - the $p$ value is $p = 0.1867$
 - so can't reject $H_0$
 
@@ -220,7 +220,7 @@ Perform the test:
 - $\text{SE} = 0.013$
 - $Z$-score: $Z = \cfrac{0.025}{0.013} = 1.92$
 - for this $Z$ score we have $p = 0.027$ 
-  - <img src="http://habrastorage.org/files/0cb/b90/bc0/0cbb90bc05dc43b68ca0ad0a2c7c9ea7.png" alt="Image">
+  - <img src="/assets/images/habrastorage/0cbb90bc05dc43b68ca0ad0a2c7c9ea7.png" alt="Image">
   - (figure source: [OpenIntro](OpenIntro_Statistics_%28book%29), figure 4.22)
 - with $\alpha = 0.05$, $p < \alpha$, so 
   - we reject $H_0$ in favor of $H_A$ and

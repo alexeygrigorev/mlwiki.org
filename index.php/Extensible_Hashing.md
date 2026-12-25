@@ -19,12 +19,12 @@ Variables we use:
 - $b$ - length of bit-string that Hash Function outputs (typically 64)
 - $i$ - number of bits we can use
   - as number of keys grows, we increase $i$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/ex-hashing-hash-function.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/ex-hashing-hash-function.png" alt="Image">
 
 
 ### Directory
 *Directory* introduces additional level of indirection 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/ex-hashing-directory.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/ex-hashing-directory.png" alt="Image">
 - here we keep all possible [combinations](Combinations) of $i$ bits with pointers to associated buckets
 
 Example 
@@ -33,7 +33,7 @@ Example
 - so we find record with 1 in the directory and this way we locate the needed bucket
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/ex-hashing-example-i1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/ex-hashing-example-i1.png" alt="Image">
 
 
 ## Operations
@@ -44,14 +44,14 @@ Example
 
 ### Insert
 #### Simple Case
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/ex-hashing-add-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/ex-hashing-add-1.png" alt="Image">
 - suppose $i = 1$
 - for key $k:$ $h(k) = 0010$ and first $i$ bits are 0: look it up in the directory
 - follow the pointer
 - there is enough room so add in there 
 
 #### Creating New Directory
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/ex-hashing-add-2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/ex-hashing-add-2.png" alt="Image">
 - suppose $i = 1$
 - given hash $h(k) = 1010$ we extract first 1 bit which is 1
 - we look 1 up in the directory and follow the pointer 

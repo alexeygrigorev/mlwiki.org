@@ -27,9 +27,9 @@ There can be several notations for markings:
   - if $p_i$ appears zero times, we don't show it in the marking
 
 Consider this example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-reachability.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-reachability.png" alt="Image">
 - so a reachability graph shows all possible states (markings) that you can reach by triggering transitions that are enabled
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-reachability2.png" alt="Image">  
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-reachability2.png" alt="Image">  
 - the [graph](Graph) above is the reachability graph with different notation
 
 There are some desirable properties for the [Workflow Nets](Workflow_Nets)
@@ -46,9 +46,9 @@ This is a similar notion for expressing states of Workflow Nets
 
 ## Examples
 ### Example 1
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-livelock2-rg.png" alt="Image"> 
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-livelock2-rg.png" alt="Image"> 
 - it is a reachability graph for 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-livelock2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-livelock2.png" alt="Image">
 - we see that two nodes are not connected: it's clearly a problem
 
 

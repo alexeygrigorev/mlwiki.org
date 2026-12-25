@@ -28,7 +28,7 @@ title: Linear Hashing
 - this rule is used for inserting and looking up
 
 *Example*
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/lin-hashing-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/lin-hashing-ex1.png" alt="Image">
 - $b$ = 4 bits 
 - $i = 2$, can address $2^i = 4$ buckets
 - $n = 01_2 = 2_{10}$ i.e. we use only two buckets at the moment
@@ -80,12 +80,12 @@ $b = 4$
 Growing $n$
 - suppose we have 2 blocks not in use, $n = 01$, $i = 2$
 - we increase $n$: $n \leftarrow 10$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/lin-hashing-reorg1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/lin-hashing-reorg1.png" alt="Image">
 - we transfer one record from 00 to 10 (which now becomes in use)
 
 Removing overflow blocks
 - suppose now we increase $n$ again: $n \leftarrow 11$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/lin-hashing-reorg2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/lin-hashing-reorg2.png" alt="Image">
 - we transfer records from 01 to 11
   - we move record 1111 to the new block
   - since now there's some free room, we move records from the overflow block
@@ -96,7 +96,7 @@ note that in all cases we need to reorganize at most one bucket
 Increasing $i$
 - nothing moves as long as we don't touch $n$
 - just append zeros before old bucket numbers + add new ones
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/lin-hashing-reorg3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/lin-hashing-reorg3.png" alt="Image">
 - now can increase $n$ again
 
 
@@ -107,7 +107,7 @@ Increasing $i$
 
 
 Very Bad Case
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/lin-hashing-bad-case.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/dbsa/ind/lin-hashing-bad-case.png" alt="Image">
 - suppose for block $011$ we have huge overflow chain
 - to reconstruct this chain, $n$ has to reach $111$ (twice more|  )
 - lots of time|  especially when $i$ becomes longer 

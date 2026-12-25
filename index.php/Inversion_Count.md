@@ -35,7 +35,7 @@ Example:
 - $X = \{ A, B, C, D, E \}$
 - two ranking $r_1 = \langle E, B, A, C, D \rangle$ and $r_2 = \langle B, E, C, D, A \rangle$
 - draw this is a bipartite graph and count the number of intersections
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/inversion-count.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/inversion-count.png" alt="Image">
 - so there are 3 inversions in these two rankings 
 
 

@@ -25,7 +25,7 @@ There are several techniques
 - [Cluster Analysis](Cluster_Analysis) build clusters and then see if there are values that shouldn't belong to this cluster
 - Build some model, and then run it on the original data set 
   - misclassified instances can be due to noise - are there strange? 
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/noise-regression.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ufrt/kddm/noise-regression.png" alt="Image">
 
 
 ## Sources

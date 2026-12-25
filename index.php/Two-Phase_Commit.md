@@ -23,7 +23,7 @@ A way to ensure [consistency](Consistency_(databases)) in a [distributed system]
 
 
 ## Example
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/two-phase-commit.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/two-phase-commit.png" alt="Image">
 
 1. Coordinator: update
 1. Coordinator: prepare to commit

@@ -38,7 +38,7 @@ Suppose there are three sport teams: $a$, $b$, and $c$.
 Expected gains of different actions:
 
 |   $a$  |  $b$  |  $c$  |  $d$  |  $e$  |  $f$  |  $g$  |  100  |  100  |  120  |  130  |  130  |  130  |  131 |
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/graph-1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/graph-1.png" alt="Image">
 
 
 

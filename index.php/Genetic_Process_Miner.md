@@ -14,7 +14,7 @@ This is an algorithm from the family of [Genetic Algorithms](Genetic_Algorithms)
 
 
 ### Overview
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/gm-overview.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/gm-overview.png" alt="Image">
 - first we create the initial population
   - can just randomly create some [Petri Nets](Petri_Nets), randomly adding places 
   - or by applying [Alpha Algorithm](Alpha_Algorithm) or [Region-Based Process Miner](Region-Based_Process_Miner)
@@ -36,7 +36,7 @@ Cross-over
 
 How to create a [petri net](Petri_Net) from two other petri nets?
 - suppose we have two parental petri nets:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/gm-crossover-p.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/gm-crossover-p.png" alt="Image">
 - we may find some *[minimal cut](Minimal_Cut)*, cut the parents and make children from then 
   - minimal cut is the minimal number of transitions to remove s.t. the net becomes completely disconnected 
   - the same as in the [Graph](Graph) Theory: Minimal Cut
@@ -46,7 +46,7 @@ How to create a [petri net](Petri_Net) from two other petri nets?
   - so it's ideal 
 - we take $(e, f)$ out and get two disconnected components 
   - combine left and right parts of the petri nets to form children 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/gm-crossover-c.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/gm-crossover-c.png" alt="Image">
 
 
 ### Mutation
@@ -88,7 +88,7 @@ Define *trace-level fitness* as:
 
 ### Example 1
 Consider this example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/gm-fit-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pm/gm-fit-ex1.png" alt="Image">
 - logtrace: $\sigma_1 = \langle abeg \rangle$
 - $m = 0, c = 0, r = 0, p = 1$ 
   - $p = 1$ because there's a token in the input place
@@ -114,7 +114,7 @@ Consider this example:
 
 
 ### Example 2
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pm/gm-fit-ex2.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pm/gm-fit-ex2.png" alt="Image">
 - logtrace: $\sigma_2 = \langle adceh \rangle$
 - $p = 1, c = 0, m = 0, r = 0$
 - $a$ fires, produces 1, consumes 1

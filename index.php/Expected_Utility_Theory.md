@@ -78,17 +78,17 @@ I.e.
 ### Axiom 2: Reduction
 Suppose we have a high-order lottery $l$ over $\{l_1, ..., l_k\}$
 - we can always simplify $l$ and make a simple lottery from it
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-simplification.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-simplification.png" alt="Image">
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-simplification-ex.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-simplification-ex.png" alt="Image">
 
 
 ### Axiom 3: [Monotonicity](Monotonicity)
 for lotteries $l_1, l_2 \in L(X)$ over the same outcomes $\{x, y\} \subseteq X$
 - if (1) outcome $x$ is better than $y$ and (2) $p > q$ 
 - then $l_1 \ P \ l_2$
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-monotonicity.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-monotonicity.png" alt="Image">
 
 
 ### Axiom 4: Independence
@@ -101,14 +101,14 @@ for high-order lotteries $l^{(1)}, l^{(2)} \in L(X)$
 [Independence](Independence):
 - if $l_1 \ I \ l'_1$ then $l^{(1)} \ I \ l^{(2)}$ 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-independence.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-independence.png" alt="Image">
 
 
 ### Axiom 5: Continuity
 $\forall x, y, z \in X$
 - if $x \ P \ y \ P \ z$ then
 - there $\exists p \in [0, 1]$ s.t.
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-continuity.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-continuity.png" alt="Image">
 
 I.e. 
 - when something is given with certainty

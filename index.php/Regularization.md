@@ -55,7 +55,7 @@ $\lambda$ is the paramenter that controls the trade-off between these two goals
 
 
 Say we want to fit $h_{\theta}(x) = \theta_0 + \theta_1 x + ... + \theta_4 x^4$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/diagnosis-regularization.png" alt="Image">
+- <img src="/assets/images/wiki-figures/legacy/diagnosis-regularization.png" alt="Image">
 - (a) If $\lambda$ if large (say $\lambda = 10000$), all $\theta$ are penalized and $\theta_1 \approx \theta_2 \approx ... \approx 0$, $h_{\theta}(x) \approx \theta_0$
 - (b) if $\lambda$ is intermediate, we fit well
 - (c) if $\lambda$ is small (close to 0) we fit too well, i.e. we overfit

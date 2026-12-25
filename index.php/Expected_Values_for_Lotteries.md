@@ -30,7 +30,7 @@ Disadvantages
 #### Example 1
 Consider two lotteries 
 - $l_1$ and $l_2$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-ev-preferences-1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-ev-preferences-1.png" alt="Image">
 - $l_1$ is a game when you can win 100 euro or lose 50
 - $l_2$ is when you don't play a game
 - how to choose whether to play or not (i.e. choose $l_1$ or $l_2$)
@@ -39,7 +39,7 @@ Consider two lotteries
 
 But consider two other lotteries 
 - $l_3$ and $l_4$
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ulb/de/ru/lotteries-ev-preferences-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/ru/lotteries-ev-preferences-2.png" alt="Image">
 - this time you can win 100k euro or lose 50k
 - according to expected value $E(l_3) = 20k > E(l_4) = 0$
 - so we should prefer $l_3$ to $l_4$ ($l_3 \ P \ l_4$)

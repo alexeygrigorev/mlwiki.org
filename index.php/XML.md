@@ -24,8 +24,8 @@ In XML [Trees](Tree),
 - all other nodes contain information about these nodes 
 
 Examples:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/semi-structured-ex1.png" alt="Image">
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/semi-structured-ex2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/semi-structured-ex1.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/semi-structured-ex2.png" alt="Image">
 
 
 Object-oriented model of these trees:
@@ -74,7 +74,7 @@ So this the serialized form is
   <salutation color="blue"> Hello World|   </salutation> |</document>
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/xml-trees-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/xml-trees-ex.png" alt="Image">
 
 
 Bigger Example:
@@ -110,7 +110,7 @@ Bigger Example:
 </solar_system>
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/xml-solar-system.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/xml-solar-system.png" alt="Image">
 - note that digits under nodes signify the positions 
 - ''positions'' is a way of identifying nodes 
 - to denote the position of the root we use $\epsilon$
@@ -124,11 +124,11 @@ For applications
 - it works with it: accesses parts of the document, reorganizes it, etc
 - after finishing, it serializes it back to XML 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/xml-apps.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/xml-apps.png" alt="Image">
 
 
 Parsers 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/xml-apps-2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/xml-apps-2.png" alt="Image">
 - a parser takes a serialized form an produces a tree form (for example, DOM)
 - validation
   - first of all it checks if the document is well-formed

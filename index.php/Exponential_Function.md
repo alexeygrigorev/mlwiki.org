@@ -10,7 +10,7 @@ title: Exponential Function
 ## Exponential Functions
 - $e^x$, or $\exp x$ is the exponential function
 - Logarithm is inverse of exponent
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/exp-log.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/exp-log.png" alt="Image">
 
 
 Base

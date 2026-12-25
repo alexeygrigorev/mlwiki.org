@@ -68,7 +68,7 @@ Default namespaces in RDF
   - <code>doc.html isWrittenBy fabien</code>
   - <code>doc.html about music</code> 
 - it can be represented by the following graph
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-ex1.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-ex1.png" alt="Image">
   - every edge in this graph is an RDF triple
 
 
@@ -91,7 +91,7 @@ Default namespaces in RDF
   - <code>:fleur :couleur :rouge</code>
   - <code>:fleur :forme :ronde</code>
 - graphically, it's 
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-ex2.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-ex2.png" alt="Image">
 
 
 ### Types and Properties
@@ -139,7 +139,7 @@ All of them use RDF to express the language constructs
 
 ## RDF Serialization
 Default is triplets - not very compact and user friendly
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/sw/rdf-tripples.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/sw/rdf-tripples.png" alt="Image">
 - need different representation
 
 There are several:

@@ -9,7 +9,7 @@ title: Tree
 A Tree $T$ is a [Graph](Graph) that:
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/trees.png" alt="Image">
+<img src="/assets/images/wiki-figures/ufrt/xml/trees.png" alt="Image">
 
 Trees can be
 - Ranked or Unranked
@@ -19,7 +19,7 @@ Trees can be
 ### Ranked Trees
 A tree is *ranked* if you know in advance how many children a node has
 - Binary Trees are trees with rank 2 (see [Binary Search Trees](Binary_Search_Trees))
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/trees-bin.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/trees-bin.png" alt="Image">
 
 A tree is unranked if you don't know in advance the number of children
 
@@ -29,7 +29,7 @@ A tree is unranked if you don't know in advance the number of children
 A tree is *ordered*  if the order of children matters
 
 For example, 
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/xml/trees-order.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/xml/trees-order.png" alt="Image">
 
 ## See also
 - [Graphs](Graphs)

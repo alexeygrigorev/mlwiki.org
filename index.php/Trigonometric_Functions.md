@@ -12,14 +12,14 @@ title: Trigonometric Functions
 The Trigonometric [Functions](Functions) are functions of angles
 - they relate angles of a triangle to the length of its sides 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/trig-pythag.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/trig-pythag.png" alt="Image">
 
 - $\sin \theta$ = length of edge, opposite to $\theta$
 - $\cos \theta$ = length of edge, adjacent to $\theta$
 - when the hypotenuse is 1, by Pythagoras Theorem, we get $\cos^2 \alpha + \sin^2 \alpha = 1$
 
 Unit circle:
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/trig-circle.png" alt="Image">
+- <img src="/assets/images/wiki-figures/crs/calc/trig-circle.png" alt="Image">
 
 
 Other trigonometric functions are derives from sine and cosine:
@@ -29,7 +29,7 @@ Other trigonometric functions are derives from sine and cosine:
 - co-secant: $\csc \alpha = \cfrac{1}{\sin \alpha}$
 
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/trig-finctions.jpg" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/trig-finctions.jpg" alt="Image">
 
 
 Inverse Trigonometric functions:
@@ -38,8 +38,8 @@ Inverse Trigonometric functions:
 - both have restricted domain $[-1, 1]$ because $\cos$ and $\sin$ can output only $[-1, 1]$
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mplwp_arcsin_arccos_arctan_piaxis.svg" alt="Image">/320px-Mplwp_arcsin_arccos_arctan_piaxis.svg.png
-(Source: [<img src="https://commons.wikimedia.org/wiki/File:Mplwp_arcsin_arccos_arctan_piaxis.svg" alt="Image">])
+<img src="/assets/images/upload.wikimedia.org/Mplwp_arcsin_arccos_arctan_piaxis.svg" alt="Image">/320px-Mplwp_arcsin_arccos_arctan_piaxis.svg.png
+(Source: [<img src="/assets/images/commons.wikimedia.org/File-Mplwp_arcsin_arccos_arctan_piaxis.svg" alt="Image">])
 
 
 
@@ -115,7 +115,7 @@ With [Taylor Expansions](Taylor_Series), we can pretend that $\sin x$, $\cos x$ 
 
 ## Derivatives and Integrals
 ### Derivatives
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/calc/trigs-derivs.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/calc/trigs-derivs.png" alt="Image">
 
 - $\sin' x =  \cos x$
 - $\cos' x = -\sin x$

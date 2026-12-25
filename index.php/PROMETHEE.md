@@ -45,7 +45,7 @@ The resulting value should be normalized:
 ### Preference Functions
 There are 6 preference functions: 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-pref-functions.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-pref-functions.png" alt="Image">
 
 Basic Shapes
 - (a) usual preference function 
@@ -60,7 +60,7 @@ Basic Shapes
 - (d) level 
 - (e) linear
   - same as (c) but with sensitivity threshold $q$ 
-  - <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-linear-pref.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-linear-pref.png" alt="Image">
 - (f) $v$-shape 
 
 Choosing a shape is already a decision
@@ -99,7 +99,7 @@ For each $a_i, a_j \in A$ we compute net flow scores
   - "weaknesses" of an alternative, how an alternative is outranked by others
   - want to minimize it
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-netflowscore.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-netflowscore.png" alt="Image">
 
 The values are normalized:
 - $\Phi^+(a_i) \in [0, 1]$ and 
@@ -211,7 +211,7 @@ $\delta$
 ### Example
 Consider a "Buying a new car" example (from D-Sight [link](http://www.d-sight.com/learning-center/articles/buying-new-car))
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/gaia-new-car.png" alt="Image"> 
+<img src="/assets/images/wiki-figures/ulb/de/mcda/gaia-new-car.png" alt="Image"> 
 - points are alternatives
 - lines with points at the end are criteria 
 - the red stick is a *decision stick* - the projection of weights to the plain 
@@ -220,13 +220,13 @@ Consider a "Buying a new car" example (from D-Sight [link](http://www.d-sight.co
 Based on a GAIA plane can make some observations:
 - there are conflicting criteria: ones that point in the opposite directions 
 - there are also criteria that are in synergy: they point in the same direction
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/gaia-new-car2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/gaia-new-car2.png" alt="Image">
 - some criteria are close to each other in 2-dim space - they also must be close in the $q$-dim space, so they should have similar profiles
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/gaia-new-car3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/gaia-new-car3.png" alt="Image">
 - it is also interesting to see the position of alternatives with respect to criteria: to project each as see which one is the best, worst, etc
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/gaia-new-car4.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/gaia-new-car4.png" alt="Image">
 - and finally, the projection on the decision stick vector shows what are the best alternatives
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/gaia-new-car5.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/de/mcda/gaia-new-car5.png" alt="Image">
 
 
 
@@ -262,7 +262,7 @@ We do this for all pairs and build a preference matrix
 ### Net Flow Scores
 Next we compute the positive and negative net flow scores:
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-plant-loc.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-plant-loc.png" alt="Image">
 - positive flow: strengths, has to be maximized
 - negative flow: weaknesses, has to be minimized
 
@@ -278,7 +278,7 @@ Then we calculate if on average $G$ is better than the rest:
 
 |   rank  |  alternative  |  $\Phi(G)$  |  $\Phi^+(G)$  |  $\Phi^-(G)$  |  1  |  Austria  |  0.302  |  0.458  |  0.156 ||  2  |  Sweden  |  0.049  |  0.363  |  0.314 ||  3  |  Belgium  |  -0.041  |  0.347  |  0.397 ||  4  |  Germany  |  -0.096  |  0.238  |  0.334 ||  5  |  France  |  -0.099  |  0.274  |  0.373 ||  6  |  Italy  |  -0.115  |  2.11  |  0.326 |
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-plant-loc-barplot.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-plant-loc-barplot.png" alt="Image">
 
 Note that this is a complete ranking:
 - you can always say which alternative is better
@@ -294,7 +294,7 @@ Cannot say anything about $a$ and $c$
 - for $\Phi^+$: $a \ P \ b$
 - for $\Phi^-$: $b \ P \ a$
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/promethee-2-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-2-ex.png" alt="Image">
 
 
 

@@ -24,7 +24,7 @@ r = dnorm(seq(from=-3, to=3, length=15), mean=0, sd=1)
 barplot(r, col="red")
 ```
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/barplot-normal.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/da/barplot-normal.png" alt="Image">
 
 
 ## Multivariate Analysis
@@ -61,15 +61,15 @@ barplot(t.prop, col=pal, beside=F)
 barplot(t, col=pal, beside=T)
 ```
 
-<img src="http://habrastorage.org/files/9c4/269/82b/9c426982b95f4067bd7bca7f6d8cdca0.png" alt="Image">
-<img src="http://habrastorage.org/files/859/98f/418/85998f4188884e8b8904dfaab16a3067.png" alt="Image">
-<img src="http://habrastorage.org/files/568/10c/d55/56810cd554124b3e90a5febbe4ee8ffd.png" alt="Image">
+<img src="/assets/images/habrastorage/9c426982b95f4067bd7bca7f6d8cdca0.png" alt="Image">
+<img src="/assets/images/habrastorage/85998f4188884e8b8904dfaab16a3067.png" alt="Image">
+<img src="/assets/images/habrastorage/56810cd554124b3e90a5febbe4ee8ffd.png" alt="Image">
 
 
 ### [Mosaic Plot](Mosaic_Plot)s
 They can represent the information about the distribution better than proportional bar charts
 - they use areas to represent the distribution
-- e.g. <img src="http://habrastorage.org/files/14f/ab1/399/14fab1399fb444f58e33a7032a6bef82.png" alt="Image">
+- e.g. <img src="/assets/images/habrastorage/14fab1399fb444f58e33a7032a6bef82.png" alt="Image">
 
 
 ## See Also

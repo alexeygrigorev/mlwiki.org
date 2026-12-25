@@ -118,9 +118,9 @@ Motivation
 
 Example
 - 1 3 5 2 4 6
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/4sejvio5u5q0jbvvq4ig4lpleg.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/4sejvio5u5q0jbvvq4ig4lpleg.png" alt="Image" />
 - if we write the sorted input and the given input, number of crosses would be number of inversions
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/6p2a0utmd4bi6kjp6tigf1pqfi.png" alt="Image" />
+- <img src="/assets/images/wiki-figures/legacy/6p2a0utmd4bi6kjp6tigf1pqfi.png" alt="Image" />
 - inversions are $(3,2)$, $(5,2)$, $(5,4)$
 
 Brute force is not an option: $\Theta(n^2)$ time

@@ -99,7 +99,7 @@ Illustration:
 - suppose we have a 3D sphere with points on it
 - if we project the sphere on 2D, then close points should still remain close - no matter how we rotate the sphere
 - if points are far apart, usually in the projection they are also far apart, but sometimes they become close
-- <img src="https://habrastorage.org/files/047/fee/e74/047feee74b6c45bab8525323d579d6c6.png" alt="Image">
+- <img src="/assets/images/habrastorage/047feee74b6c45bab8525323d579d6c6.png" alt="Image">
 - (Source: fig1 of Slaney2008)
 
 

@@ -18,7 +18,7 @@ So, the goal of sampling ([data collection](Data_Collection)):
 - based on a sample make conclusions about the population 
 - this is done at the Data Collection step in the process of statistical investigation (see Statistics)
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/sample-conclusion.png" alt="Image">
+<img src="/assets/images/wiki-figures/legacy/sample-conclusion.png" alt="Image">
 
 
 For [ML](Machine_Learning) models there are other goals

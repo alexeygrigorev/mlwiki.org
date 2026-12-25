@@ -27,7 +27,7 @@ A workflow net satisfies *proper completion* when
 - if this property is not satisfied, then the problem is called *improper termination*
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-unbounded.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-unbounded.png" alt="Image">
 - firing sequences:
   - $s \to a \to b \to a \to d$
   - $s \to a \to c \to a \to d$
@@ -37,7 +37,7 @@ A workflow net satisfies *proper completion* when
 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-problem.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-problem.png" alt="Image">
 - there are paths that lead to proper termination:
   - card $\to$ charge $\to$ skip $\to$ finish
   - transfer $\to$  receive payment $\to$ NA $\to$ repay
@@ -45,7 +45,7 @@ Example:
   - card $\to$ charge $\to$ NA $\to$ no repay $\to$ finish
   - at the step of no-repay both repay and no repay are available
   - after firing no repay there's one token left in the network
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-problem-il.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-problem-il.png" alt="Image">
 
 
 
@@ -55,14 +55,14 @@ Both livelock and deadlock mean that
 
 
 Deadlock
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-deadlock.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-deadlock.png" alt="Image">
 - once you fire $a$ nothing is enabled
 - but the workflow in not complete: there's no token in the output place
 - in this case we don't have matching joins - that leads to a deadlock
 
 
 Livelock 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-livelock.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-livelock.png" alt="Image">
 - $C$ and $D$ can fire forever: they're always enabled
 - but the workflow will never reach the end
 
@@ -71,7 +71,7 @@ Livelock
 A dead transition
 - is a transition that can never fire
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-dead-transition.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-dead-transition.png" alt="Image">
 - in this case $F$ never gets activated
 - this workflow can finish successfully
 - the only fix - to remove the dead transition
@@ -108,20 +108,20 @@ In other words:
 
 
 #### Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-liveness.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-liveness.png" alt="Image">
 - the example on the left is live: no matter what happens the process continues
 - the net on the right is not live: after firing $ccc$ nothing is active anymore
 
 
 #### Example 2
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-liveness2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-liveness2.png" alt="Image">
 - this network is deadlock-free
-- Reachability Graph: <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-liveness2-rg.png" alt="Image">
+- Reachability Graph: <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-liveness2-rg.png" alt="Image">
 - so whatever we do there are always active transitions 
 - but we cannot escape marking $[p_2]$, and $a$ is no longer live
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-liveness3.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-liveness3.png" alt="Image">
 - but if we add another transition $c$ it becomes live:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-liveness3-rg.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-liveness3-rg.png" alt="Image">
 
 
 So liveness means:
@@ -141,14 +141,14 @@ A petri net $N$ with initial marking $M_0$ is $k$-*bounded* iff
 
 
 #### Example
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-live-unbound.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-live-unbound.png" alt="Image">
 - in this net $a$ can fire infinitely many number of times 
 - so this net is not bounded 
 - but it's always live: there exists matchings for which $a$ and $b$ can fire
 
 
 #### Example 2
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-unboundness.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-unboundness.png" alt="Image">
 - not bounded: can put as many matchings as we want
 
 
@@ -159,7 +159,7 @@ a petri net $N$ with initial marking $M_0$ is *deadlock-free* iff
 - i.e. every reachable marking enables some transition $t \in T$
 
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-deadlock.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-deadlock.png" alt="Image">
 - after $b$ fires nothing can fire anymore
 - $a$ needs tokens from two its input places, but there's only one token 
 
@@ -190,16 +190,16 @@ $\forall M, M_0 \to^* M: \exists M', M \to^* M': M' \geqslant [o]$
 
 
 Example:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-no-otc.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-no-otc.png" alt="Image">
 - deadlock = no option to complete 
 - marking $[o]$ is not reachable from $[i]$
 
 
 Livelock Example:
 - consider the net with a livelock
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-livelock2.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-livelock2.png" alt="Image">
 - the following is its reachability graph 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/workflow-nets-livelock2-rg.png" alt="Image"> 
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/workflow-nets-livelock2-rg.png" alt="Image"> 
 - we see that two nodes are not connected: it's clearly a problem
 
 
@@ -227,7 +227,7 @@ A workflow net $N = (P, T, F)$ is sound iff
 
 So we just connect $o$ and $i$ via some transition $\alpha$ 
 - and check Petri Net soundness 
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-soundness.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-soundness.png" alt="Image">
 
 
 Relation:

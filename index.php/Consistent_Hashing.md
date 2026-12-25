@@ -26,7 +26,7 @@ Every existent key will have to be remapped.
 - $\Rightarrow$ adding or removing a node affects only direct neighbors
 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/consistent-hashing-1.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/consistent-hashing-1.png" alt="Image">
 
 
 for example
@@ -40,7 +40,7 @@ Suppose we want to add a new server
 - the keys that happen to be in that region are moved to the new server
 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/consistent-hashing-2.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/consistent-hashing-2.png" alt="Image">
 
 
 So routing is simple in this schema:

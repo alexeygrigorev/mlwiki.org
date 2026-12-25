@@ -12,7 +12,7 @@ title: Kd-Trees
 - Main Memory structure (not [Secondary Storage](Secondary_Storage)|  ) 
 
 ## Classical $kd$-Tree
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/dbsa/ind/kd-tree-ex.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/dbsa/ind/kd-tree-ex.png" alt="Image">
 - *split attributes* at different levels are different
   - in the example: first split by $Y$, then by $X$, then by $Y$...
 - interior nodes of the [tree](Tree) contain

@@ -34,7 +34,7 @@ If a system is partition-tolerant, then it can continue to operate even in prese
 - Different databases choose different options:
 
 
-<img src="https://raw.github.com/alexeygrigorev/ulb-adb-project-couchbd/master/report/images/cap-triangle.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/cap-triangle.png" alt="Image">
 
 
 ## Consistency and Availability

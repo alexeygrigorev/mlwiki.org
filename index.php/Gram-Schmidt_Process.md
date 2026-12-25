@@ -18,13 +18,13 @@ In Linear Algebra, Gram-Schmidt process is a method for orthogonalization:
 Suppose we have two linearly independent vectors $\mathbf a$ and $\mathbf b$
 - we want to make them orthogonal $\mathbf a \Rightarrow \mathbf v_1$, $\mathbf b \Rightarrow \mathbf v_2$
 - and then we normalize them: $\mathbf v_1 \Rightarrow \mathbf q_1$ and $\mathbf v_2 \Rightarrow \mathbf q_2$
-- <img src="http://habrastorage.org/files/dc7/5bd/285/dc75bd285d314c4a8da6b7c6d1267716.png" alt="Image">
+- <img src="/assets/images/habrastorage/dc75bd285d314c4a8da6b7c6d1267716.png" alt="Image">
 - $\mathbf a$ is already fine, let's keep its direction for $\mathbf q_1$ as well
 - $\mathbf b$ is not fine: we want it to be orthogonal to $\mathbf q_1$
 
 
 How do we produce a vector $\mathbf v_2$ from $\mathbf b$ such that $\mathbf v_2 \; \bot \; \mathbf v_1 = \mathbf a$ 
-- <img src="http://habrastorage.org/files/dcc/304/33e/dcc30433e98143b2b236fa419bc06d4d.png" alt="Image">
+- <img src="/assets/images/habrastorage/dcc30433e98143b2b236fa419bc06d4d.png" alt="Image">
 - let's [project](Projection_onto_Subspaces) $\mathbf b$ on $\mathbf v_1$, and we get $P \cdot \mathbf v_1 = \cfrac{\mathbf v_1^T \mathbf b}{\mathbf v_1^T \mathbf v_1} \cdot \mathbf v_1$
 - $\mathbf e$ is our projection error, so $\mathbf e = \mathbf b - P \mathbf v_1 = \mathbf b - P \mathbf v_1 = \mathbf b - \cfrac{\mathbf v_1^T \mathbf b}{\mathbf v_1^T \mathbf v_1} \cdot \mathbf v_1$
 - note that $\mathbf v_2 = \mathbf e$: it has the same length and the same direction
@@ -55,7 +55,7 @@ To get $\mathbf q_1, \mathbf q_2, \mathbf q_3$, we just normalize:
 
 
 ### 3D Case Animation
-Source: <img src="http://en.wikipedia.org/wiki/File:Gram-Schmidt_orthonormalization_process.gif" alt="Image">
+Source: <img src="/assets/images/en.wikipedia.org/File-Gram-Schmidt_orthonormalization_process.gif" alt="Image">
 
 
 
@@ -105,7 +105,7 @@ Now recall the way we constructed $Q$
 
 Note that for the diagonal elements of $R$, $\mathbf q_i^T \mathbf a_i = \|  \mathbf v_i \|$
 - why? 
-- <img src="http://habrastorage.org/files/4d5/edf/1db/4d5edf1db6d04f2a9b1310228db15afa.png" alt="Image">
+- <img src="/assets/images/habrastorage/4d5edf1db6d04f2a9b1310228db15afa.png" alt="Image">
 - $\mathbf q_i^T \mathbf a_i = \|  \mathbf q_i \| \| \mathbf a_i \| \cos \theta$ by the [Dot Product](Dot_Product) definition
 - $\| \mathbf q_i \| = 1$ and $\cos \theta = \cfrac{\| \mathbf v_i \|}{\| \mathbf a_i \|}$
 - $\mathbf q_i^T \mathbf a_i = \| \mathbf q_i \| \| \mathbf a_i \| \cos \theta = 1 \cdot \cancel{\| \mathbf a_i \|} \cdot \cfrac{\| \mathbf v_i \|}{\cancel{\| \mathbf a_i \|}} = \| \mathbf v_i \|$

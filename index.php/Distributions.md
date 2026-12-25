@@ -35,7 +35,7 @@ hist(..., breaks=10, ...) // histogram
 ### [Density Plot](Density_Plot)s
 Like a histogram, but smoothed
 
-<img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/density-hist.png" alt="Image">
+<img src="/assets/images/wiki-figures/crs/da/density-hist.png" alt="Image">
 
 ## Types
 There are many distributions:
@@ -66,18 +66,18 @@ Named distributions with their own pages:
 - [Benford's Law](Benford_Law)
 - symmetric
   - the mean, median, and mode are all approximately the same.
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-symmetric.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/legacy/dist-symmetric.png" alt="Image">
 - assymetric
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-asymetric.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/legacy/dist-asymetric.png" alt="Image">
 - left-skewed
   - the longer tail on the left side
   - the mode is larger than the median which is larger than the mean
 - right-skewed
   - the longer tail on the right side
   - the mode is less than the median which is less the mean
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-left-right.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/legacy/dist-left-right.png" alt="Image">
 - with gap
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-gap.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/legacy/dist-gap.png" alt="Image">
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
 For any distribution, the [cumulative distribution function](Cumulative_Distribution_Function) collects the probability up to a value $x$:

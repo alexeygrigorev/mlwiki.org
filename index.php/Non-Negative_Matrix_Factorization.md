@@ -74,7 +74,7 @@ Why SVD is bad for LSA?
 - if want to apply Cluster Analysis to cluster documents in the semantic space produced by SVD, need to use an external algorithm, e.g. [K-Means](K-Means)
 - negative values are hard to interpret
 - objective of SVD is to find the orthogonal basis, which doesn't always result in a good basis for the Semantic Space:
-- <img src="http://i.stack.imgur.com/PMhBY.png" alt="Image"> (source: Xu2003)
+- <img src="/assets/images/i.stack.imgur.com/PMhBY.png" alt="Image"> (source: Xu2003)
 
 
 Can use NMF instead of [SVD](SVD) to reveal the latent structure and find the Semantic Space

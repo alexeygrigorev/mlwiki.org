@@ -50,7 +50,7 @@ We want to build CI at level of $\alpha$
 
 E.g. 95% CI
 - $z = 1.96$ and we know that 95% of the values lie in $(-z, +z)$
-- <img src="http://habrastorage.org/files/343/067/151/343067151a98437b821fae10709a8e52.png" alt="Image">
+- <img src="/assets/images/habrastorage/343067151a98437b821fae10709a8e52.png" alt="Image">
 - So only in 5 experiments out of 100 you end up outside of this interval
 
 
@@ -89,7 +89,7 @@ Problem: $p$ (to use under the square root) is unknown
  |Solutions:
 - use $\hat{p}$ instead of $p$ (we assume it should be close) or
 - use $p = q = 0.5$: it maximizes our *margin of error*
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/margin-of-error.png" alt="Image" />
+  - <img src="/assets/images/wiki-figures/legacy/margin-of-error.png" alt="Image" />
   - margin of error is $\beta = 1.96 \sqrt{p(1-p)/n}$
 
 
@@ -99,7 +99,7 @@ Why we chose 95% CI with $\alpha = 0.05$ and not another one?
 
 We can compute any confidence interval using any $\alpha$
 - Compute *critical value* $z_{\alpha/2}$ such that "not interesting" areas under the normal curve take $\alpha / 2$
-  - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/ci-critical-value.png" alt="Image">
+  - <img src="/assets/images/wiki-figures/legacy/ci-critical-value.png" alt="Image">
 - so the interval will be $\left[-z_{\alpha/2}; z_{\alpha/2}\right]$ and the "interesting" area under the bell curve is $1 - \alpha$
 
 Margin of error is this case is 

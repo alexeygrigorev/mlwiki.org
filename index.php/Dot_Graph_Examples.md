@@ -30,7 +30,7 @@ digraph A {
 }
 ```
 
-<img src="http://i.stack.imgur.com/ibImr.png" alt="Image">
+<img src="/assets/images/i.stack.imgur.com/ibImr.png" alt="Image">
 
 
 ### Label + XLabel
@@ -52,7 +52,7 @@ digraph A {
 }
 ```
 
-<img src="http://habrastorage.org/files/380/2a0/b41/3802a0b414354ad58397d8a0ebfd0771.png" alt="Image">
+<img src="/assets/images/habrastorage/3802a0b414354ad58397d8a0ebfd0771.png" alt="Image">
 
 
 ### Edges with Opposite Direction
@@ -81,7 +81,7 @@ digraph A {
 }
 ```
 
-<img src="http://habrastorage.org/files/ddb/cf5/f66/ddbcf5f668c94490a91a563fcfcd3515.png" alt="Image">
+<img src="/assets/images/habrastorage/ddbcf5f668c94490a91a563fcfcd3515.png" alt="Image">
 
 
 ### Neato Example
@@ -99,7 +99,7 @@ graph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/4aa/a61/9d5/4aaa619d5eb6433a812eee3759c82efa.png" alt="Image">
+<img src="/assets/images/habrastorage/4aaa619d5eb6433a812eee3759c82efa.png" alt="Image">
 
 
 ### Double Edge
@@ -120,7 +120,7 @@ digraph G {
 }
 ```
 
-<img src="http://habrastorage.org/files/f84/5d8/269/f845d826920c4289ae0376767482c798.png" alt="Image">
+<img src="/assets/images/habrastorage/f845d826920c4289ae0376767482c798.png" alt="Image">
 
 ## See also
 - [Dot for Petri Nets](Dot_for_Petri_Nets)

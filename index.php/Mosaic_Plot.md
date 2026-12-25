@@ -29,7 +29,7 @@ mosaicplot(tab1, col=c('yellow2', 'skyblue2', 'red'),
            main='Numbers in emails')
 ```
 
-<img src="http://habrastorage.org/files/5d6/3a9/1dd/5d63a91dd2be45e499aeacedb579328e.png" alt="Image">
+<img src="/assets/images/habrastorage/5d63a91dd2be45e499aeacedb579328e.png" alt="Image">
 
 
 ```bash
@@ -38,7 +38,7 @@ mosaicplot(tab2, col=c('yellow2', 'skyblue2'),
            main='Numbers in emails vs spam/not spam')
 ```
 
-<img src="http://habrastorage.org/files/afd/8ce/0b7/afd8ce0b7f3d4f71ad86a07b56d3a098.png" alt="Image">
+<img src="/assets/images/habrastorage/afd8ce0b7f3d4f71ad86a07b56d3a098.png" alt="Image">
 
 
 ## See Also

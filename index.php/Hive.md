@@ -30,7 +30,7 @@ Data type system
 
 
 ## Achitecture
-<img src="https://raw.github.com/alexeygrigorev/ulb-dw-project-hadoop/master/report/images/hive-architecture.png" alt="Image">
+<img src="/assets/images/ulb-dw-project-hadoop/report/images/hive-architecture.png" alt="Image">
 
 (figure source: [link](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.151.2637))
 

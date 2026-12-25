@@ -74,13 +74,13 @@ Problems:
 
 ### Optimization: Downward Closure
 - notice that the frequency decreases when going from up to down
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/lattice-frec-decrease.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/lattice-frec-decrease.png" alt="Image">
 - intuition: frequency can never increase when we add a new item, it can only decrease 
 - this is called a downward closure
 
 
 Downward closure
-- <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/downward-closure.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ufrt/kddm/downward-closure.png" alt="Image">
 - If an itemset is frequent, then all its subsets are frequent.
   - $X \subseteq Y, \text{supp}(Y) = t \Rightarrow \text{supp}(X) \geqslant t$
   - if $abc$ occurs 3 times, then $ab$ occurs at least 3 times, but maybe more

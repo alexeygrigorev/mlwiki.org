@@ -37,7 +37,7 @@ Each document has an id, which must be unique per [database](Database). Usually 
 ### CouchDB Locally
 How CouchDB works on a single machine 
 
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/couchdb-scheme.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/couchdb-scheme.png" alt="Image">
 
 It consists of two components: 
 - HTTP REST API
@@ -135,7 +135,7 @@ curl -X POST http://localhost:5984/users/_bulk_docs -H "Content-Type:application
 ### Futon
 You don't have to interact with CouchDB only via HTTP requests: there is a web application for managing the database through a web browser, called Futon, which comes along with CouchDB. To access it, open your browser and go to http://localhost:5984/_utils/
 
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/futon.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/futon.png" alt="Image">
 
 With Futon you can create databases and explore existing ones
 
@@ -383,7 +383,7 @@ Incremental Replication
 
 
 This is how it works 
-  <img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/couchdb-changes-propagation.png" alt="Image">
+  <img src="/assets/images/ulb-adb-project-couchbd/report/images/couchdb-changes-propagation.png" alt="Image">
   (figure source [link](http://guide.couchdb.org/draft/consistency.html#figure/4))
 
 To scale the system we just add another server
@@ -391,7 +391,7 @@ To scale the system we just add another server
 
 Schematically we may show replication like that:
 
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/couchdb-replication.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/couchdb-replication.png" alt="Image">
 
 When the replication process is run
 - first, it runs the comparison between the two servers, which returns a list of changed documents
@@ -433,7 +433,7 @@ This sequential execution of tasks wastes a lot of processor's power and time: u
 
 MVCC, [Multi-Version Concurrency Control](Multi-Version_Concurrency_Control), is used to manage concurrent access to the data in CouchDB 
 
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/couchdb-concurrency.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/couchdb-concurrency.png" alt="Image">
 
 (figure source: [link](http://guide.couchdb.org/draft/consistency.html#figure/3))
 
@@ -604,7 +604,7 @@ $ curl -X PUT $HOST/db/b -d '{"a":1}'
 
 
 ### Revision Tree
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/revisions-list1.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/revisions-list1.png" alt="Image">
 
 When there is a conflict, the history branches into a tree
 - each branch can extent its own history independently 
@@ -616,7 +616,7 @@ The way to resolve conflict:
 - replace one of them, say $r_{4a}$ with the new document. That will give us a new revision $r_{5a}$ 
 - delete all the remaining of leaves: $r_{3b}, r_{2c}$
  
-<img src="https://github.com/alexeygrigorev/ulb-adb-project-couchbd/raw/master/report/images/revisions-list2.png" alt="Image">
+<img src="/assets/images/ulb-adb-project-couchbd/report/images/revisions-list2.png" alt="Image">
 
 - Note that when we delete a record, another revision is added to the revision tree, and the deleted record still exists, but as "deleted" node. 
 - It will be still possible to retrieve this record, but it will be marked with "_deleted" flag set to true

@@ -10,7 +10,7 @@ Deferred Choice is a [workflow pattern](Workflow_Patterns). It it used to expres
 
 So, *Deferred choice*: When the choice is deferred to the point when we execute something 
 - for [Petri Nets](Petri_Nets), visually looks identical to Exclusive Choice
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/pn/petri-net-deferred-choice.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/pn/petri-net-deferred-choice.png" alt="Image">
 
 
 Deferred Choice vs Exclusive Choice
@@ -29,7 +29,7 @@ Consider a flight:
 In [YAWL](Workflow_Language_(YAWL)) it's possible to tell the difference between XOR-split and Deferred choice
 
 Consider this:
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/yawl/yawl-deferred-choice.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-deferred-choice.png" alt="Image">
 - we start with deferred choice: 
   - both actions are enabled, and both are offered to the user 
   - and the user decides what to do next
@@ -39,7 +39,7 @@ Consider this:
 
 ## [BPMN](BPMN)
 In BMPN the deferred choice is represented by a special-purpose gateway
-- <img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/bpm/bpmn/bpmn-deferred-choice.png" alt="Image">
+- <img src="/assets/images/wiki-figures/ulb/bpm/bpmn/bpmn-deferred-choice.png" alt="Image">
 
 
 

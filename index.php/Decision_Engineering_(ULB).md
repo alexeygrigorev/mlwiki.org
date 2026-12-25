@@ -14,7 +14,7 @@ title: Decision Engineering (ULB)
 ## Syllabus
 Decision Engineering is about helping to make a decision
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/vt/decision-enginering-overview.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/vt/decision-enginering-overview.png" alt="Image">
 
 It includes several disciplines: 
 - [Voting Theory](Voting_Theory)

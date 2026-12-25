@@ -19,13 +19,13 @@ What if we removed one vector? Say, we remove $\bf 0$?
 
 Another candidate:
 - let's consider the positive quarter of the $x/y$ plane (where $x_1, x_2 > 0$):
-- <img src="http://habrastorage.org/files/76e/e20/e60/76ee20e60bb14133a54723133551d98a.png" alt="Image">
+- <img src="/assets/images/habrastorage/76ee20e60bb14133a54723133551d98a.png" alt="Image">
 - let's take a vector $\vec x$ from there and multiply it by -1. We no longer stay in this quarter.
 - So this is not a vector space 
 
 
 Any line through the origin:
-- <img src="http://habrastorage.org/files/366/809/70e/36680970ea4e49dd8690c9ae3b9f8e84.png" alt="Image">
+- <img src="/assets/images/habrastorage/36680970ea4e49dd8690c9ae3b9f8e84.png" alt="Image">
 - is it a vector space? 
 - yes. We can take any scalar, and the result will still be on the line 
 - if the line is not through the origin, then multiplying by 0 will bring us out of the space - so the origin must be included 
@@ -69,7 +69,7 @@ Subspace from columns - $C(A)$ - the Column Space of $A$:
 - it also must include all linear [combinations](Combinations) of these columns
 - these linear combinations of two vectors form a plane - a subspace $\mathbb R^2$ in the space $\mathbb R^3$
 - since we include all possible combinations, we're guaranteed to have a subspace 
-- <img src="http://habrastorage.org/files/cf5/432/f56/cf5432f561ec4f14888e8b376c5f438b.png" alt="Image">
+- <img src="/assets/images/habrastorage/cf5432f561ec4f14888e8b376c5f438b.png" alt="Image">
 - $v_1$ and $v_2$ are 1st and 2nd columns of $A$ - they form a plane through the origin
 
 

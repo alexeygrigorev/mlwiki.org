@@ -82,7 +82,7 @@ Partitioning
   - $\tau$ is the size of overlap
 - then $\text{left}(v)$ contains all points on the left of $L_R$ and $\text{right}(v)$ contains all the points on the right of $L_L$
 - illustration:
-  - <img src="https://habrastorage.org/files/0ef/d0e/d70/0efd0ed70d0a4d6fb377d0f88b65d101.png" alt="Image">
+  - <img src="/assets/images/habrastorage/0efd0ed70d0a4d6fb377d0f88b65d101.png" alt="Image">
 
 
 Why allowing overlap?

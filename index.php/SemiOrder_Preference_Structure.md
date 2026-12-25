@@ -31,7 +31,7 @@ $a \ P \ b, b \ P \ c, a \ I \ d \Rightarrow d \ P \ c$
 - (4), (1) + (2): $g(a) + g(b) > g(b) + g(c) + 2q, g(a) > g(c) + 2q$
 - (3) & (4) $q + g(d) \geqslant g(a) > g(c) + 2q  \Rightarrow g(d) > g(c) + q \iff d \ P \ c$
 
-<img src="https://raw.github.com/alexeygrigorev/wiki-figures/master/ulb/de/mcda/threshold-model-prop1.png" alt="Image">
+<img src="/assets/images/wiki-figures/ulb/de/mcda/threshold-model-prop1.png" alt="Image">
 
 ### Exercise 2
 $a \ P \ b, b \ I \ c, c \ P \ d \Rightarrow a \ P \ d$
