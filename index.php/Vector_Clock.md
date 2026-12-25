@@ -97,6 +97,11 @@ How to see if there is a conflict?
 
 |  Data 1  |  Data 2  |  Conflict? ||  $([S_x, 3], [S_y, 6])$  |  $([S_x, 3], [S_z, 2])$  |  Yes ||  $([S_x, 3])$  |  $([S_x, 5])$  |  No || $([S_x, 3], [S_y, 6])$  |  $([S_x, 3], [S_y, 6], [S_z, 6])$  |  No |
 
+## Simulator
+Run internal, send and receive events on three processes and compare the clocks of two events.
+
+{% include vector-clock.html %}
+
 ## See also
 - Eventual Consistency
 
