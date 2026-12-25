@@ -76,6 +76,10 @@ For [Distributed Databases](Distributed_Databases) maintaining consistency is ha
 in this case later updates may be overwritten by earlier ones because they arrived later
 
 
+For N = 5, R = 2, W = 2: R + W = 4 is not > 5, and the stale-read probability is C(3, 2) / C(5, 2) = 3 / 10 = 0.3. For R = 3, W = 3 it is 0, because R + W = 6 > 5.
+
+{% include quorum-calculator.html mode="quorum" title="Quorum Calculator" %}
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)
 - [Design Patterns for Distributed Nonrelational Databases](http://www.slideshare.net/guestdfd1ec/design-patterns-for-distributed-nonrelational-databases)

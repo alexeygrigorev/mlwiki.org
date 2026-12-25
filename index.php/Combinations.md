@@ -146,6 +146,10 @@ Thus, we can formulate one of the properties of Pascal's Triangle:
 Each number in the triangle equals the number of ways to reach it from the top, moving either down-right or down-left.
 
 
+For n = 8 and r = 3 the count is 56: C(8, 3) = 8! / (3! * 5!). Change n and r in the calculator and the formula is substituted again.
+
+{% include combinatorics-calculator.html title="Combinations Calculator" defaults_n="8" defaults_r="3" %}
+
 ## See also
 - Permutations
 - Binomial Theorem

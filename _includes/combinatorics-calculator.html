@@ -1,0 +1,29 @@
+<section class="combinatorics-calculator" data-combinatorics-calculator>
+  <style>
+    .combinatorics-calculator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .combinatorics-calculator label{display:block;margin:.4em 0}
+    .combinatorics-calculator .comb-out{white-space:pre-wrap}
+  </style>
+  <h2>{{ include.title | default: "Combinatorics Calculator" }}</h2>
+  <p>Put in n and r. Set whether order matters and whether selection is with replacement. You get the count and the formula back.</p>
+  <form class="comb-form">
+    <label>n <input class="comb-n" type="number" step="1" min="0" value="{% if include.defaults_n %}{{ include.defaults_n }}{% else %}8{% endif %}"></label>
+    <label>r <input class="comb-r" type="number" step="1" min="0" value="{% if include.defaults_r %}{{ include.defaults_r }}{% else %}3{% endif %}"></label>
+    <label><input class="comb-order" type="checkbox" {% if include.default_order %}checked{% endif %}> Order matters</label>
+    <label><input class="comb-repl" type="checkbox" {% if include.default_replacement %}checked{% endif %}> With replacement</label>
+    <button type="submit">Calculate</button>
+    <p class="comb-err" role="alert"></p>
+    <p class="comb-out" aria-live="polite"></p>
+  </form>
+  <noscript>
+    <div class="comb-fallback">
+      <ul>
+        <li>Order matters, with replacement: $n^r$</li>
+        <li>Order matters, without replacement: $\dfrac{n!}{(n-r)!}$, $0$ if $r > n$</li>
+        <li>Order does not matter, without replacement: $C(n, r) = \dfrac{n!}{r!(n-r)!}$, $0$ if $r > n$</li>
+        <li>Order does not matter, with replacement: $C(n+r-1, r) = \dfrac{(n+r-1)!}{r!(n-1)!}$</li>
+      </ul>
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/combinatorics-calculator.js' | relative_url }}" defer></script>

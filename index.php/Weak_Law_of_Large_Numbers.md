@@ -50,6 +50,10 @@ Individual random variables may have significant spread, but their arithmetic me
 In other words, the arithmetic mean of a sufficiently large number of independent random variables loses its random character. This is because the deviations of each random variable from its expected value can be both positive and negative, and in the arithmetic mean they cancel each other out.
 
 
+For the uniform distribution on 0-1 the true mean is 0.5. After 200 draws (seed 42) the running mean in the simulator is 0.4887. Draw more and it moves closer to 0.5.
+
+{% include sampling-simulator.html mode="lln" title="Sampling Simulator" %}
+
 ## See also
 - Chebyshev's Inequality
 - [Laws of Large Numbers](Laws_of_Large_Numbers)

@@ -67,6 +67,10 @@ Advantages
 - number of virtual nodes is chosen  based on the capabilities of a node
 
 
+Calculator below. Set the nodes, the keys and the virtual nodes per node. See the share of keys on each node and the keys that move when a node is added.
+
+{% include quorum-calculator.html mode="hashing" title="Consistent Hashing Calculator" %}
+
 ## Sources
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)
 - Amazon's Dynamo paper [link](http://s3.amazonaws.com/AllThingsDistributed/sosp/amazon-dynamo-sosp2007.pdf)

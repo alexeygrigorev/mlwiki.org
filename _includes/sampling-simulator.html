@@ -1,0 +1,49 @@
+<section class="sampling-simulator" data-sampling-simulator data-config='{"mode":"{{ include.mode }}"}'>
+  <style>
+    .sampling-simulator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .sampling-simulator label{display:block;margin:.4em 0}
+    .sampling-simulator canvas{max-width:100%;background:#fafafa;border:1px solid #eee}
+    .sampling-simulator .samp-out{white-space:pre-wrap}
+  </style>
+  <h2>{{ include.title | default: "Sampling Simulator" }}</h2>
+  {% if include.mode == "clt" %}
+  <p>Pick a distribution and a sample size n. The simulator draws many samples, takes the mean of each, and compares the means with the normal approximation.</p>
+  {% else %}
+  <p>Pick a distribution. Draw samples in batches. The running mean is shown against the true mean.</p>
+  {% endif %}
+  <label>Distribution
+    <select class="samp-dist">
+      <option value="uniform">Uniform 0-1</option>
+      <option value="dice">Dice 1-6</option>
+      <option value="bernoulli">Bernoulli p</option>
+    </select>
+  </label>
+  <label class="samp-p-row" style="display:none">Bernoulli p <input class="samp-p" type="number" step="0.05" min="0" max="1" value="0.5"></label>
+  {% if include.mode == "clt" %}
+  <label>Sample size n <input class="samp-n" type="number" step="1" min="1" max="200" value="10"></label>
+  <label>Number of sample means <input class="samp-count" type="number" step="50" min="10" max="5000" value="500"></label>
+  {% else %}
+  <label>Total draws <input class="samp-total" type="number" step="50" min="10" max="5000" value="200"></label>
+  {% endif %}
+  <button type="button" class="samp-run">Draw</button>
+  <p><canvas class="samp-canvas" width="640" height="180"></canvas></p>
+  <p class="samp-out" aria-live="polite"></p>
+  <noscript>
+    <div class="samp-fallback">
+      {% if include.mode == "clt" %}
+      <ul>
+        <li>Sample mean: $\bar X = \dfrac{X_1 + \dots + X_n}{n}$</li>
+        <li>$E[\bar X] = \mu$, $\text{SE}(\bar X) = \dfrac{\sigma}{\sqrt{n}}$</li>
+        <li>Uniform 0-1: $\mu = 0.5$, $\sigma^2 = 1/12$. Dice 1-6: $\mu = 3.5$, $\sigma^2 = 35/12$. Bernoulli $p$: $\mu = p$, $\sigma^2 = p(1-p)$.</li>
+      </ul>
+      {% else %}
+      <ul>
+        <li>Running mean after $n$ draws: $\bar X_n = \dfrac{X_1 + \dots + X_n}{n} \to \mu$ as $n \to \infty$</li>
+        <li>Uniform 0-1: $\mu = 0.5$. Dice 1-6: $\mu = 3.5$. Bernoulli $p$: $\mu = p$.</li>
+        <li>The simulator uses the mulberry32 pseudorandom generator, seed 42.</li>
+      </ul>
+      {% endif %}
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/sampling-simulator.js' | relative_url }}" defer></script>

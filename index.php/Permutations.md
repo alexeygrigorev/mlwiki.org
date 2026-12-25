@@ -45,5 +45,9 @@ $\underbrace{aa \ .. \ a}_{n_1} \ \underbrace{bb \ .. \ b}_{n_2} \ ... \ \underb
 How many permutations can be made from the letters of the word "Mississippi"?
 
 $P(4, 4, 2, 1) = \frac{11!}{4! \cdot 4! \cdot 2! \cdot 1!} = 34650$
+For n = 8 and r = 3 the count is 336: 8! / 5! = 8 * 7 * 6 = 336. Change n and r in the calculator below and the formula is substituted again.
+
+{% include combinatorics-calculator.html title="Permutations Calculator" defaults_n="8" defaults_r="3" default_order="true" %}
+
 ## Sources
 - Vilenkin N.Ya. Combinatorics. Moscow, Nauka, 1969.

@@ -25,5 +25,9 @@ Links:
 - http://stats.stackexchange.com/questions/38593/using-computer-simulations-to-better-understand-statistical-concepts-at-the-grad
 
 
+Simulator below. Draw many samples, take the mean of each sample, compare the histogram of the means with the theoretical mean and standard error.
+
+{% include sampling-simulator.html mode="clt" title="Sampling Simulator" %}
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

@@ -1,0 +1,38 @@
+<section class="quorum-calculator" data-quorum-calculator data-config='{"mode":"{{ include.mode }}"}'>
+  <style>
+    .quorum-calculator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .quorum-calculator label{display:block;margin:.4em 0}
+    .quorum-calculator .quorum-out{white-space:pre-wrap}
+  </style>
+  <h2>{{ include.title | default: "Calculator" }}</h2>
+  {% if include.mode == "hashing" %}
+  <p>Set the number of nodes, keys and virtual nodes per node. Keys are placed on the ring with the FNV-1a hash of "key-i" and "node-j-v".</p>
+  <label>Nodes <input class="h-nodes" type="range" min="1" max="10" step="1" value="3"> <span class="h-nodes-v">3</span></label>
+  <label>Keys <input class="h-keys" type="range" min="10" max="1000" step="10" value="100"> <span class="h-keys-v">100</span></label>
+  <label>Virtual nodes per node <input class="h-vnodes" type="range" min="1" max="20" step="1" value="3"> <span class="h-vnodes-v">3</span></label>
+  {% else %}
+  <p>Set N, R and W. The calculator checks the quorum conditions and the stale-read probability.</p>
+  <label>Nodes N <input class="q-n" type="range" min="1" max="15" step="1" value="5"> <span class="q-n-v">5</span></label>
+  <label>Read quorum R <input class="q-r" type="range" min="1" max="15" step="1" value="3"> <span class="q-r-v">3</span></label>
+  <label>Write quorum W <input class="q-w" type="range" min="1" max="15" step="1" value="3"> <span class="q-w-v">3</span></label>
+  {% endif %}
+  <p class="quorum-out" aria-live="polite"></p>
+  <noscript>
+    <div class="quorum-fallback">
+      {% if include.mode == "hashing" %}
+      <ul>
+        <li>Each node gets $v$ points on the ring, one per virtual node. A key belongs to the first node clockwise from the key's hash.</li>
+        <li>Hash: FNV-1a 32-bit of "key-$i$" for keys and "node-$j$-v$v$" for virtual nodes.</li>
+        <li>Adding one node moves only the keys that fall into the new node's arcs.</li>
+      </ul>
+      {% else %}
+      <ul>
+        <li>Strong consistency: $R + W > N$.</li>
+        <li>Read quorum is a majority: $R > N/2$.</li>
+        <li>Stale-read model: the read quorum of $R$ nodes is chosen uniformly at random. It is stale if it contains none of the $W$ nodes holding the latest write: $P(\text{stale}) = \dfrac{\binom{N-W}{R}}{\binom{N}{R}}$, and $0$ if $R > N - W$.</li>
+      </ul>
+      {% endif %}
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/quorum-calculator.js' | relative_url }}" defer></script>
