@@ -1,0 +1,38 @@
+<section class="btree-simulator" data-btree-simulator data-config='{"defaultN":"3"}'>
+  <style>
+    .btree-simulator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .btree-simulator label{margin-right:.6em}
+    .btree-simulator .bt-row{margin:.4em 0}
+    .btree-simulator .bt-node{border:1px solid #888;padding:.1em .5em;margin-right:.5em;white-space:nowrap}
+    .btree-simulator .bt-hl{background:#ffe58a}
+    .btree-simulator .bt-out{white-space:pre-wrap}
+  </style>
+  <p>Set the order $n$ and insert, delete or search keys. The preset runs the operations from this page: insert 10, 20, 30, 32, 7, 150, 156, 179, 160, 120, 180, 45 at $n = 3$, then search 35 and delete 50.</p>
+  <label>Order n
+    <select class="bt-n">
+      <option value="2">2</option>
+      <option value="3" selected>3</option>
+      <option value="4">4</option>
+    </select>
+  </label>
+  <label>Key <input class="bt-key" type="number" value="35"></label>
+  <button type="button" class="bt-insert">Insert</button>
+  <button type="button" class="bt-delete">Delete</button>
+  <button type="button" class="bt-search">Search</button>
+  <button type="button" class="bt-step">Step forward</button>
+  <button type="button" class="bt-back">Step back</button>
+  <button type="button" class="bt-reset">Reset</button>
+  <div class="bt-view"></div>
+  <p class="bt-out" aria-live="polite"></p>
+  <noscript>
+    <div class="btree-fallback">
+      <ul>
+        <li>The order $n$ is the maximum number of keys in a node; a node holds at most $n$ keys and $n + 1$ pointers.</li>
+        <li>Nodes are at least half full: a non-root node holds at least $\left\lceil \cfrac{n + 1}{2} \right\rceil - 1$ keys.</li>
+        <li>Insert goes to a leaf; a node that overflows with $n + 1$ keys splits, and the median key moves up into the parent.</li>
+        <li>Lookup cost is the height of the tree: the longest path from the root to a leaf.</li>
+      </ul>
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/btree-simulator.js' | relative_url }}" defer></script>

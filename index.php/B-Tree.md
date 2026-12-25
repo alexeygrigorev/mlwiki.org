@@ -246,6 +246,10 @@ need other types of indexes - [Multi-Dimensional Indexes](Multi-Dimensional_Inde
 - [R-Tree](R-Tree) in particular: it's generalization of B-Trees to multidimensional data
 
 
+## Simulator
+Insert keys, look them up and delete them, and watch a full block split and a too empty block borrow a key from its sibling.
+{% include btree-simulator.html %}
+
 ## See also
 - [Indexing (databases)](Indexing_%28databases%29)
 - [Multi-Dimensional Indexes](Multi-Dimensional_Indexes)
