@@ -1,6 +1,6 @@
 ---
-layout: default
+layout: redirect
 permalink: /Graph
+redirect_to: /Graphs
 title: Graph
 ---
-1. redirect [Graphs](Graphs)

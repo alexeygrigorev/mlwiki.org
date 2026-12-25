@@ -49,4 +49,4 @@ See also the **[Categories overview]({{ '/categories/' | relative_url }})**.
 
 ## All Articles
 
-Browse the complete collection of articles: **[View All Articles]({{ '/index.php/' | relative_url }})**
+Browse the complete collection of articles: **[View All Articles]({{ '/All_Articles' | relative_url }})**

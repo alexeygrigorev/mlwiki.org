@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: redirect
 permalink: /Coordination_Game
+redirect_to: /Cooperation_Game#coordination-game
 tags:
 - game-theory
 title: Coordination Game
 ---
-1. redirect [Cooperation Game#Coordination Game](Cooperation_Game#coordination-game)

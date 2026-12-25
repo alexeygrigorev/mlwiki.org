@@ -1,6 +1,6 @@
 ---
-layout: default
+layout: redirect
 permalink: /BPM
+redirect_to: /Business_Process_Management
 title: BPM
 ---
-1. Redirect [Business Process Management](Business_Process_Management)

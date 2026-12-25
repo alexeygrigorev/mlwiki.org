@@ -1,6 +1,6 @@
 ---
-layout: default
+layout: redirect
 permalink: /Minimal_Cut
+redirect_to: /Minimal_Cut_Problem
 title: Minimal Cut
 ---
-1. Redirect [Minimal Cut Problem](Minimal_Cut_Problem)

@@ -1,5 +1,6 @@
 ---
 layout: default
+permalink: /All_Articles
 title: All Articles
 ---
 This is a complete list of all articles in the ML Wiki.

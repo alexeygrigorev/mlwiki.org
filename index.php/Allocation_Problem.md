@@ -1,6 +1,6 @@
 ---
-layout: default
+layout: redirect
 permalink: /Allocation_Problem
+redirect_to: /Median_Voter_Theorem
 title: Allocation Problem
 ---
-1. redirect [Median Voter Theorem](Median_Voter_Theorem)
