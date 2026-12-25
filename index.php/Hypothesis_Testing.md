@@ -267,6 +267,10 @@ Some hypothesis can be checked with [Confidence Intervals](Confidence_Intervals)
 - [Confidence Intervals and Statistical Tests](Confidence_Intervals_and_Statistical_Tests)
 
 
+You put in a sample and μ0. You get t, df and the two-sided p-value back.
+
+{% include stat-test-calculator.html mode="t1" title="One-Sample t-Test Calculator" %}
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - OpenIntro Statistics (book)
