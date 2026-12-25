@@ -29,6 +29,13 @@ Disadvantages
 - also can find clusters of different density
 
 
+## Try it
+
+- the algorithm above, on two moons + noise
+- filled: core points, ringed: border points, grey: noise
+
+{% include model-playground.html mode="dbscan" title="DBSCAN" %}
+
 ## References
 - Ester, Martin, et al. "A density-based algorithm for discovering clusters in large spatial [databases](Database) with noise." 1996. [link](http://www.aaai.org/Papers/KDD/1996/KDD96-037)
 

@@ -29,6 +29,12 @@ To reduce from $N$-dim to $K$-dim
 
 
 
+## Try it
+
+The projection from above, computed. The red line is the first principal component, its share of the variance is printed below. The button draws the projections of the points onto it.
+
+{% include model-playground.html mode="pca" title="PCA" %}
+
 ## See also
 - Dimensionality Reduction
 

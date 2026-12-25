@@ -46,3 +46,13 @@ title: Mini-Batch K-Means
 \end{algorithmic}
 \end{algorithm}
 ```
+
+## Try it
+
+- on points, not documents
+- batch = all $\Rightarrow$ Lloyd
+- small batch $\Rightarrow$ $\eta = 1/v$, only the taken centroids move
+- inertia is below
+
+{% include model-playground.html mode="kmeans" title="Mini-batch k-means" %}
+

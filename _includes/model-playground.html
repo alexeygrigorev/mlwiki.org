@@ -1,0 +1,35 @@
+<section class="model-playground" data-model-playground data-config='{"mode":"{{ include.mode }}"}'>
+  <h3>{{ include.title | default: "Try it" }}</h3>
+  <div class="mp-controls"></div>
+  <canvas class="mp-canvas" width="520" height="360"></canvas>
+  <div class="mp-output" aria-live="polite"></div>
+  <noscript>
+    <div class="mp-fallback">
+      {% case include.mode %}
+      {% when "ridge" %}
+      <p>The fit is $\hat y = a + bx$ with $b = \dfrac{\sum (x_i - \bar x)(y_i - \bar y)}{\sum (x_i - \bar x)^2 + \lambda}$ and $a = \bar y - b\bar x$. For $\lambda = 0$ this is OLS. Bigger $\lambda$ shrinks $b$ towards 0. Enable JavaScript to move $\lambda$ and add points.</p>
+      {% when "knn" %}
+      <p>The query point gets the majority class of its $k$ nearest neighbours (Euclidean distance). The number reported under the picture is the leave-one-out accuracy: every point is classified by the other points, and the share of correct answers is counted. Enable JavaScript to move the query point and change $k$.</p>
+      {% when "tree" %}
+      <p>The tree is built greedily: at every node, all splits $x \le t$ and $y \le t$ are tried, and the split with the biggest drop in Gini impurity $1 - \sum_c p_c^2$ wins. Splitting stops at the maximal depth, in a pure node, or when no split helps. Enable JavaScript to change the depth.</p>
+      {% when "kmeans" %}
+      <p>A full step is one Lloyd iteration: assign every point to the nearest centroid, then move each centroid to the mean of its points. A mini-batch step takes $b$ points and moves the nearest centroid with the per-centroid rate $\eta = 1/v$, where $v$ is the number of points this centroid has taken so far. Enable JavaScript to step through the algorithm.</p>
+      {% when "dbscan" %}
+      <p>A point is a core point if at least $\text{min\_pts}$ points lie within distance $\epsilon$. Clusters are connected groups of core points, together with the border points in their neighbourhoods. The rest is noise. Enable JavaScript to change $\epsilon$ and $\text{min\_pts}$.</p>
+      {% when "pca" %}
+      <p>The first principal component is the eigenvector of the covariance matrix with the largest eigenvalue; its share of the variance is $\lambda_1 / (\lambda_1 + \lambda_2)$. Enable JavaScript to see the components and the projections.</p>
+      {% endcase %}
+    </div>
+  </noscript>
+</section>
+<style>
+  .model-playground { margin: 1em 0; }
+  .model-playground .mp-controls { display: flex; flex-wrap: wrap; gap: 0.4em 1.2em; align-items: center; margin-bottom: 0.5em; }
+  .model-playground .mp-field { display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.95em; }
+  .model-playground .mp-field input[type="range"] { width: 130px; }
+  .model-playground .mp-button { padding: 0.25em 0.8em; cursor: pointer; }
+  .model-playground .mp-canvas { max-width: 100%; height: auto; background: #fff; }
+  .model-playground .mp-output { margin-top: 0.4em; font-size: 0.95em; }
+  .model-playground .mp-fallback { border: 1px solid #ddd; padding: 0.5em 0.8em; }
+</style>
+<script src="{{ '/assets/js/model-playground.js' | relative_url }}" defer></script>

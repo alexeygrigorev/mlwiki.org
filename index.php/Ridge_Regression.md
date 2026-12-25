@@ -64,3 +64,12 @@ $\Lambda + \lambda \, I = \begin{bmatrix}
 This has little effect on big variances, but huge effect on small variances. For example, consider $\lambda_1 = 1000, \lambda_n = 0.0001$ and let $\lambda = 1$. $\frac{1}{\lambda_1 + \lambda} = \frac{1}{1001} \approx \frac{1}{1000} = \frac{1}{\lambda_1}$ - almost no effect on $\lambda_1$. But, $\frac{1}{\lambda_n + \lambda} = \frac{1}{1.0001} \approx 1$ - huge difference with unregularized $\lambda_n$
 
 http://i.stack.imgur.com/5M8QP.png
+
+## Try it
+
+- OLS is $\lambda = 0$
+- $\lambda$ up $\Rightarrow$ the slope goes down, SSE goes up
+- click = one more point
+
+{% include model-playground.html mode="ridge" title="Ridge regression" %}
+

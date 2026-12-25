@@ -73,6 +73,14 @@ Pre-aggregating data:
 
 
 
+## Try it
+
+- move the query point, change $k$
+- circled points = the neighbours that vote
+- below: leave-one-out accuracy for this $k$ (every point is classified by all the others)
+
+{% include model-playground.html mode="knn" title="KNN" %}
+
 ## References
 - Weber, Roger, Hans-Jörg Schek, and Stephen Blott. "A quantitative analysis and performance study for similarity-search methods in high-dimensional spaces." 1998. [link](http://www.vldb.org/conf/1998/p194.pdf)
 - Nearest-Neighbor Methods in Learning and Vision: Theory and Practice [link](http://people.csail.mit.edu/gregory/annbook/book.html)

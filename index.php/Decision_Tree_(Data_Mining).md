@@ -377,6 +377,14 @@ We decide to use $X < 1.5$ to split the data
 - decision boundaries are rectilinear 
 
 
+## Try it
+
+- the splitting algorithm from above, on 2D data
+- change the maximal depth: regions, rules and training accuracy change
+- the rules are printed under the picture
+
+{% include model-playground.html mode="tree" title="Decision tree" %}
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)

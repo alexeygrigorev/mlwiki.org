@@ -106,6 +106,14 @@ Similarly, for Gradient Descent we have
   - $\theta_j = \theta_j - \alpha \left[ \cfrac{1}{m} \sum (h_{\theta}(x^{(i)}) - y^{(i)}) x_0^{(i)}  + \cfrac{\lambda}{m} \theta_j \right]$
 
 
+## Try it
+
+- the regression from above, but on points
+- $\lambda = 0$: OLS
+- $\lambda$ up: $b \to 0$, SSE up
+
+{% include model-playground.html mode="ridge" title="Regularized linear regression" %}
+
 ## See also
 - Overfitting
 - Gradient Descent
