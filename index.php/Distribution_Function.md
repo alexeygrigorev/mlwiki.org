@@ -44,6 +44,8 @@ The probability that $X$ will take some value from interval $(a, b)$
 The cumulate distribution function $F_X(x)$ can be found by taking an integral of $f_X(x)$
 - $F_X(x) = \int_{-\infty}^x f_X(x) dx$
 
+{% include distribution-calculator.html type="genericDiscrete" title="Discrete Distribution Calculator" defaults='{"values":"0, 1, 2","probabilities":"0.25, 0.5, 0.25","x":1}' %}
+
 ## Relations
 - the distribution function completely determines the distribution: the probability mass function is recovered from it by differences, $P(X = x) = F_X(x) - F_X(x^-)$, and the density by differentiating, $f_X(x) = F_X'(x)$
 - its inverse is the quantile function: it gives the value below which a given share of the probability lies

@@ -73,6 +73,8 @@ And by the [Central Limit Theorem](Central_Limit_Theorem), for large $n$ the sam
 $N\left(p, \cfrac{p(1-p)}{n}\right)$
 
 
+{% include distribution-calculator.html type="sampleMean" title="Sampling Distribution Calculator" defaults='{"mean":0.5,"sd":0.5,"n":10,"x":0.6}' %}
+
 ## Theoretical World Model
 In the [Normal Distribution](Normal_Distribution) we have  $N(\mu, \sigma^2)$, and we're interested in $\mu$
 - Say we have $n$ data values $X_1, ..., X_n$ from independent observations 

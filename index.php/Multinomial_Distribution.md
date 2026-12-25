@@ -23,6 +23,8 @@ There is no closed form: the cumulative distribution is the sum of the probabili
 - $F(x_1, \ldots, x_k) = P(X_1 \leqslant x_1, \ldots, X_k \leqslant x_k) = \sum_{y_1 \leqslant x_1} \cdots \sum_{y_k \leqslant x_k} P(X_1 = y_1, \ldots, X_k = y_k)$, where the counts $y_i$ sum to $n$
 - in practice the marginal cumulative distributions are used instead: each single count $X_i$ follows a [Binomial Distribution](Binomial_Distribution)
 
+{% include distribution-calculator.html type="multinomial" title="Multinomial Distribution Calculator" defaults='{"n":10,"probabilities":"0.166667, 0.166667, 0.666666","counts":"2, 3, 5"}' %}
+
 ## Maximum Likelihood Estimator
 - consider log likelihood function: $\log P(D \mid \theta) = \sum_{w \in V} c(w, D) \, \log P(w \mid \theta)$ 
 - we want to maximize it s.t. $P(w \mid \theta)$ is a Probability Distribution i.e. $\sum_{w \in V} P(w \mid \theta) = 1$

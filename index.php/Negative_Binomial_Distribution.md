@@ -29,6 +29,8 @@ NBD:
 - $F(x) = P(X \leqslant x) = \sum_{n=k}^{x} C_{n - 1}^{k - 1} \, q^{n-k} p^{k}$ - the sum of the pmf over all trial counts $n$ up to $x$
 - like the pmf, it has no shorter closed form and is computed from this sum
 
+{% include distribution-calculator.html type="negativeBinomial" title="Negative Binomial Distribution Calculator" defaults='{"r":4,"p":0.5,"x":6}' %}
+
 ## Example
 ### Example 1
 A footballer can go home only after he scores 4th goal 

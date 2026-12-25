@@ -28,6 +28,8 @@ Example: a landing page converts with probability $p = 0.02$. For one visitor, $
 
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
 
+{% include distribution-calculator.html type="bernoulli" title="Bernoulli Distribution Calculator" defaults='{"p":0.02,"x":1}' %}
+
 ## Relations
 - it is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: a single Bernoulli trial
 - the sum of $n$ independent Bernoulli variables with the same $p$ follows the [Binomial Distribution](Binomial_Distribution)

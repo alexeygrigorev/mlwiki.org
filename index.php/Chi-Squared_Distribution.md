@@ -39,6 +39,8 @@ Visualization
 - $F(x) = \cfrac{\gamma(\text{df}/2, \ x/2)}{\Gamma(\text{df}/2)}$ for $x \geqslant 0$, where $\gamma$ is the lower incomplete gamma function
 - for [Chi-Squared tests](Chi-Squared_Tests) usually only the upper tail $1 - F(x)$ is needed, and its values are taken from tables
 
+{% include distribution-calculator.html type="chiSquare" title="Chi-Squared Distribution Calculator" defaults='{"df":4,"x":5}' %}
+
 ## Relations
 - it is the distribution of the sum of $\text{df}$ independent squared standard normal variables: $\chi^2 = Z_1^2 + \ldots + Z_{\text{df}}^2$
 - it is a special case of the gamma distribution, with shape $\text{df}/2$ and scale 2

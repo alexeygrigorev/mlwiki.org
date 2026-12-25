@@ -60,6 +60,8 @@ For any distribution, the [cumulative distribution function](Cumulative_Distribu
 - $F(x) = P(X \leqslant x)$ - the sum of the probability mass function, or the area under the density function, up to $x$
 - see [Distribution Function](Distribution_Function) for the definition and properties, and the page of each distribution below for its own $F(x)$
 
+{% include distribution-calculator.html type="selector" default_type="binomial" title="Distribution Calculator" defaults='{"n":10,"p":0.5,"x":3}' %}
+
 ## Relations
 Distributions are related to each other by special cases, limits and transformations, and these relations are listed on the page of each distribution:
 - e.g. the [Binomial Distribution](Binomial_Distribution) is the distribution of the sum of independent [Bernoulli Distribution](Bernoulli_Distribution) trials

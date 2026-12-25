@@ -77,6 +77,8 @@ pbinom(3, size=10, prob=0.5)
 ```
 - together with q<code>name</code> (the inverse, quantiles) these are the functions used for p-values and [confidence intervals](Confidence_Intervals)
 
+{% include distribution-calculator.html type="selector" default_type="binomial" title="Distribution Calculator" defaults='{"n":10,"p":0.5,"x":3}' %}
+
 ## [Sampling](Sampling)
 Function <code>sample</code> draws a random sample 
 - <code>function(x, size, replace= FALSE, prob = NULL) </code>

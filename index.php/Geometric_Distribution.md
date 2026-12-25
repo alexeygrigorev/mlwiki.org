@@ -34,6 +34,8 @@ $p, qp, q^2 p, ..., q^{k - 1} p, ...$
 - $E[X] = \cfrac{1}{p}$
 - $\text{Var}[X] = \cfrac{q}{p^2}$
 
+{% include distribution-calculator.html type="geometric" title="Geometric Distribution Calculator" defaults='{"p":0.166667,"x":3}' %}
+
 ## Relations
 
 ### Geometric vs Exponential

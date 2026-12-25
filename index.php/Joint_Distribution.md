@@ -23,6 +23,8 @@ Stat Inference
 - the joint cumulative distribution function accumulates the joint probabilities: $F(x, y) = P(X \leqslant x, \ Y \leqslant y)$
 - for categorical variables it is the cumulative sum of the joint frequency table up to the cell $(x, y)$
 
+{% include distribution-calculator.html type="joint" title="Joint Distribution Calculator" defaults='{}' %}
+
 ## Relations
 - the [Marginal Distribution](Marginal_Distribution) of one variable is obtained from the joint distribution by summing over all values of the other variable
 - conditioning the joint distribution on one variable gives the [Conditional Distribution](Conditional_Distribution) of the other

@@ -24,6 +24,8 @@ The exponential distribution is a continuous probability distribution that descr
 - $\text{Var}(X) = \frac{1}{\lambda^2}$
 - $\mathbb{E}[X] = \sigma(X) = \frac{1}{\lambda}$
 
+{% include distribution-calculator.html type="exponential" title="Exponential Distribution Calculator" defaults='{"lambda":0.5,"x":1}' %}
+
 ### Example
 Customers arrive at a shop at a rate of $\lambda = 0.5$ per minute. The expected waiting time for the next customer is $\mathbb{E}[X] = 1 / \lambda = 2$ minutes, and the probability that the next customer arrives within one minute is $P(X \leqslant 1) = 1 - e^{-0.5} \approx 0.39$.
 

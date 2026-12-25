@@ -51,6 +51,8 @@ total.
 - the marginal cumulative distribution function is the [cumulative distribution function](Cumulative_Distribution_Function) of the marginal distribution: $F_X(x) = P(X \leqslant x)$
 - it is obtained from the joint cumulative distribution function by fixing the other variable at its maximum: $F_X(x) = F_{X, Y}(x, \infty)$ - for a contingency table, the cumulative sums of the marginal probabilities
 
+{% include distribution-calculator.html type="marginal" title="Marginal Distribution Calculator" defaults='{}' %}
+
 ## Relations
 - it is derived from the [Joint Distribution](Joint_Distribution): the joint distribution of two variables, summed over one of them, gives the marginal distribution of the other
 - together with the [Conditional Distribution](Conditional_Distribution) it reconstructs the joint distribution back: $P(X = x, \ Y = y) = P(X = x \mid Y = y) \cdot P(Y = y)$

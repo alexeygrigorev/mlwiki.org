@@ -59,6 +59,8 @@ $E[X] = np$
 We say that $X$ follows the Binomial Distribution
 
 
+{% include distribution-calculator.html type="binomial" title="Binomial Distribution Calculator" defaults='{"n":10,"p":0.5,"x":3}' %}
+
 ## Examples
 ### Example 1
 10 independent trials are conducted, in each of which the probability of the event occurring is 0.6. Find the variance of the R.V. $X$ -- the number of times the event occurs in these trials.

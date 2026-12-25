@@ -34,6 +34,8 @@ This formula defines the *hypergeometric distribution*.
 The cumulative distribution has no closed form and is computed by summing the probabilities above:
 - $F(m) = P(X \leqslant m) = \sum_{i=0}^{m} \cfrac{C_M^i \cdot C_{N - M}^{n - i}}{C_N^n}$
 
+{% include distribution-calculator.html type="hypergeometric" title="Hypergeometric Distribution Calculator" defaults='{"population":50,"successes":20,"draws":5,"x":3}' %}
+
 ### Example
 Among 50 items, 20 are painted. Find the probability that out of 5 drawn items, 3 will be painted.
 
