@@ -415,6 +415,13 @@ public static double auc(List<TrainingInstance> list) {
 - http://stats.stackexchange.com/questions/132777/what-does-auc-stand-for-and-what-is-it
 - http://stats.stackexchange.com/a/105577/49130 answer on CV about drawing ROC Curves
 
+## Interactive
+
+You put in the threshold. You get the point (fpr, tpr) on the ROC curve of the 20 scored examples from Example 2 back, with TP, FP, FN and TN at this threshold.
+
+{% include metrics-explorer.html mode="roc" title="Threshold and ROC Curve" %}
+
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - http://people.cs.bris.ac.uk/~flach/ICML04tutorial/ROCtutorialPartI.pdf

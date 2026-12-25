@@ -281,6 +281,13 @@ This way is often used in [Document Classification](Document_Classification)
 
 
 
+## Interactive
+
+You put in the four counts of the table: TP, FP, FN and TN. You get P and R back, and F1, the harmonic mean of the two.
+
+{% include metrics-explorer.html mode="confusion" title="Precision and Recall from Counts" %}
+
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - Sebastiani, Fabrizio. "Machine learning in automated text categorization." (2002). [link](http://arxiv.org/pdf/cs/0110053.pdf)

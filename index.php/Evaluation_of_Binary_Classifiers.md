@@ -143,6 +143,15 @@ used for:
 - Statistical Tests of Significance
 
 
+## Interactive
+
+You put in TP, FP, FN and TN. You get accuracy, precision, recall, specificity, F1 and balanced accuracy back. Below: a threshold on 20 scored examples, its point on the ROC curve, and the AUC.
+
+{% include metrics-explorer.html mode="confusion" title="Confusion Matrix Measures" %}
+
+{% include metrics-explorer.html mode="roc" title="Threshold and ROC Curve" %}
+
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

@@ -46,3 +46,9 @@ Ranking with relevance grades 2, 3, 0 (in this order):
 - [Information Retrieval](Information_Retrieval)
 - [Precision and Recall](Precision_and_Recall)
 - [Similarity Functions](Similarity_Functions)
+
+## Interactive
+
+You put in rel, the relevance grades in rank order. You get DCG, IDCG and NDCG back, at k = p and at k = 5, where p is the number of grades.
+
+{% include metrics-explorer.html mode="ndcg" title="NDCG Calculator" %}

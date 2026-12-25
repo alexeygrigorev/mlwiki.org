@@ -56,5 +56,12 @@ Selecting $C_1$
 - [Precision and Recall](Precision_and_Recall)
 - [True Error of Model](True_Error_of_Model)
 
+## Interactive
+
+Put in TP, FP, FN and TN, and the cost of one FP and one FN. Total cost and cost per 1000 cases come out.
+
+{% include metrics-explorer.html mode="confusion" cost=true title="Cost from a Confusion Matrix" %}
+
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

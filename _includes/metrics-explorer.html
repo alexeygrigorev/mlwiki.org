@@ -1,0 +1,75 @@
+<section class="metrics-explorer" data-metrics-explorer data-config='{"mode":"{{ include.mode }}"{% if include.cost %}, "cost": true{% endif %} }'>
+  <style>
+    .metrics-explorer { margin: 1.5em 0; }
+    .metrics-explorer .metrics-fields { display: flex; flex-wrap: wrap; gap: 0.75em 1em; margin: 0.5em 0; }
+    .metrics-explorer label { display: flex; flex-direction: column; font-size: 0.9em; }
+    .metrics-explorer input { max-width: 10em; }
+    .metrics-explorer input[name="grades"] { max-width: 24em; }
+    .metrics-explorer .metrics-results { display: grid; grid-template-columns: auto auto; gap: 0.15em 1em; max-width: 26em; }
+    .metrics-explorer .metrics-results dt { font-weight: normal; }
+    .metrics-explorer .metrics-results dd { margin: 0; text-align: right; }
+    .metrics-explorer .metrics-error { color: #b91c1c; }
+    .metrics-explorer .metrics-roc-svg { background: #fff; border: 1px solid #ccc; max-width: 100%; }
+  </style>
+  <h2>{{ include.title | default: "Calculator" }}</h2>
+  {% if include.mode == "confusion" %}
+  <form class="metrics-form" novalidate>
+    <div class="metrics-fields">
+      <label><span>True positives TP</span><input name="tp" type="number" min="0" step="1" value="{{ include.tp | default: 150 }}"></label>
+      <label><span>False positives FP</span><input name="fp" type="number" min="0" step="1" value="{{ include.fp | default: 60 }}"></label>
+      <label><span>False negatives FN</span><input name="fn" type="number" min="0" step="1" value="{{ include.fn | default: 40 }}"></label>
+      <label><span>True negatives TN</span><input name="tn" type="number" min="0" step="1" value="{{ include.tn | default: 250 }}"></label>
+      {% if include.cost %}
+      <label><span>Cost of one FP</span><input name="cost_fp" type="number" min="0" step="any" value="{{ include.cost_fp | default: 1 }}"></label>
+      <label><span>Cost of one FN</span><input name="cost_fn" type="number" min="0" step="any" value="{{ include.cost_fn | default: 100 }}"></label>
+      {% endif %}
+    </div>
+    <button type="submit">Calculate</button>
+    <p class="metrics-error" role="alert"></p>
+    <div class="metrics-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <ul>
+      <li>$\text{acc} = \dfrac{TP + TN}{TP + FP + FN + TN}$</li>
+      <li>$\text{precision} = \dfrac{TP}{TP + FP}$, $\text{recall} = \dfrac{TP}{TP + FN}$</li>
+      <li>$\text{specificity} = \dfrac{TN}{TN + FP}$, $F_1 = \dfrac{2 \cdot \text{precision} \cdot \text{recall}}{\text{precision} + \text{recall}}$</li>
+      <li>Balanced accuracy $= \dfrac{\text{recall} + \text{specificity}}{2}$</li>
+      {% if include.cost %}
+      <li>Total cost $= FP \cdot C_{FP} + FN \cdot C_{FN}$; cost per 1000 cases $= \dfrac{\text{total cost}}{N} \cdot 1000$</li>
+      {% endif %}
+    </ul>
+  </noscript>
+  {% elsif include.mode == "roc" %}
+  <form class="metrics-form" novalidate>
+    <div class="metrics-fields">
+      <label><span>Threshold $\theta$: <span class="metrics-threshold-value"></span></span><input name="threshold" type="range" min="0" max="1" step="0.01" value="0.5"></label>
+    </div>
+    <svg class="metrics-roc-svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="ROC curve"></svg>
+    <div class="metrics-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <ul>
+      <li>$\text{tpr} = \dfrac{TP}{TP + FN}$, $\text{fpr} = \dfrac{FP}{FP + TN}$</li>
+      <li>One point of the curve per threshold. AUC is the area under the curve, by the trapezoid rule over all thresholds.</li>
+      <li>Fixed set used here: 20 scored examples, 8 positive and 12 negative; its AUC is 0.8646.</li>
+    </ul>
+  </noscript>
+  {% elsif include.mode == "ndcg" %}
+  <form class="metrics-form" novalidate>
+    <div class="metrics-fields">
+      <label><span>Relevance grades, in rank order</span><input name="grades" type="text" value="{{ include.grades | default: '3, 2, 3, 0, 1, 2' }}"></label>
+    </div>
+    <button type="submit">Calculate</button>
+    <p class="metrics-error" role="alert"></p>
+    <div class="metrics-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <ul>
+      <li>$DCG = \sum_i \dfrac{2^{rel_i} - 1}{\log_2(i + 1)}$, $i$ starting at 1</li>
+      <li>$IDCG$ is the DCG of the grades sorted in decreasing order</li>
+      <li>$NDCG = \dfrac{DCG}{IDCG}$</li>
+    </ul>
+  </noscript>
+  {% endif %}
+</section>
+<script src="{{ '/assets/js/metrics-explorer.js' | relative_url }}" defer></script>
