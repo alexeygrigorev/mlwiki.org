@@ -94,6 +94,13 @@ Column at a time
 \end{bmatrix}$
 
 
+One row at a time: dot product of the row with the vector, term by term, running sum shown. First preset - the example above. Entries and sizes can be changed.
+
+<div class="matrix-multiplication" data-matrix-multiplication data-preset="worked-example">
+<p>Worked example: $\begin{bmatrix} 2 & 5\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
+</div>
+<script src="/assets/js/matrix-multiplication.js" defer></script>
+
 ### Left Vector Multiplication
 A vector may be on the left of the matrix as well
 - in such case $\mathbf b$ is a row vector, and thus the result $\mathbf x$ is as well a row vector

@@ -627,6 +627,146 @@ footer a:hover {
     margin-bottom: 0;
 }
 
+/* Matrix multiplication stepper */
+.matrix-multiplication {
+    background-color: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+}
+
+.matrix-mult-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.matrix-mult-size {
+    font-size: 0.9rem;
+    color: #24292e;
+}
+
+.matrix-mult-size select {
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 0.3rem 0.4rem;
+    border: 1px solid #d1d5da;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.matrix-mult-presets {
+    display: inline-flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.matrix-mult-preset,
+.matrix-mult-button {
+    font: inherit;
+    padding: 0.4rem 0.9rem;
+    border: 1px solid #0366d6;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #0366d6;
+    cursor: pointer;
+}
+
+.matrix-mult-preset:hover,
+.matrix-mult-button:hover {
+    background-color: #f1f8ff;
+}
+
+.matrix-mult-button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.matrix-mult-stage {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    overflow-x: auto;
+}
+
+.matrix-mult-op {
+    font-size: 1.3rem;
+    color: #24292e;
+}
+
+.matrix-mult-matrix {
+    border-collapse: separate;
+    border-spacing: 3px;
+}
+
+.matrix-mult-matrix td {
+    border: 1px solid #d1d5da;
+    border-radius: 4px;
+    background-color: #fff;
+    text-align: center;
+    padding: 0.2rem;
+    min-width: 3.4rem;
+    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-size: 0.92rem;
+}
+
+.matrix-mult-matrix input {
+    width: 3.2rem;
+    border: none;
+    background: transparent;
+    font: inherit;
+    text-align: center;
+    padding: 0.15rem 0;
+}
+
+.matrix-mult-matrix input:focus {
+    outline: 2px solid #0366d6;
+    border-radius: 2px;
+}
+
+.matrix-mult-matrix td.mm-cell-line {
+    background-color: #fff8c5;
+}
+
+.matrix-mult-matrix td.mm-cell-current {
+    background-color: #ffdf5d;
+    font-weight: 600;
+}
+
+.matrix-mult-result td {
+    cursor: pointer;
+    color: #586069;
+}
+
+.matrix-mult-result td.mm-cell-target {
+    outline: 2px solid #0366d6;
+    color: #24292e;
+}
+
+.matrix-mult-result td.mm-cell-done {
+    color: #24292e;
+    font-weight: 600;
+    background-color: #eaf5ff;
+}
+
+.matrix-mult-explain {
+    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-size: 0.92rem;
+    color: #24292e;
+    margin: 0.9rem 0 0.6rem;
+    min-height: 1.4em;
+}
+
+.matrix-mult-step-controls {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
 /* Article list styling */
 .article-list {
     list-style: none;

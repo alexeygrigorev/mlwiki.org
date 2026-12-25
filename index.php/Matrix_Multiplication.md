@@ -40,6 +40,13 @@ c \cdot a_{m1} & c \cdot a_{m2} & \cdots & c \cdot  a_{mn}
 
 
 
+Row by column, step by step. For each row of A we calculate a dot product with each column of B - the stepper does one cell at a time and shows every term with the running sum. Entries and sizes are editable.
+
+<div class="matrix-multiplication" data-matrix-multiplication data-preset="worked-example">
+<p>Worked example: $\begin{bmatrix} 2 & 5\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
+</div>
+<script src="/assets/js/matrix-multiplication.js" defer></script>
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 <div class="mlwiki-newsletter">
