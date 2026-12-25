@@ -30,7 +30,7 @@ Given a test collection, the quality of an IR system is evaluated with:
 More formally, 
 - given a collection of documents $C$ 
 - If $X \subseteq C$ is the output of the IR system  and $Y \subseteq C$ is the list of all relevant documents then define
-- *precision* as $P = \cfrac{| X \cap Y |}{| X |}$ and *recall* as $R = \cfrac{| X \cap Y |}{| Y |}$
+- *precision* as $P = \cfrac{\vert X \cap Y \vert}{\vert X \vert}$ and *recall* as $R = \cfrac{\vert X \cap Y \vert}{\vert Y \vert}$
 - both $P$ and $R$ are defined w.r.t a set of retrieved documents 
 
 
@@ -85,7 +85,7 @@ Two Classes: $C_+$ and $C_-$
 
 ### Precision
 Precision
-- $\pi = P\big(f(\mathbf x) = C_+ \, \big|  \, h_{\theta}(\mathbf x) =  C_+ \big)$
+- $\pi = P\big(f(\mathbf x) = C_+ \, \big\vert  \, h_{\theta}(\mathbf x) =  C_+ \big)$
 - given that we predict $\mathbf x$ is +
 - what's the [probability](Probability) that the decision is correct
 - we estimate precision as $P = \cfrac{\text{# TP}}{\text{# predicted positives}} = \cfrac{\text{# TP}}{\text{# TP} + \text{# FP}}$
@@ -100,7 +100,7 @@ Interpretation
 
 ### Recall
 Recall
-- $\rho = P\big(h_{\theta}(\mathbf x) = C_+ \, \big|  \, f(\mathbf x) = C_+ \big)$
+- $\rho = P\big(h_{\theta}(\mathbf x) = C_+ \, \big\vert  \, f(\mathbf x) = C_+ \big)$
 - given a positive instance $\mathbf x$ 
 - what's the probability that we predict correctly
 - we estimate recall as $R = \cfrac{\text{# TP}}{\text{# actual positives}} = \cfrac{\text{# TP}}{\text{# TP + # FN}}$
@@ -222,13 +222,13 @@ How do we adapt precision and recall to multi-class problems?
 
 
 Precision w.r.t class $C_i$ is 
-- $P\big(f(\mathbf x) = C_i \ \big|  \ h_\theta(\mathbf x) = C_i \big)$
+- $P\big(f(\mathbf x) = C_i \ \big\vert  \ h_\theta(\mathbf x) = C_i \big)$
 - probability that given that we classified $\mathbf x$ as $C_i$
 - the decision is indeed correct
 
 
 Recall w.r.t. class $C_i$ is 
-- $P\big(h_\theta(\mathbf x) = C_i \ \big|  \ f(\mathbf x) = C_i \big)$
+- $P\big(h_\theta(\mathbf x) = C_i \ \big\vert  \ f(\mathbf x) = C_i \big)$
 - given an instance $\mathbf x$ belongs to $C_i$
 - what's the probability that we predict correctly
 

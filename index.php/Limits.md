@@ -37,7 +37,7 @@ What does it mean? Can think if it as of the "end" of the real line
 
 Definition:
 - the definition needs to be slightly adapted 
-- if $\forall \varepsilon > 0 \ \ \exists\, M > 0$ s.t. $| f(x) - L| < \varepsilon$ when $x > M$
+- if $\forall \varepsilon > 0 \ \ \exists\, M > 0$ s.t. $\vert f(x) - L\vert < \varepsilon$ when $x > M$
 - if there's no such $M$, then the limit does not exist
 
 

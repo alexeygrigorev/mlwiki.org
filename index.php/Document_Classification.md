@@ -62,7 +62,7 @@ Why TF-IDF is good for classification:
 - the goal is to find $V'$ s.t. $|  V' | \ll | V |$ ($V'$ is called "reduced vocabulary" or "reduced term set")
 - DR techniques tend to reduce [Overfitting](Overfitting): 
   - if dimensionality of data is $| V'|$ and there are $N$ examples in the training set
-- then it's good to have $| V'| \approx N$ to avoid overfitting
+- then it's good to have $\vert V'\vert \approx N$ to avoid overfitting
 
 We can divide [dimensionality reduction](Dimensionality_Reduction) techniques by locality: 
 - local dimensionality reduction

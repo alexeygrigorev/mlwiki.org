@@ -20,13 +20,13 @@ Suppose we have two vectors $\mathbf u \in \mathbb R^m$ and $\mathbf v \in \math
 
 
 ### Rank 1 Matrices
-$\mathbf u \times \mathbf v^T = \begin{bmatrix}
+$$\mathbf u \times \mathbf v^T = \begin{bmatrix}
 a \\ b \\ c
 \end{bmatrix} \big[1 \ 2 \big] = \begin{bmatrix}
 1a & 2a \\ 
 1b & 2b \\ 
 1c & 2c
-\end{bmatrix}$
+\end{bmatrix}$$
 
 
 ## Subspaces

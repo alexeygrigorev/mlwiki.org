@@ -59,24 +59,14 @@ If $\lambda_1 < 0$, then $A^k$ for large $k$ will converge to $\mathbf O$ - a ma
 - $\lambda_1 = 1, \lambda_2 = 0.5$
 - eigenvectors $\mathbf v_1 = (0.6, 0.4)$ and $(1, -1)$
 - let's apply [Eigendecomposition](Eigendecomposition) of $A$:
-- $A = S \Lambda S^{-1}$: $\begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix} =
-\begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, 
-\begin{bmatrix} 1 & 0 \\ 0 & 0.5 \end{bmatrix} \,
-\begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
+- $A = S \Lambda S^{-1}$: $\begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix} = \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\ 0 & 0.5 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
 
 Steady state:
 - $A^2$ has the same $S$: $A^2 = S \Lambda S^{-1} \, S \Lambda S^{-1} = S \Lambda^2 S^{-1}$
 - $A^k = S \Lambda^k S^{-1}$
-- Thus, $A^k =
-\begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, 
-\begin{bmatrix} 1^k & 0 \\ 0 & (0.5)^k \end{bmatrix} \,
-\begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
+- Thus, $A^k = \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1^k & 0 \\ 0 & (0.5)^k \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
 - as $k$ increases, $0.5^k$ becomes very small, so
-- as $k \to \infty$, $A^k \to
-\begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, 
-\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix} \,
-\begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix} = 
-\begin{bmatrix} 0.6 & 0.6 \\ 0.4 & 0.4 \end{bmatrix}$
+- as $k \to \infty$, $A^k \to \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix} = \begin{bmatrix} 0.6 & 0.6 \\ 0.4 & 0.4 \end{bmatrix}$
 
 
 

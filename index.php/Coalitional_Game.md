@@ -68,7 +68,7 @@ title: Coalitional Game
   - with all these axioms
   - for game $G(N, v)$
   - the Shapley value is
-  - $\phi_i(N, v) = \frac{1}{N!} \sum_{S \in N\{i}} |S|! (|N| - |S| - 1)! [v(S \cup {i}] - v(S)] $
+  - $\phi_i(N, v) = \frac{1}{N!} \sum_{S \in N\{i}} \vertS\vert! (\vertN\vert - \vertS\vert - 1)! [v(S \cup {i}] - v(S)] $
 - explanation
 - $\frac{1}{N!}$ - we average over all [combinations](Combinations)
 - sum over all subsets without $i$

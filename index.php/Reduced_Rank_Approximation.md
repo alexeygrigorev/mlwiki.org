@@ -12,7 +12,7 @@ title: Reduced Rank Approximation
 | **Definition** | Approximating a matrix $A$ by a matrix $B$ of lower rank that is closest to $A$ |
 | **Objective** | Minimize $\| A - B \|_F$ over matrices $B$ of rank at most $k$ |
 | **Solution** | The truncated [SVD](Singular_Value_Decomposition) of $A$ (Eckart-Young theorem) |
-| **Error** | $\| A - B \|_F = \sqrt{\sum_{i > k} \sigma_i^2}$, where $\sigma_i$ are the singular values of $A$ |
+| **Error** | $\| A - B \|&#95;F = \sqrt{\sum&#95;{i > k} \sigma&#95;i^2}$, where $\sigma&#95;i$ are the singular values of $A$ |
 
 Given an $m \times n$ [matrix](Matrix) $A$, the goal is to describe $A$ using fewer than $m \times n$ entries
 - also called *Total Least Squares* because we want to approximate matrix $A$ with matrix $B$ by minimizing $\|  A - B \|^2_F$
@@ -72,10 +72,10 @@ Proof
 - let's write $U^T A_1 V$ as $\alpha \mathbf x \mathbf y^T$ with $\alpha > 0$ and unit vectors $\mathbf x \in \mathbb R^m$ and $\mathbf y \in \mathbb R^n$ 
 - so, $\|  \Sigma - U^T A_1 V \|^2_F = \| \Sigma \|^2_F - 2 \alpha \Sigma \mathbf x \mathbf y^T + \alpha^2 \| \mathbf x \mathbf y^T \|^2_F$
 - $\|  \mathbf x \mathbf y^T \|^2_F = 1$ because both $\mathbf x$ and $\mathbf y$ are unit vectors
-- $\Sigma \mathbf x \mathbf y^T = \sum_{i=1}^r \sigma_i x_i y_i \leqslant \sum_{i=1}^r \sigma_i |  x_i | \, | y_i | \leqslant \sigma_1 \sum_{i=1}^r  | x_i | \, | y_i |$
+- $\Sigma \mathbf x \mathbf y^T = \sum_{i=1}^r \sigma_i x_i y_i \leqslant \sum_{i=1}^r \sigma_i \vert  x_i \vert \, \vert y_i \vert \leqslant \sigma_1 \sum_{i=1}^r  \vert x_i \vert \, \vert y_i \vert$
 - recall that in SVD $\sigma_1$ the biggest singular value
-- let $\mathbf x^* = (| x_1|, \ ... \ , |x_r|)$ and $\mathbf y^* = (|y_1|, \ ... \ , |y_r|)$
-- so $\sum_{i=1}^r  |  x_i | \, | y_i | = \langle \mathbf x^*, \mathbf y^* \rangle$
+- let $\mathbf x^* = (\vert x_1\vert, \ ... \ , \vertx_r\vert)$ and $\mathbf y^* = (\verty_1\vert, \ ... \ , \verty_r\vert)$
+- so $\sum_{i=1}^r  \vert  x_i \vert \, \vert y_i \vert = \langle \mathbf x^*, \mathbf y^* \rangle$
 - by Cauchy-Schwartz Inequality we have $\langle \mathbf x^*, \mathbf y^* \rangle \leqslant \|  \mathbf x^* \| \,  \| \mathbf y^* \| \leqslant \| \mathbf x \| \,  \| \mathbf y \|= 1$
 - so $\sigma_1 \langle \mathbf x^*, \mathbf y^* \rangle \leqslant \sigma_1$
 - and $\Sigma \mathbf x \mathbf y^T \leqslant \sigma_1$

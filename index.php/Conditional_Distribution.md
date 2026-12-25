@@ -42,7 +42,7 @@ Conditional distribution of sex given handedness (handedness is fixed):
 Note that sum of all values for one fixed variable should be 1
 
 ## [Cumulative Distribution Function](Cumulative_Distribution_Function)
-- the conditional cumulative distribution function fixes the condition and accumulates the conditional probabilities: $F_{X | Y}(x \, | \, y) = P(X \leqslant x \mid Y = y)$
+- the conditional cumulative distribution function fixes the condition and accumulates the conditional probabilities: $F_{X \vert Y}(x \, \vert \, y) = P(X \leqslant x \mid Y = y)$
 - for categorical variables it is the cumulative sum of the conditional distribution above, taken over the values of $X$ up to $x$
 
 {% include distribution-calculator.html type="conditional" title="Conditional Distribution Calculator" defaults='{}' %}

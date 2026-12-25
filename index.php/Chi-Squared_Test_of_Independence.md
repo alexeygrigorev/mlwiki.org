@@ -142,9 +142,8 @@ Now assume that we have the same dataset
 <tr>
 <td>
 |    |  Male  |  Female  |  Total   | + Observed values  ||   Blois   |  550  |  450  |  1000  ||   Tours   |  200  |  300  |  500  ||  Total  |  750  |  750  |  1500  |</td>
-
 <td>
-| + Values if independent ||    |  Male  |  Female  |  Total   |   Blois   |  500  |  500  |  1000  ||   Tours   |  250  |  250  |  500  ||  Total  |  750  |  750  |  1500  |<td>
+| + Values if independent ||    |  Male  |  Female  |  Total   |   Blois   |  500  |  500  |  1000  ||   Tours   |  250  |  250  |  500  ||  Total  |  750  |  750  |  1500  |</td>
 </tr>
 </table>
 

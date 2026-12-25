@@ -159,18 +159,7 @@ We obtained these rewritings:
 Validation
 - $r_1$ is not a valid rewriting of $Q$
 - expand $r_1$:
-  - $
-\begin{array}{l l}
-\text{Exp} \big[ r_1(x) \big] \leftarrow & \text{NonEuropeanStudent}(s), \text{Program}(v_1), \\
-& \text{EnrolledInProgram}(s,v_1), \text{OfferedBy}(v_1,x), \\
-& \text{FrenchUniversity}(x), \text{RegisteredTo}(s,x), \\
-& \text{Program}(p), \text{EnrolledInProgram}(s,p), \\
-& \text{OfferedBy}(p,v_2), \text{FrenchUniversity}(v_2), \\
-& \text{RegisteredTo}(s,v_2), \text{FrenchUniversity}(v_3), \\
-& \text{Program}(v_4), \text{OfferedBy}(v_4,v_3), \\
-& \text{OfferedBy}(v_5,v_3), \text{MasterProgram}(v_5) \\
-\end{array}
-$
+  - $ \begin{array}{l l} \text{Exp} \big[ r_1(x) \big] \leftarrow & \text{NonEuropeanStudent}(s), \text{Program}(v_1), \\ & \text{EnrolledInProgram}(s,v_1), \text{OfferedBy}(v_1,x), \\ & \text{FrenchUniversity}(x), \text{RegisteredTo}(s,x), \\ & \text{Program}(p), \text{EnrolledInProgram}(s,p), \\ & \text{OfferedBy}(p,v_2), \text{FrenchUniversity}(v_2), \\ & \text{RegisteredTo}(s,v_2), \text{FrenchUniversity}(v_3), \\ & \text{Program}(v_4), \text{OfferedBy}(v_4,v_3), \\ & \text{OfferedBy}(v_5,v_3), \text{MasterProgram}(v_5) \\ \end{array} $
 - Now check the containment:
 - the following is the canonical database $D_{r_1(x)}$ for $\text{Exp} \big[ r_1(x) \big]$
 - <img src="/assets/images/wiki-figures/ufrt/xml/sw/lav-bucket-validation-candb.png" alt="Image">

@@ -11,7 +11,7 @@ The [probability](Probability) that the deviation of a [random variable](Random_
 $P(\mid X - \mathbb{E}[X]\mid < \epsilon) \geqslant 1 - \frac{\text{Var}(X)}{\epsilon^2}$
 ## Proof
 
-- Consider the event complementary to $| X - \mathbb{E}[X]| < \epsilon$ -- this is the event that the deviation takes a value greater than or equal to $\epsilon$: $|X - \mathbb{E}[X]| \geqslant \epsilon$
+- Consider the event complementary to $\vert X - \mathbb{E}[X]\vert < \epsilon$ -- this is the event that the deviation takes a value greater than or equal to $\epsilon$: $\vertX - \mathbb{E}[X]\vert \geqslant \epsilon$
 - These two events are complementary: $P(\mid X - \mathbb{E}[X]\mid < \epsilon) + P(\mid X - \mathbb{E}[X]\mid \geqslant \epsilon) = 1$
 - let us compute $P(\mid X - \mathbb{E}[X]\mid \geqslant \epsilon)$
 - $\text{Var}(X) = \sum_{i = 1}^n (x_i - \mathbb{E}[X])^2 p_i$ (*)
@@ -20,8 +20,8 @@ $P(\mid X - \mathbb{E}[X]\mid < \epsilon) \geqslant 1 - \frac{\text{Var}(X)}{\ep
   - After this, the sum (*) can only decrease
 - Assume for convenience that the first $k$ terms are dropped
   $\text{Var}(X) \geqslant \sum_{j = k + 1}^n (x_j - \mathbb{E}[X])^2 p_j$
-- $| x_j - \mathbb{E}[X]| \geqslant \epsilon, j = k + 1, ..., n$ (by assumption)
-  - both sides of the inequality are positive, so $| x_j - \mathbb{E}[X]|^2 \geqslant \epsilon^2$
+- $\vert x_j - \mathbb{E}[X]\vert \geqslant \epsilon, j = k + 1, ..., n$ (by assumption)
+  - both sides of the inequality are positive, so $\vert x_j - \mathbb{E}[X]\vert^2 \geqslant \epsilon^2$
 - Using this, replace each factor with $\epsilon^2$, which only strengthens the inequality. We get
   $\text{Var}(X) \geqslant \epsilon^2 \cdot (p_{k+1} + ... + p_n) = \epsilon^2 \sum_{j = k + 1}^n p_j$
 - By the [addition theorem of probabilities](Chain_and_Sum_Rules_in_Probability#addition-theorem-of-probabilities), the sum $\sum_{j = k + 1}^n p_j$ is the probability that $X$ takes one of the values ${x_j}, j = k+1, ..., n$

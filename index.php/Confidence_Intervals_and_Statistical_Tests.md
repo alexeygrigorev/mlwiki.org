@@ -34,7 +34,7 @@ Suppose we have a test of the following form
   $\Delta = | \bar{X} - \mu_0|$
 So we reject $H_0$ if
 - $P(\mid \bar{X} - \mu_0\mid \geqslant \Delta) \leqslant \alpha$
-- $P\left(\left|  \cfrac{\bar{X} - \mu_0}{\sqrt{s^2 / n}} \right| \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) = P\left(\left| t_{n - 1} \right| \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) \leqslant \alpha$
+- $P\left(\left\vert  \cfrac{\bar{X} - \mu_0}{\sqrt{s^2 / n}} \right\vert \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) = P\left(\left\vert t_{n - 1} \right\vert \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) \leqslant \alpha$
 
 This will only happen if
 - $\cfrac{\Delta}{\sqrt{s^2 / n}} \geqslant T_{\alpha/2, n-1}$

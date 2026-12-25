@@ -43,18 +43,9 @@ Why *energy*?
 
 
 ## Motivating Example
-- Let $A = \begin{bmatrix} 
-2 & 6 \\
-6 & 18 \\
-\end{bmatrix}$ 
+- Let $A = \begin{bmatrix} 2 & 6 \\ 6 & 18 \\ \end{bmatrix}$ 
 - then for any $\mathbf x = (x_1, x_2)$ we want to check 
-- $\big[x_1 \ x_2 \big] \begin{bmatrix} 
-2 & 6 \\
-6 & 18 \\
-\end{bmatrix} \begin{bmatrix} 
-x_1 \\
-x_2 \\
-\end{bmatrix} = 2 \, x_1^2 + 12 \, x_1 x_2 + 18 \, x_2^2$
+- $\big[x_1 \ x_2 \big] \begin{bmatrix} 2 & 6 \\ 6 & 18 \\ \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ \end{bmatrix} = 2 \, x_1^2 + 12 \, x_1 x_2 + 18 \, x_2^2$
 - note that this is not a linear anymore: 
 - we have an equation $a x_1^2 + 2b \, x_1 x_2 + c \, x_2^2$
 - this is a Quadratic Form 
@@ -65,10 +56,7 @@ So we have a function $f(\mathbf x) = \mathbf x^T A \, \mathbf x$ and we want to
 
 
 Another example
-- let $A_1 = \begin{bmatrix} 
-2 & 6 \\
-6 & 7 \\
-\end{bmatrix}$
+- let $A_1 = \begin{bmatrix} 2 & 6 \\ 6 & 7 \\ \end{bmatrix}$
 - then $f(\mathbf x) = \mathbf x^T A_1 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 7 x_2^2$
 - there exists $\mathbf x$ such that $f(\mathbf x) < 0$, e.g. $(1, -1)$
 - in this system, there's a Saddle Point - a max for one direction and min for another
@@ -76,10 +64,7 @@ Another example
 
 
 Consider an alternative:
-- $A_2  = \begin{bmatrix} 
-2 & 6 \\
-6 & 20 \\
-\end{bmatrix}$
+- $A_2  = \begin{bmatrix} 2 & 6 \\ 6 & 20 \\ \end{bmatrix}$
 - $f(\mathbf x) = \mathbf x^T A_2 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 20 x_2^2$
 - here squares always overwhelm $12 x_1 x_2$
 - <img src="/assets/images/habrastorage/07acbca564ff4962993cf450951146bf.png" alt="Image">
@@ -114,13 +99,7 @@ Let's have a look again at $A_2$:
 - $f(\mathbf x) = \mathbf x^T A_1 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 20 x_2^2 = 2 \, (x_1 + 3 \, x_2)^2 + 2 \, x_2^2$
 - the numbers in the completed square form come from [Gaussian Elimination](Gaussian_Elimination)
 - Let's do $A = LU$ transformation:
-- $L = \begin{bmatrix} 
-1 & 0 \\
-3 & 1 \\
-\end{bmatrix}, U = \begin{bmatrix} 
-\boxed 2 & 6 \\
-0 & \boxed 2 \\
-\end{bmatrix}$
+- $L = \begin{bmatrix} 1 & 0 \\ 3 & 1 \\ \end{bmatrix}, U = \begin{bmatrix} \boxed 2 & 6 \\ 0 & \boxed 2 \\ \end{bmatrix}$
 - multipliers before squares come from pivots of $U$: 
   - $\boxed{2} \, (x_1 + 3 \, x_2)^2 + \boxed 2 \, x_2^2$
 - coefficients inside each square come from $L$
@@ -130,10 +109,7 @@ Let's have a look again at $A_2$:
 
 ### Derivative Matrix
 So a matrix of second derivatives (Hessian Matrix) is
-- $\begin{bmatrix} 
-\cfrac{\partial x_1^2}{\partial^2 x_1} & \cfrac{\partial x_1 \partial x_2}{\partial x_1 \partial x_2} \\
-\cfrac{\partial x_2 \partial x_1}{\partial x_2 \partial x_1} & \cfrac{\partial x_2^2}{\partial^2 x_2} \\
-\end{bmatrix}$
+- $\begin{bmatrix} \cfrac{\partial x_1^2}{\partial^2 x_1} & \cfrac{\partial x_1 \partial x_2}{\partial x_1 \partial x_2} \\ \cfrac{\partial x_2 \partial x_1}{\partial x_2 \partial x_1} & \cfrac{\partial x_2^2}{\partial^2 x_2} \\ \end{bmatrix}$
 - we want it to be positive-definite
 - then the function $f(\mathbf x) = \mathbf x^T A \, \mathbf x$ is positive-definite
 

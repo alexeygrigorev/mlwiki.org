@@ -16,7 +16,7 @@ This page is about the distribution. It is not the [Laplace Rule](Laplace_Rule),
 | **Definition** | Two exponential distributions joined back to back at $\mu$: a symmetric distribution with a sharp peak at $\mu$ and exponential tails |
 | **Parameters** | $\mu$, location (real); $b > 0$, scale (real) |
 | **Support** | $x \in (-\infty, \infty)$ |
-| **PDF** | $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{|x - \mu|}{b} \right)$ |
+| **PDF** | $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{\vertx - \mu\vert}{b} \right)$ |
 | **Mean** | $E[X] = \mu$ |
 | **Variance** | $\text{Var}(X) = 2b^2$ |
 
@@ -43,7 +43,7 @@ The Laplace distribution is also called the double exponential distribution. On 
 Compute $P(|X| \leqslant 1)$ for $\mu = 0$, $b = 1$ step by step:
 - by symmetry it is $1 - 2 P(X > 1)$
 - the right tail is exponential: $P(X > 1) = \dfrac{1}{2} e^{-1}$
-- thus $P(|X| \leqslant 1) = 1 - e^{-1} \approx 0.632$
+- thus $P(\vertX\vert \leqslant 1) = 1 - e^{-1} \approx 0.632$
 
 {% include distribution-calculator.html type="laplace" title="Laplace Distribution Calculator" defaults='{"mu":0,"b":1,"x":1}' %}
 

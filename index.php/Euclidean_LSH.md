@@ -25,7 +25,7 @@ Here: choose $r_1 = R$ and $r_2 = c \cdot R$
 A Probability Distribution $D$ over $\mathbb R$ is $p$-stable 
 - if there exists $p \geqslant 0$ s.t. for any $n$ real numbers $v_1, ..., v_n$
 - and iid samples from [distribution](Distributions) $D$: $\ X_1, X_2, \ ... \ , X_n \sim D$
-- the [Random Variable](Random_Variable) $\sum v_i \, X_i$ follows the same distribution as $\left( \sum | v_i|^p \right)^{1/p} \cdot X = \| \mathbf v \| \cdot X$ where $X \sim D$
+- the [Random Variable](Random_Variable) $\sum v_i \, X_i$ follows the same distribution as $\left( \sum \vert v_i\vert^p \right)^{1/p} \cdot X = \| \mathbf v \| \cdot X$ where $X \sim D$
 
 Known $p$-stable Distribution:
 - Cauchy Distribution for $p = 1$

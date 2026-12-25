@@ -58,11 +58,11 @@ We define the following relations between transitions in the log
   - $x \to y \iff x > y \land y \not > x$
   - i.e. if there are traces $...xy...$ and no traces $...yx...$
   - this relation may mean that we will need to put a place between $x$ and $y$
-- *parallel* $x \ | | \ y$
-- $x \ | | \ y \iff x > y \land y > x$
+- *parallel* $x \ \vert \vert \ y$
+- $x \ \vert \vert \ y \iff x > y \land y > x$
 - i.e. can see both $...xy...$ and $...yx...$
   - cannot put a place for such $x$ and $y$ - if we placed, we'd impose some order on them
-  - this is symmetric relation ($a \ | | \ b \to b \  |  \ a$)
+  - this is symmetric relation ($a \ \vert \vert \ b \to b \  \vert  \ a$)
 - *unrelated* $x \ \\# \ y$
   - $x \ \\# \ y \iff x \not > y \land y \not > x$
   - i.e. there are no traces $...xy...$ nor $...yx...$
@@ -180,7 +180,7 @@ but here is what $\alpha$ finds:
 - <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-res.png" alt="Image">
 
 reason
-- here we think that $b \ | | \ c$, since $b > c$ and $c > b$
+- here we think that $b \ \vert \vert \ c$, since $b > c$ and $c > b$
 - but it's not the case 
 
 
@@ -259,7 +259,7 @@ New relations
 And we redefine the relations that cause the error 
 - $a \to b \iff a > b \land (b \not > a \lor a \ \diamondsuit \ b)$
   - this way we can correctly identify the *follow* relation when there's a loop of length 2
-- $a \ | | \ b \iff a > b \land b > a \land a \ \not \diamondsuit \ b$
+- $a \ \vert \vert \ b \iff a > b \land b > a \land a \ \not \diamondsuit \ b$
 - by adding the last condition way we don't misidentify the *parallel* relation 
 
 

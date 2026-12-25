@@ -103,7 +103,7 @@ Problems with Spill-Trees: depth varies a lot with $\tau$
 Construction
 - let $\rho < 1$ be the balance threshold (usually $\rho = 0.7$)
 - Similar to SP-Trees, but 
-  - if either of $v$'s children contains more than $\rho \cdot |  N(v) |$ elements
+  - if either of $v$'s children contains more than $\rho \cdot \vert  N(v) \vert$ elements
 - then don't do overlapping nodes - use usual MT split and mark the node as "non-overlapping"
 - this way we still can maintain the logarithmic depth
 

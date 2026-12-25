@@ -211,10 +211,7 @@ Using WordNet Domain for building a domain model:
 - then let $\text{senses}(w)$ be a set of all synsets that contain $w$: $\text{senses}(w) = \{c  \mid  c \in \mathcal C, \text{$c$ is a sense of $w$} \}$
 - let $R_s: \mathcal D \times \mathcal C \to \mathbb R$ be a domain relevance function for concepts
 - $\text{dom}(c)$ is a domain assignment function, $\text{dom}(c) \subseteq \mathcal D$: returns a set of domains associated with a synset $c$ 
-- $R_s(D, c) = \begin{cases}
-1 / | \text{dom}(c)| & \text{ if } D \in \text{dom}(c) \\  |1 / k & \text{ if } \text{dom}(c) \equiv \{ \text{Factotum} \} \\ 
-0 & \text{ otherwise } \\ 
-\end{cases}$
+- $R_s(D, c) = \begin{cases} 1 / | \text{dom}(c)| & \text{ if } D \in \text{dom}(c) \\  |1 / k & \text{ if } \text{dom}(c) \equiv \{ \text{Factotum} \} \\ 0 & \text{ otherwise } \\ \end{cases}$
 - Factotum = generic concept for all non-domain words
 - $k$ - cardinality of $\mathcal D$
 - $R_s(D, c) \approx$ estimated prior [probability](Probability) of the domain given the concept 
@@ -223,7 +220,7 @@ Using WordNet Domain for building a domain model:
 This is for synsets, not words
 - now let $V = \{ w_1 , \ ... \ , w_n \}$ the vocabulary
 - then domain relevance of a word is a function $R: \mathcal D \times V \to \mathbb R$ 
-- define $R$ as $$R(D_z, w_i) = \cfrac{1}{|\text{senses}(w_i)|} \sum_{c \in \text{senses}(w_i)} R_s(D_z, c)$$
+- define $R$ as $$R(D_z, w_i) = \cfrac{1}{\vert\text{senses}(w_i)\vert} \sum_{c \in \text{senses}(w_i)} R_s(D_z, c)$$
 - so it's average relevance of all $w_i$'s senses
 - if $w$ has only one sense, then $R(D_z, w) = R_s(D_z, c)$
 - a word with several senses ("polysemous") will be less relevant than a word with few senses 

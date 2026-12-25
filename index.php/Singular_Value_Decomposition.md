@@ -208,71 +208,10 @@ Another way:
 ## Representation
 ### Partitioned Matrices
 Let's have a look at $A = U \Sigma V^T$ for $m \times n$ matrix $A$: 
-- $A = \left[ \begin{array}{cccc| ccc}  ||  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r & \mathbf u_{r+1} & \cdots & \mathbf u_m \\ 
-|  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\end{array} \right]
-\left[ \begin{array}{cccc| ccc}  |\sigma_1            &        &           &        & \\
-&          \sigma_2 &        &           &        & \\
-&          &          \ddots   &           &        & \\
-&          &          &        \sigma_r  &        & \\
-\hline
-&          &          &        &           0        & \\
-&          &          &        &           & \ddots & \\
-&          &          &        &           &        & 0 \\
-\end{array} \right]
-\begin{bmatrix} 
-- & \mathbf v_1^T & - \\
-  & \vdots &  \\
-- & \mathbf v_1^T & - \\
-\hline
-- & \mathbf v_{r+1}^T & - \\
-  & \vdots &  \\
-- & \mathbf v_n^T & - \\
-\end{bmatrix}$ 
+- $A = \left[ \begin{array}{cccc| ccc}  ||  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r & \mathbf u_{r+1} & \cdots & \mathbf u_m \\ |  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\end{array} \right] \left[ \begin{array}{cccc| ccc}  |\sigma_1            &        &           &        & \\ &          \sigma_2 &        &           &        & \\ &          &          \ddots   &           &        & \\ &          &          &        \sigma_r  &        & \\ \hline &          &          &        &           0        & \\ &          &          &        &           & \ddots & \\ &          &          &        &           &        & 0 \\ \end{array} \right] \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \hline - & \mathbf v_{r+1}^T & - \\ & \vdots &  \\ - & \mathbf v_n^T & - \\ \end{bmatrix}$ 
 - Then using [Matrix Multiplication](Matrix_Multiplication) for block-partitioned matrices, we see that 
-- $A = \begin{bmatrix} 
-|  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ 
-|  & | & & | \\ |\end{bmatrix}
-\begin{bmatrix} 
-\sigma_1            &        & \\
-&          \sigma_2 &        & \\
-&          &          \ddots   & \\
-&          &          &        \sigma_r \\
-\end{bmatrix}
-\begin{bmatrix} 
-- & \mathbf v_1^T & - \\
-  & \vdots &  \\
-- & \mathbf v_1^T & - \\
-\end{bmatrix}
-+
-\begin{bmatrix} 
-|  & & | \\ |\mathbf u_{r+1} & \cdots & \mathbf u_m \\ 
-|  & & | \\ |\end{bmatrix}
-\begin{bmatrix} 
-0 &        &   \\
-  & \ddots &   \\
-  &        & 0 \\
-\end{bmatrix}
-\begin{bmatrix} 
-- & \mathbf v_{r+1}^T & - \\
-  & \vdots &  \\
-- & \mathbf v_n^T & - \\
-\end{bmatrix}$
-- so, $A = 
-\begin{bmatrix} 
-|  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ 
-|  & | & & | \\ |\end{bmatrix}
-\begin{bmatrix} 
-\sigma_1            &        & \\
-&          \sigma_2 &        & \\
-&          &          \ddots   & \\
-&          &          &        \sigma_r \\
-\end{bmatrix}
-\begin{bmatrix} 
-- & \mathbf v_1^T & - \\
-  & \vdots &  \\
-- & \mathbf v_1^T & - \\
-\end{bmatrix}
-$
+- $A = \begin{bmatrix} |  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ |  & | & & | \\ |\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\ &          \sigma_2 &        & \\ &          &          \ddots   & \\ &          &          &        \sigma_r \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \end{bmatrix} + \begin{bmatrix} |  & & | \\ |\mathbf u_{r+1} & \cdots & \mathbf u_m \\ |  & & | \\ |\end{bmatrix} \begin{bmatrix} 0 &        &   \\ & \ddots &   \\ &        & 0 \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_{r+1}^T & - \\ & \vdots &  \\ - & \mathbf v_n^T & - \\ \end{bmatrix}$
+- so, $A = \begin{bmatrix} |  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ |  & | & & | \\ |\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\ &          \sigma_2 &        & \\ &          &          \ddots   & \\ &          &          &        \sigma_r \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \end{bmatrix} $
 
 - so only first $r$ $\mathbf v_i$'s and $\mathbf u_i$'s contribute something
 - now $U$ and $V$ become rectangular and $\Sigma$ square:

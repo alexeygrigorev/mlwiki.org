@@ -21,7 +21,7 @@ Suppose that we have two sets
 - set $S = L(\mathcal{A})$ is defined by a DFA (LINK!!!!!!!!!!!!!!!!) $\mathcal{A}$
   - automaton-no11.png
 - and set $T$ is defined as 
-  - $T = \big\{  w  \ | \ w \in \{0, 1\}^* \land \forall a_i, a_{i+1} \in w a_i . a_{a+1} \ne 1 . 1 \big\} $
+  - $T = \big\{  w  \ \vert \ w \in \{0, 1\}^* \land \forall a_i, a_{i+1} \in w a_i . a_{a+1} \ne 1 . 1 \big\} $
   - i.e. it's a set of all possible sequences from $\{0, 1\}$ without 2 consecutive 1s 
 - we want to show that [Formal Languages](Formal_Languages) defined by these sets are equivalent 
 - i.e. $S \equiv T$
@@ -39,12 +39,12 @@ Proof: Induction of the length of $w$
   - (2) if $\delta(A, w) = B$ then $w$ has no 11's, but ends with 1
 
 Induction on $| w |$ - length of $w$:
-- basis: $| w | = 0$, i.e. $w \equiv \epsilon$
+- basis: $\vert w \vert = 0$, i.e. $w \equiv \epsilon$
   - (1) holds: $\epsilon$ has no 11's: $\delta(A, w) = A$
   - (2) holds: but $\delta(A, w) \ne B$
     - if the **if** part of (2) is false, the statement is still true
     - this is called "to hold vacuously"
-- assume (1) and (2) are true for strings that are shorter than $w$, and $| w | \geqslant 1$
+- assume (1) and (2) are true for strings that are shorter than $w$, and $\vert w \vert \geqslant 1$
 - inductive step:
   - because $w \ne \epsilon$, we can write $w = x . a$ where
     - $a$ is the last symbol of $w$ and $a$ is the prefix of $w$ (maybe empty)

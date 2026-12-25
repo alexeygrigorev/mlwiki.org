@@ -58,7 +58,7 @@ Let's conduct a [Statistical Tests of Significance](Statistical_Tests_of_Signifi
 Test:
 - the hypothesis $H_A$: $A_1$ and $A_2$ have equal expected error rate
 - $H_A$ is accepted with $N = (1 - \alpha)\%$ confidence 
-- if $|  t | < t_{1 - \alpha / 2, K - 1}$
+- if $\vert  t \vert < t_{1 - \alpha / 2, K - 1}$
 - $t_{1 - \alpha / 2, K - 1}$ is the $1 - \alpha / 2$ percentile of  the Student distribution with $K-1$ degrees of freedom
 
 

@@ -12,7 +12,7 @@ A column space $C(A)$ of a [matrix](Matrix) $A$ is a subspace formed by columns 
 
 ### $C(A)$
 Let $A$ be $m \times n$ matrix:
-- $A = \left[ \mathop{a_1}\limits_| ^| \, \mathop{a_2}\limits_|^| \ \cdots \  \mathop{a_n}\limits_|^| \right]$
+- $A = \left[ \mathop{a_1}\limits_\vert ^\vert \, \mathop{a_2}\limits_\vert^\vert \ \cdots \  \mathop{a_n}\limits_\vert^\vert \right]$
 - the columns of $A$ form a subspace - a hyperplane through the origin 
 - <img src="/assets/images/habrastorage/57705070eeef45ee91d525a65ba2ea75.png" alt="Image">
 - $C(A)$ is in $\mathbb R^r$ space where $r \leqslant n$ is the $A$'s Rank 
@@ -27,11 +27,11 @@ It's a subspace:
 ### Example
 Suppose we have a matrix $A \in \mathbb R^{3 \times 2}$
 
-$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 1 & 3 \\
 2 & 3 \\
 4 & 1 \\
-\end{bmatrix}$
+\end{bmatrix}$$
 
 Subspace from columns - $C(A)$ - the [Column Space](Column_Space) of $A$:
 - we cannot just take the two columns and call it a subspace: 
@@ -47,12 +47,7 @@ Column Space $C(A)$ of $A$ is important: the system $A \mathbf x = \mathbf b$ ha
 
 For example: 
 
-$A = \begin{bmatrix}
-1 & 1 & 2 \\
-2 & 1 & 3 \\
-3 & 1 & 4 \\
-4 & 1 & 5 \\
-\end{bmatrix}$. 
+$A = \begin{bmatrix} 1 & 1 & 2 \\ 2 & 1 & 3 \\ 3 & 1 & 4 \\ 4 & 1 & 5 \\ \end{bmatrix}$. 
 - There are 3 columns and they are 4-dim vectors 
 - so $C(A)$ is a subspace $\mathbb R^4$
 - but how big it is? is it the entire $\mathbb R^4$? No - we have only 3 vectors, so it's at most $\mathbb R^3$
@@ -67,16 +62,7 @@ Since there are only 3 columns, in $A \mathbf x = \mathbf b$
 
 For example, the following can solve it:
 - $\mathbf 0_4$, because $\mathbf x = \mathbf 0_3$ will solve it
-- $\begin{bmatrix}
-1 \\
-2 \\
-3 \\
-4 \\
-\end{bmatrix}$ - one of the columns, so $\mathbf x = \begin{bmatrix}
-1 \\
-0 \\
-0 \\
-\end{bmatrix}$
+- $\begin{bmatrix} 1 \\ 2 \\ 3 \\ 4 \\ \end{bmatrix}$ - one of the columns, so $\mathbf x = \begin{bmatrix} 1 \\ 0 \\ 0 \\ \end{bmatrix}$
 
 
 if $\mathbf b \not \in C(A)$ there's no way to solve the system 

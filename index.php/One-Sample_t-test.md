@@ -49,8 +49,8 @@ We know that
 
 
 $p$-value:
-- $P( \mid \bar{X} - \mu \mid \geqslant | -14.15 - 0 |) = $
-- $P\left( \left|  \cfrac{\bar{X} - \mu}{\sqrt{s^2 / n}} \right| \geqslant \cfrac{14.15}{\sqrt{14.13^2 / 400}}\right) \approx $
+- $P( \mid \bar{X} - \mu \mid \geqslant \vert -14.15 - 0 \vert) = $
+- $P\left( \left\vert  \cfrac{\bar{X} - \mu}{\sqrt{s^2 / n}} \right\vert \geqslant \cfrac{14.15}{\sqrt{14.13^2 / 400}}\right) \approx $
 - $P( \mid t_{399} \mid \geqslant 20.03 ) =$
 - $2 \cdot P( t_{399} \leqslant -20.03) \approx$
   - $1 / 3.5 \cdot 10^{64}$

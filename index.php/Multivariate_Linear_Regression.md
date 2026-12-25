@@ -50,20 +50,16 @@ x_0 \\ \vdots \\ x_n
 \end{matrix}
 \right]$
 and 
-$\theta = 
+$$\theta = 
 \left[
 \begin{matrix}
 \theta_0 \\ \vdots \\ \theta_n
 \end{matrix}
 \right] 
-\in \mathbb{R}^{n+1}$
+\in \mathbb{R}^{n+1}$$
 
 And $h_{\theta}(x) = \theta_0 x_0 + \theta_1 x_1 + ... + \theta_n x_n = \theta^{T} x$
-(which is $[\theta_0 ... \theta_n] \cdot \left[
-\begin{matrix}
-x_0 \\ \vdots \\ x_n
-\end{matrix}
-\right]$ )
+(which is $[\theta_0 ... \theta_n] \cdot \left[ \begin{matrix} x_0 \\ \vdots \\ x_n \end{matrix} \right]$ )
 
 This is called *multivariate linear regression*
 

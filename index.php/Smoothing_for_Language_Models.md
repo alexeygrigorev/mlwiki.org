@@ -23,7 +23,7 @@ Suppose $\theta$ is a Unigram [Statistical Language Model](Statistical_Language_
 
 With MLE, we have:
 
-$\hat p_\text{ML} (w \mid \theta) = \cfrac{c(w, D)}{\sum_{w \in V} c(w, D)} = \cfrac{c(w, D)}{|D|}$
+$\hat p_\text{ML} (w \mid \theta) = \cfrac{c(w, D)}{\sum_{w \in V} c(w, D)} = \cfrac{c(w, D)}{\vertD\vert}$
 
 No smoothing
 
@@ -49,13 +49,13 @@ Discount some probability mass of seen words
 
 ### Additive Smoothing
 Laplace Smoothing (or Additive Smoothing):
-- $\hat p_\lambda (w \mid \theta) = \cfrac{c(w, D) + \lambda}{\sum_{w \in V} c(w, D) + \lambda |V|} = \cfrac{c(w, D) + \lambda}{|D| + \lambda |V|}$
+- $\hat p_\lambda (w \mid \theta) = \cfrac{c(w, D) + \lambda}{\sum_{w \in V} c(w, D) + \lambda \vertV\vert} = \cfrac{c(w, D) + \lambda}{\vertD\vert + \lambda \vertV\vert}$
 - so it gives the same probability mass $\cfrac{\lambda}{|D| + \lambda |V|}$ to each unseen word
 If $\lambda = 1$ then we have "+1 Smoothing"
 
 
 ### Collection Smoothing
-- Additive smoothing gives the same probability mass $\cfrac{\lambda}{|D| + \lambda |V|}$ to each unseen word
+- Additive smoothing gives the same probability mass $\cfrac{\lambda}{\vertD\vert + \lambda \vertV\vert}$ to each unseen word
 - it may not be what we want: maybe we want to give more or less weight to certain words
 - so the idea is to have some reference language model 
 - if we have a corpus, then we can use this corpus to learn the LM on the entire corpus
@@ -68,13 +68,13 @@ There are two ways of building the Collection LM:
 
 
 1) Each word contributes equally
-- $P(w \mid C) = \cfrac{\sum_{D \in C} c(w, D)}{ \sum_{D \in C} |D|}$
+- $P(w \mid C) = \cfrac{\sum_{D \in C} c(w, D)}{ \sum_{D \in C} \vertD\vert}$
 - it's the same as if we concatenated all documents in $C$ into one
 - "Macro-averaging"
 
 
 2) Each document contribute equally
-- $P(w \mid C) = \cfrac{1}{N} \sum_{D \in C} \cfrac{c(w, D)}{ |D|}$
+- $P(w \mid C) = \cfrac{1}{N} \sum_{D \in C} \cfrac{c(w, D)}{ \vertD\vert}$
 - average contribution of each doc
 - "Micro-averaging"
 
@@ -103,7 +103,7 @@ Or "Fixed Coefficient Interpolation"
 
 Interpolate MLE with the collection LM
 - use some coefficient of interpolation $\beta$ 
-- $P_\beta(w \mid \hat \theta) = (1 - \beta) \, \cfrac{c(w, D)}{|D|} + \beta \, P(w \mid C)$
+- $P_\beta(w \mid \hat \theta) = (1 - \beta) \, \cfrac{c(w, D)}{\vertD\vert} + \beta \, P(w \mid C)$
 
 ### Dirichlet Prior Smoothing
 It's a Bayesian Smoothing with special prior: Dirichlet Distribution
@@ -122,11 +122,11 @@ Posterior:
 
 
 Dirichlet Smoothing:
-- $P_\mu(w \mid \hat \theta) = \cfrac{c(w, D) + \mu \, P(w \mid C)}{|D| + \mu}$
+- $P_\mu(w \mid \hat \theta) = \cfrac{c(w, D) + \mu \, P(w \mid C)}{\vertD\vert + \mu}$
 - Compare with Jelinek-Mercer: same if $\beta = \cfrac{\mu}{\mu + |D|}$
 "Eventually, data overrides the prior":
 - for a fixed $\mu$ longer documents will get less smoothing
-- as $| D| \to \infty$, smoothing $\to 0$
+- as $\vert D\vert \to \infty$, smoothing $\to 0$
 
 Notes: 
 - the smoothing adds a pseudo count $\mu P(w \mid C)$ to each word
@@ -136,7 +136,7 @@ Notes:
 ### Absolute Discounting Smoothing
 - $P_\delta (w \mid \hat \theta) = \cfrac{\max \big( c(w, D) - \delta, 0 \big) }{\sum_{w' \in V} c(w', D)} + \sigma \, P(w \mid C)$
 - $\delta \in [0, 1]$ discounting factor
-- $\sigma = \delta \cfrac{|V_D|}{|D|}$ where $|V_D|$ is the number of unique words in $D$
+- $\sigma = \delta \cfrac{\vertV_D\vert}{\vertD\vert}$ where $\vertV_D\vert$ is the number of unique words in $D$
 
 
 ## Backoff
@@ -157,7 +157,7 @@ Alternative Strategy: *Back Off*
 Idea:
 - # of unseen events = # of "singletons": words that occur only once 
 - let $\hat{c}(w, D)$ be the adjusted count of $w$ 
-- then $P(w \mid \hat \theta) = \cfrac{\hat{c}(w, D)}{|D|}$
+- then $P(w \mid \hat \theta) = \cfrac{\hat{c}(w, D)}{\vertD\vert}$
 
 What is  $\hat{c}(w, D)$?
 - let $n_r$ denote # of words that occur $r$ times in $D$ 
@@ -189,10 +189,10 @@ Let's derive a query retrieval function using the smoothed log likelihood:
 - $\sum_{w \not \in D} c(w, Q) \, \alpha \log P(w \mid \theta) = \sum_{w \in V} c(w, Q) \, \alpha \log P(w \mid \theta) - \sum_{w \in D} c(w, Q) \, \alpha \log P(w \mid \theta)$: 
   - words that are not in the document = all words - words that are in the document
 - let's regroup it:
-- $\log P(Q \mid \theta) = \sum_{w \in D} c(w, Q) \, \log \cfrac{P_S (w \mid \theta) }{\alpha \, P(w \mid C)} + | Q!\, \log \alpha + \sum_{w \in V} c(w, Q) \, \alpha \log P(w \mid \theta) = \ ...$
+- $\log P(Q \mid \theta) = \sum_{w \in D} c(w, Q) \, \log \cfrac{P_S (w \mid \theta) }{\alpha \, P(w \mid C)} + \vert Q!\, \log \alpha + \sum_{w \in V} c(w, Q) \, \alpha \log P(w \mid \theta) = \ ...$
 - can ignore the last term $\sum_{w \in V} c(w, Q) \, \alpha \log P(w \mid \theta)$ because it will not affect the ranking 
 - thus we're left with 
-- $\log P(Q \mid \theta) \mathop{=}\limits^{\text{rank}} \sum_{w \in D} c(w, Q) \, \log \cfrac{P_S (w \mid \theta) }{\alpha \, P(w \mid C)} + | Q!\, \log \alpha$
+- $\log P(Q \mid \theta) \mathop{=}\limits^{\text{rank}} \sum_{w \in D} c(w, Q) \, \log \cfrac{P_S (w \mid \theta) }{\alpha \, P(w \mid C)} + \vert Q!\, \log \alpha$
 
 Observe:
 - form of this smoothed retrieval function is similar to TF-IDF:
@@ -223,7 +223,7 @@ Explorer: put in counts, set α. Get the smoothed probability of each word and t
 - document "cat cat dog": $c(\text{cat}) = 2$, $c(\text{dog}) = 1$, 3 tokens in total
 - $V$ = {cat, dog, bird, fish}, $|V| = 4$
 - ML: $P(\text{bird}) = 0/3 = 0$ => $P(Q \mid D) = 0$ for any $Q$ with "bird"
-- add-one: $P(w) = \cfrac{c(w) + 1}{3 + |V|} = \cfrac{c(w)+1}{7}$
+- add-one: $P(w) = \cfrac{c(w) + 1}{3 + \vertV\vert} = \cfrac{c(w)+1}{7}$
   - cat $3/7 \approx 0.43$; dog $2/7 \approx 0.29$; bird, fish $1/7 \approx 0.14$
 - order preserved, zeros gone
 

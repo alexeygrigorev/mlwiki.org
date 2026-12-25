@@ -19,7 +19,7 @@ Properties of textual data
   - e.g. vocabulary size $| V | = 10^5$, but documents may contain only 500 distinct words
   - or even less - when we consider sentences or tweets
 - lexicon of document may be large, but words are typically correlated with each other 
-  - so number of concepts ("principal components") is $\ll | V |$
+  - so number of concepts ("principal components") is $\ll \vert V \vert$
   - want to account for that 
 - number of words across different documents may wary a lot
   - so need to normalize

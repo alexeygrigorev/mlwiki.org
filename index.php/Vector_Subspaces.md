@@ -58,11 +58,11 @@ For a [Matrix](Matrix) there are [Four Fundamental Subspaces](Four_Fundamental_S
 #### Column Space
 Suppose we have a matrix $A \in \mathbb R^{3 \times 2}$
 
-$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 1 & 3 \\
 2 & 3 \\
 4 & 1 \\
-\end{bmatrix}$
+\end{bmatrix}$$
 
 Subspace from columns - $C(A)$ - the Column Space of $A$:
 - we cannot just take the two columns and call it a subspace: 

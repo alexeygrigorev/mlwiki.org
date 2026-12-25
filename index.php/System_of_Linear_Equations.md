@@ -23,27 +23,12 @@ a_{m1} x_1 + a_{22} x_2 + \ ... \ + a_{mn} x_n = b_m\\
 
 
 The coefficients of the unknowns form a Matrix - a rectangular array of numbers:
-- $A = \begin{bmatrix}
-a_{11} & a_{12} & ... & a_{1n}\\ 
-a_{21} & a_{22} & ... & a_{2n}\\ 
-\vdots & \vdots &  \vdots & \vdots \\ 
-a_{m1} & a_{m2} & ... & a_{mn}
-\end{bmatrix}$
+- $A = \begin{bmatrix} a_{11} & a_{12} & ... & a_{1n}\\ a_{21} & a_{22} & ... & a_{2n}\\ \vdots & \vdots &  \vdots & \vdots \\ a_{m1} & a_{m2} & ... & a_{mn} \end{bmatrix}$
 - We call this matrix $A$, it's $m \times n$ matrix: with $m$ rows and $n$ columns
 
 
 The unknowns themselves form a column vector $\mathbf{x}$, and the ... form a column vector $b$
-- $\mathbf{x} = \begin{bmatrix}
-x_1 \\
-x_2 \\
-\vdots \\
-x_n \\
-\end{bmatrix}$, $\mathbf{b} = \begin{bmatrix}
-b_1 \\
-b_2 \\
-\vdots \\
-b_m \\
-\end{bmatrix}$, 
+- $\mathbf{x} = \begin{bmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \\ \end{bmatrix}$, $\mathbf{b} = \begin{bmatrix} b_1 \\ b_2 \\ \vdots \\ b_m \\ \end{bmatrix}$, 
 - they're both column vectors, $\mathbf{x}$ has size $n$, and $\mathbf{b}$ has size $m$ 
 - can write them as rows using the transposition notation: $\mathbf{x} = [x_1, x_2, ..., x_n]^T$ (but they still remain column vectors)
 
@@ -55,21 +40,13 @@ So the system of linear equations can be expressed in a matrix form as $A\mathbf
 ## Geometry of Linear Equations
 Suppose we have the following system of linear equations:
 
-$\left\{\begin{matrix}
+$$\left\{\begin{matrix}
 2x - y = 0\\ 
 -x + 2y = 3
-\end{matrix}\right.$
+\end{matrix}\right.$$
 
 Matrix form:
-- $\begin{bmatrix}
-2 & -1 \\ 
--1 & 2 
-\end{bmatrix} \begin{bmatrix}
-x \\ y  
-\end{bmatrix} = \begin{bmatrix}
-0 \\ 
-3  
-\end{bmatrix}$
+- $\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix} \begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} 0 \\ 3 \end{bmatrix}$
 
 We can see this in two possible ways: 
 - as a crossing of lines (hyperplanes) - the row picture
@@ -90,27 +67,9 @@ For 3 and more dimensions, we have (hyper)planes instead of lines.
 
 ### Column Picture
 We have two vectors: 
-- $x \begin{bmatrix}
-2 \\ 
--1  
-\end{bmatrix} + y \begin{bmatrix}
--1 \\ 
-2 
-\end{bmatrix} = \begin{bmatrix}
-0 \\ 
-3 
-\end{bmatrix}$
+- $x \begin{bmatrix} 2 \\ -1 \end{bmatrix} + y \begin{bmatrix} -1 \\ 2 \end{bmatrix} = \begin{bmatrix} 0 \\ 3 \end{bmatrix}$
 
-We need to combine first two vectors $v = \begin{bmatrix}
-2 \\ 
--1 
-\end{bmatrix}$ and $u = \begin{bmatrix}
--1 \\ 
-2 
-\end{bmatrix}$ so they form $\begin{bmatrix}
-0 \\ 
-3 
-\end{bmatrix}$ 
+We need to combine first two vectors $v = \begin{bmatrix} 2 \\ -1 \end{bmatrix}$ and $u = \begin{bmatrix} -1 \\ 2 \end{bmatrix}$ so they form $\begin{bmatrix} 0 \\ 3 \end{bmatrix}$ 
 
 
 I.e. we want to find a Linear Combination of these columns.

@@ -16,36 +16,12 @@ A [Matrix](Matrix) that exchanges 2 or more rows is called a *permutation matrix
 Suppose we have a $3 \times 3$ matrix $A$ and we want to permute it's rows
 
 Let's list all possible permutation matrices for $3 \times 3$
-- $\begin{bmatrix}
-1 & 0 & 0\\
-0 & 1 & 0\\
-0 & 0 & 1\\
-\end{bmatrix}$ - permutes nothing
-- $\begin{bmatrix}
-0 & 1 & 0\\
-1 & 0 & 0\\
-0 & 0 & 1
-\end{bmatrix}$ - permutes 1st and 2nd rows
-- $\begin{bmatrix}
-0 & 0 & 1\\
-0 & 1 & 0\\
-1 & 0 & 0\\
-\end{bmatrix}$ - 1st and 3rd
-- $\begin{bmatrix}
-1 & 0 & 0\\
-0 & 0 & 1\\
-0 & 1 & 0\\
-\end{bmatrix}$ - 2nd and 3rd
-- $\begin{bmatrix}
-0 & 1 & 0\\
-0 & 0 & 1\\
-1 & 0 & 0\\
-\end{bmatrix}$ - 2nd, 3rd and 1st
-- $\begin{bmatrix}
-0 & 0 & 1\\
-1 & 0 & 0\\
-0 & 1 & 0\\
-\end{bmatrix}$ - 3, 1, 2
+- $\begin{bmatrix} 1 & 0 & 0\\ 0 & 1 & 0\\ 0 & 0 & 1\\ \end{bmatrix}$ - permutes nothing
+- $\begin{bmatrix} 0 & 1 & 0\\ 1 & 0 & 0\\ 0 & 0 & 1 \end{bmatrix}$ - permutes 1st and 2nd rows
+- $\begin{bmatrix} 0 & 0 & 1\\ 0 & 1 & 0\\ 1 & 0 & 0\\ \end{bmatrix}$ - 1st and 3rd
+- $\begin{bmatrix} 1 & 0 & 0\\ 0 & 0 & 1\\ 0 & 1 & 0\\ \end{bmatrix}$ - 2nd and 3rd
+- $\begin{bmatrix} 0 & 1 & 0\\ 0 & 0 & 1\\ 1 & 0 & 0\\ \end{bmatrix}$ - 2nd, 3rd and 1st
+- $\begin{bmatrix} 0 & 0 & 1\\ 1 & 0 & 0\\ 0 & 1 & 0\\ \end{bmatrix}$ - 3, 1, 2
 
 
 ### [Permutations](Permutations)
@@ -54,7 +30,7 @@ In how many ways we can permute rows of $I_n$?
 
 ## Types
 ### Row Exchange
-$\begin{bmatrix}
+$$\begin{bmatrix}
 0 & 1\\
 1 & 0
 \end{bmatrix} \times \begin{bmatrix}
@@ -63,24 +39,24 @@ c & d
 \end{bmatrix} = \begin{bmatrix}
 c & d\\
 a & b
-\end{bmatrix}$
+\end{bmatrix}$$
 
 
 ### Column Exchange
 What if we want to exchange columns? 
 
-$\left[ \; \; \LARGE ? \; \; \;  \right] \times 
+$$\left[ \; \; \LARGE ? \; \; \;  \right] \times 
 \begin{bmatrix}
 a & b\\
 c & d
 \end{bmatrix} = \begin{bmatrix}
 b & a\\
 d & c
-\end{bmatrix}$
+\end{bmatrix}$$
 
 
 Can't put such a matrix on the left|   Put in on the right instead 
-$\begin{bmatrix}
+$$\begin{bmatrix}
 a & b\\
 c & d
 \end{bmatrix} \times 
@@ -91,7 +67,7 @@ c & d
 = \begin{bmatrix}
 b & a\\
 d & c
-\end{bmatrix}$
+\end{bmatrix}$$
 
 
 ## Properties

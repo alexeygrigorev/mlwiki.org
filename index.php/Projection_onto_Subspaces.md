@@ -94,7 +94,7 @@ Suppose we cannot solve $A \mathbf x = \mathbf b$
 
 ### Projection onto Plane
 Example $\mathbb R^3 \to \mathbb R^2$
-- suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_| ^| \ \mathop{\mathbf a_1}\limits_|^| \ \Bigg]$
+- suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_\vert ^\vert \ \mathop{\mathbf a_1}\limits_\vert^\vert \ \Bigg]$
 - $\mathbf a_1$ and $\mathbf a_2$ are [linearly independent](Linear_Independence)
 - <img src="/assets/images/habrastorage/245834296b494b6a8f42522ff1feb119.png" alt="Image">
 - $\mathbf b$ is not on the plane $C(A)$, but we project on it to get $\mathbf p$ 
@@ -117,17 +117,8 @@ Now we're solving $\mathbf p = A \mathbf{\hat x}$
   - $\mathbf a_1^T (\mathbf b - A \mathbf{\hat x}) = 0$
   - $\mathbf a_2^T (\mathbf b - A \mathbf{\hat x}) = 0$
 - let's write it in the matrix form:
-  - $A^T = \begin{bmatrix}
-- \ \mathbf a_1^T - \\
-- \ \mathbf a_2^T - \\
-\end{bmatrix}$
-  - $\begin{bmatrix}
-- \ \mathbf a_1^T - \\
-- \ \mathbf a_2^T - \\
-\end{bmatrix} \cdot (\mathbf b - A \mathbf{\hat x}) = \begin{bmatrix}
-0 \\
-0 \\
-\end{bmatrix}$ 
+  - $A^T = \begin{bmatrix} - \ \mathbf a_1^T - \\ - \ \mathbf a_2^T - \\ \end{bmatrix}$
+  - $\begin{bmatrix} - \ \mathbf a_1^T - \\ - \ \mathbf a_2^T - \\ \end{bmatrix} \cdot (\mathbf b - A \mathbf{\hat x}) = \begin{bmatrix} 0 \\ 0 \\ \end{bmatrix}$ 
   - or $A^T \mathbf e = \mathbf 0$
 
 
@@ -231,17 +222,14 @@ See this theorem in [Gram Matrices](Gram_Matrices)
 
 ## Projection onto Orthogonal Basis
 Let $\mathbf q_1, \ ... \ , \mathbf q_n \in \mathbb R^m$ be a set of orthonormal vectors 
-- $Q = \Bigg[ \mathop{\mathbf q_1}\limits_| ^| \ \mathop{\mathbf q_2}\limits_|^| \ \cdots \  \mathop{\mathbf q_n}\limits_|^| \Bigg]$. It's an [Orthogonal Matrix](Orthogonal_Matrix)
+- $Q = \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg]$. It's an [Orthogonal Matrix](Orthogonal_Matrix)
 - suppose we want to project on the subspace $C(Q)$
 - Projection matrix $P$, usual case: $P = A (A^T A)^{-1} A^T$
 - For [orthogonal matrices](Orthogonal_Matrices) $Q^T Q = I$, so $P = Q (Q^T Q)^{-1} Q^T = Q Q^T$
 
 
 Thus, to project $\mathbf b$ onto $C(Q)$ we do this: $\mathbf p = P \mathbf b$
-- $\mathbf p = P \mathbf b = Q (Q^T \mathbf b) = \Bigg[ \mathop{\mathbf q_1}\limits_| ^| \ \mathop{\mathbf q_2}\limits_|^|  \cdots \  \mathop{\mathbf q_n}\limits_|^| \Bigg] \begin{bmatrix} |\mathbf q_1^T \mathbf b \\
-\vdots \\
-\mathbf q_n^T \mathbf b \\
-\end{bmatrix} = \mathbf q_1 (\mathbf q_1^T \mathbf b) + \ ... \ + \mathbf q_n (\mathbf q_n^T \mathbf b)$
+- $\mathbf p = P \mathbf b = Q (Q^T \mathbf b) = \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert  \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg] \begin{bmatrix} \vert\mathbf q_1^T \mathbf b \\ \vdots \\ \mathbf q_n^T \mathbf b \\ \end{bmatrix} = \mathbf q_1 (\mathbf q_1^T \mathbf b) + \ ... \ + \mathbf q_n (\mathbf q_n^T \mathbf b)$
 
 
 What if $m = n$? 

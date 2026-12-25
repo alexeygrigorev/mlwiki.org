@@ -112,7 +112,7 @@ Given a test collection, the quality of an IR system is evaluated with:
 
 Definitions:
 - If $X \subseteq C$ is the output of the IR system and $Y \subseteq C$ is the list of all relevant documents
-- then $P = \cfrac{| X \cap Y |}{| X |}$ and $R = \cfrac{| X \cap Y |}{| Y |}$
+- then $P = \cfrac{\vert X \cap Y \vert}{\vert X \vert}$ and $R = \cfrac{\vert X \cap Y \vert}{\vert Y \vert}$
 
 ## [Document Clustering](Document_Clustering) for IR
 Ranked list is not the only way of presenting the retrieval results to the user

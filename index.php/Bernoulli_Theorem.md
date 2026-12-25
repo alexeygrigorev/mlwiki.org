@@ -8,7 +8,7 @@ title: Bernoulli Theorem
 ## Bernoulli Theorem
 *Theorem.* If in each of $n$ independent trials the probability $p$ of event $A$ occurring is constant, then the probability that the deviation of the relative frequency from the probability $p$ will be arbitrarily small is arbitrarily close to one, provided the number of trials is sufficiently large.
 
-$\lim_{n \rightarrow \infty} P\left(\left| \frac{m}{n} - p\right| < \epsilon\right) = 1$
+$\lim_{n \rightarrow \infty} P\left(\left\vert \frac{m}{n} - p\right\vert < \epsilon\right) = 1$
 
 ### Proof
 - $X_i$ is the number of occurrences of the event in trial $i$. It takes two values:

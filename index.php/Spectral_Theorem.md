@@ -24,19 +24,7 @@ The factorization is [Eigendecomposition](Eigendecomposition)
 ### Sum of [Rank One](Outer_Product) Matrices
 We can look differently at the results of Eigendecomposition of $A$ 
 
-- $A = Q \Lambda Q^T = \begin{bmatrix} 
-|  & & | \\ |\mathbf q_1 & \cdots & \mathbf q_n \\
-|  & & | \\ |\end{bmatrix} 
-\begin{bmatrix} 
-\lambda_1 & &  \\
- & \ddots &  \\
- & & \lambda_n  \\
-\end{bmatrix}
-\begin{bmatrix} 
-- & \mathbf q_1^T & - \\
- & \vdots & \\
-- & \mathbf q_n^T & - \\
-\end{bmatrix}$
+- $A = Q \Lambda Q^T = \begin{bmatrix} |  & & | \\ |\mathbf q_1 & \cdots & \mathbf q_n \\ |  & & | \\ |\end{bmatrix} \begin{bmatrix} \lambda_1 & &  \\ & \ddots &  \\ & & \lambda_n  \\ \end{bmatrix} \begin{bmatrix} - & \mathbf q_1^T & - \\ & \vdots & \\ - & \mathbf q_n^T & - \\ \end{bmatrix}$
 - can represent it as $A = Q \Lambda Q^T = \sum \lambda_i \mathbf q_i  \mathbf q_i^T$ - sum of [Outer Product](Outer_Product)s
 - each of these outer products can be seen as a Projection Matrix
 - a projection matrix is $P_i = \cfrac{\mathbf q_i \mathbf q_i^T}{\|  \mathbf q_i \|^2} = \mathbf q_i \mathbf q_i^T$

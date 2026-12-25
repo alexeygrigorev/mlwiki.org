@@ -20,8 +20,8 @@ title: Mixed-Strategy Game
 - these actions are called the support of the mixed strategy
 
 ### Expected payoff
-- $u_i(s) = \sum_{a \in A} u_i(a) Pr(a |  s)$ - sum over all cells of the game with each payoff multiplied by probability it happens
-- $Pr(a |  s) = \prod_{j \in N} s_j(a_j)$: probability it happens - product of each player's probability to select this cell
+- $u_i(s) = \sum_{a \in A} u_i(a) Pr(a \vert  s)$ - sum over all cells of the game with each payoff multiplied by probability it happens
+- $Pr(a \vert  s) = \prod_{j \in N} s_j(a_j)$: probability it happens - product of each player's probability to select this cell
 
 ### Best Response
 - $s^*_i \in BR(s_{-i}) \iff \forall s_i \in S_i, u_i(s^*_i, s_{-i}) \geqslant u_i(s_i, s_{-i})$: $s^*_i$ is a BR if it's as good as others or better

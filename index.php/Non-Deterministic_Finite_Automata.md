@@ -116,7 +116,7 @@ Problem statement:
   - input alphabet $\Sigma$
   - transition function $\delta_D$
   - start state $\{ q_0 \}$
-  - finals states $F' = \{ q_F \ |  \ q_F \in 2^Q: \exists q \in F \}$
+  - finals states $F' = \{ q_F \ \vert  \ q_F \in 2^Q: \exists q \in F \}$
 - all possible subsets of $Q$ that contain at least one state from the set of final states $F$ from NFA $A_N$
 - such that $L(A_N) \equiv L(A_D)$
 
@@ -299,7 +299,7 @@ Algorithm
 
 These construction gives an equivalent NFA
 - on $w$ the NFA $A_N$ will enter the same set of states that $A_\epsilon$ would enter on $w$
-- so by induction on $|  w |$ need to show that $\text{CL}( \delta_N (q_0, w) ) = \hat\delta(q_0, w)$
+- so by induction on $\vert  w \vert$ need to show that $\text{CL}( \delta_N (q_0, w) ) = \hat\delta(q_0, w)$
 
 
 ### Example

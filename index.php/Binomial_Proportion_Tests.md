@@ -129,8 +129,8 @@ Assuming $H_0$, the observed statistic is
 
 $p$-value:
 - $P(\mid \hat{p} - p\mid \geqslant 0.076) =$
-- $P\left(\left|  \cfrac{\hat{p} - p}{\sqrt{0.5 \cdot 0.5 / 1000}} \right| \geqslant \left| \cfrac{0.076}{\sqrt{0.5 \cdot 0.5 /  1000}} \right|\right) \approx$
-- $P\left(| N(0, 1)| \geqslant 4.81\right) = $
+- $P\left(\left\vert  \cfrac{\hat{p} - p}{\sqrt{0.5 \cdot 0.5 / 1000}} \right\vert \geqslant \left\vert \cfrac{0.076}{\sqrt{0.5 \cdot 0.5 /  1000}} \right\vert\right) \approx$
+- $P\left(\vert N(0, 1)\vert \geqslant 4.81\right) = $
 - $2 \cdot P(N(0, 1) \leqslant -4.81) \approx 1 / 661000$
 
 
@@ -241,9 +241,9 @@ Was there a drop in the support?
 
 then $p$-value under $H_0$ is 
 - $P( \mid \hat{p}_1 - \hat{p}_2 \mid \geqslant 0.15 ) = $
-- $P( \mid \cfrac{  (\hat{p}_1 - \hat{p}_2) - (p_1 - p_2)  }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} | \geqslant \cfrac{ 0.15 }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} ) \approx $
-- $P( \mid N(0, 1) | \geqslant \cfrac{ 0.15 }{\sqrt{0.495 (1 - 0.495)(1/1050 + 1/1046)}} ) \approx $
-- $P( \mid N(0, 1) | \geqslant 6.87 ) \approx 6 \cdot 10^{-12} $
+- $P( \mid \cfrac{  (\hat{p}_1 - \hat{p}_2) - (p_1 - p_2)  }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \vert \geqslant \cfrac{ 0.15 }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} ) \approx $
+- $P( \mid N(0, 1) \vert \geqslant \cfrac{ 0.15 }{\sqrt{0.495 (1 - 0.495)(1/1050 + 1/1046)}} ) \approx $
+- $P( \mid N(0, 1) \vert \geqslant 6.87 ) \approx 6 \cdot 10^{-12} $
 Very low|   So we reject the $H_0$ and conclude that the support dropped (i.e. $p_1 \neq p_2$). 
 
 ### Example 3
@@ -264,8 +264,8 @@ Pooled estimate:
 
 $p$-value (under $H_0$):
 - $P(\mid \hat{p}_1 - \hat{p}_2 \mid \geqslant 0.04 ) = $
-- $P \left( \left|  \cfrac{  (\hat{p}_1 - \hat{p}_2) - (p_1 - p_2)  }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right| \geqslant \cfrac{ 0.04 }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right) \approx $
-- $P \left( |  N(0, 1) | \geqslant \cfrac{ 0.04 }{\sqrt{0.506 (1 - 0.506)(1/1010 + 1/563)}} \right) \approx $
+- $P \left( \left\vert  \cfrac{  (\hat{p}_1 - \hat{p}_2) - (p_1 - p_2)  }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right\vert \geqslant \cfrac{ 0.04 }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right) \approx $
+- $P \left( \vert  N(0, 1) \vert \geqslant \cfrac{ 0.04 }{\sqrt{0.506 (1 - 0.506)(1/1010 + 1/563)}} \right) \approx $
 - $P( \mid N(0, 1) | \geqslant 1.52 ) \approx 0.129 $
 Not so unlikely, so we cannot reject $H_0$. Perhaps no drop.
 

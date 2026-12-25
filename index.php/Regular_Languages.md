@@ -47,5 +47,5 @@ For example,
 
 Other examples 
 - $a^i \equiv \underbrace{a \ a  ... a }_{i \text{ times}}$
-- $L_1 = \{ 0^n 1^n \ | \ n \geqslant 1 \}$
-- $L_2 = \big\{ w \ | \ w \in \{(, )\} \land b \text{ is balanced} \big\} $
+- $L_1 = \{ 0^n 1^n \ \vert \ n \geqslant 1 \}$
+- $L_2 = \big\{ w \ \vert \ w \in \{(, )\} \land b \text{ is balanced} \big\} $

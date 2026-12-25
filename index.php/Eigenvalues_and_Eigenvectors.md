@@ -60,14 +60,8 @@ if $\lambda$ is an eigenvalue, then $A - \lambda I$ is singular
 
 ## Example
 ### Example 1
-Let $A = \begin{bmatrix}
-3 & 1 \\
-1 & 3 \\
-\end{bmatrix}$ 
-- $\text{det}(A - \lambda I) = \begin{bmatrix}
-3 - \lambda & 1 \\
-1 & 3- \lambda \\
-\end{bmatrix} = (3 - \lambda)^2 - 1 = 0$
+Let $A = \begin{bmatrix} 3 & 1 \\ 1 & 3 \\ \end{bmatrix}$ 
+- $\text{det}(A - \lambda I) = \begin{bmatrix} 3 - \lambda & 1 \\ 1 & 3- \lambda \\ \end{bmatrix} = (3 - \lambda)^2 - 1 = 0$
 - or $(3 - \lambda)^2 = 1$ 
 - $3 - \lambda = \pm 1$
 - $\lambda_1 = 4, \lambda_2 = 2$
@@ -78,17 +72,11 @@ Now can find eigenvectors
 
 
 ### Example 2: Rotation Matrix
-Let $Q = \begin{bmatrix}
-0 & -1 \\
-1 & 0 \\
-\end{bmatrix}$
+Let $Q = \begin{bmatrix} 0 & -1 \\ 1 & 0 \\ \end{bmatrix}$
 - know that $\text{tr } Q = \sum_i \lambda_i$, so $\lambda_1 + \lambda_2 = 0$
 - $\text{det } Q = \lambda_1 \, \lambda_2 = 1$ 
 - how it's possible?
-- $\text{det } Q = \begin{vmatrix}
--\lambda & -1 \\
-1 & -\lambda \\
-\end{vmatrix} = \lambda^2 + 1$
+- $\text{det } Q = \begin{vmatrix} -\lambda & -1 \\ 1 & -\lambda \\ \end{vmatrix} = \lambda^2 + 1$
 - so $\lambda_1 = i$ and $\lambda_2 = -i$ - complex numbers
 - note that they are complex conjugates 
 - this doesn't happen for [Symmetric matrices](Symmetric_Matrices) - they always have real eigenvalues

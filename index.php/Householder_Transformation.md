@@ -51,21 +51,7 @@ We use such transformations for zeroing elements
 - we want to zero all elements of $x$ except the first one, so we need $P x = \pm \alpha e_1$
 - we know that if $P x = \pm \alpha e_1$ and $P$ is Householder reflection with $y = e_1$, then $P x =\pm \alpha e_1 = \|  x \| e_1$, so $\alpha = \pm \| x \| = \rho \| x \|$ where $\rho = \pm 1$
 - let $z = x - \alpha e_1$ and $u = z / \|  z \|$
-- so $z = x - \alpha e_1 = x - \rho \|  x \| e_1 = \begin{bmatrix} |x_1 \\
-x_2 \\
-\vdots \\
-x_n 
-\end{bmatrix} - \rho \|  x \| \begin{bmatrix} |1 \\
-0 \\
-\vdots \\
-0 \\
-\end{bmatrix} = 
-\begin{bmatrix}
-x_1 - \rho \|  x \| \\ |x_2 \\
-\vdots \\
-x_n 
-\end{bmatrix}
-$
+- so $z = x - \alpha e_1 = x - \rho \|  x \| e_1 = \begin{bmatrix} |x_1 \\ x_2 \\ \vdots \\ x_n \end{bmatrix} - \rho \|  x \| \begin{bmatrix} |1 \\ 0 \\ \vdots \\ 0 \\ \end{bmatrix} = \begin{bmatrix} x_1 - \rho \|  x \| \\ |x_2 \\ \vdots \\ x_n \end{bmatrix} $
 - we can choose any $\rho$, but often it's $\rho = -\text{sign}(x_1)$ - this is better for round-off errors
 
 

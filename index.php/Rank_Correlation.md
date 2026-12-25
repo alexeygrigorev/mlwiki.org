@@ -44,7 +44,7 @@ want to compare
 
 ### Spearman's Footrule
 given $X = \{ x_1, ..., x_N \}$
-- $d_{SF}(r, r^*) = \sum_{i=1}^{N} \big|  r(x_i) - r^*(x_i) \big|$
+- $d_{SF}(r, r^*) = \sum_{i=1}^{N} \big\vert  r(x_i) - r^*(x_i) \big\vert$
 - not normalized: $d_{SF}(r, r^*) \in [0, +\infty)$ 
 - similar to the Manhattan distance
 
@@ -74,7 +74,7 @@ Example:
 
 ### Kendall's Distance
 It counts the pair-wise disagreement between two ranking lists, i.e. [Inversion Count](Inversion_Count)
-- $d_K(r, r^*) = \Big|  \big\{ (x_i, x_j)  | r(x_i) < r(x_j) \land r^*(x_i) > r^*(x_j) \big\} \Big|$
+- $d_K(r, r^*) = \Big\vert  \big\{ (x_i, x_j)  \vert r(x_i) < r(x_j) \land r^*(x_i) > r^*(x_j) \big\} \Big\vert$
 - so it's the # of item pairs that are inverted in the $r$ compared to $r^*$, 
 - also, the ranking can be partial
 - and it's not normalized
@@ -96,7 +96,7 @@ Example:
 ### Gamma Coefficient
 $\Gamma$ coefficient is based on the # of correct and incorrect rankings
 - "correct": 
-  - $d^+(r, r^*) = \big|  \big\{ (x_i, x_j) \ | \ r(x_i) < r(x_j) \land r^*(x_i) < r^*(x_j)  \big\} \big|$
+  - $d^+(r, r^*) = \big\vert  \big\{ (x_i, x_j) \ \vert \ r(x_i) < r(x_j) \land r^*(x_i) < r^*(x_j)  \big\} \big\vert$
 - the number of items at the same relative position in raking
 - "inverted" (as in Kendall's $\tau$)
   - $d^-(r, r^*) = \big|  \big\{ (x_i, x_j) \ | \ r(x_i) < r(x_j) \land r^*(x_i) > r^*(x_j)  \big\} \big|$

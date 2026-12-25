@@ -154,7 +154,7 @@ Another example: $\arctan x$
 - In many applications 0 is not the most interesting point
 
 Taylor Series of $f(x)$ at $x = a$ is 
-- $f(x) = \sum\limits_{k=0}^\infty \cfrac{f^{(k)}(a)}{k!}\, (x - a)^k = f(a) + \cfrac{df}{dx}|_{a} (x - a) + \cfrac{1}{2!}\, \cfrac{d^2f}{dx^2}|_{a} (x - a)^2 + \cfrac{1}{3!}\, \cfrac{d^3f}{dx^3}|_{a} (x - a)^3 + \ ...$
+- $f(x) = \sum\limits_{k=0}^\infty \cfrac{f^{(k)}(a)}{k!}\, (x - a)^k = f(a) + \cfrac{df}{dx}\vert_{a} (x - a) + \cfrac{1}{2!}\, \cfrac{d^2f}{dx^2}\vert_{a} (x - a)^2 + \cfrac{1}{3!}\, \cfrac{d^3f}{dx^3}\vert_{a} (x - a)^3 + \ ...$
 - this is polynomial in $(x - a)$ instead of just $x$
 ### Approximation
 <img src="/assets/images/wiki-figures/crs/calc/taylor-approx.png" alt="Image">

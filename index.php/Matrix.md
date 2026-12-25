@@ -9,12 +9,12 @@ title: Matrix
 ## Matrix
 In [Linear Algebra](Linear_Algebra) a $m \times n$ matrix $A$ is a rectangular array with $m$ rows and $n$ columns:
 
-$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 a_{11} & a_{12} & ... & a_{1n}\\ 
 a_{21} & a_{22} & ... & a_{2n}\\ 
 ... & ... &  ... & ... \\ 
 a_{m1} & a_{m2} & ... & a_{mn}
-\end{bmatrix}$
+\end{bmatrix}$$
 
 $\{a_{ij}\}$ (or $(A)_{ij}$) are components of the matrix $A$
 
@@ -57,47 +57,23 @@ We can see matrices as vectors, and they also can form [Vector Spaces](Vector_Sp
 
 
 ## Worked Example
-$\begin{bmatrix}
+$$\begin{bmatrix}
 2 & 5\\
 1 & 3
 \end{bmatrix} \cdot \begin{bmatrix}
 1 \\
 2
-\end{bmatrix} $
+\end{bmatrix} $$
 
 
 Row at a time:
-- $[2 \ 5] \begin{bmatrix}
-1 \\
-2
-\end{bmatrix} = 2 \cdot 1 + 5 \cdot 2 = 12$
-- $[1 \ 3] \begin{bmatrix}
-1 \\
-2
-\end{bmatrix} = 1 \cdot 1 + 3 \cdot 2 = 7$
-- so $\begin{bmatrix}
-2 & 5\\
-1 & 3
-\end{bmatrix} \cdot \begin{bmatrix}
-1 \\
-2
-\end{bmatrix} = \begin{bmatrix}
-12 \\
-7
-\end{bmatrix}$
+- $[2 \ 5] \begin{bmatrix} 1 \\ 2 \end{bmatrix} = 2 \cdot 1 + 5 \cdot 2 = 12$
+- $[1 \ 3] \begin{bmatrix} 1 \\ 2 \end{bmatrix} = 1 \cdot 1 + 3 \cdot 2 = 7$
+- so $\begin{bmatrix} 2 & 5\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$
 
 
 Column at a time
-- $1 \begin{bmatrix}
-2 \\
-1
-\end{bmatrix} + 2 \begin{bmatrix}
-5 \\
-3
-\end{bmatrix} = \begin{bmatrix}
-12 \\
-7
-\end{bmatrix}$
+- $1 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + 2 \begin{bmatrix} 5 \\ 3 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$
 
 
 ## Applications

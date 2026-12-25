@@ -41,7 +41,7 @@ Basic idea
 ## Problem Definition
 ### Nearest Neighbor Search Problem
 Notation:
-- $\|  \mathbf x \|_p = \left( \sum_i |x_i|^p \right)^{1/p}$
+- $\|  \mathbf x \|_p = \left( \sum_i \vertx_i\vert^p \right)^{1/p}$
 - let $d_p(\mathbf p, \mathbf q) = \|  \mathbf p - \mathbf q \|_p$
 - and let $d_H(\mathbf p, \mathbf q)$ be the Hamming Distance: # of bits in which $\mathbf p$ and $\mathbf q$ are different
 

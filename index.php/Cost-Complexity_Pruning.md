@@ -13,7 +13,7 @@ Post-pruning algorithm for [Decision Trees](Decision_Tree_%28Data_Mining%29)
 
 ### Cost-Complexity Function
 - need to optimize the cost-complexity function
-- $R_\alpha (T) = R(T) + \alpha \cdot |  f(T) |$ where
+- $R_\alpha (T) = R(T) + \alpha \cdot \vert  f(T) \vert$ where
 - $R(T)$ is the training/learning error
   - $f(T)$ a function that returns the set of leaves of [tree](Tree) $T$
   - $\alpha$ is a [Regularization](Regularization) parameter
@@ -30,7 +30,7 @@ Subtrees:
 Pruning a subtree $T_{t}$
 - $R_\alpha(T - T_t) - R_\alpha(T)$ - variation of the cost-complexity function
   - this is the cont-complexity when pruning subtree $T_t$
-- $R_\alpha(T - T_t) - R_\alpha(T) = R(T - T_t) - R(T) + \alpha ( |  f(T - T_t) | - |f(T)| ) = R(t) - R(T_t) + \alpha ( 1 - |f(T_t)| )$
+- $R_\alpha(T - T_t) - R_\alpha(T) = R(T - T_t) - R(T) + \alpha ( \vert  f(T - T_t) \vert - \vertf(T)\vert ) = R(t) - R(T_t) + \alpha ( 1 - \vertf(T_t)\vert )$
 - let $\alpha' = \cfrac{R(t) - R(T_t)}- variation is 
   - null if $\alpha = \alpha'$
   - negative if $\alpha < \alpha'$

@@ -15,7 +15,7 @@ Sequence inversion
 
 Two ranked vectors
 - An inversion in two rankings $r_1, r_2$ of the same variable $X$ is 
-- a pair $(x_i, x_j) \ |  \ r_1(x_i) < r_1(x_j) \land r_2(x_i) > r_2(x_j)$
+- a pair $(x_i, x_j) \ \vert  \ r_1(x_i) < r_1(x_j) \land r_2(x_i) > r_2(x_j)$
 - it's called a *pair-wise disagreement* between two ranking lists 
 
 

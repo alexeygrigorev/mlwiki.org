@@ -158,7 +158,7 @@ For the example above we have
 
 $p$-value (under $H_0$)
 - $P( \mid b_1 - \beta_1 \mid \geqslant 0.41 ) = $
-- $P \left( \left|  \cfrac{b_1 - \beta_1}{\text{SE}(b_1)} \right| \geqslant \cfrac{0.41}{\text{SE}(b_1)} \right) \approx$
+- $P \left( \left\vert  \cfrac{b_1 - \beta_1}{\text{SE}(b_1)} \right\vert \geqslant \cfrac{0.41}{\text{SE}(b_1)} \right) \approx$
 - $P( \mid t_{398} \mid \geqslant 2.77 ) \approx 0.0059$
 Quite small, so we reject the $H_0$ and conclude that $\beta_1 \neq 0$, i.e. there is some linear relationship.
 

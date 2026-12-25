@@ -20,14 +20,14 @@ $q$ - some threshold
 $I$ is not transitive now:
 - $g(b) = g(a) + 2/3 \cdot q \Rightarrow a \ I b$
 - $g(c) = g(b) + 2/3 \cdot q \Rightarrow b \ I c$
-- $a \ \overline{I} \ c$ because $| g(c) - g(a) | = 4/3 \cdot t > q \Rightarrow a \ P \ c$
+- $a \ \overline{I} \ c$ because $\vert g(c) - g(a) \vert = 4/3 \cdot t > q \Rightarrow a \ P \ c$
 
 ## Exercises
 ### Exercise 1
 $a \ P \ b, b \ P \ c, a \ I \ d \Rightarrow d \ P \ c$
 - (1) $a \ P \ b \iff g(a) > g(b) + q$
 - (2) $b \ P \ c \iff g(b) > g(c) + q$
-- (3) $a \ I \ d \iff |  g(a) - g(d) | \leqslant q \iff -q + g(d) \leqslant g(a) \leqslant q + g(d)$
+- (3) $a \ I \ d \iff \vert  g(a) - g(d) \vert \leqslant q \iff -q + g(d) \leqslant g(a) \leqslant q + g(d)$
 - (4), (1) + (2): $g(a) + g(b) > g(b) + g(c) + 2q, g(a) > g(c) + 2q$
 - (3) & (4) $q + g(d) \geqslant g(a) > g(c) + 2q  \Rightarrow g(d) > g(c) + q \iff d \ P \ c$
 
@@ -36,7 +36,7 @@ $a \ P \ b, b \ P \ c, a \ I \ d \Rightarrow d \ P \ c$
 ### Exercise 2
 $a \ P \ b, b \ I \ c, c \ P \ d \Rightarrow a \ P \ d$
 - (1) $a \ P \ b \iff g(a) > g(b) + q$
-- (2) $b \ I \ c \iff |  g(b) - g(c) | \leqslant q  \iff g(b) - q \leqslant g(c) \leqslant g(b) + q$
+- (2) $b \ I \ c \iff \vert  g(b) - g(c) \vert \leqslant q  \iff g(b) - q \leqslant g(c) \leqslant g(b) + q$
 - (3) $c \ P \ d \iff g(c) > g(d) + q$
 - (4), (3) & left of (2): $g(d) + q < g(c) \leqslant g(b) + q \Rightarrow g(b) + q> g(d) + q$
 - (1) & (4): $g(a) > g(b) + q > g(d) + q \Rightarrow g(a) > g(d) + q \Rightarrow a \ P \ d$ 

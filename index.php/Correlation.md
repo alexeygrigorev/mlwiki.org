@@ -19,7 +19,7 @@ $\text{cov}(X, Y) = \mathbb{E}[(X - \mathbb{E}[X]) \cdot (Y - \mathbb{E}[Y])] = 
 **Theorem.**
 The absolute value of the covariance of two random variables $X$ and $Y$ does not exceed $\sigma(X) \sigma(Y)$
 
-$| \text{cov}(X, Y)| \leqslant \sigma(X) \sigma(Y)$
+$\vert \text{cov}(X, Y)\vert \leqslant \sigma(X) \sigma(Y)$
 
 **Proof.** Consider two random variables $Z_1 = \sigma(Y) X - \sigma(X) Y$ and $Z_2 = \sigma(Y) X + \sigma(X) Y$
 
@@ -75,7 +75,7 @@ However, the scale can be normalized by dividing by $\sigma(X) \sigma(Y)$, thus 
 $r(X, Y) = r = \cfrac{\text{cov}(X, Y)}{\sigma(X) \sigma(Y)}$
 
 
-Since $| \text{cov}(X, Y)| \leqslant \sigma(X)\sigma(Y)$, it follows that $-1 \leqslant r \leqslant 1$
+Since $\vert \text{cov}(X, Y)\vert \leqslant \sigma(X)\sigma(Y)$, it follows that $-1 \leqslant r \leqslant 1$
 
 ## Worked Example
 $X = (1, 2, 3)$, $Y = (2, 4, 5)$

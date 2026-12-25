@@ -82,25 +82,15 @@ How to find this $R$?
 - $A = QR$, let's multiply both sides by $Q^T$:
 - $Q^T A = Q^T Q R$
 - since $Q^T Q = I$, we have $R = Q^T A$
-- let $A = \Bigg[ \mathop{\mathbf a_1}\limits_| ^| \ \mathop{\mathbf a_2}\limits_|^| \ \cdots \  \mathop{\mathbf a_n}\limits_|^| \Bigg]$ and $Q = \Bigg[ \mathop{\mathbf q_1}\limits_|^| \ \mathop{\mathbf q_2}\limits_|^| \ \cdots \  \mathop{\mathbf q_n}\limits_|^| \Bigg]$
-- thus we have $R = Q^T A = \begin{bmatrix} 
-\mathbf q_1^T \mathbf a_1 & \mathbf q_1^T \mathbf a_2 & \cdots & \mathbf q_1^T \mathbf a_n \\
-\mathbf q_2^T \mathbf a_1 & \mathbf q_2^T \mathbf a_2 & \cdots & \mathbf q_2^T \mathbf a_n \\
-\vdots & \vdots & \ddots & \vdots \\
-\mathbf q_n^T \mathbf a_1 & \mathbf q_n^T \mathbf a_2 & \cdots & \mathbf q_n^T \mathbf a_n \\
-\end{bmatrix}$
+- let $A = \Bigg[ \mathop{\mathbf a_1}\limits_\vert ^\vert \ \mathop{\mathbf a_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf a_n}\limits_\vert^\vert \Bigg]$ and $Q = \Bigg[ \mathop{\mathbf q_1}\limits_\vert^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg]$
+- thus we have $R = Q^T A = \begin{bmatrix} \mathbf q_1^T \mathbf a_1 & \mathbf q_1^T \mathbf a_2 & \cdots & \mathbf q_1^T \mathbf a_n \\ \mathbf q_2^T \mathbf a_1 & \mathbf q_2^T \mathbf a_2 & \cdots & \mathbf q_2^T \mathbf a_n \\ \vdots & \vdots & \ddots & \vdots \\ \mathbf q_n^T \mathbf a_1 & \mathbf q_n^T \mathbf a_2 & \cdots & \mathbf q_n^T \mathbf a_n \\ \end{bmatrix}$
 
 
 Now recall the way we constructed $Q$
 - we took $\mathbf q_1 = \mathbf a_1 / \|  \mathbf a_1 \|$ and make all other $\mathbf a_i$ orthogonal to it, so $\mathbf q_2^T \mathbf a_1 = \ ... \ = \mathbf q_n^T \mathbf a_1 = 0$
 - then we took $\mathbf q_1$ and $\mathbf q_2$ and made all $\mathbf a_3, ..., \mathbf a_n$ orthogonal to them, so $\mathbf q_3^T \mathbf a_2 = \ ... \ = \mathbf q_n^T \mathbf a_2 = 0$
 - proceeding this way till the end we see that $R$ is upper-diagonal:
-- thus we have $R = Q^T A = \begin{bmatrix} 
-\mathbf q_1^T \mathbf a_1 & \mathbf q_1^T \mathbf a_2 & \cdots & \mathbf q_1^T \mathbf a_n \\
-0 & \mathbf q_2^T \mathbf a_2 & \cdots & \mathbf q_2^T \mathbf a_n \\
-\vdots & \vdots & \ddots & \vdots \\
-0 & 0 & \cdots & \mathbf q_n^T \mathbf a_n \\
-\end{bmatrix}$
+- thus we have $R = Q^T A = \begin{bmatrix} \mathbf q_1^T \mathbf a_1 & \mathbf q_1^T \mathbf a_2 & \cdots & \mathbf q_1^T \mathbf a_n \\ 0 & \mathbf q_2^T \mathbf a_2 & \cdots & \mathbf q_2^T \mathbf a_n \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \mathbf q_n^T \mathbf a_n \\ \end{bmatrix}$
 
 
 Note that for the diagonal elements of $R$, $\mathbf q_i^T \mathbf a_i = \|  \mathbf v_i \|$

@@ -29,31 +29,11 @@ Suppose we have
 - $m$ training examples $(\mathbf x_i, y_i)$
 - $n$ features, $\mathbf x_i = \big[x_{i1}, \ ... \ , x_{in} \big]^T \in \mathbb{R}^n$
 - We can put all such $\mathbf x_i$ as rows of a [matrix](Matrix) $X$ (sometimes called a *design matrix*)
-- $X = \begin{bmatrix}
-- \ \mathbf x_1^T - \\ 
-  \vdots  \\ 
-- \ \mathbf x_m^T -   \\ 
-\end{bmatrix} = \begin{bmatrix}
-x_{11} & \cdots & x_{1n}  \\ 
- &  \ddots &  \\ 
-x_{m1} & \cdots & x_{mn}  \\ 
-\end{bmatrix}$
-- the observed values: $\mathbf y = \begin{bmatrix}
-y_1 \\ \vdots \\ y_m
-\end{bmatrix} \in \mathbb{R}^{m}$
+- $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{11} & \cdots & x_{1n}  \\ &  \ddots &  \\ x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix}$
+- the observed values: $\mathbf y = \begin{bmatrix} y_1 \\ \vdots \\ y_m \end{bmatrix} \in \mathbb{R}^{m}$
 - Thus, we expressed our problem in the matrix form: $X \mathbf w = \mathbf y$
 - Note that there's usually additional feature $x_{i0} = 1$ - the slope, 
-  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix}
-- \ \mathbf x_1^T - \\ 
-- \ \mathbf x_2^T - \\ 
- \vdots  \\ 
-- \ \mathbf x_m^T -   \\ 
-\end{bmatrix} = \begin{bmatrix}
-x_{10} & x_{11} & \cdots & x_{1n}  \\ 
-x_{20} & x_{21} & \cdots & x_{2n}  \\ 
- & &  \ddots &  \\ 
-x_{m0} & x_{m1} & \cdots & x_{mn}  \\ 
-\end{bmatrix} \in \mathbb R^{m \times n + 1}$
+  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ - \ \mathbf x_2^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{10} & x_{11} & \cdots & x_{1n}  \\ x_{20} & x_{21} & \cdots & x_{2n}  \\ & &  \ddots &  \\ x_{m0} & x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix} \in \mathbb R^{m \times n + 1}$
 
 
 Thus we have a system 
@@ -75,7 +55,7 @@ So our problem is
   - $J(\mathbf w) = \|  \mathbf y - X \mathbf w \|^2 = ( \mathbf y - X \mathbf w )^T ( \mathbf y - X \mathbf w ) = \mathbf y^T \mathbf y - (X \mathbf w)^T \mathbf y - \mathbf y^T (X \mathbf w) + (X \mathbf w)^T (X \mathbf w) = \ ...$
 - $... \ = \mathbf y^T \mathbf y - 2 \mathbf w^T X^T \mathbf y + \mathbf w^T X^T X \mathbf w$
 - now minimize $J(\mathbf w)$ w.r.t. $\mathbf w$:
-  - $\frac{\partial J(\mathbf w)}{\partial \mathbf w} = - 2 X^T \mathbf y + 2 X^T X \mathbf w \mathop{=}\limits^|   \mathbf 0$
+  - $\frac{\partial J(\mathbf w)}{\partial \mathbf w} = - 2 X^T \mathbf y + 2 X^T X \mathbf w \mathop{=}\limits^\vert   \mathbf 0$
 - $X^T X \mathbf w = X^T \mathbf y$ or
 - the solution:
 - $\mathbf w = (X^T X)^{-1} X^T \mathbf y = X^+ \mathbf y$ 
@@ -113,7 +93,7 @@ When does $A^T A$ have no inverse?
 
 Consider this example: 
 
-$A^T A = \begin{bmatrix}
+$$A^T A = \begin{bmatrix}
 1 & 1 & 1 \\
 3 & 3 & 3
 \end{bmatrix} \begin{bmatrix}
@@ -123,7 +103,7 @@ $A^T A = \begin{bmatrix}
 \end{bmatrix} = \begin{bmatrix}
 3 & 9 \\
 9 & 27
-\end{bmatrix}$
+\end{bmatrix}$$
 
 In this case $\text{rank}(A) = 1$ and $\text{rank}(A^T A) = 1$   so $A^T A$ is not invertible
 - $\text{rank}(A) = \text{rank}(A^T A)$
@@ -143,7 +123,7 @@ $(A^T A)$ may be not invertible if
 
 
 ### $\mathbb R^2$ Case
-- suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_| ^| \ \mathop{\mathbf a_2}\limits_|^| \ \Bigg]$
+- suppose that $\text{dim } C(A) = 2$, i.e. the basis made of columns of $A$: $\mathbf a_1$ and $\mathbf a_2$, $A = \Bigg[ \ \mathop{\mathbf a_1}\limits_\vert ^\vert \ \mathop{\mathbf a_2}\limits_\vert^\vert \ \Bigg]$
 - <img src="/assets/images/habrastorage/245834296b494b6a8f42522ff1feb119.png" alt="Image">
 - $\mathbf b$ is not on the plane $C(A)$, but we project on it to get $\mathbf p$ 
 - $\mathbf e$ is our projection error
@@ -157,36 +137,12 @@ Suppose we have the following dataset:
 - ${\cal D} = \{ (1,1), (2,2), (3,2) \}$
 
 so we have this system:
-- $\left\{\begin{array}{l}
-x_0 +   x_1 = 1\\ 
-x_0 + 2 x_1 = 2\\
-x_0 + 2 x_1 = 3\\
-\end{array}\right.$
+- $\left\{\begin{array}{l} x_0 +   x_1 = 1\\ x_0 + 2 x_1 = 2\\ x_0 + 2 x_1 = 3\\ \end{array}\right.$
 - first column is always 1 because it's our intercept term $x_0$, and $x_1$ is the slope
-- the matrix form is $\begin{bmatrix}
-1 & 1\\ 
-1 & 2\\ 
-1 & 3\\
-\end{bmatrix}
-\begin{bmatrix}
-x_0 \\ x_1
-\end{bmatrix} = 
-\begin{bmatrix} 
-1 \\ 2 \\ 2
-\end{bmatrix}$
+- the matrix form is $\begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} \begin{bmatrix} x_0 \\ x_1 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 2 \end{bmatrix}$
 - no line goes through these points at once
 - so we solve $A^T A \mathbf{\hat x} = A^T \mathbf b$ 
-- $\begin{bmatrix}
-1 & 1 & 1 \\ 
-1 & 2 & 3 \\ 
-\end{bmatrix} \begin{bmatrix}
-1 & 1\\ 
-1 & 2\\ 
-1 & 3\\
-\end{bmatrix} = \begin{bmatrix}
-3 & 6\\ 
-6 & 14\\
-\end{bmatrix}$
+- $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ \end{bmatrix} \begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} = \begin{bmatrix} 3 & 6\\ 6 & 14\\ \end{bmatrix}$
 - this system is invertible, so we solve it and get $\hat x_0 = 2/3, \hat x_1 = 1/2$
 - thus the best line is $y = x_0 + x_1 t = 2/3 + 1/2 t$
 
@@ -293,11 +249,7 @@ How to speed up computation of $(X^T X)^{-1}$?
 ### [Singular Value Decomposition](Singular_Value_Decomposition)
 Let's apply SVD to $X$:
 - $X = U \Sigma V^T$, with $\text{dim } X = \text{dim } \Sigma$
-- $\begin{align} 
-X \mathbf w - \mathbf y & = U \Sigma V^T \mathbf w - \mathbf y \\
-& =  U \Sigma V^T \mathbf w - U U^T \mathbf y \\
-& =  U (\Sigma V^T \mathbf w - U^T \mathbf y) \\
-\end{align}$
+- $\begin{align} X \mathbf w - \mathbf y & = U \Sigma V^T \mathbf w - \mathbf y \\ & =  U \Sigma V^T \mathbf w - U U^T \mathbf y \\ & =  U (\Sigma V^T \mathbf w - U^T \mathbf y) \\ \end{align}$
 - let $\mathbf v = V^T \mathbf w$ and $\mathbf z = U^T \mathbf y$
 - then we have $U (\Sigma \mathbf v - \mathbf z)$
 

@@ -132,10 +132,10 @@ With [Taylor Expansions](Taylor_Series), we can pretend that $\sin x$, $\cos x$ 
 Basic Integrals:
 - $\int \sin x\, dx = -\cos x + C$
 - $\int \cos x\, dx = \sin x + C$
-- $\int \tan x\, dx = -\ln |  \cos x | + C$
-- $\int \sec x\, dx = \ln |  \tan x + \sec x | + C$
-- $\int \csc x\, dx = -\ln |  \cot x + \csc x | + C$
-- $\int \cot x\, dx = \ln |  \sin x | + C$
+- $\int \tan x\, dx = -\ln \vert  \cos x \vert + C$
+- $\int \sec x\, dx = \ln \vert  \tan x + \sec x \vert + C$
+- $\int \csc x\, dx = -\ln \vert  \cot x + \csc x \vert + C$
+- $\int \cot x\, dx = \ln \vert  \sin x \vert + C$
 - $\int \sin^2 x\, dx = \cfrac{x}{2} - \cfrac{\sin 2x}{4} + C$
 - $\int \cos^2 x\, dx = \cfrac{x}{2} + \cfrac{\sin 2x}{4} + C$
 - $\int \sin x\, \cos x\, dx = -\cfrac{1}{2}\, \cos^2 x + C$

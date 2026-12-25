@@ -75,7 +75,7 @@ the query $Q(x, y) \leftarrow R(x, y), R(y, 5), S(y)$ wants to retrieve all pair
   so when we apply $f(\text{head})$ we get a tuple that is a part of the result of evaluating $Q$ on $D$
 
 Then the result of a conjunctive query can be shown as:
-- $Q(D) \leftarrow \{ f(\text{head}) |  f \text{ is a matching of $Q$ to $D$ } \}$
+- $Q(D) \leftarrow \{ f(\text{head}) \vert  f \text{ is a matching of $Q$ to $D$ } \}$
 
 Let's consider the previous example: $Q(x, y) \leftarrow \underbrace{R(x, y)}_{(1)}, \underbrace{R(y, 5)}_{(2)}, \underbrace{S(y)}_{(3)}$ for the same database
 
@@ -113,7 +113,7 @@ So this way we try all values of our database table and return only matching one
 First Order Logic
 - CQs can be translated to First Order Logic expressions
 - for query $q(x_1, ..., x_n) = A_1(...), \ ..., \ A_n(...)$
-- FOL expressions is $\{ x_1, ..., x_n \ |  \ \exists \ y_1, ..., y_m : A_1(...) \ \land \ ... \ \land \ A_n(...) \}$
+- FOL expressions is $\{ x_1, ..., x_n \ \vert  \ \exists \ y_1, ..., y_m : A_1(...) \ \land \ ... \ \land \ A_n(...) \}$
 - $x_1, ..., x_n$ - distinguished variables, and $y_1, ..., y_m$ are existential
 
 
