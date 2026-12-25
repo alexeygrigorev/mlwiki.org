@@ -297,6 +297,13 @@ Cannot say anything about $a$ and $c$
 
 
 
+## See Also
+
+- [ELECTRE](ELECTRE)
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+- [Ideal Point Model](Ideal_Point_Model)
+- [Rank Reversal](Rank_Reversal)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - An Introduction to Multicriteria Decision Aid: The PROMETHEE and GAIA Methods, Yves De Smet, Karim Lidouh, 2013

@@ -122,3 +122,10 @@ Job settings may look like this:
  
  job.setGroupingComparatorClass(PairWritable.GroupingComparator.class);
  job.setCombinerKeyGroupingComparatorClass(PairWritable.GroupingComparator.class);
+
+## See Also
+
+- [MapReduce](MapReduce)
+- [Hadoop](Hadoop)
+- [MapReduce Joins](MapReduce_Joins)
+- [Hadoop MapReduce](Hadoop_MapReduce)

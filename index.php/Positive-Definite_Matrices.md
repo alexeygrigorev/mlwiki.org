@@ -169,6 +169,12 @@ They are always semi-positive definite
 
 
 
+## See Also
+
+- [Symmetric Matrices](Symmetric_Matrices)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+- [Covariance Matrix](Covariance_Matrix)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 - Jauregui, Jeff. "[Principal component analysis](Principal_Component_Analysis) with linear algebra." (2012). [link](http://www.math.union.edu/~jaureguj/PCA.pdf)

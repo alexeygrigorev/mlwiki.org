@@ -60,5 +60,12 @@ For that we define the following properties
 - [Housing Agency Workflow](Housing_Agency_Workflow)
 
 
+## See Also
+
+- [Petri Nets](Petri_Nets)
+- [Workflow Soundness](Workflow_Soundness)
+- [Workflow Patterns](Workflow_Patterns)
+- [Reachability Graph](Reachability_Graph)
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)

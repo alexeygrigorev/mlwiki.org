@@ -138,6 +138,12 @@ From IT4BI 2013 year exam:
 - see [here](http://docs.google.com/document/d/1d0Mh6XBX9NVyDExkVRNFIbrGGIwDugNDnP75xuDX9Aw/pub)
 
 
+## See Also
+
+- [Decision Tree (Data Mining)](Decision_Tree_(Data_Mining))
+- [Model Selection](Model_Selection)
+- [Cross-Validation](Cross-Validation)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 <div class="mlwiki-newsletter">

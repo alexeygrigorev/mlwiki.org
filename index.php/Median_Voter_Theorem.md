@@ -112,5 +112,11 @@ This is the [allocation problem](Allocation_Problem):
 - this is the reason why sometimes big grocery stores are located close to each other 
 
 
+## See Also
+
+- [Condorcet's Rule](Condorcet's_Rule)
+- [Voting Theory](Voting_Theory)
+- [May's Theorem](May's_Theorem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

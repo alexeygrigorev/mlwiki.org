@@ -46,6 +46,13 @@ Suppose we want to project to a line $\mathbf u$
 - then the projection matrix is just an outer product of $\mathbf u$ with itself
 
 
+## See Also
+
+- [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication)
+- [Dot Product](Dot_Product)
+- [Matrix Multiplication](Matrix_Multiplication)
+- [Vector Spaces](Vector_Spaces)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 <div class="mlwiki-newsletter">

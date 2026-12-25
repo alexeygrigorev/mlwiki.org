@@ -52,6 +52,12 @@ This is a similar notion for expressing states of Workflow Nets
 - we see that two nodes are not connected: it's clearly a problem
 
 
+## See Also
+
+- [Petri Nets](Petri_Nets)
+- [Coverability Graph](Coverability_Graph)
+- [Workflow Nets](Workflow_Nets)
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)
 <div class="mlwiki-newsletter">

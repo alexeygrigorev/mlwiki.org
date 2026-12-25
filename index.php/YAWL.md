@@ -248,6 +248,13 @@ The same net as in Petri Nets:
 - http://www.yawlfoundation.org/yawlbook/downloads.html
 - http://yawlfoundation.org/yawldocs/GettingStartedWithYAWL.pdf
 
+## See Also
+
+- [Petri Nets](Petri_Nets)
+- [Workflow Nets](Workflow_Nets)
+- [Workflow Patterns](Workflow_Patterns)
+- [Business Process Management](Business_Process_Management)
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)
 <div class="mlwiki-newsletter">

@@ -60,5 +60,12 @@ Now we calculate which solutions are closest to $D$:
 - for $L_2$: the middle between $A$ and $B$
 
 
+## See Also
+
+- [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
+- [PROMETHEE](PROMETHEE)
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Multi-Attribute Utility Theory](Multi-Attribute_Utility_Theory)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

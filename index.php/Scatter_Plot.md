@@ -61,6 +61,13 @@ plot(x[sampledValues], y[sampledValues], pch=19)
 - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/crs/da/smooth-scatter.png" alt="Image">
 
 
+## See Also
+
+- [Plots](Plots)
+- [Box Plot](Box_Plot)
+- [Histogram](Histogram)
+- [Bivariate Analysis](Bivariate_Analysis)
+
 ## Sources
 - [Data Analysis (coursera)](Data_Analysis_%28coursera%29)
 - http://en.wikipedia.org/wiki/Scatter_plot

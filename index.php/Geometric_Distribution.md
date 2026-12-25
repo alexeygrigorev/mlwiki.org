@@ -54,6 +54,11 @@ The continuous counterpart of the geometric distribution is the [Exponential Dis
 | Memoryless | yes: the only memoryless discrete distribution | yes: the only memoryless continuous distribution |
 
 
+## Relations
+- [Negative Binomial Distribution](Negative_Binomial_Distribution): the [Geometric Distribution](Geometric_Distribution) is its special case with $k = 1$: the first success instead of the $k$-th
+- [Negative Binomial Distribution](Negative_Binomial_Distribution): it is the distribution of the sum of $k$ independent [Geometric Distribution](Geometric_Distribution) variables with the same $p$
+- [Exponential Distribution](Exponential_Distribution): the [Geometric Distribution](Geometric_Distribution) is its discrete analogue: it counts the trials until the first event, the exponential distribution measures the time until it
+
 ## See Also
 - [Hypergeometric Distribution](Hypergeometric_Distribution)
 - [Negative Binomial Distribution](Negative_Binomial_Distribution) - general case of Geometric distribution

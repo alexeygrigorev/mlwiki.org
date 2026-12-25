@@ -81,6 +81,13 @@ Similar idea:
 - we calculate the [expected value](Expected_Value) on the regret table
 
 
+## See Also
+
+- [Max Min Strategy](Max_Min_Strategy)
+- [Max Max Strategy](Max_Max_Strategy)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+- [Laplace Rule](Laplace_Rule)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 <div class="mlwiki-newsletter">

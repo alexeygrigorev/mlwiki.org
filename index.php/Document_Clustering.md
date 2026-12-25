@@ -185,6 +185,13 @@ It can reduce the number of documents to consider but without losing much inform
 - Strehl, Alexander, Joydeep Ghosh, and Raymond Mooney. "Impact of similarity measures on web-page clustering." 2000. [link](http://strehl.com/download/strehl-aaai00.pdf)
 - Guha, Sudipto, Rajeev Rastogi, and Kyuseok Shim. "ROCK: A robust clustering algorithm for categorical attributes." 1999. [link](http://www.cacs.louisiana.edu/~jyoon/grad/adb/References/clustering/ROCK-clus99icde.pdf)
 
+## See Also
+
+- [Document Classification](Document_Classification)
+- [Co-Clustering](Co-Clustering)
+- [Two-Phase Document Clustering](Two-Phase_Document_Clustering)
+- [Latent Semantic Analysis](Latent_Semantic_Analysis)
+
 ## Sources
 - Steinbach, Michael, George Karypis, and Vipin Kumar. "A comparison of document clustering techniques." 2000. ([link](https://wwws.cs.umn.edu/tech_reports_upload/tr2000/00-034.ps))
 - Larsen, Bjornar, and Chinatsu Aone. "Fast and effective text mining using linear-time document clustering." 1999. ([link](http://comminfo.rutgers.edu/~muresan/IR/Docs/Articles/sigkddLarsen1999.pdf))

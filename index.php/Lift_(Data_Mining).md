@@ -36,6 +36,12 @@ Lift:
 - so lift is 1 when two items are independent, and higher when there's some [correlation](Correlation) between them
 
 
+## See Also
+
+- [Cumulative Gain Chart](Cumulative_Gain_Chart)
+- [ROC Analysis](ROC_Analysis)
+- [Data Mining](Data_Mining)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - http://en.wikipedia.org/wiki/Lift_(data_mining)

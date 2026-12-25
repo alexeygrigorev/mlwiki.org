@@ -43,6 +43,13 @@ One way of doing Co-Clustering is via NMF:
 - Dhillon, Inderjit S., Subramanyam Mallela, and Dharmendra S. Modha. "Information-theoretic co-clustering." 2003. [link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.14.6173&rep=rep1&type=pdf)
 - Li, Tao, Sheng Ma, and Mitsunori Ogihara. "[Document clustering](Document_Clustering) via adaptive subspace iteration."  2004. [link](http://users.cs.fiu.edu/~taoli/pub/sigir04-p218-li.pdf)
 
+## See Also
+
+- [Subspace Clustering](Subspace_Clustering)
+- [Non-Negative Matrix Factorization](Non-Negative_Matrix_Factorization)
+- [Document Clustering](Document_Clustering)
+- [Spectral Clustering](Spectral_Clustering)
+
 ## Sources
 - http://en.wikipedia.org/wiki/Biclustering
 - Aggarwal, Charu C., and ChengXiang Zhai. "A survey of text clustering algorithms." Mining Text Data. Springer US, 2012. [link](http://ir.nmu.org.ua/bitstream/handle/123456789/144935/d1784ebed3eab2708026b202b2b65309.pdf?sequence=1#page=90)

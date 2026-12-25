@@ -543,6 +543,13 @@ $ (set semantics)
 <!-- Main: Translating SQL to Relational Algebra -->
 
 
+## See Also
+
+- [Translating SQL to Relational Algebra](Translating_SQL_to_Relational_Algebra)
+- [Query Plan](Query_Plan)
+- [Relational Databases](Relational_Databases)
+- [Conjunctive Query](Conjunctive_Query)
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)

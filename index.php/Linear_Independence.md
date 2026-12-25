@@ -47,6 +47,13 @@ Columns of a [matrix](Matrix) $A$ are independent if the [Nullspace](Nullspace) 
   - if $r < n$, there are free variables and $|  N(A) | > 1$
 
 
+## See Also
+
+- [Vector Spaces](Vector_Spaces)
+- [Basis (Linear Algebra)](Basis_(Linear_Algebra))
+- [Nullspace](Nullspace)
+- [Column Space](Column_Space)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 <div class="mlwiki-newsletter">

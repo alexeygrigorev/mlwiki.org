@@ -135,6 +135,13 @@ Thus, Separability is respected.
 ## Links
 - http://www.ctl.ua.edu/math103/voting/methodpc.htm
 
+## See Also
+
+- [Median Voter Theorem](Median_Voter_Theorem)
+- [Borda's Rule](Borda's_Rule)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+- [Voting Theory](Voting_Theory)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - Mathematics of Voting, slides [link](http://www.ms.uky.edu/~lee/ma111fa09/slides01.pdf)(http___www.ms.uky.edu_~lee_ma111fa09_slides01.pdf)

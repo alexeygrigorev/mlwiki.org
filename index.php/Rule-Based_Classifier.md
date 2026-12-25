@@ -153,3 +153,9 @@ Other measures of "promisingness"
 - http://www.slideshare.net/pierluca.lanzi/machine-learning-and-data-mining-12-classification-rules
 - http://www.tutorialspoint.com/data_mining/dm_rbc.htm 
 - http://www.cs.bc.edu/~alvarez/DataMining/Notes/covering.html
+
+## See Also
+
+- [Decision Tree (Data Mining)](Decision_Tree_(Data_Mining))
+- [Association Rule Based Classification](Association_Rule_Based_Classification)
+- [Feature Selection](Feature_Selection)

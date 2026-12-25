@@ -99,6 +99,13 @@ Why does it work?
 - $(A^{-1})^T = (A^T)^{-1}$
 
 
+## See Also
+
+- [Gaussian Elimination](Gaussian_Elimination)
+- [Cramer's Rule](Cramer's_Rule)
+- [Determinants](Determinants)
+- [Matrix Multiplication](Matrix_Multiplication)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 - http://en.wikipedia.org/wiki/Invertible_matrix

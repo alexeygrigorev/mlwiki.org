@@ -239,6 +239,12 @@ Relation:
 - dead transitions: same notion in both $N$ and $N'$
 
 
+## See Also
+
+- [Petri Nets](Petri_Nets)
+- [Workflow Nets](Workflow_Nets)
+- [Workflow Patterns](Workflow_Patterns)
+
 ## Sources
 - [Business Process Management (ULB)](Business_Process_Management_%28ULB%29)
 <div class="mlwiki-newsletter">

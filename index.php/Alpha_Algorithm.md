@@ -346,6 +346,13 @@ usually it's not the case in real life and different mining algorithms should be
 ## Links
 - [BPM project: the $\alpha^+$ algorithm](http://docs.google.com/document/d/1JtuECbGZ3DusNpmBZhXeq8R_UPCRU5V7NG8GL17h1aA/pub)
 
+## See Also
+
+- [Petri Nets](Petri_Nets)
+- [Process Mining](Process_Mining)
+- [Workflow Nets](Workflow_Nets)
+- [Region-Based Process Miner](Region-Based_Process_Miner)
+
 ## Sources
 - Medeiros, van Dongen, van der Aalst and Weijters. Process Mining: Extending the alpha-algorithm to Mine Short Loops, 2004 [link](http://www.processmining.org/blogs/pub2004/process_mining_extending_the_alpha-algorithm_to_mine_short_loops)
 - van der Aalst. Process Mining: Discovery, Conformance and Enhancement of Business Processes, 2011 [link](http://www.processmining.org/book/start)

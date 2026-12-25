@@ -39,6 +39,13 @@ So after calculating that we get:
 These values minimize the sum of square differences 
 
 
+## See Also
+
+- [Linear Regression](Linear_Regression)
+- [OLS Regression](OLS_Regression)
+- [Normal Equation](Normal_Equation)
+- [Projection onto Subspaces](Projection_onto_Subspaces)
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 <div class="mlwiki-newsletter">

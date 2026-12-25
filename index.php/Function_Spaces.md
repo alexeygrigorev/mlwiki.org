@@ -21,6 +21,12 @@ Properties:
 - this is an inner product for functions: we multiply the values for every $x$ and sum them using integral 
 
 
+## See Also
+
+- [Vector Spaces](Vector_Spaces)
+- [Function](Function)
+- [Orthogonal Functions](Orthogonal_Functions)
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 <div class="mlwiki-newsletter">

@@ -27,6 +27,13 @@ Properties
 - Inverse of unit upper (lower) is also unit upper (lower)
 - Product of two unit upper (lower) matrices is also unit upper (lower)
 
+## See Also
+
+- [Tridiagonal Matrix](Tridiagonal_Matrix)
+- [Matrix](Matrix)
+- [Determinants](Determinants)
+- [Gaussian Elimination](Gaussian_Elimination)
+
 ## Sources
 - [Matrix Computations (book)](Matrix_Computations_%28book%29)
 <div class="mlwiki-newsletter">

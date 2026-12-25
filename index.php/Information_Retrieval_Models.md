@@ -77,6 +77,13 @@ Query Likelihood scoring method
 - http://wwwhome.cs.utwente.nl/~hiemstra/papers/IRModelsTutorial-draft.pdf
 
 
+## See Also
+
+- [Vector Space Models](Vector_Space_Models)
+- [Probabilistic Retrieval Model](Probabilistic_Retrieval_Model)
+- [Statistical Language Models](Statistical_Language_Models)
+- [TF-IDF](TF-IDF)
+
 ## Sources
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)
 - Zhai, ChengXiang. "Statistical language models for information retrieval." 2008.

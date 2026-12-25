@@ -42,3 +42,9 @@ last_updated: 2026-09-23
   <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
 </div>
 <script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>
+
+## See Also
+
+- [Functional Programming Principles in Scala (coursera)](Functional_Programming_Principles_in_Scala_(coursera))
+- [Interview questions](Interview_questions)
+- [Data Science Interview Questions](Data_Science_Interview_Questions)

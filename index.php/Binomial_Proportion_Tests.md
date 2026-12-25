@@ -291,6 +291,13 @@ prop.test(c(x1, x2), c(n1, n2), alternative="two.sided", correct=F)
 - http://ocw.jhsph.edu/courses/methodsinbiostatisticsii/PDFs/lecture18.pdf
 - http://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/binotest.htm
 
+## See Also
+
+- [Binomial Distribution](Binomial_Distribution)
+- [Binomial Proportion Confidence Intervals](Binomial_Proportion_Confidence_Intervals)
+- [Statistical Power](Statistical_Power)
+- [Exact Binomial Proportion Tests](Exact_Binomial_Proportion_Tests)
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
