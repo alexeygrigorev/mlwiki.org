@@ -6,6 +6,14 @@ tags:
 title: Orthogonal Matrices
 ---
 ## Orthogonal Matrices
+
+| | |
+| --- | --- |
+| **Definition** | A square matrix $Q$ whose columns are orthonormal: $Q^T Q = I$ |
+| **Inverse** | $Q^{-1} = Q^T$ |
+| **Preserves** | Lengths and angles (dot products) of vectors |
+| **Determinant** | $\det Q = \pm 1$ |
+
 ### Orthonormal Vectors
 Vectors $\mathbf q_1, \ ... \ , \mathbf q_n$ are *orthonormal* if they are [orthogonal](Vector_Orthogonality) and unit vectors 
 - $\mathbf q_i \; \bot \; \mathbf q_j \ \forall i \ne j$ and

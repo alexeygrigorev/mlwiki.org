@@ -6,6 +6,14 @@ tags:
 title: Matrix-Matrix Multiplication
 ---
 ## Matrix-Matrix Multiplication
+
+| | |
+| --- | --- |
+| **Definition** | The product $C = AB$ of an $m \times n$ matrix $A$ and an $n \times p$ matrix $B$ |
+| **Entry formula** | $c_{ij} = \sum_{k=1}^{n} a_{ik} b_{kj}$ |
+| **Result size** | $m \times p$ |
+| **Properties** | Associative and distributive, but not commutative in general: $AB \ne BA$ |
+
 Suppose we want to multiply $m \times n$ [matrix](Matrix) $A$ on $n \times p$ matrix $B$, we get an $m \times p$ matrix $C$
 
 
@@ -151,3 +159,14 @@ Full code of Matrix Multiplication in Flink: [link](https://github.com/alexeygri
 - Kurosh A.G., A Course in Higher Algebra (in Russian)
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)
 - Scalable Data Analytics and Data Mining AIM3 (TUB)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

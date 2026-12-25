@@ -26,7 +26,7 @@ $C_M^m \cdot C_{N - M}^{n - m}$
 
 Thus,
 
-$P(X = m) = \frac{C_M^m \cdot C_{N - M}^{m - n}}{C_N^n}$
+$P(X = m) = \frac{C_M^m \cdot C_{N - M}^{n - m}}{C_N^n}$
 
 This formula defines the *hypergeometric distribution*.
 
@@ -44,6 +44,17 @@ Among 50 items, 20 are painted. Find the probability that out of 5 drawn items, 
 - when the population is large compared to the sample ($N \gg n$), drawing without replacement is almost the same as drawing with replacement, and the hypergeometric distribution is approximated by the [Binomial Distribution](Binomial_Distribution)
 - with several categories of items instead of two, it generalizes to the multivariate hypergeometric distribution - the without-replacement analogue of the [Multinomial Distribution](Multinomial_Distribution)
 
+### Hypergeometric vs Binomial
+
+Both distributions count successes in $n$ draws, and both are discrete. The difference is the replacement:
+
+| | Hypergeometric | Binomial |
+| --- | --- | --- |
+| Drawing | without replacement, from a finite population | with replacement, or from an unlimited population |
+| Draws independent | no: the population composition changes after each draw | yes |
+| PMF | $P(X = m) = \dfrac{C_M^m \cdot C_{N - M}^{n - m}}{C_N^n}$ | $P_n(k) = C_n^k \, p^k q^{n - k}$ with $p = M / N$ |
+| Mean | $n \cdot \dfrac{M}{N}$ | $np$ |
+
 ## See also
 - [Binomial Distribution](Binomial_Distribution)
 - [Multinomial Distribution](Multinomial_Distribution)
@@ -51,3 +62,14 @@ Among 50 items, 20 are painted. Find the probability that out of 5 drawn items, 
 
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vyssh. shk., 2003.
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

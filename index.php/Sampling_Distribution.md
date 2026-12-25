@@ -6,6 +6,14 @@ tags:
 - statistics
 title: Sampling Distribution
 ---
+
+| | |
+| --- | --- |
+| **Definition** | The probability distribution of a statistic, such as the sample mean or the sample proportion $\hat{p}$, over repeated samples of the same size from a population |
+| **Example** | The distribution of $\hat{p}$ over repeated series of 10 coin flips, as in the estimation example below |
+| **Spread** | Measured by the standard error of the statistic |
+
+
 ## Estimation
 Our goal is to be able to estimate theoretical parameters with a data sample. 
 

@@ -6,6 +6,14 @@ tags:
 title: Matrix Multiplication
 ---
 ## Matrix Multiplication
+
+| | |
+| --- | --- |
+| **Definition** | A matrix can be multiplied by a scalar, by a vector, or by another matrix; each case has its own rule |
+| **By a scalar** | $(cA)_{ij} = c \cdot a_{ij}$: every entry of $A$ is multiplied by $c$ |
+| **By a vector** | See [Matrix-Vector Multiplication](Matrix-Vector_Multiplication) |
+| **By a matrix** | See [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication) |
+
 A [Matrix](Matrix) can be multiplied
 - by a scalar
 - by a vector: [Matrix-Vector Multiplication](Matrix-Vector_Multiplication)
@@ -33,3 +41,14 @@ c \cdot a_{m1} & c \cdot a_{m2} & \cdots & c \cdot  a_{mn}
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

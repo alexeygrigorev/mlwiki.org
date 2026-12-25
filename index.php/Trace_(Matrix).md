@@ -8,6 +8,14 @@ title: Trace (Matrix)
 
 ## Trace (Matrix)
 
+| | |
+| --- | --- |
+| **Definition** | The trace of a square matrix is the sum of its diagonal elements: $\text{tr}(A) = \sum_i a_{ii}$ |
+| **Linearity** | $\text{tr}(A + B) = \text{tr}(A) + \text{tr}(B)$ and $\text{tr}(cA) = c \cdot \text{tr}(A)$ |
+| **Cyclic property** | $\text{tr}(AB) = \text{tr}(BA)$ |
+| **Eigenvalues** | The trace equals the sum of the eigenvalues of $A$ |
+
+
 Properties:
 
 Why 

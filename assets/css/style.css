@@ -689,3 +689,67 @@ footer a:hover {
         display: none;
     }
 }
+
+/* DataTalks.Club Weekly signup block (MLWiki capture, 25 Dec 2026).
+   Styled after .related-articles; only pages carrying the block use it. */
+.mlwiki-newsletter {
+    background-color: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    padding: 1.25rem 1.5rem;
+    border-radius: 6px;
+    margin: 1.5rem 0;
+}
+
+.mlwiki-newsletter h2 {
+    color: #2c3e50 !important;
+    margin-top: 0 !important;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    border: none !important;
+}
+
+.mlwiki-newsletter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.mlwiki-newsletter-form input[type="email"] {
+    flex: 1 1 240px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.mlwiki-newsletter-form button {
+    padding: 0.5rem 1.25rem;
+    border: 1px solid #0366d6;
+    border-radius: 6px;
+    background-color: #0366d6;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.mlwiki-newsletter-form button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.mlwiki-newsletter-hp {
+    display: none !important;
+}
+
+.mlwiki-newsletter-status {
+    margin-top: 0.75rem;
+}
+
+.mlwiki-newsletter-status.is-success {
+    color: #1a7f37;
+}
+
+.mlwiki-newsletter-status.is-error {
+    color: #cf222e;
+}

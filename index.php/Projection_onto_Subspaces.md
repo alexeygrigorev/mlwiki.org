@@ -7,6 +7,13 @@ title: Projection onto Subspaces
 ---
 $\require{cancel}$
 
+| | |
+| --- | --- |
+| **Definition** | The projection of a vector $\mathbf{b}$ onto a subspace is the point of the subspace closest to $\mathbf{b}$ |
+| **Onto a line** | For the line spanned by $\mathbf{a}$: $\mathbf{p} = \dfrac{\mathbf{a}^T \mathbf{b}}{\mathbf{a}^T \mathbf{a}} \, \mathbf{a}$ |
+| **Onto a column space** | $\mathbf{p} = A (A^T A)^{-1} A^T \mathbf{b}$ for the column space of $A$ |
+| **Property** | The error $\mathbf{b} - \mathbf{p}$ is orthogonal to the subspace |
+
 ## Projections
 Suppose we have an $n$-dimensional subspace that we want to project on 
 - what do we do? 

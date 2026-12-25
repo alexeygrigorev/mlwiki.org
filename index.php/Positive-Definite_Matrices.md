@@ -6,6 +6,14 @@ tags:
 title: Positive-Definite Matrices
 ---
 ## Positive-Definite Matrices
+
+| | |
+| --- | --- |
+| **Definition** | A square matrix $A$ is positive-definite if $\mathbf{x}^T A \mathbf{x} > 0$ for every non-zero vector $\mathbf{x}$ |
+| **Semi-definite** | $A$ is positive semi-definite if $\mathbf{x}^T A \mathbf{x} \geqslant 0$ for all $\mathbf{x}$ |
+| **Tests (symmetric $A$)** | All eigenvalues are positive; all leading principal minors are positive (Sylvester's criterion) |
+| **Factorization** | A symmetric positive-definite matrix has a Cholesky decomposition $A = L L^T$ |
+
 ### Energy-Based Definition
 In [Linear Algebra](Linear_Algebra), a [matrix](Matrix) an $n \times n$ matrix is Positive-definite matrix (PDM) if 
 - $\mathbf v^T A \mathbf v > 0$ for all $\mathbf v \in \mathbb R^n$
@@ -163,3 +171,14 @@ They are always semi-positive definite
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)
 - Jauregui, Jeff. "[Principal component analysis](Principal_Component_Analysis) with linear algebra." (2012). [link](http://www.math.union.edu/~jaureguj/PCA.pdf)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

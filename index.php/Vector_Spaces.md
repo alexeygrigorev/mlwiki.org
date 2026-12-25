@@ -7,6 +7,13 @@ tags:
 title: Vector Spaces
 ---
 ## Vector Spaces
+
+| | |
+| --- | --- |
+| **Definition** | A set $V$ with two operations, addition of vectors and multiplication by scalars, closed under both operations and satisfying the vector space axioms |
+| **Operations** | $\mathbf{v} + \mathbf{w} \in V$ and $c \cdot \mathbf{v} \in V$ for all $\mathbf{v}, \mathbf{w} \in V$ and all scalars $c$ |
+| **Examples** | $\mathbb{R}^n$, spaces of matrices, spaces of functions |
+
 Suppose we have a set $V$ and elements $\mathbf v_1, ..., \mathbf v_i ... \in V$
 - we define *addition* on $V$ where we map any pair $\mathbf v_i, \mathbf v_j \in V$ to a value $\mathbf v_i + \mathbf v_j$
 - and we define the operation *scalar multiplication* where for any scalar number $c$ and a vector $\mathbf v \in V$ we have a value $c \cdot \mathbf v$

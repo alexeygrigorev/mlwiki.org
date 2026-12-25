@@ -32,3 +32,27 @@ Example: a landing page converts with probability $p = 0.02$. For one visitor, $
 - it is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: a single Bernoulli trial
 - the sum of $n$ independent Bernoulli variables with the same $p$ follows the [Binomial Distribution](Binomial_Distribution)
 - with more than two outcomes it generalizes to the categorical distribution, whose counts over $n$ trials follow the [Multinomial Distribution](Multinomial_Distribution)
+
+### Bernoulli vs Binomial
+
+The Bernoulli distribution is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: one trial instead of $n$. Side by side:
+
+| | Bernoulli | Binomial |
+| --- | --- | --- |
+| Trials | one trial | $n$ independent trials |
+| Counts | success or failure of the single trial | the number of successes in $n$ trials |
+| Values | $0$ or $1$ | $0, 1, \dots, n$ |
+| PMF | $P(X = 1) = p$, $P(X = 0) = 1 - p$ | $P_n(k) = C_n^k \, p^k q^{n - k}$, where $q = 1 - p$ |
+| Mean | $p$ | $np$ |
+| Variance | $p(1 - p)$ | $np(1 - p)$ |
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

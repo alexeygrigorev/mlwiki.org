@@ -7,6 +7,13 @@ tags:
 title: Method of Least Squares
 ---
 ## Method of Least Squares
+
+| | |
+| --- | --- |
+| **Definition** | A fitting method that chooses the parameters minimizing the sum of squared differences between the observed values and the model values |
+| **Objective** | $\min \sum_{i=1}^{n} (y_i - \hat{y}_i)^2$ |
+| **Linear case** | The solution solves the [normal equations](Normal_Equation) $X^T X \mathbf{b} = X^T \mathbf{y}$ |
+
 ### [Linear Regression](Linear_Regression)
 - Suppose we want to fit a [regression line](Linear_Regression) to our data
 - We want to find the slope and intercept parameters 
@@ -33,3 +40,14 @@ These values minimize the sum of square differences
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

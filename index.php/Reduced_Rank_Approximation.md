@@ -6,6 +6,14 @@ tags:
 title: Reduced Rank Approximation
 ---
 ## Reduced Rank Approximation
+
+| | |
+| --- | --- |
+| **Definition** | Approximating a matrix $A$ by a matrix $B$ of lower rank that is closest to $A$ |
+| **Objective** | Minimize $\| A - B \|_F$ over matrices $B$ of rank at most $k$ |
+| **Solution** | The truncated [SVD](Singular_Value_Decomposition) of $A$ (Eckart-Young theorem) |
+| **Error** | $\| A - B \|_F = \sqrt{\sum_{i > k} \sigma_i^2}$, where $\sigma_i$ are the singular values of $A$ |
+
 Given an $m \times n$ [matrix](Matrix) $A$, the goal is to describe $A$ using fewer than $m \times n$ entries
 - also called *Total Least Squares* because we want to approximate matrix $A$ with matrix $B$ by minimizing $\|  A - B \|^2_F$
 - in the [Matrix Vector Spaces](Matrix_Vector_Spaces) with [Frobenius Norm](Frobenius_Norm)

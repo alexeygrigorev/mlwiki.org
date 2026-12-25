@@ -6,6 +6,14 @@ tags:
 title: Space Orthogonality
 ---
 ## Space Orthogonality
+
+| | |
+| --- | --- |
+| **Definition** | Two subspaces $S$ and $T$ are orthogonal if every vector of $S$ is orthogonal to every vector of $T$ |
+| **Notation** | $S \bot T$ |
+| **Condition** | $\mathbf{s}^T \mathbf{t} = 0$ for all $\mathbf{s} \in S$ and $\mathbf{t} \in T$ |
+| **Example** | The row space and the null space of a matrix are orthogonal complements in $\mathbb{R}^n$ |
+
 Two vectors [(sub)spaces](Vector_Spaces) can also be [orthogonal](Orthogonality) 
 
 

@@ -34,6 +34,21 @@ $p, qp, q^2 p, ..., q^{k - 1} p, ...$
 - $E[X] = \cfrac{1}{p}$
 - $\text{Var}[X] = \cfrac{q}{p^2}$
 
+## Relations
+
+### Geometric vs Exponential
+
+The continuous counterpart of the geometric distribution is the [Exponential Distribution](Exponential_Distribution): the geometric distribution counts the trials until the first success, the exponential distribution measures the waiting time until the first event.
+
+| | Geometric | Exponential |
+| --- | --- | --- |
+| Type | discrete | continuous |
+| Measures | the number of trials until the first success | the time until the first event |
+| Values | $k = 1, 2, \dots$ | $x \geqslant 0$ |
+| Formula | $P(X = k) = q^{k - 1} p$ | $f(x) = \lambda e^{-\lambda x}$ |
+| Mean | $1 / p$ | $1 / \lambda$ |
+| Memoryless | yes: the only memoryless discrete distribution | yes: the only memoryless continuous distribution |
+
 
 ## See Also
 - [Hypergeometric Distribution](Hypergeometric_Distribution)
@@ -42,3 +57,14 @@ $p, qp, q^2 p, ..., q^{k - 1} p, ...$
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vyssh. shk., 2003.
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>
