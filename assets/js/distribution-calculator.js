@@ -181,6 +181,45 @@
     return Math.exp(k * Math.log(lambda) - lambda - logGamma(k + 1));
   }
 
+  function logBeta(a, b) {
+    return logGamma(a) + logGamma(b) - logGamma(a + b);
+  }
+
+  function gammaFunction(z) {
+    return Math.exp(logGamma(z));
+  }
+
+  /* Riemann zeta for s > 1: direct sum plus an Euler-Maclaurin tail. */
+  function zeta(s) {
+    var n = 10000;
+    var sum = 0;
+    for (var k = 1; k <= n; k++) sum += Math.pow(k, -s);
+    sum += Math.pow(n, 1 - s) / (s - 1) - 0.5 * Math.pow(n, -s) +
+      (s / 12) * Math.pow(n, -s - 1);
+    return sum;
+  }
+
+  function generalizedHarmonic(n, s) {
+    if (n < 1) return 0;
+    if (n <= 200000) {
+      var sum = 0;
+      for (var k = 1; k <= n; k++) sum += Math.pow(k, -s);
+      return sum;
+    }
+    return zeta(s) - (Math.pow(n, 1 - s) / (s - 1) - 0.5 * Math.pow(n, -s));
+  }
+
+  /* log of the standard normal CDF; the asymptotic form keeps the
+   * inverse Gaussian CDF finite where Phi itself underflows. */
+  function logNormalCdf(z) {
+    if (z < -8) {
+      var t = -z;
+      var series = 1 - 1 / (t * t) + 3 / (t * t * t * t) - 15 / Math.pow(t, 6);
+      return -0.5 * z * z - Math.log(t) - 0.5 * Math.log(2 * Math.PI) + Math.log(series);
+    }
+    return Math.log(normalCdf(z, 0, 1));
+  }
+
   var calculators = {
     bernoulli: {
       label: "Bernoulli",
@@ -428,6 +467,463 @@
           meanLabel: "Means by category",
           varianceLabel: "Variances by category",
           note: "A joint CDF has no standard closed form; the marginal CDFs above use the binomial distribution of each count."
+        };
+      }
+    },
+
+    gamma: {
+      label: "Gamma",
+      fields: [
+        { name: "k", label: "Shape k", type: "positive", def: 2 },
+        { name: "theta", label: "Scale \u03b8", type: "positive", def: 2 }
+      ],
+      x: { label: "Value x", type: "number", def: 4 },
+      calculate: function (v) {
+        var pdf = 0;
+        if (v.x > 0) {
+          pdf = Math.exp((v.k - 1) * Math.log(v.x) - v.x / v.theta - logGamma(v.k) - v.k * Math.log(v.theta));
+        } else if (v.x === 0) {
+          pdf = v.k < 1 ? Infinity : v.k === 1 ? 1 / v.theta : 0;
+        }
+        var cdf = v.x <= 0 ? 0 : regularizedGammaP(v.k, v.x / v.theta);
+        return continuousResult(pdf, cdf, v.k * v.theta, v.k * v.theta * v.theta);
+      }
+    },
+
+    lognormal: {
+      label: "Log-normal",
+      fields: [
+        { name: "mu", label: "Mean of ln X, \u03bc", type: "number", def: 0 },
+        { name: "sigma", label: "Standard deviation of ln X, \u03c3", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x > 0) {
+          var z = (Math.log(v.x) - v.mu) / v.sigma;
+          pdf = Math.exp(-0.5 * z * z) / (v.x * v.sigma * Math.sqrt(2 * Math.PI));
+          cdf = normalCdf(Math.log(v.x), v.mu, v.sigma);
+        }
+        var mean = Math.exp(v.mu + v.sigma * v.sigma / 2);
+        var variance = (Math.exp(v.sigma * v.sigma) - 1) * Math.exp(2 * v.mu + v.sigma * v.sigma);
+        return continuousResult(pdf, cdf, mean, variance);
+      }
+    },
+
+    beta: {
+      label: "Beta",
+      fields: [
+        { name: "alpha", label: "Shape \u03b1", type: "positive", def: 2 },
+        { name: "beta", label: "Shape \u03b2", type: "positive", def: 5 }
+      ],
+      x: { label: "Value x", type: "number", def: 0.3 },
+      calculate: function (v) {
+        var pdf = 0;
+        if (v.x > 0 && v.x < 1) {
+          pdf = Math.exp((v.alpha - 1) * Math.log(v.x) + (v.beta - 1) * Math.log(1 - v.x) - logBeta(v.alpha, v.beta));
+        } else if (v.x === 0) {
+          pdf = v.alpha < 1 ? Infinity : v.alpha === 1 ? v.beta : 0;
+        } else if (v.x === 1) {
+          pdf = v.beta < 1 ? Infinity : v.beta === 1 ? v.alpha : 0;
+        }
+        var cdf = regularizedBeta(v.x, v.alpha, v.beta);
+        var mean = v.alpha / (v.alpha + v.beta);
+        var variance = v.alpha * v.beta / (Math.pow(v.alpha + v.beta, 2) * (v.alpha + v.beta + 1));
+        return continuousResult(pdf, cdf, mean, variance);
+      }
+    },
+
+    weibull: {
+      label: "Weibull",
+      fields: [
+        { name: "lambda", label: "Scale \u03bb", type: "positive", def: 2 },
+        { name: "k", label: "Shape k", type: "positive", def: 1.5 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x > 0) {
+          var t = v.x / v.lambda;
+          pdf = (v.k / v.lambda) * Math.pow(t, v.k - 1) * Math.exp(-Math.pow(t, v.k));
+          cdf = 1 - Math.exp(-Math.pow(t, v.k));
+        } else if (v.x === 0) {
+          pdf = v.k < 1 ? Infinity : v.k === 1 ? 1 / v.lambda : 0;
+        }
+        var g1 = gammaFunction(1 + 1 / v.k);
+        var g2 = gammaFunction(1 + 2 / v.k);
+        return continuousResult(pdf, cdf, v.lambda * g1, v.lambda * v.lambda * (g2 - g1 * g1));
+      }
+    },
+
+    pareto: {
+      label: "Pareto",
+      fields: [
+        { name: "xm", label: "Minimum value x\u2098", type: "positive", def: 1 },
+        { name: "alpha", label: "Shape \u03b1", type: "positive", def: 2 }
+      ],
+      x: { label: "Value x", type: "number", def: 2 },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x >= v.xm) {
+          pdf = v.alpha * Math.pow(v.xm, v.alpha) / Math.pow(v.x, v.alpha + 1);
+          cdf = 1 - Math.pow(v.xm / v.x, v.alpha);
+        }
+        var mean = v.alpha > 1 ? v.alpha * v.xm / (v.alpha - 1) : "does not exist";
+        var variance = v.alpha > 2
+          ? v.alpha * v.xm * v.xm / (Math.pow(v.alpha - 1, 2) * (v.alpha - 2))
+          : Infinity;
+        var result = continuousResult(pdf, cdf, mean, variance);
+        result.note = "The mean exists only for \u03b1 > 1 and the variance only for \u03b1 > 2; below that the variance is infinite.";
+        return result;
+      }
+    },
+
+    f: {
+      label: "F",
+      fields: [
+        { name: "d1", label: "Degrees of freedom d\u2081", type: "positive", def: 5 },
+        { name: "d2", label: "Degrees of freedom d\u2082", type: "positive", def: 10 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = 0;
+        if (v.x > 0) {
+          pdf = Math.exp(
+            (v.d1 / 2) * Math.log(v.d1) + (v.d2 / 2) * Math.log(v.d2) +
+            (v.d1 / 2 - 1) * Math.log(v.x) -
+            ((v.d1 + v.d2) / 2) * Math.log(v.d1 * v.x + v.d2) -
+            logBeta(v.d1 / 2, v.d2 / 2)
+          );
+        } else if (v.x === 0) {
+          pdf = v.d1 < 2 ? Infinity : v.d1 === 2 ? 1 : 0;
+        }
+        var cdf = v.x <= 0 ? 0 : regularizedBeta(v.d1 * v.x / (v.d1 * v.x + v.d2), v.d1 / 2, v.d2 / 2);
+        var mean = v.d2 > 2 ? v.d2 / (v.d2 - 2) : Infinity;
+        var variance = v.d2 > 4
+          ? 2 * v.d2 * v.d2 * (v.d1 + v.d2 - 2) / (v.d1 * Math.pow(v.d2 - 2, 2) * (v.d2 - 4))
+          : Infinity;
+        var result = continuousResult(pdf, cdf, mean, variance);
+        result.note = "The mean exists only for d\u2082 > 2 and the variance only for d\u2082 > 4; below that they are infinite.";
+        return result;
+      }
+    },
+
+    cauchy: {
+      label: "Cauchy",
+      fields: [
+        { name: "x0", label: "Location x\u2080", type: "number", def: 0 },
+        { name: "gamma", label: "Scale \u03b3", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var t = (v.x - v.x0) / v.gamma;
+        var pdf = 1 / (Math.PI * v.gamma * (1 + t * t));
+        var cdf = 0.5 + Math.atan(t) / Math.PI;
+        var result = continuousResult(pdf, cdf, "does not exist", "does not exist");
+        result.note = "The Cauchy distribution has no mean and no variance: its tails fall off too slowly.";
+        return result;
+      }
+    },
+
+    laplace: {
+      label: "Laplace",
+      fields: [
+        { name: "mu", label: "Location \u03bc", type: "number", def: 0 },
+        { name: "b", label: "Scale b", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = Math.exp(-Math.abs(v.x - v.mu) / v.b) / (2 * v.b);
+        var cdf = v.x < v.mu
+          ? 0.5 * Math.exp((v.x - v.mu) / v.b)
+          : 1 - 0.5 * Math.exp(-(v.x - v.mu) / v.b);
+        return continuousResult(pdf, cdf, v.mu, 2 * v.b * v.b);
+      }
+    },
+
+    gumbel: {
+      label: "Gumbel (for maxima)",
+      fields: [
+        { name: "mu", label: "Location \u03bc", type: "number", def: 0 },
+        { name: "beta", label: "Scale \u03b2", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 0 },
+      calculate: function (v) {
+        var z = (v.x - v.mu) / v.beta;
+        var pdf = Math.exp(-z - Math.exp(-z)) / v.beta;
+        var cdf = Math.exp(-Math.exp(-z));
+        var mean = v.mu + v.beta * 0.5772156649015329;
+        var variance = Math.PI * Math.PI * v.beta * v.beta / 6;
+        return continuousResult(pdf, cdf, mean, variance);
+      }
+    },
+
+    rayleigh: {
+      label: "Rayleigh",
+      fields: [
+        { name: "sigma", label: "Scale \u03c3", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x >= 0) {
+          var t = v.x / v.sigma;
+          pdf = (v.x / (v.sigma * v.sigma)) * Math.exp(-0.5 * t * t);
+          cdf = 1 - Math.exp(-0.5 * t * t);
+        }
+        var mean = v.sigma * Math.sqrt(Math.PI / 2);
+        var variance = (4 - Math.PI) / 2 * v.sigma * v.sigma;
+        return continuousResult(pdf, cdf, mean, variance);
+      }
+    },
+
+    triangular: {
+      label: "Triangular",
+      fields: [
+        { name: "a", label: "Lower limit a", type: "number", def: 0 },
+        { name: "b", label: "Upper limit b", type: "number", def: 2 },
+        { name: "c", label: "Mode c", type: "number", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 0.5 },
+      validate: function (v) {
+        if (v.b <= v.a) return "b must be greater than a.";
+        if (v.c < v.a || v.c > v.b) return "The mode c must lie between a and b.";
+        return null;
+      },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x >= v.a && v.x <= v.b) {
+          if (v.x === v.c) pdf = 2 / (v.b - v.a);
+          else if (v.x < v.c) pdf = 2 * (v.x - v.a) / ((v.b - v.a) * (v.c - v.a));
+          else pdf = 2 * (v.b - v.x) / ((v.b - v.a) * (v.b - v.c));
+        }
+        if (v.x >= v.b) cdf = 1;
+        else if (v.x > v.a && v.x <= v.c && v.c > v.a) {
+          cdf = (v.x - v.a) * (v.x - v.a) / ((v.b - v.a) * (v.c - v.a));
+        } else if (v.x > v.c && v.x < v.b) {
+          cdf = 1 - (v.b - v.x) * (v.b - v.x) / ((v.b - v.a) * (v.b - v.c));
+        }
+        var mean = (v.a + v.b + v.c) / 3;
+        var variance = (v.a * v.a + v.b * v.b + v.c * v.c - v.a * v.b - v.a * v.c - v.b * v.c) / 18;
+        return continuousResult(pdf, cdf, mean, variance);
+      }
+    },
+
+    logistic: {
+      label: "Logistic",
+      fields: [
+        { name: "mu", label: "Location \u03bc", type: "number", def: 0 },
+        { name: "s", label: "Scale s", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var z = (v.x - v.mu) / v.s;
+        var cdf = z >= 0 ? 1 / (1 + Math.exp(-z)) : Math.exp(z) / (1 + Math.exp(z));
+        var pdf = cdf * (1 - cdf) / v.s;
+        return continuousResult(pdf, cdf, v.mu, Math.PI * Math.PI * v.s * v.s / 3);
+      }
+    },
+
+    zipf: {
+      label: "Zipf",
+      fields: [
+        { name: "s", label: "Exponent s", type: "positive", def: 2 }
+      ],
+      x: { label: "Rank x", type: "integer", min: 1, def: 1 },
+      validate: function (v) {
+        return v.s > 1 ? null : "s must be greater than 1.";
+      },
+      calculate: function (v) {
+        var zs = zeta(v.s);
+        var pmf = Math.pow(v.x, -v.s) / zs;
+        var cdf = clampProbability(generalizedHarmonic(Math.floor(v.x), v.s) / zs);
+        var mean = v.s > 2 ? zeta(v.s - 1) / zs : "does not exist";
+        var variance = "does not exist";
+        if (v.s > 3) {
+          var m = zeta(v.s - 1) / zs;
+          variance = zeta(v.s - 2) / zs - m * m;
+        }
+        var result = discreteResult(pmf, cdf, mean, variance);
+        result.note = "The mean exists only for s > 2 and the variance only for s > 3.";
+        return result;
+      }
+    },
+
+    erlang: {
+      label: "Erlang",
+      fields: [
+        { name: "k", label: "Shape k (a positive integer)", type: "count", def: 3 },
+        { name: "lambda", label: "Rate \u03bb", type: "positive", def: 1 }
+      ],
+      x: { label: "Value x", type: "number", def: 2 },
+      calculate: function (v) {
+        var pdf = 0;
+        if (v.x > 0) {
+          pdf = Math.exp(v.k * Math.log(v.lambda) + (v.k - 1) * Math.log(v.x) - v.lambda * v.x - logGamma(v.k));
+        } else if (v.x === 0) {
+          pdf = v.k === 1 ? v.lambda : 0;
+        }
+        var cdf = v.x <= 0 ? 0 : regularizedGammaP(v.k, v.lambda * v.x);
+        return continuousResult(pdf, cdf, v.k / v.lambda, v.k / (v.lambda * v.lambda));
+      }
+    },
+
+    inverseGaussian: {
+      label: "Inverse Gaussian",
+      fields: [
+        { name: "mu", label: "Mean \u03bc", type: "positive", def: 1 },
+        { name: "lambda", label: "Shape \u03bb", type: "positive", def: 2 }
+      ],
+      x: { label: "Value x", type: "number", def: 1 },
+      calculate: function (v) {
+        var pdf = 0;
+        var cdf = 0;
+        if (v.x > 0) {
+          pdf = Math.sqrt(v.lambda / (2 * Math.PI * Math.pow(v.x, 3))) *
+            Math.exp(-v.lambda * Math.pow(v.x - v.mu, 2) / (2 * v.mu * v.mu * v.x));
+          var r = Math.sqrt(v.lambda / v.x);
+          cdf = clampProbability(
+            normalCdf(r * (v.x / v.mu - 1), 0, 1) +
+            Math.exp(2 * v.lambda / v.mu + logNormalCdf(-r * (v.x / v.mu + 1)))
+          );
+        }
+        return continuousResult(pdf, cdf, v.mu, Math.pow(v.mu, 3) / v.lambda);
+      }
+    },
+
+    categorical: {
+      label: "Categorical",
+      fields: [
+        { name: "probabilities", label: "Probabilities p\u2081, p\u2082, \u2026", type: "vector", def: "0.5, 0.3, 0.2" }
+      ],
+      x: { label: "Category x (1, 2, \u2026)", type: "integer", min: 1, def: 1 },
+      validate: function (v) {
+        if (v.probabilities.length < 2) return "Use at least two categories.";
+        var sum = 0;
+        for (var i = 0; i < v.probabilities.length; i++) {
+          if (v.probabilities[i] < 0 || v.probabilities[i] > 1) return "Each probability must be between 0 and 1.";
+          sum += v.probabilities[i];
+        }
+        if (Math.abs(sum - 1) > 1e-6) return "Probabilities must sum to 1.";
+        if (v.x > v.probabilities.length) return "Category x must be at most the number of categories.";
+        return null;
+      },
+      calculate: function (v) {
+        var pmf = v.probabilities[v.x - 1];
+        var cdf = 0;
+        for (var i = 0; i < v.x; i++) cdf += v.probabilities[i];
+        var variances = v.probabilities.map(function (p) { return p * (1 - p); });
+        return {
+          rows: [
+            { label: "P(X = x)", value: pmf },
+            { label: "P(X \u2264 x)", value: cdf },
+            { label: "P(X > x)", value: 1 - cdf }
+          ],
+          mean: v.probabilities.slice(),
+          variance: variances,
+          meanLabel: "Mean of the one-hot vector",
+          varianceLabel: "Variances of the indicators"
+        };
+      }
+    },
+
+    betaBinomial: {
+      label: "Beta-binomial",
+      fields: [
+        { name: "n", label: "Trials n", type: "count", def: 10 },
+        { name: "alpha", label: "Beta shape \u03b1", type: "positive", def: 2 },
+        { name: "beta", label: "Beta shape \u03b2", type: "positive", def: 2 }
+      ],
+      x: { label: "Successes x", type: "integer", min: 0, def: 5 },
+      calculate: function (v) {
+        function logPmf(k) {
+          return logChoose(v.n, k) + logBeta(k + v.alpha, v.n - k + v.beta) - logBeta(v.alpha, v.beta);
+        }
+        var pmf = 0;
+        var cdf = 0;
+        if (v.x >= 0 && v.x <= v.n && Math.floor(v.x) === v.x) pmf = Math.exp(logPmf(v.x));
+        var top = Math.min(Math.floor(v.x), v.n);
+        for (var k = 0; k <= top; k++) cdf += Math.exp(logPmf(k));
+        if (v.x < 0) cdf = 0;
+        var mean = v.n * v.alpha / (v.alpha + v.beta);
+        var variance = v.n * v.alpha * v.beta * (v.alpha + v.beta + v.n) /
+          (Math.pow(v.alpha + v.beta, 2) * (v.alpha + v.beta + 1));
+        return discreteResult(pmf, clampProbability(cdf), mean, variance);
+      }
+    },
+
+    benford: {
+      label: "Benford's law",
+      fields: [],
+      x: { label: "Leading digit x", type: "integer", min: 1, max: 9, def: 1 },
+      calculate: function (v) {
+        var pmf = Math.log10(1 + 1 / v.x);
+        var cdf = 0;
+        var mean = 0;
+        var second = 0;
+        for (var d = 1; d <= 9; d++) {
+          var p = Math.log10(1 + 1 / d);
+          if (d <= v.x) cdf += p;
+          mean += d * p;
+          second += d * d * p;
+        }
+        return discreteResult(pmf, cdf, mean, second - mean * mean, "P(D = x)");
+      }
+    },
+
+    dirichlet: {
+      label: "Dirichlet",
+      fields: [
+        { name: "alphas", label: "Parameters \u03b1\u2081, \u03b1\u2082, \u2026", type: "vector", def: "2, 2, 2" },
+        { name: "point", label: "Point x\u2081, x\u2082, \u2026", type: "vector", def: "0.2, 0.3, 0.5" }
+      ],
+      x: null,
+      validate: function (v) {
+        if (v.alphas.length !== v.point.length) return "The point must have as many components as \u03b1.";
+        if (v.alphas.length < 2) return "Use at least two components.";
+        var sum = 0;
+        for (var i = 0; i < v.alphas.length; i++) {
+          if (v.alphas[i] <= 0) return "Each \u03b1 must be greater than 0.";
+          if (v.point[i] < 0) return "Each component of the point must be nonnegative.";
+          sum += v.point[i];
+        }
+        if (Math.abs(sum - 1) > 1e-6) return "The components of the point must sum to 1.";
+        return null;
+      },
+      calculate: function (v) {
+        var alpha0 = 0;
+        var logNorm = 0;
+        var logDensity = 0;
+        var i;
+        for (i = 0; i < v.alphas.length; i++) {
+          alpha0 += v.alphas[i];
+          logNorm -= logGamma(v.alphas[i]);
+          if (v.point[i] > 0) logDensity += (v.alphas[i] - 1) * Math.log(v.point[i]);
+          else if (v.alphas[i] < 1) logDensity = Infinity;
+          else if (v.alphas[i] > 1) logDensity = -Infinity;
+        }
+        logNorm += logGamma(alpha0);
+        var density = logDensity === -Infinity ? 0 : Math.exp(logNorm + logDensity);
+        var means = [];
+        var variances = [];
+        for (i = 0; i < v.alphas.length; i++) {
+          means.push(v.alphas[i] / alpha0);
+          variances.push(v.alphas[i] * (alpha0 - v.alphas[i]) / (alpha0 * alpha0 * (alpha0 + 1)));
+        }
+        return {
+          rows: [
+            { label: "Density f(x\u2081, \u2026)", value: density }
+          ],
+          mean: means,
+          variance: variances,
+          meanLabel: "Means by component",
+          varianceLabel: "Variances by component",
+          note: "One component on its own, X\u1d62, follows the beta distribution with parameters \u03b1\u1d62 and \u03b1\u2080 \u2212 \u03b1\u1d62."
         };
       }
     },
@@ -754,6 +1250,8 @@
     calculators: calculators,
     calculate: calculate,
     logGamma: logGamma,
+    logBeta: logBeta,
+    zeta: zeta,
     regularizedBeta: regularizedBeta,
     regularizedGammaP: regularizedGammaP,
     normalCdf: normalCdf,
