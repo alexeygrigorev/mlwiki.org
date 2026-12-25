@@ -7,6 +7,13 @@ title: Inverse Matrices
 last_updated: 2026-09-23
 ---
 ## Inverse Matrices
+## Invertible Matrix
+A square matrix $A$ is invertible if there exists $B$ s.t. $A \times B = B \times A = I_n$
+- if $B$ exists, then it's denoted $A^{-1}$
+- $A$ in such case is called *non-singular*
+- otherwise (no $A^{-1}$ exists) $A$ is called *singular*
+- test: Gauss-Jordan on $[A \; | \; I]$ - $A$ is invertible iff it reduces to $I$
+
 A square $n \times n$ [matrix](Matrix) $A$ has inverse (or $A$ is *invertible*) if there exists $B$ s.t. $A \times B = B \times A = I_n$ 
 - If $B$ exists, then it's denoted $A^{-1}$  
 - $A$ in such case is called *non-singular*

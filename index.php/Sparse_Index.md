@@ -8,6 +8,8 @@ title: Sparse Index
 last_updated: 2026-09-23
 ---
 ## Sparse Index
+A sparse index has one (key, pointer) per each block - not one per record. So it uses less space than a [Dense Index](Dense_Index), but requires more time to find a record: not all keys are referenced by this index, pointers point only to the 1st key of the block, and we cannot say from index if a key is present or not - always need to follow a pointer, load the block and check the key there.
+
 A sparse [index](Indexing_%28databases%29) has one (key, pointer) per each block
 - so it uses less space than [Dense Index](Dense_Index)
 - but requires more time to find a record

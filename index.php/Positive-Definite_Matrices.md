@@ -15,6 +15,17 @@ last_updated: 2026-09-23
 | **Tests (symmetric $A$)** | All eigenvalues are positive; all leading principal minors are positive (Sylvester's criterion); $A = L L^T$ for a lower triangular $L$ (Cholesky) |
 | **Factorization** | A symmetric positive-definite matrix has a Cholesky decomposition $A = L L^T$ |
 
+### Definite matrix
+- definite matrix: short name for the sign of $\mathbf{x}^T A \mathbf{x}$
+- positive-definite: $\mathbf{x}^T A \mathbf{x} > 0$ for every non-zero $\mathbf{x}$
+- indefinite: the form takes both signs, e.g. $A_1$ in the example below
+
+### Positive definiteness
+- positive definiteness: for symmetric $A$ - all eigenvalues positive, all leading principal minors positive, $A = L L^T$ exists
+
+### Positive semidefinite
+- positive semidefinite: $\mathbf{x}^T A \mathbf{x} \geqslant 0$ for all $\mathbf{x}$; an eigenvalue can be 0; no inverse
+
 ### Energy-Based Definition
 In [Linear Algebra](Linear_Algebra), a [matrix](Matrix) an $n \times n$ matrix is Positive-definite matrix (PDM) if 
 - $\mathbf v^T A \mathbf v > 0$ for all $\mathbf v \in \mathbb R^n$

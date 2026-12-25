@@ -4,6 +4,7 @@ permalink: /Matrix-Matrix_Multiplication
 tags:
 - linear-algebra
 title: Matrix-Matrix Multiplication
+description: "Matrix-matrix multiplication: multiply an m by n matrix A by an n by p matrix B, entry c_ij = sum_k a_ik b_kj - row by column, column at a time, row at a time, as a sum of outer products, or in blocks."
 last_updated: 2026-09-23
 ---
 ## Matrix-Matrix Multiplication
@@ -16,6 +17,10 @@ last_updated: 2026-09-23
 | **Properties** | Associative: $(AB)C = A(BC)$; distributive: $A(B + C) = AB + AC$; not commutative in general: $AB \ne BA$ |
 
 Suppose we want to multiply $m \times n$ [matrix](Matrix) $A$ on $n \times p$ matrix $B$, we get an $m \times p$ matrix $C$
+
+For each column $\mathbf{b}_j$ of $B$
+- we multiply $A$ with $\mathbf{b}_j$ - this is [Matrix-Vector Multiplication](Matrix-Vector_Multiplication), one column at a time
+- so each $\mathbf{c}_j$ is a combination of columns of $A$
 
 
 ## Linear Transformation

@@ -40,6 +40,11 @@ c \cdot a_{m1} & c \cdot a_{m2} & \cdots & c \cdot  a_{mn}
 \end{bmatrix}$
 
 
+## Rules and Properties
+- defined when columns of $A$ = rows of $B$: $(m \times n)$ by $(n \times p)$ gives $(m \times p)$
+- $c_{ij} = \sum_k a_{ik} b_{kj}$: row $i$ of $A$ dot column $j$ of $B$
+- associative: $(AB)C = A(BC)$; distributive: $A(B + C) = AB + AC$; not commutative in general: $AB \ne BA$
+- identity: $A I = I A = A$
 
 Row by column, step by step. For each row of A we calculate a dot product with each column of B - the stepper does one cell at a time and shows every term with the running sum. Entries and sizes are editable.
 

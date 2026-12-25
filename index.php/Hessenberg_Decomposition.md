@@ -12,6 +12,9 @@ last_updated: 2026-09-23
 ## Hessenberg Decomposition
 Also called "Hessenberg Reduction" or "Hessenberg Transformation"
 
+## Hessenberg Matrix
+Hessenberg matrix: a square matrix that is almost triangular. In upper Hessenberg form all entries below the first subdiagonal are zero; in lower Hessenberg form all entries above the first superdiagonal are zero. The first subdiagonal itself can be non-zero - the rest below it are zeros.
+
 Hassenberg Decomposition is a Matrix Decomposition:
 - let $A$ be a matrix, then 
 - the decomposition $A = U H U^T$ is Hessenberg Decomposition if

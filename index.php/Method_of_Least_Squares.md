@@ -8,6 +8,8 @@ title: Method of Least Squares
 last_updated: 2026-09-23
 ---
 ## Method of Least Squares
+- least squares: choose the parameters that minimize the sum of squared differences between the observed values and the model values
+- the name is the objective: the squares of the differences, added up and made as small as possible
 
 | | |
 | --- | --- |
@@ -38,6 +40,10 @@ So after calculating that we get:
 
 These values minimize the sum of square differences 
 
+## Variants
+- ordinary least squares: the typical case above - all residuals count the same, the solution is obtained via minimizing the squared error
+- weighted least squares: residual $i$ gets weight $w_i$: minimize $\sum w_i (y_i - \hat y_i)^2$
+- total least squares: errors in $x$ as well as in $y$: minimize the squared perpendicular distances to the fitted line
 
 ## See Also
 
