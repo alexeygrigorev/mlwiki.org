@@ -437,7 +437,7 @@ There are many other applications
 - Strang, Gilbert. "The fundamental theorem of linear algebra." (1993). [link](http://www.engineering.iastate.edu/~julied/classes/CE570/Notes/strangpaper.pdf)
 <div class="mlwiki-newsletter">
   <h2>DataTalks.Club Weekly</h2>
-  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <p>This page covers one concept. Our courses and events go deeper into it. Every Monday we send the week's free ML and AI courses, live workshops, new articles and podcast episodes to 155,000+ subscribers. Subscribe here, unsubscribe at any time.</p>
   <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
     <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
     <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
