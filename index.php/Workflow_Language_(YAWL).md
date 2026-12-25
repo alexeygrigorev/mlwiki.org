@@ -275,8 +275,8 @@ When a workflow net is not expressive enough:
 When a workflow net is enough, use it instead: soundness is easier to check.
 
 ## Links
-- http://www.yawlfoundation.org/yawlbook/downloads.html
-- http://yawlfoundation.org/yawldocs/GettingStartedWithYAWL.pdf
+- [YAWL Book — downloads](http://www.yawlfoundation.org/yawlbook/downloads.html)
+- [Getting Started with YAWL](http://yawlfoundation.org/yawldocs/GettingStartedWithYAWL.pdf)
 
 ## See Also
 

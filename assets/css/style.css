@@ -75,6 +75,27 @@ main {
     font-size: 1rem;
     line-height: 1.7;
     max-width: none;
+    overflow-wrap: break-word;
+}
+
+/* Long URLs and unbroken words must wrap, not stretch the page
+   (mobile horizontal-scroll fix, 25 Dec 2026). Bare URLs in Sources
+   lists were the visible case; this covers links and table cells too. */
+a {
+    overflow-wrap: anywhere;
+}
+
+.content td,
+.content th {
+    overflow-wrap: break-word;
+}
+
+/* Form controls sized by their content (preset dropdowns, size=
+   inputs in the interactive components) must not stretch the page. */
+.content input,
+.content select,
+.content textarea {
+    max-width: 100%;
 }
 
 .content h1, .content h2, .content h3, .content h4, .content h5, .content h6 {
@@ -177,6 +198,11 @@ main {
     background-color: white;
     border: 1px solid #e1e4e8;
     font-size: 0.95rem;
+    /* Wide tables scroll inside the content column instead of
+       stretching the page on narrow screens (25 Dec 2026). */
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
 }
 
 .content th, .content td {
@@ -396,6 +422,18 @@ footer a:hover {
 /* Math support */
 .MathJax {
     outline: none;
+}
+
+/* MathJax containers are inline boxes: max-width/overflow do not apply
+   to them, so a wide formula stretched the whole page on mobile.
+   inline-block lets the container cap at the column width and scroll
+   internally instead (25 Dec 2026). Display equations keep
+   display:block via MathJax's own [display="true"] rule. */
+mjx-container {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
 }
 
 /* Images */
@@ -765,6 +803,19 @@ footer a:hover {
     display: flex;
     gap: 0.5rem;
     flex-wrap: wrap;
+}
+
+/* LP visualizer: its JS injects styles scoped to a .mllp class the
+   root never gets, so its own overflow guard never matched. Apply the
+   intended rules under the class that exists (25 Dec 2026). The canvas
+   is draw-only (no click handlers), so CSS scaling is safe. */
+.mlwiki-lp-visualizer {
+    overflow-x: auto;
+}
+
+.mlwiki-lp-visualizer canvas {
+    max-width: 100%;
+    height: auto;
 }
 
 /* Article list styling */
