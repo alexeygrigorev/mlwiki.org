@@ -163,6 +163,31 @@ Remark:
 
 {% include apriori-explorer.html title="Apriori" %}
 
+## Parameters
+there is no training set and no labels here, the data itself is the input. what we choose:
+- minimum support $t$ - itemsets that occur less often are thrown away
+- and for rules, minimum confidence
+- $t$ too low - candidate generation explodes
+- $t$ too high - only the most obvious itemsets survive
+
+
+## Advantages and Limitations
+advantages:
+- downward closure cuts most candidates before we even count them
+- nothing is missed: for a given support, all frequent itemsets are found
+
+limitations:
+- the data is scanned again and again, one pass per itemset size
+- with low support and many items the number of candidates is still huge
+- items have to be discrete - numbers need to be binned first
+
+
+## Applications
+- shops: what is bought together - bread and butter, that sort of thing
+- from such itemsets we get rules for recommendations
+- same trick works on any logs where events come in sets
+
+
 ## See Also
 - [Local Pattern Discovery](Local_Pattern_Discovery)
 - [Frequent Pattern Mining](Frequent_Pattern_Mining)

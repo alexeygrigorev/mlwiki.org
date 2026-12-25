@@ -208,5 +208,22 @@ lm1 = lm(diff ~ log10(bmi))
 
 {% include model-playground.html mode="ridge" title="Linear regression" %}
 
+## Applications
+when to use it:
+- target is a number, not a category
+- relation between $X$ and $Y$ is more or less linear
+- and we want a model we can read and explain
+
+e.g.
+- price of a house from its size
+- sales from money spent on ads
+- how much $Y$ grows when $X$ grows by 1
+
+
+## See Also
+- Multivariate Linear Regression
+- Gradient Descent
+
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

@@ -140,6 +140,38 @@ Pre-retrieval
 
 {% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
 
+## Worked Example
+vocabulary: cat, dog, bird. documents are just term counts:
+- $d_1 = [2, 1, 0]$ - cat twice, dog once
+- $d_2 = [0, 1, 2]$ - dog once, bird twice
+- query $q = [1, 1, 0]$ - cat and dog
+cosine similarity with the query:
+- for $d_1$: $(2 \cdot 1 + 1 \cdot 1) / (\sqrt{5} \cdot \sqrt{2}) = 3 / \sqrt{10} = 0.949$
+- for $d_2$: $(0 \cdot 1 + 1 \cdot 1) / (\sqrt{5} \cdot \sqrt{2}) = 1 / \sqrt{10} = 0.316$
+so $d_1$ is ranked first, $d_2$ second - $d_1$ shares both query terms with the query, $d_2$ only one
+
+
+## Variants and Models
+the retrieval function comes from a retrieval model, and there are several:
+- [Vector Space Model](Vector_Space_Model) - documents and the query are vectors, rank by similarity
+- [Probabilistic Retrieval Model](Probabilistic_Retrieval_Model) - rank by the probability that the document is relevant to the query
+- boolean model - a document either matches the query or not, there is no ranking at all
+more in [Information Retrieval Models](Information_Retrieval_Models)
+
+
+## Applications
+- a search engine is exactly this: query in, ranked pages out
+- libraries, archives - same problem, smaller collection
+- question answering systems usually do retrieval first and only then look for the answer in what was retrieved
+
+
+## See Also
+- Vector Space Model
+- TF-IDF
+- Inverted Index
+- Document Classification
+
+
 ## Sources
 - Information Retrieval (UFRT)
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.

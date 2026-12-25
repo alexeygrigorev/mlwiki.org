@@ -348,6 +348,32 @@ Here it runs on points. Batch = all is the version above, a small batch is mini-
 
 {% include model-playground.html mode="kmeans" title="K-Means" %}
 
+## Worked Example
+points: $(0, 0)$, $(0, 2)$, $(4, 0)$, $(4, 2)$, and $k = 2$
+start with centroids $\mu_1 = (0, 0)$ and $\mu_2 = (4, 2)$
+- squared distances to $\mu_1$: $0, 4, 16, 20$
+- squared distances to $\mu_2$: $20, 16, 4, 0$
+- so $(0, 0)$ and $(0, 2)$ go to cluster 1, $(4, 0)$ and $(4, 2)$ go to cluster 2
+- move centroids to the means: $\mu_1 = (0, 1)$, $\mu_2 = (4, 1)$
+- assign again - nothing changes, converged
+- cost $J = (1 + 1 + 1 + 1) / 4 = 1$
+
+
+## Applications
+Application of Clustering
+- Customer Segmentation
+- Clustering for Classification
+- Collaborative Filtering
+- Visualization
+- Document organization and indexing
+
+
+## See Also
+- Cluster Analysis
+- Agglomerative Clustering
+- Hierarchical Clustering
+
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - [Python for Machine Learning (TUB)](Python_for_Machine_Learning_%28TUB%29)

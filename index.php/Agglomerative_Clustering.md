@@ -113,6 +113,39 @@ Computational complexity:
 
 {% include model-playground.html mode="hier" title="Agglomerative clustering" %}
 
+## Worked Example
+points on a line: $0, 2, 3, 9, 11$, single linkage
+- closest pair is $2$ and $3$ - distance $1$, merge them
+- $0$ is closest to $\{2, 3\}$ - distance to $2$ is $2$, merge
+- $9$ and $11$ - distance $2$, merge
+- now two clusters left, closest pair across them is $3$ and $9$ - distance $6$, merge
+- cut at distance $3$ and we get $\{0, 2, 3\}$ and $\{9, 11\}$
+
+
+## Parameters
+what we have to choose:
+- distance between points - usually euclidean
+- linkage - single, complete, group-average or Ward's method
+- where to cut the dendrogram: by distance, or just say how many clusters we want
+
+there is no training here - the tree is built from the data itself, in one run
+
+
+## Applications
+Application of Clustering
+- Customer Segmentation
+- Clustering for Classification
+- Collaborative Filtering
+- Visualization
+- Document organization and indexing
+
+
+## See Also
+- Hierarchical Clustering
+- Cluster Analysis
+- K-Means
+
+
 ## References
 - Rasmussen, Edie M. "Clustering Algorithms." Information retrieval: data structures & algorithms 1992. [link](http://orion.lcg.ufrj.br/Dr.Dobbs/books/book5/chap16.htm)
 - Voorhees, Ellen M. "Implementing agglomerative hierarchic clustering algorithms for use in document retrieval." 1986. [link](https://ecommons.library.cornell.edu/handle/1813/6605)

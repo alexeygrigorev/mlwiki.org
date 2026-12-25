@@ -144,5 +144,32 @@ Good classifiers for text:
 
 {% include tfidf-explorer.html mode="tfidf" title="TF-IDF Explorer" %}
 
+## Worked Example
+naive bayes:
+- sport: "team wins match", "match team scores"
+- tech: "computer chip fast", "chip software computer"
+sport counts: team 2, match 2, wins 1, scores 1 (6 words)
+tech counts: computer 2, chip 2, fast 1, software 1 (6 words)
+$V = 8$, add-1 smoothing $\Rightarrow$ denominator $14$, priors $1/2$
+test: "team chip match"
+- sport: $3/14$ (team), $1/14$ (chip - not seen in sport, only smoothing), $3/14$ (match). with the prior: $-6.41$ in logs
+- tech: $1/14$, $3/14$, $1/14$, with the prior: $-7.51$
+sport.
+
+
+## Applications
+- spam: a mail goes to spam or to inbox, nothing else is needed from the system
+- news sites sort articles into topics this way
+- reviews - positive, negative
+- a support ticket has to end up with the right team
+
+
+## See Also
+- Document Clustering
+- Information Retrieval
+- TF-IDF
+- Naive Bayes Classifier
+
+
 ## Sources
 - Sebastiani, Fabrizio. "Machine learning in automated text categorization." (2002). [link](http://arxiv.org/pdf/cs/0110053.pdf)

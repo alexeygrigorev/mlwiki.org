@@ -167,6 +167,24 @@ Matlab/Octave implementation:
 
 {% include model-playground.html mode="logistic" title="Logistic regression" %}
 
+## Advantages and Limitations
+advantages:
+- the output is a probability, we can say "70% malignant", not just "malignant"
+- cost function is convex, so gradient descent does not get stuck in local minima
+- coefficients tell which features push towards class 1 and which push away
+
+limitations:
+- boundary is a line (or a hyperplane) - for something curved we have to add polynomial features ourselves
+- outliers in feature values can shift the boundary
+- a class with very few examples is hard to learn
+
+
+## Applications
+- spam or not spam
+- medical data - probability that a tumor is malignant, as in the example above
+- will the user click the ad or not
+
+
 ## See also
 - Linear Regression
 - One-vs-All Classification

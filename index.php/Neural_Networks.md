@@ -351,6 +351,33 @@ We can break the symmetry with random initialization
 
 {% include model-playground.html mode="mlp" title="Neural network on XOR" %}
 
+## Worked Example
+numbers for the picture above. $x_1 = 1$, $x_2 = 0.5$, one hidden unit only
+weights of the hidden unit: $-0.5, 1, 2$
+- $z = -0.5 + 1 + 1 = 1.5$
+- $a = g(1.5) = 0.818$
+weights of the output unit: $0, 2$
+- $z = 1.635$
+- $g(1.635) = 0.837$
+done. and with more units/layers it is the same thing, just more of it
+
+
+## Advantages and Limitations
+advantages:
+- we do not have to invent features by hand - hidden units learn them from data
+- the same machinery works for 2 classes and for many classes, just add output units
+
+limitations:
+- cost is not convex, training can end in a local minimum
+- parameters are many, so data has to be plenty, otherwise it overfits
+- training is slow, and what a hidden unit learned is usually hard to say
+
+
+## Applications
+- the car example above: pixels go in, "car / not car" comes out
+- in general - raw features, lots of them, and their combinations matter in ways we cannot write down manually
+
+
 ## See also
 - Logistic Regression
 

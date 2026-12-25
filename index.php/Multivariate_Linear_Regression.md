@@ -89,6 +89,8 @@ Next, suppose we have the following relationship between data
 <!-- Main: Gradient Descent#Multivariate Linear Regression -->
 ### [Normal Equation](Normal_Equation)
 <!-- Main: Normal Equation --> This is another way of computing coefficients for multivariate regression 
+- It finds the regression coefficients analytically
+- It's *an one-step learning* algorithm (as opposed to [Gradient Descent](Gradient_Descent))
 
 
 ## Linear Regression Assumptions
@@ -98,6 +100,35 @@ Next, suppose we have the following relationship between data
 - http://www.statisticssolutions.com/assumptions-of-linear-regression/
 - http://pareonline.net/getvn.asp?n=2&v=8
 - http://stats.stackexchange.com/questions/16381/what-is-a-complete-list-of-the-usual-assumptions-for-linear-regression
+
+
+## Worked Example
+2 features, 5 points:
+- $(0, 0) \to 1$, $(1, 0) \to 3$, $(0, 1) \to 2$, $(1, 1) \to 5$, $(2, 1) \to 6$
+- model $h(x) = \theta_0 + \theta_1 x_1 + \theta_2 x_2$
+- normal equation gives $\theta_0 = 1$, $\theta_1 = 2$, $\theta_2 = 4/3$
+- point $(0, 1)$: we predict $7/3$, actual is $2$
+- point $(1, 1)$: we predict $13/3$, actual is $5$
+- no plane goes through all 5 points - this one is just the least squares fit
+
+
+## Advantages and Limitations
+advantages:
+- coefficients can be read directly - $\theta_j$ says how $y$ changes when $x_j$ grows by 1 and the rest is fixed
+- there is a closed form solution, the normal equation
+- fitting is fast when data is not too big
+
+limitations:
+- relation has to be linear, otherwise the fit is bad
+- one outlier can pull the whole plane
+- when features are correlated, coefficients become unstable and hard to interpret
+- for gradient descent features need scaling, they are usually on very different scales
+
+
+## Applications
+- the house example from this very page - price, and we have bedrooms, floors, age, size
+- sales, and spendings in different channels
+- ... basically every time $y$ is a number and it depends on many $x$s at once
 
 
 ## See Also

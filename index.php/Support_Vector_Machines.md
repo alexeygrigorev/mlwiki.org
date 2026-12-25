@@ -336,6 +336,12 @@ Logistic Regression and SVM without a kernel are pretty similar and have similar
 
 {% include model-playground.html mode="svm" title="SVM (Pegasos)" %}
 
+## Applications
+- text classification, spam is a classic one - many features, not that many examples
+- image classification when the number of examples is moderate
+- in general binary classification when classes can be separated with a wide margin
+
+
 ## See also
 - Logistic Regression
 - Machine Learning Diagnosis

@@ -139,6 +139,21 @@ Normal Equation:
 
 {% include model-playground.html mode="ridge" title="OLS regression" %}
 
+## Advantages and Limitations
+plus:
+- one step, done. no $\alpha$, no iterations, no "has it converged yet"
+
+minus:
+- $X^T X$ singular happens - duplicate feature, or $n > m$
+- inverse of a big matrix - slow. $n \geqslant 10^4$ and we wait
+- an outlier counts quadratically, not linearly. it drags the fit with it
+
+
+## Applications
+- this is how [Multivariate Linear Regression](Multivariate_Linear_Regression) is usually fitted
+- any overdetermined system $X \mathbf w \approx \mathbf y$ - more equations than unknowns, no exact solution, best fit needed
+
+
 ## See Also
 - Multivariate Linear Regression
 - Gradient Descent

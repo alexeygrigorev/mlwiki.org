@@ -142,6 +142,30 @@ Choosing $\alpha$:
 - And see what is acceptable 
 
 
+## Worked Example
+data as in [OLS Regression](OLS_Regression): $(1, 1)$, $(2, 2)$, $(3, 2)$
+$\theta_0 = \theta_1 = 0$ at the start, $\alpha = 0.1$
+- predictions: $0, 0, 0$
+- errors: $-1, -2, -2$
+- $\theta_0$ derivative: average of errors, $-5/3$
+- $\theta_1$ derivative: $(-1 \cdot 1 - 2 \cdot 2 - 2 \cdot 3)/3 = -11/3$
+- after the update: $\theta_0 = 1/6$, $\theta_1 = 11/30$
+- predictions: $0.53, 0.90, 1.27$
+- target was $1, 2, 2$. not there yet - iterate
+
+
+## Advantages and Limitations
+good:
+- $n$ can be huge, the normal equation would not survive that
+- the update does not care what the model is - same code fits logistic regression, neural networks, whatever
+
+bad:
+- $\alpha$ ... pick it wrong and it either crawls or diverges
+- it never really finishes, it just gets close enough and we stop it
+- cost not convex - local minimum, and we stay there
+- scales of features matter a lot, unscaled features - slow convergence
+
+
 ## Applications
 Apart from Linear Regression, Gradient Descent may also be used for 
 - [Logistic Regression](Logistic_Regression)
@@ -157,6 +181,12 @@ Apart from Linear Regression, Gradient Descent may also be used for
 - click moves the start
 
 {% include model-playground.html mode="descent" title="Gradient descent" %}
+
+## See Also
+- Linear Regression
+- Multivariate Linear Regression
+- Feature Scaling
+
 
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
