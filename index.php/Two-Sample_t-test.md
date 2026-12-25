@@ -108,6 +108,10 @@ t.test(male, female, mu=0, conf.level=0.95, alternative='two.sided')
 ```
 
 
+Calculator. Two samples in, Welch t, df and two-sided p-value out.
+
+{% include stat-test-calculator.html mode="t2" title="Two-Sample t-Test Calculator (Welch)" %}
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

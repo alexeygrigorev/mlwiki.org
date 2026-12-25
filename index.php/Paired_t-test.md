@@ -97,6 +97,10 @@ Then we compare it with $t_{397}$
 And we conclude that the difference between the two methods is not 0
 
 
+Calculator. Two paired samples in, differences, t, df and p-value out.
+
+{% include stat-test-calculator.html mode="paired" title="Paired t-Test Calculator" %}
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

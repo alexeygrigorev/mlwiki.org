@@ -332,6 +332,10 @@ abline(v=F.stat)
 - Good example: http://en.wikipedia.org/wiki/F_test#One-way_ANOVA_example
 
 
+Calculator. Two to four groups in, SSB, SSW, F, df and p-value out.
+
+{% include stat-test-calculator.html mode="anova1" title="One-Way ANOVA Calculator" %}
+
 ## Sources
 - OpenIntro Statistics (book)
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)

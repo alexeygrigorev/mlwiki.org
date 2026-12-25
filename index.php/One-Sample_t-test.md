@@ -72,6 +72,10 @@ pt(t, df=n-1, lower.tail=F) // 5.84E-24
 ```
 
 
+You put in the sample and μ0. You get the mean, s, t, df and the two-sided p-value back.
+
+{% include stat-test-calculator.html mode="t1" title="One-Sample t-Test Calculator" %}
+
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

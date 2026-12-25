@@ -1,0 +1,70 @@
+<section class="stat-test-calculator" data-stat-test-calculator data-config='{"mode":"{{ include.mode }}", "defaults": {% if include.defaults %}{{ include.defaults }}{% else %}{}{% endif %} }'>
+  <h2>{{ include.title | default: "Calculator" }}</h2>
+  <p>You put in the data. You get the test statistic, the degrees of freedom and the p-value back.</p>
+  <form class="stat-test-form" novalidate>
+    <div class="stat-test-fields"></div>
+    <button type="submit" class="stat-test-button">Calculate</button>
+    <p class="stat-test-error" role="alert"></p>
+    <div class="stat-test-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <div class="stat-test-fallback">
+      {% case include.mode %}
+      {% when "t1" %}
+      <ul>
+        <li>$t = \dfrac{\bar{x} - \mu_0}{s / \sqrt{n}}$, where $\bar{x}$ is the sample mean and $s$ the sample standard deviation</li>
+        <li>$\text{df} = n - 1$</li>
+        <li>$p = P(|t_{\text{df}}| \geqslant |t|)$, two-sided</li>
+      </ul>
+      {% when "t2" %}
+      <ul>
+        <li>$t = \dfrac{\bar{x}_1 - \bar{x}_2}{\sqrt{s_1^2 / n_1 + s_2^2 / n_2}}$ (Welch, no equal-variance assumption)</li>
+        <li>$\text{df} = \dfrac{(s_1^2 / n_1 + s_2^2 / n_2)^2}{\dfrac{(s_1^2 / n_1)^2}{n_1 - 1} + \dfrac{(s_2^2 / n_2)^2}{n_2 - 1}}$ (Welch–Satterthwaite)</li>
+        <li>$p = P(|t_{\text{df}}| \geqslant |t|)$, two-sided</li>
+      </ul>
+      {% when "paired" %}
+      <ul>
+        <li>Differences $d_i = x_i - y_i$ for each pair</li>
+        <li>$t = \dfrac{\bar{d}}{s_d / \sqrt{n}}$, where $\bar{d}$ and $s_d$ are the mean and the standard deviation of the differences</li>
+        <li>$\text{df} = n - 1$, $p = P(|t_{\text{df}}| \geqslant |t|)$, two-sided</li>
+      </ul>
+      {% when "chi2ind" %}
+      <ul>
+        <li>Expected count $E_{ij} = \dfrac{(\text{row } i \text{ total}) \cdot (\text{column } j \text{ total})}{\text{total}}$</li>
+        <li>$\chi^2 = \sum_{i, j} \dfrac{(O_{ij} - E_{ij})^2}{E_{ij}}$</li>
+        <li>$\text{df} = (r - 1)(c - 1)$, $p = P(\chi^2_{\text{df}} \geqslant \chi^2)$</li>
+      </ul>
+      {% when "chi2gof" %}
+      <ul>
+        <li>Expected count $E_i = n p_i$, with $n$ the total of the observed counts</li>
+        <li>$\chi^2 = \sum_i \dfrac{(O_i - E_i)^2}{E_i}$</li>
+        <li>$\text{df} = k - 1$ for $k$ categories, $p = P(\chi^2_{\text{df}} \geqslant \chi^2)$</li>
+      </ul>
+      {% when "anova1" %}
+      <ul>
+        <li>$\text{SSB} = \sum_g n_g (\bar{x}_g - \bar{x})^2$, $\text{SSW} = \sum_g \sum_i (x_{gi} - \bar{x}_g)^2$</li>
+        <li>$F = \dfrac{\text{SSB} / (k - 1)}{\text{SSW} / (N - k)}$ for $k$ groups and $N$ observations in total</li>
+        <li>$\text{df} = (k - 1, N - k)$, $p = P(F_{\text{df}} \geqslant F)$</li>
+      </ul>
+      {% else %}
+      <ul>
+        <li>$t = \dfrac{\bar{x} - \mu_0}{s / \sqrt{n}}$, $\text{df} = n - 1$</li>
+        <li>$\chi^2 = \sum_i \dfrac{(O_i - E_i)^2}{E_i}$</li>
+        <li>$F = \dfrac{\text{SSB} / (k - 1)}{\text{SSW} / (N - k)}$</li>
+      </ul>
+      {% endcase %}
+    </div>
+  </noscript>
+  <style>
+    .stat-test-calculator { margin: 1.5em 0; }
+    .stat-test-fields { display: flex; flex-direction: column; gap: 0.6em; max-width: 34em; }
+    .stat-test-field { display: flex; flex-direction: column; gap: 0.2em; }
+    .stat-test-field input, .stat-test-field textarea { padding: 0.35em 0.5em; font: inherit; }
+    .stat-test-button { margin-top: 0.8em; padding: 0.4em 1.2em; font: inherit; cursor: pointer; }
+    .stat-test-error { color: #b00020; min-height: 1em; }
+    .stat-test-results { display: grid; grid-template-columns: auto 1fr; gap: 0.2em 1em; margin-top: 1em; }
+    .stat-test-results dt { font-weight: bold; }
+    .stat-test-results dd { margin: 0; }
+  </style>
+</section>
+<script src="{{ '/assets/js/stat-test-calculator.js' | relative_url }}" defer></script>

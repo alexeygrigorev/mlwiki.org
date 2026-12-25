@@ -219,6 +219,10 @@ c(x2=x2, theoretic=qchisq(0.95, df=k - 1))
 ## Links
 - http://en.wikipedia.org/wiki/Goodness_of_fit#Pearson.27s_chi-squared_test
 
+You put in the observed counts and the expected probabilities. You get χ², df and the p-value back.
+
+{% include stat-test-calculator.html mode="chi2gof" title="Chi-Squared Goodness of Fit Calculator" %}
+
 ## Sources
 - OpenIntro Statistics (book)
 - https://onlinecourses.science.psu.edu/stat504/node/61

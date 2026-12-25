@@ -245,6 +245,10 @@ c('p-value'=test$p.value, test$statistic)
 ## Links
 - http://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test#Test_of_independence
 
+You put in the table, one row per line. You get the expected counts, χ², df and the p-value back.
+
+{% include stat-test-calculator.html mode="chi2ind" title="Chi-Squared Test of Independence Calculator" %}
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
