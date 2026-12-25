@@ -724,6 +724,9 @@
     }
 
     if (typeSelect) {
+      if (config.defaultType && calculators[config.defaultType]) {
+        typeSelect.value = config.defaultType;
+      }
       currentType = typeSelect.value;
       typeSelect.addEventListener("change", function () {
         currentType = typeSelect.value;

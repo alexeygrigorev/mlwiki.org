@@ -537,6 +537,96 @@ footer a:hover {
     color: #0366d6 !important;
 }
 
+/* Distribution calculators */
+.distribution-calculator {
+    background-color: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+}
+
+.distribution-calculator h2 {
+    margin-top: 0 !important;
+}
+
+.dist-calc-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    margin: 0.75rem 0;
+}
+
+.dist-calc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+    color: #24292e;
+}
+
+.dist-calc-field input,
+.dist-calc-field select {
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #d1d5da;
+    border-radius: 4px;
+    background-color: #fff;
+    width: 100%;
+}
+
+.dist-calc-type-field {
+    max-width: 320px;
+    margin-top: 0.5rem;
+}
+
+.dist-calc-button {
+    font: inherit;
+    padding: 0.45rem 1.1rem;
+    border: 1px solid #0366d6;
+    border-radius: 6px;
+    background-color: #0366d6;
+    color: #fff;
+    cursor: pointer;
+}
+
+.dist-calc-button:hover {
+    background-color: #0256b9;
+}
+
+.dist-calc-error {
+    color: #b31d28;
+    margin-top: 0.5rem;
+}
+
+.dist-calc-results {
+    display: grid;
+    grid-template-columns: minmax(140px, auto) 1fr;
+    gap: 0.25rem 1rem;
+    margin-top: 0.75rem;
+}
+
+.dist-calc-results dt {
+    font-weight: 600;
+    color: #24292e;
+}
+
+.dist-calc-results dd {
+    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-size: 0.92rem;
+}
+
+.dist-calc-note {
+    margin-top: 0.5rem;
+    color: #555;
+    font-size: 0.92rem;
+}
+
+.dist-calc-fallback ul {
+    margin-bottom: 0;
+}
+
 /* Article list styling */
 .article-list {
     list-style: none;

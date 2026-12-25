@@ -1,0 +1,140 @@
+<section class="distribution-calculator" data-distribution-calculator data-config='{"type":"{{ include.type }}"{% if include.default_type %}, "defaultType": "{{ include.default_type }}"{% endif %}, "defaults": {{ include.defaults | default: "{}" }} }'>
+  <h2>{{ include.title | default: "Calculator" }}</h2>
+  <p>You put in the parameters and x. You get the probability at x, the cumulative probability, the mean and the variance back.</p>
+  {% if include.type == "selector" %}
+  <label class="dist-calc-field dist-calc-type-field">
+    <span>Distribution</span>
+    <select class="dist-calc-type">
+      <option value="bernoulli">Bernoulli</option>
+      <option value="binomial">Binomial</option>
+      <option value="geometric">Geometric (trials until first success)</option>
+      <option value="hypergeometric">Hypergeometric</option>
+      <option value="negativeBinomial">Negative binomial (trials until r successes)</option>
+      <option value="exponential">Exponential</option>
+      <option value="normal">Normal</option>
+      <option value="poisson">Poisson</option>
+      <option value="uniform">Uniform (continuous)</option>
+      <option value="studentT">Student t</option>
+      <option value="chiSquare">Chi-squared</option>
+      <option value="multinomial">Multinomial</option>
+    </select>
+  </label>
+  {% endif %}
+  <form class="dist-calc-form" novalidate>
+    <div class="dist-calc-fields"></div>
+    <button type="submit" class="dist-calc-button">Calculate</button>
+    <p class="dist-calc-error" role="alert"></p>
+    <div class="dist-calc-output" aria-live="polite"></div>
+  </form>
+  <noscript>
+    <div class="dist-calc-fallback">
+      {% case include.type %}
+      {% when "bernoulli" %}
+      <ul>
+        <li>$P(X = 1) = p$, $P(X = 0) = 1 - p$</li>
+        <li>$F(0) = 1 - p$, $F(1) = 1$</li>
+        <li>$E[X] = p$, $\text{Var}(X) = p(1 - p)$</li>
+      </ul>
+      {% when "binomial" %}
+      <ul>
+        <li>$P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}$</li>
+        <li>$F(k) = \sum_{i = 0}^{k} \binom{n}{i} p^i (1 - p)^{n - i}$</li>
+        <li>$E[X] = np$, $\text{Var}(X) = np(1 - p)$</li>
+      </ul>
+      {% when "geometric" %}
+      <ul>
+        <li>$P(X = k) = (1 - p)^{k - 1} p$ for $k = 1, 2, \dots$</li>
+        <li>$F(k) = 1 - (1 - p)^k$</li>
+        <li>$E[X] = \dfrac{1}{p}$, $\text{Var}(X) = \dfrac{1 - p}{p^2}$</li>
+      </ul>
+      {% when "hypergeometric" %}
+      <ul>
+        <li>$P(X = x) = \dfrac{\binom{K}{x} \binom{N - K}{n - x}}{\binom{N}{n}}$</li>
+        <li>$F(x) = \sum_{k \leqslant x} P(X = k)$</li>
+        <li>$E[X] = n \dfrac{K}{N}$, $\text{Var}(X) = n \dfrac{K}{N} \left(1 - \dfrac{K}{N}\right) \dfrac{N - n}{N - 1}$</li>
+      </ul>
+      {% when "negativeBinomial" %}
+      <ul>
+        <li>$P(X = x) = \binom{x - 1}{r - 1} p^r (1 - p)^{x - r}$ for $x = r, r + 1, \dots$</li>
+        <li>$F(x) = \sum_{k = r}^{x} P(X = k)$</li>
+        <li>$E[X] = \dfrac{r}{p}$, $\text{Var}(X) = \dfrac{r(1 - p)}{p^2}$</li>
+      </ul>
+      {% when "exponential" %}
+      <ul>
+        <li>$f(x) = \lambda e^{-\lambda x}$ for $x \geqslant 0$</li>
+        <li>$F(x) = 1 - e^{-\lambda x}$</li>
+        <li>$E[X] = \dfrac{1}{\lambda}$, $\text{Var}(X) = \dfrac{1}{\lambda^2}$</li>
+      </ul>
+      {% when "normal" %}
+      <ul>
+        <li>$f(x) = \dfrac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x - \mu)^2}{2\sigma^2}}$</li>
+        <li>$E[X] = \mu$, $\text{Var}(X) = \sigma^2$</li>
+      </ul>
+      {% when "poisson" %}
+      <ul>
+        <li>$P(X = k) = e^{-\lambda} \dfrac{\lambda^k}{k!}$</li>
+        <li>$E[X] = \lambda$, $\text{Var}(X) = \lambda$</li>
+      </ul>
+      {% when "uniform" %}
+      <ul>
+        <li>$f(x) = \dfrac{1}{b - a}$ for $a \leqslant x \leqslant b$</li>
+        <li>$F(x) = \dfrac{x - a}{b - a}$</li>
+        <li>$E[X] = \dfrac{a + b}{2}$, $\text{Var}(X) = \dfrac{(b - a)^2}{12}$</li>
+      </ul>
+      {% when "studentT" %}
+      <ul>
+        <li>$f(x) = \dfrac{\Gamma\left(\frac{\text{df} + 1}{2}\right)}{\sqrt{\text{df}\pi}\ \Gamma\left(\frac{\text{df}}{2}\right)} \left(1 + \dfrac{x^2}{\text{df}}\right)^{-\frac{\text{df} + 1}{2}}$</li>
+        <li>$E[X] = 0$ for $\text{df} > 1$, $\text{Var}(X) = \dfrac{\text{df}}{\text{df} - 2}$ for $\text{df} > 2$</li>
+      </ul>
+      {% when "chiSquare" %}
+      <ul>
+        <li>$f(x) = \dfrac{x^{\text{df}/2 - 1} e^{-x/2}}{2^{\text{df}/2} \Gamma(\text{df}/2)}$ for $x > 0$</li>
+        <li>$F(x) = \dfrac{\gamma(\text{df}/2, x/2)}{\Gamma(\text{df}/2)}$</li>
+        <li>$E[X] = \text{df}$, $\text{Var}(X) = 2\ \text{df}$</li>
+      </ul>
+      {% when "multinomial" %}
+      <ul>
+        <li>$P(X_1 = x_1, \dots, X_k = x_k) = \dfrac{n!}{x_1! \cdots x_k!} p_1^{x_1} \cdots p_k^{x_k}$</li>
+        <li>$E[X_i] = n p_i$, $\text{Var}(X_i) = n p_i (1 - p_i)$</li>
+        <li>Each single count is binomial: $X_i$ follows the binomial distribution with parameters $n$ and $p_i$.</li>
+      </ul>
+      {% when "genericDiscrete" %}
+      <ul>
+        <li>$P(X = x) = p_x$</li>
+        <li>$F(x) = \sum_{x_i \leqslant x} p_i$</li>
+        <li>$E[X] = \sum_i x_i p_i$, $\text{Var}(X) = \sum_i x_i^2 p_i - E[X]^2$</li>
+      </ul>
+      {% when "joint" %}
+      <ul>
+        <li>$P(X = x, Y = y) = p_{xy}$</li>
+        <li>$F(x, y) = \sum_{i \leqslant x} \sum_{j \leqslant y} p_{ij}$</li>
+        <li>$P(X = x) = \sum_y p_{xy}$, $P(Y = y) = \sum_x p_{xy}$</li>
+      </ul>
+      {% when "conditional" %}
+      <ul>
+        <li>$P(X = x \mid Y = y) = \dfrac{P(X = x, Y = y)}{P(Y = y)}$</li>
+        <li>$F_{X \mid Y}(x \mid y) = \sum_{i \leqslant x} P(X = i \mid Y = y)$</li>
+      </ul>
+      {% when "marginal" %}
+      <ul>
+        <li>$P(X = x) = \sum_y P(X = x, Y = y)$</li>
+        <li>$P(Y = y) = \sum_x P(X = x, Y = y)$</li>
+        <li>$F_X(x) = P(X \leqslant x)$</li>
+      </ul>
+      {% when "sampleMean" %}
+      <ul>
+        <li>$\bar{X} \sim N\left(\mu, \dfrac{\sigma^2}{n}\right)$</li>
+        <li>$\text{SE}(\bar{X}) = \dfrac{\sigma}{\sqrt{n}}$</li>
+        <li>$E[\bar{X}] = \mu$, $\text{Var}(\bar{X}) = \dfrac{\sigma^2}{n}$</li>
+      </ul>
+      {% else %}
+      <ul>
+        <li>Binomial: $P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}$, $E[X] = np$, $\text{Var}(X) = np(1 - p)$</li>
+        <li>Normal: $f(x) = \dfrac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x - \mu)^2}{2\sigma^2}}$, $E[X] = \mu$, $\text{Var}(X) = \sigma^2$</li>
+        <li>Poisson: $P(X = k) = e^{-\lambda} \dfrac{\lambda^k}{k!}$, $E[X] = \lambda$, $\text{Var}(X) = \lambda$</li>
+      </ul>
+      {% endcase %}
+    </div>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/distribution-calculator.js' | relative_url }}" defer></script>
