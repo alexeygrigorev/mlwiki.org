@@ -1,4 +1,4 @@
-<section class="distribution-calculator" data-distribution-calculator data-config='{"type":"{{ include.type }}"{% if include.default_type %}, "defaultType": "{{ include.default_type }}"{% endif %}, "defaults": {{ include.defaults | default: "{}" }} }'>
+<section class="distribution-calculator" data-distribution-calculator data-config='{"type":"{{ include.type }}"{% if include.default_type %}, "defaultType": "{{ include.default_type }}"{% endif %}, "defaults": {% if include.defaults %}{{ include.defaults }}{% else %}{}{% endif %} }'>
   <h2>{{ include.title | default: "Calculator" }}</h2>
   <p>You put in the parameters and x. You get the probability at x, the cumulative probability, the mean and the variance back.</p>
   {% if include.type == "selector" %}
