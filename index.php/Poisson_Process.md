@@ -41,29 +41,11 @@ If $\lambda$ is known, then the probability of $k$ events in a simple stream is 
 $P_t(k) = (\lambda t)^k \frac{e^{-\lambda t}}{k!}$
 This formula satisfies all three properties.
 
-## Example
-During one minute, on average 2 calls arrive at a telephone exchange. Find the probability that over 5 minutes:
-1. exactly 2 calls arrive
-1. fewer than 2 calls arrive
-1. at least 2 calls arrive
-
-
-
-- Since the event stream is simple, $\lambda = 2, t = 5, k = 2$
-- $P_t(k) = (\lambda t)^k \frac{e^{-\lambda t}}{k!}$
-- 1. exactly 2 calls arrive in 5 minutes
-  $P_5(2) = 10^2 \frac{e^{-10}}{2!} \approx 0.00225$
-- 2. fewer than 2 calls arrive
-  - by the addition theorem,
-  $P_5(k < 2) = P_5(0) + P_5(1) = e^{-10} + \frac{10 e^{-10}}{1!} \approx 0.000495$
-- 3. at least 2 events occur
-  - the complementary event is "fewer than 2 events occurred"
-  $P_5(k \geqslant 2) = 1 - P_5(k < 2) \approx 0.999505$
-
+The number of events in an interval of length $t$ follows the [Poisson Distribution](Poisson_Distribution) with parameter $\lambda t$, and a worked example with numbers is on that page.
 
 ## See also
 - Poisson Limit Theorem
-- Poisson Distribution
+- [Poisson Distribution](Poisson_Distribution)
 
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vysshaya Shkola, 2003.

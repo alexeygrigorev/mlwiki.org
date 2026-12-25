@@ -38,7 +38,7 @@ A factory shipped 5000 items. The probability that an item gets damaged is 0.000
 ## See also
 - Bernoulli Formula
 - [Poisson Process](Poisson_Process)
-- Poisson Distribution
+- [Poisson Distribution](Poisson_Distribution)
 
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical [Statistics](Statistics) -- 9th edition. Moscow: Vysshaya Shkola, 2003.

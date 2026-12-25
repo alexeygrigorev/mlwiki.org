@@ -32,6 +32,7 @@ Customers arrive at a shop at a rate of $\lambda = 0.5$ per minute. The expected
 ## Relations
 - the [Geometric Distribution](Geometric_Distribution) is its discrete analogue: it counts the trials until the first event, the exponential distribution measures the time until it
 - it is the distribution of the waiting time between events of a [Poisson Process](Poisson_Process)
+- the count of events of a Poisson process in an interval of length $t$ follows the [Poisson Distribution](Poisson_Distribution) with parameter $\lambda t$
 - the sum of independent exponential variables with the same rate $\lambda$ follows the Erlang distribution (a special case of the gamma distribution), and the exponential distribution itself is its case with one term
 <div class="mlwiki-newsletter">
   <h2>DataTalks.Club Weekly</h2>
