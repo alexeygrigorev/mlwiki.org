@@ -40,6 +40,30 @@ Like a histogram, but smoothed
 ## Types
 There are many distributions:
 - Uniform Distribution - equally spread without any mode
+Named distributions with their own pages:
+- [Poisson Distribution](Poisson_Distribution)
+- [Uniform Distribution](Uniform_Distribution)
+- [Gamma Distribution](Gamma_Distribution)
+- [Log-Normal Distribution](Log-Normal_Distribution)
+- [Beta Distribution](Beta_Distribution)
+- [Weibull Distribution](Weibull_Distribution)
+- [Pareto Distribution](Pareto_Distribution)
+- [Multivariate Normal Distribution](Multivariate_Normal_Distribution)
+- [Dirichlet Distribution](Dirichlet_Distribution)
+- [F Distribution](F_Distribution)
+- [Cauchy Distribution](Cauchy_Distribution)
+- [Laplace Distribution](Laplace_Distribution)
+- [Gumbel Distribution](Gumbel_Distribution)
+- [Rayleigh Distribution](Rayleigh_Distribution)
+- [Triangular Distribution](Triangular_Distribution)
+- [Logistic Distribution](Logistic_Distribution)
+- [Zipf Distribution](Zipf_Distribution)
+- [Erlang Distribution](Erlang_Distribution)
+- [Inverse Gaussian Distribution](Inverse_Gaussian_Distribution)
+- [Categorical Distribution](Categorical_Distribution)
+- [Wishart Distribution](Wishart_Distribution)
+- [Beta-Binomial Distribution](Beta-Binomial_Distribution)
+- [Benford's Law](Benford_Law)
 - symmetric
   - the mean, median, and mode are all approximately the same.
   - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/dist-symmetric.png" alt="Image">
