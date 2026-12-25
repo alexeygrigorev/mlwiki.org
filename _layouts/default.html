@@ -6,13 +6,26 @@
 <html lang="en">
 <head>
 {% if site.google_analytics %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  // Analytics cookies stay off until the visitor allows them (see /privacy).
+  // A stored choice, if there is one, is restored before the config runs.
+  var mlwikiConsent = null;
+  try {
+    var consentMatch = document.cookie.match(/(?:^|; )mlwiki_analytics_consent=([^;]*)/);
+    if (consentMatch) mlwikiConsent = decodeURIComponent(consentMatch[1]);
+  } catch (err) {}
+  gtag('consent', 'default', {
+    'analytics_storage': mlwikiConsent === 'allow' ? 'granted' : 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied'
+  });
   gtag('js', new Date());
   gtag('config', '{{ site.google_analytics }}');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
 {% endif %}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -140,6 +153,11 @@
         <footer>
             <p>&copy; 2025 {{ site.title }}</p>
             <p><a href="{{ site.github_repository }}" target="_blank">View on GitHub</a></p>
+            <p>
+                <a href="{{ '/impressum' | relative_url }}">Impressum</a> &middot;
+                <a href="{{ '/privacy' | relative_url }}">Privacy Policy</a> &middot;
+                <button type="button" class="consent-prefs-button" id="analyticsPreferences">Analytics preferences</button>
+            </p>
         </footer>
     </div>
 
@@ -164,6 +182,48 @@
       }
     } catch (err) {}
   });
+</script>
+<div class="consent-banner" id="consentBanner" hidden>
+    <p class="consent-text">
+        ML Wiki uses Google Analytics to count visits. Analytics cookies
+        stay off unless you allow them. See the
+        <a href="{{ '/privacy' | relative_url }}">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+        <button type="button" class="consent-button consent-allow" id="consentAllow">Allow</button>
+        <button type="button" class="consent-button consent-reject" id="consentReject">Reject</button>
+    </div>
+</div>
+<script>
+  (function () {
+    var banner = document.getElementById('consentBanner');
+    if (!banner) return;
+    function getChoice() {
+      var m = document.cookie.match(/(?:^|; )mlwiki_analytics_consent=([^;]*)/);
+      return m ? decodeURIComponent(m[1]) : null;
+    }
+    function setChoice(value) {
+      var expires = new Date(Date.now() + 180 * 24 * 60 * 60 * 1000).toUTCString();
+      document.cookie = 'mlwiki_analytics_consent=' + encodeURIComponent(value) +
+        '; expires=' + expires + '; path=/; SameSite=Lax';
+    }
+    function choose(value) {
+      setChoice(value);
+      gtag('consent', 'update', {
+        'analytics_storage': value === 'allow' ? 'granted' : 'denied'
+      });
+      banner.hidden = true;
+    }
+    document.getElementById('consentAllow').addEventListener('click', function () { choose('allow'); });
+    document.getElementById('consentReject').addEventListener('click', function () { choose('deny'); });
+    var prefs = document.getElementById('analyticsPreferences');
+    if (prefs) {
+      prefs.addEventListener('click', function () { banner.hidden = false; });
+    }
+    if (getChoice() === null) {
+      banner.hidden = false;
+    }
+  })();
 </script>
 {% endif %}
 </body>
