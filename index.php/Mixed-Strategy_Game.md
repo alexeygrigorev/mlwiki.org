@@ -49,6 +49,18 @@ utility when P1 plays A = P1 plays B
   - $q+0(1-q) = 0q+2(1-q)$; $q = 2/3$
   - Thus, the mixed strategies $(2/3, 1/3)$ and $(1/3, 2/3)$ are NE
 
+Check this computation: change the payoffs and the mixed equilibrium is recomputed:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Battle of the Sexes","rowPlayer":"Husband","colPlayer":"Wife","rowStrategies":["B","F"],"colStrategies":["B","F"],"cells":[[2,1],[0,0],[0,0],[1,2]]}'>
+<table>
+<tr><th></th><th>B</th><th>F</th></tr>
+<tr><th>B</th><td>(2, 1)</td><td>(0, 0)</td></tr>
+<tr><th>F</th><td>(0, 0)</td><td>(1, 2)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
+
 ### Interpreting
 - What does it mean to play a mixed strategy?
 - Randomize to confuse your opponent

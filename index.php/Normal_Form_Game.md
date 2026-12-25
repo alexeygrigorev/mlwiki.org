@@ -51,6 +51,18 @@ Another example
 - At the end the profile $(C, B)$ will be chosen
 
 
+Consider this 2-player game, with two players $p_1$ and $p_2$ — change the payoffs to see how the best responses and the equilibrium move:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"A 2-player normal form game","rowPlayer":"Player 1","colPlayer":"Player 2","rowStrategies":["a","b"],"colStrategies":["x","y"],"cells":[[2,2],[0,3],[3,0],[1,1]]}'>
+<table>
+<tr><th></th><th>x</th><th>y</th></tr>
+<tr><th>a</th><td>(2, 2)</td><td>(0, 3)</td></tr>
+<tr><th>b</th><td>(3, 0)</td><td>(1, 1)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
+
 ## Types
 There are several types of normal form games:
 - [Pure Competition Game](Pure_Competition_Game)s

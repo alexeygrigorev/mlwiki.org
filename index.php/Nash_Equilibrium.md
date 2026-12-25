@@ -46,6 +46,18 @@ This needs to hold for all the players
 ### [Prisoner's Dilemma](Prisoner's_Dilemma)
 
 |    |  $C$  |  $D$  |   $C$   |  (-1, -1)  |  (0, -4) ||   $D$   |  (-4, 0)  |  (-3, -3) |
+The same game with the payoffs from the [Prisoner's Dilemma](Prisoner's_Dilemma) article — years in prison as negative numbers. Change a payoff and the equilibrium is recomputed:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Prisoner\u2019s Dilemma","rowPlayer":"Prisoner 1","colPlayer":"Prisoner 2","rowStrategies":["Silent","Confess"],"colStrategies":["Silent","Confess"],"cells":[[-1,-1],[-10,0],[0,-10],[-5,-5]]}'>
+<table>
+<tr><th></th><th>Silent</th><th>Confess</th></tr>
+<tr><th>Silent</th><td>(-1, -1)</td><td>(-10, 0)</td></tr>
+<tr><th>Confess</th><td>(0, -10)</td><td>(-5, -5)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
+
 Both prisoners choose $D$: 
 - the $(D, D)$ is the Nash Equilibrium
 - it is stable: nobody wants to deviate 

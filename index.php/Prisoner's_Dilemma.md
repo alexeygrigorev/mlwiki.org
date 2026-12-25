@@ -20,6 +20,18 @@ The set up:
 This can be depicted by a [matrix](Matrix): 
 
 |    |  $N$  |  $C$  |   $N$   |  (-1, -1)  |  (-10, 0) ||   $C$   |  (0, -10)  |  (-5, -5) |
+
+Change the payoffs in this matrix and see how the solution changes:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Prisoner\u2019s Dilemma","rowPlayer":"Prisoner 1","colPlayer":"Prisoner 2","rowStrategies":["N","C"],"colStrategies":["N","C"],"cells":[[-1,-1],[-10,0],[0,-10],[-5,-5]]}'>
+<table>
+<tr><th></th><th>N</th><th>C</th></tr>
+<tr><th>N</th><td>(-1, -1)</td><td>(-10, 0)</td></tr>
+<tr><th>C</th><td>(0, -10)</td><td>(-5, -5)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
 The best strategy - the [Nash Equilibria](Nash_Equilibrium) is:
 - for $p_2$: $C$ is always better: (0 > -5)
 - for $p_1$: the same 

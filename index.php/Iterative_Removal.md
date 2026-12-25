@@ -115,6 +115,18 @@ Remove strategies iteratively:
 So we end with the following matrix: 
 
 |    |  $C_1$  |  $C_3$  |   $R_2$   |  (3, 3)  |  (0, 1) ||   $R_3$   |  (2, 5)  |  (1, 8) |
+
+The reduced game, as an explorer — change the payoffs and the equilibria are recomputed:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Example 2, reduced game","rowPlayer":"Player 1","colPlayer":"Player 2","rowStrategies":["R2","R3"],"colStrategies":["C1","C3"],"cells":[[3,3],[0,1],[2,5],[1,8]]}'>
+<table>
+<tr><th></th><th>C1</th><th>C3</th></tr>
+<tr><th>R2</th><td>(3, 3)</td><td>(0, 1)</td></tr>
+<tr><th>R3</th><td>(2, 5)</td><td>(1, 8)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
 Now apply the Nash Equilibrium rule
 - $(R_3, C_1)$ - not an equilibrium, both players want to deviate 
 - same for $(R_2, C_3)$

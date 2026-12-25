@@ -30,6 +30,18 @@ Payoff [matrix](Matrix):
 
 |    |  Head  |  Tail  |   Head   |  (1, -1)  |  (-1, 1)  ||   Tail   |  (-1, 1)  |  (1, -1) |
 
+Change the payoffs and check that there is still no pure-strategy equilibrium:
+
+<div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Matching Pennies","rowPlayer":"Player 1","colPlayer":"Player 2","rowStrategies":["Head","Tail"],"colStrategies":["Head","Tail"],"cells":[[1,-1],[-1,1],[-1,1],[1,-1]]}'>
+<table>
+<tr><th></th><th>Head</th><th>Tail</th></tr>
+<tr><th>Head</th><td>(1, -1)</td><td>(-1, 1)</td></tr>
+<tr><th>Tail</th><td>(-1, 1)</td><td>(1, -1)</td></tr>
+</table>
+<p>Enable JavaScript to change the payoffs and compute the best responses, dominated strategies and Nash equilibria.</p>
+</div>
+<script src="/assets/js/payoff-matrix-explorer.js" defer></script>
+
 In this game there's no [Nash Equilibrium](Nash_Equilibrium):
 - if $p_2$ knows that $p_1$ plays $H$ he will play $H$
 - then if $p_1$ knows that $p_2$ plays $H$, he will play $T$
