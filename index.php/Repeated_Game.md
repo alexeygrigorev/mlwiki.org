@@ -12,7 +12,7 @@ title: Repeated Game
 - the sequence of utility is infinite
 - how to write it?
   - average reward
-    - $\lim_{k \rightarrow \inf} \sum_{j-1}^{k} \fraq{r_j}{k}$
+    - $\lim_{k \rightarrow \inf} \sum_{j-1}^{k} \frac{r_j}{k}$
   - discounted utility
     - players care about future less than about present
     - $\beta$ - discount factor ($0 < \beta < 1$)
@@ -119,7 +119,7 @@ title: Repeated Game
   - Histories of length t
   - $H^t = \{ h^t : h^t = (a^1, ..., a^t) \in A^t \}$
   - (what everybody did on t period of time)
-  - all histories: $H = \bigunion_t H^t$
+  - all histories: $H = \bigcup_t H^t$
   - Prisoner's Dilemma
     - $A_i = \{C, D\}$
     - History: (C, C) (C, D) (D, D)

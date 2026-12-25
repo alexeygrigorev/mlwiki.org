@@ -112,7 +112,7 @@ Example:
 - <img src="/assets/images/habrastorage/96f2c3858129488290280b709be08893.png" alt="Image">
 
 How can we use this fact? 
-- we want to go from $W_64$ to a matrix $\left[ \begin{array}{c| c} |W_{32} & 0 \\
+- we want to go from $W_64$ to a matrix $\left[ \begin{array}{c| c}W_{32} & 0 \\
 \hline
 0 & W_{32} \\
 \end{array} \right]$ 

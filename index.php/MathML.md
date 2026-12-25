@@ -41,7 +41,7 @@ Let us consider an example. A mathematical expression $(a + b)^2$ can be represe
         <mi>a</mi>
         <mo>+</mo>
         <mi>b</mi>
-      <mrow>
+      </mrow>
       <mo>)</mo>
     </mrow>
     <mn>2</mn>
@@ -62,7 +62,7 @@ It has the tree structure and recursive. If we take another mathematical express
           <mi>a</mi>
           <mo>+</mo>
           <mi>b</mi>
-        <mrow>
+        </mrow>
         <mo>)</mo>
       </mrow>
       <mn>2</mn>

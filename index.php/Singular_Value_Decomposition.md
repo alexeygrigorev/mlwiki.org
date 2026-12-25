@@ -93,7 +93,7 @@ We can use EVD to find the right basis
 Will it give the right bases?
 - the [Inner Product](Inner_Product) $\langle A \mathbf v_i, A \mathbf v_j \rangle$ is $(A \mathbf v_i)^T (A \mathbf v_j) = \mathbf v_i^T A^T A \mathbf v_j = \mathbf v_i^T (A^T A \mathbf v_j) = \mathbf v_i^T \lambda_j \mathbf v_j = \lambda_j \mathbf v_i^T  \mathbf v_j$
 - if $i \ne j$, then $\mathbf v_i^T  \mathbf v_j =0$ 
-- so the image $\big\{ A \mathbf v_1, \ ... \ , A \mathbf v_n \big\}$ is also orthogonal 
+- so the image $\big\\{ A \mathbf v_1, \ ... \ , A \mathbf v_n \big\\}$ is also orthogonal 
 
 
 Finding the orthonormal $\{ \ \mathbf u_i \ \}$
@@ -114,7 +114,7 @@ Summary:
 - $A$ is $m \times n$ real matrix 
 - express $A = U \Sigma V^T$ 
 - $V$ is obtained from diagonal factorization $A^T A = V \Lambda V^T$
-- $U$ is normalized image $\big\{ A \mathbf v_1, \ ... \ , A \mathbf v_n \big\}$
+- $U$ is normalized image $\big\\{ A \mathbf v_1, \ ... \ , A \mathbf v_n \big\\}$
 - non-zero entries $\sigma_i$ of $\Sigma$ are square roots of $\lambda_i$ from $\Lambda$: $\sigma_i = \sqrt{\lambda_i}$
 
 

@@ -55,7 +55,7 @@ query($\mathbf q$)
 - $\text{res} = \varnothing$
 - for $j = 1$ to $L$ do
   - $i^* = \operatorname{arg\, mix}\limits_{i = 1 .. k} \|  \mathbf q, \mathbf c_{ji} \|$
-- $\text{res} = \text{res} \cup \big\{  \text{cluster}(\mathbf c_{ji^*}) \big\}$
+- $\text{res} = \text{res} \cup \big\\{  \text{cluster}(\mathbf c_{ji^*}) \big\\}$
 - return $\text{res}$
 
 

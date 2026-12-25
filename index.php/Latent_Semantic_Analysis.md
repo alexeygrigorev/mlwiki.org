@@ -189,7 +189,7 @@ Let's consider titles of some articles (from Deerwester90):
 
 Matrix:
 
-$D = \left[\begin{array}{c| cccccccc} |& c_1 & c_2 & c_3 & c_4 & c_5 & m_1 & m_2 & m_3 & m_4 \\
+$D = \left[\begin{array}{c| cccccccc}& c_1 & c_2 & c_3 & c_4 & c_5 & m_1 & m_2 & m_3 & m_4 \\
 \hline
 \text{human} & 1 & 0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 \\
 \text{interface} & 1 & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
@@ -214,7 +214,7 @@ Let's apply SVD:
 - $D = W \Sigma P$
 - 2-dim approximation: $D_2 = W_2 \Sigma_2 P_2$
 
-$D_2 = \left[\begin{array}{c| cccccccc} |& c_1 & c_2 & c_3 & c_4 & c_5 & m_1 & m_2 & m_3 & m_4 \\
+$D_2 = \left[\begin{array}{c| cccccccc}& c_1 & c_2 & c_3 & c_4 & c_5 & m_1 & m_2 & m_3 & m_4 \\
 \hline
 \text{human} & 0.16 &  0.4  &  0.38 &  0.47 &  0.18 & -0.05 & -0.12 & -0.16 & -0.09 \\
 \text{interface} & 0.14 &  0.37 &  0.33 &  0.4  &  0.16 & -0.03 & -0.07 & -0.1  & -0.04 \\

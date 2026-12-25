@@ -56,21 +56,21 @@ SELECT * FROM R2
 
 Example:
 
-$\begin{array}{ c |  c } |  A & B \\
+$\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
   a_2 & b_1 \\
 \end{array}
 \cup
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
   a_3 & b_3 \\
 \end{array}
 =
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
@@ -96,19 +96,19 @@ SELECT * FROM R2
 
 
 Example: 
-- $\begin{array}{ c |  c } |  A & B \\
+- $\begin{array}{ c |  c }  A & B \\
   \hline \hline
   a_1 & b_1 \\ 
   a_2 & b_1 \\
 \end{array}
 -
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline \hline
   a_1 & b_1 \\
   a_3 & b_3 \\
 \end{array}
 =
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline \hline
   a_2 & b_1 \\
 \end{array}
@@ -133,21 +133,21 @@ SELECT * FROM R2
 
 Example
 
-$\begin{array}{ c |  c } |  A & B \\
+$\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
   a_2 & b_1 \\
 \end{array}
 \cap
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
   a_3 & b_3 \\
 \end{array}
 =
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
@@ -174,14 +174,14 @@ SELECT ... FROM R WHERE {condition}
 For example
 - $\sigma_\theta(\text{Relation})$
 - $\sigma_{A \geqslant 3} \left (
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array} 
 \right) 
 = 
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline \hline
   3 & 4 \\
 \end{array}
@@ -213,7 +213,7 @@ example
 
 Note that for set-based projection there are no duplicated in the output:
 - $\pi_{A, C} \left( 
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 3 & 4 \\ 
   1 & 2 & 3 & 5 \\
@@ -221,7 +221,7 @@ Note that for set-based projection there are no duplicated in the output:
   5 & 6 & 3 & 4 \\
 \end{array}
 \right) = 
-\begin{array}{ c |  c} |  A & C \\
+\begin{array}{ c |  c}  A & C \\
   \hline \hline
   1 & 3 \\ 
   3 & 5 \\
@@ -245,20 +245,20 @@ SELECT * FROM R1, R2
 ```
 
 Example:
-- $\begin{array}{ c |  c} |  A & B \\
+- $\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array} 
 \times 
-\begin{array}{ c |  c} |  C & D \\
+\begin{array}{ c |  c}  C & D \\
   \hline \hline
   2 & 6 \\ 
   3 & 7 \\
   4 & 9 \\
 \end{array} 
 =
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
   1 & 2 & 3 & 7 \\
@@ -279,39 +279,39 @@ $R \Join S$
 - if they don't have attributes in common - the result is the same as $R \times S$ ([Cartesian Product](#cartesian-product))
 
 Example:
-- $\begin{array}{ c |  c} |  A & B \\
+- $\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array} 
 \Join
-\begin{array}{ c |  c} |  B & D \\
+\begin{array}{ c |  c}  B & D \\
   \hline \hline
   2 & 6 \\ 
   3 & 7 \\
   4 & 9 \\
 \end{array} 
 =
-\begin{array}{ c |  c | c} |  A & B & D \\
+\begin{array}{ c |  c | c}  A & B & D \\
   \hline \hline
   1 & 2 & 6 \\
   3 & 4 & 9 \\
 \end{array}
 $
-- $\begin{array}{ c |  c} |  A & B \\
+- $\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array} 
 \Join 
-\begin{array}{ c |  c} |  C & D \\
+\begin{array}{ c |  c}  C & D \\
   \hline \hline
   2 & 6 \\ 
   3 & 7 \\
   4 & 9 \\
 \end{array} 
 =
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
   1 & 2 & 3 & 7 \\
@@ -331,20 +331,20 @@ $R_1 \Join_{\theta} R_2$
 
 Examples
 - $R_1 \Join_{\theta} R_2 = \sigma_{\Theta}{R_1 \times R_2}$ 
-- $\begin{array}{ c |  c} |  A & B \\
+- $\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array} 
 \Join_{B = C}
-\begin{array}{ c |  c} |  C & D \\
+\begin{array}{ c |  c}  C & D \\
   \hline \hline
   2 & 6 \\ 
   3 & 7 \\
   4 & 9 \\
 \end{array} 
 =
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
   3 & 4 & 4 & 9 \\
@@ -365,7 +365,7 @@ Difference between $R \AntiJoin S$ and $R - S$ ([Difference](#set-based-differen
 - if $R$ and $S$ have the same schema, then $R \AntiJoin S \equiv R - S$
 
 Example
-- $\begin{array}{ c |  c} |  A & B \\
+- $\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -373,13 +373,13 @@ Example
   6 & 7 \\
 \end{array} 
 \AntiJoin
-\begin{array}{ c |  c | c } |  B & C & D \\
+\begin{array}{ c |  c | c }  B & C & D \\
   \hline \hline
   2 & 5 & 6 \\ 
   6 & 4 & 2 \\
 \end{array} 
 =
-\begin{array}{ c |  c } |  A & B \\
+\begin{array}{ c |  c }  A & B \\
   \hline \hline
   3 & 4 \\
   6 & 7 \\
@@ -402,14 +402,14 @@ SELECT * FROM Relation R
 
 Example 
 - $\rho_T \left( 
-\begin{array}{ c |  c} |  A & B \\
+\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
 \end{array}
 \right)
 = 
-\begin{array}{ c |  c} |  T.A & T.B \\
+\begin{array}{ c |  c}  T.A & T.B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -474,7 +474,7 @@ $\gamma_{\text{grouping_attribute}, \ \text{func}(A) \ \to \ \text{name}}(R)$
 - *NB*: all other (non-mentioned) attributes are not output to the result
  |Example
 - $\gamma_{A, \ \text{min}(B) \ \to \ D} \left(
-\begin{array}{ c |  c | c } |  A & B & C \\
+\begin{array}{ c |  c | c }  A & B & C \\
   \hline \hline
   1 & 2 & a \\
   1 & 3 & b \\
@@ -484,7 +484,7 @@ $\gamma_{\text{grouping_attribute}, \ \text{func}(A) \ \to \ \text{name}}(R)$
 \end{array}
 \right)
 = 
-\begin{array}{ c |  c | c } |  A & D \\
+\begin{array}{ c |  c | c }  A & D \\
   \hline \hline
   1 & 2 \\
   2 & 3 \\
@@ -500,7 +500,7 @@ $
 
 In Extended RA we also can allow renaming in projection
 - $\pi_{A, C \to D} \left( 
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
   1 & 2 & 2 & 7 \\
@@ -510,7 +510,7 @@ In Extended RA we also can allow renaming in projection
   3 & 4 & 3 & 9 \\
 \end{array}
 \right) = 
-\begin{array}{ c |  c} |  A & D \\
+\begin{array}{ c |  c}  A & D \\
   \hline \hline
   1 & 2 \\
   1 & 2 \\
@@ -521,7 +521,7 @@ In Extended RA we also can allow renaming in projection
 \end{array}
 $ (bag semantics)
 - $\pi_{A, C \to D} \left( 
-\begin{array}{ c |  c | c | c} |  A & B & C & D \\
+\begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
   1 & 2 & 2 & 7 \\
@@ -531,7 +531,7 @@ $ (bag semantics)
   3 & 4 & 3 & 9 \\
 \end{array}
 \right) = 
-\begin{array}{ c |  c} |  A & D \\
+\begin{array}{ c |  c}  A & D \\
   \hline \hline
   1 & 2 \\
   3 & 3 \\

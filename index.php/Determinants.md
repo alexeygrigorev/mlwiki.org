@@ -68,7 +68,7 @@ These properties are consequences of the defining properties
 - $\begin{vmatrix}
 a_{11} & a_{12} \\ 
 a_{21} - c a_{11} & a_{22} - c a_{12} \\ 
-\end{vmatrix} \ \mathop{=}\[limits](Limits)^{3^{\circ}} \
+\end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \
 \begin{vmatrix}
 a_{11} & a_{12} \\ 
 a_{21} & a_{22} \\ 

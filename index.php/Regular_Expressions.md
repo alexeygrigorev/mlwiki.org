@@ -50,7 +50,7 @@ Induction
 - $E_1$ and $E_2$ are REs
 - Induction 1
   - $E_1 + E_2$ is a RE and 
-  - $L(E_1 + E_2) \equiv L(E_1) \union L(E_2) $
+  - $L(E_1 + E_2) \equiv L(E_1) \cup L(E_2) $
 - Induction 2
   - $E_1 E_2$ is a RE and
   - $L(E_1 E_2) \equiv L(E_1) L(E_2)$

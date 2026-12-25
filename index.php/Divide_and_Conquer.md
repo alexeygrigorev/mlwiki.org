@@ -92,7 +92,7 @@ Then if
   - expect $O(n^d)$
 - $\text{RSP} = \text{RWS}$
   - amount of work is the same at every level
-  - $O(\# \text{leaves})$
+  - $O(\\# \text{leaves})$
 
 
 ## See also

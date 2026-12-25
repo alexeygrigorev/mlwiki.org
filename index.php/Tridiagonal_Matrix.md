@@ -9,14 +9,14 @@ title: Tridiagonal Matrix
 ## Tridiagonal Matrix
 A tridiagonal matrix is a matrix that has non-zero elements only on the main diagonal and on the two diagonals adjacent to it - the subdiagonal (below) and the superdiagonal (above). All other elements are zero:
 
-<math>A =
+$$A =
 \begin{bmatrix}
 b_1 & c_1 &        &        &   \\
 a_2 & b_2 & c_2    &        &   \\
     & a_3 & b_3    & \ddots &   \\
     &     & \ddots & \ddots & c_{n-1} \\
     &     &        & a_n    & b_n
-\end{bmatrix}</math>
+\end{bmatrix}$$
 
 where
 - $b_1, ..., b_n$ are the elements of the main diagonal
@@ -49,14 +49,14 @@ Note: the algorithm divides by $b_i - a_i c'_{i-1}$, so it is applied when these
 
 ### Example
 Solve
-<math>
+$$
 \begin{bmatrix}
 2 & 1 & 0 \\
 1 & 2 & 1 \\
 0 & 1 & 2
 \end{bmatrix}
 \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} =
-\begin{bmatrix} 4 \\ 8 \\ 8 \end{bmatrix}</math>
+\begin{bmatrix} 4 \\ 8 \\ 8 \end{bmatrix}$$
 
 Forward sweep:
 - $c'_1 = 1/2$, $d'_1 = 4/2 = 2$

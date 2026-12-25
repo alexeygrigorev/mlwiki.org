@@ -41,7 +41,7 @@ Suppose we have the following database
 
 $
 R \\
-\begin{array}  \hline
+\begin{array}{cc}  \hline
   1 & 2 \\
   2 & 3 \\
   2 & 5 \\
@@ -53,7 +53,7 @@ R \\
 $
 $
 S \\
-\begin{array}  \hline
+\begin{array}{c}  \hline
   2 \\
   7 \\
   \hline

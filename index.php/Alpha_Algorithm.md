@@ -63,10 +63,10 @@ We define the following relations between transitions in the log
 - i.e. can see both $...xy...$ and $...yx...$
   - cannot put a place for such $x$ and $y$ - if we placed, we'd impose some order on them
   - this is symmetric relation ($a \ | | \ b \to b \  |  \ a$)
-- *unrelated* $x \ \# \ y$
-  - $x \ \# \ y \iff x \not > y \land y \not > x$
+- *unrelated* $x \ \\# \ y$
+  - $x \ \\# \ y \iff x \not > y \land y \not > x$
   - i.e. there are no traces $...xy...$ nor $...yx...$
-  - this is also symmetric relation $x \ \# \ y \to y \ \# \ x$
+  - this is also symmetric relation $x \ \\# \ y \to y \ \\# \ x$
 
 
 The set of all relations for a log $L$ 
@@ -87,7 +87,7 @@ Consider another example:
 - The footprint can be represented with a table
 - in rows we have the left-hand-side operand, in columns - the right-hand-side operand
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\#$  |  $\to$  |  $\to$  |  $\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\#$  |  $ | $  |  $\to$  |  $\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\#$  |  $\to$  |  $\#$  ||   $d$   |  $\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\#$  |  $\#$  |  $\to$  |  $\#$  |
+|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ | $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
 
 
 ### $\alpha$ Algorithm
@@ -99,9 +99,9 @@ $\alpha(L):$
 - find all pairs of sets $(A, B)$ such that 
   - $t_A \in A$ should be connected to all $t_B \in B$ via some place $p$ 
   - $\forall a \in A$ and $\forall b \in B$ holds that $a \to b$
-  - $\forall a_1, a_2 \in A: a_1 \ \# \ a_2$ and $\forall b_1, b_2 \in B: b_1 \ \# \ b_2$
+  - $\forall a_1, a_2 \in A: a_1 \ \\# \ a_2$ and $\forall b_1, b_2 \in B: b_1 \ \\# \ b_2$
   - <img src="/assets/images/wiki-figures/ulb/bpm/pm/alpha-4-AB.png" alt="Image">
-  - in this example: $a \ \# \ b, c \ \# \ d, a \to c, a \to d, b \to c, b \to d$
+  - in this example: $a \ \\# \ b, c \ \\# \ d, a \to c, a \to d, b \to c, b \to d$
   - in other words: all transitions from $A$ put tokens to the place $p$, and transitions of $B$ take tokes from $p$
 - once found all such sets, we retain only the maximal ones
   - a *maximal set* contains the maximal possible number of elements that can be connected via single place
@@ -114,7 +114,7 @@ $\alpha(L):$
 #### Example
 for the log $L_2 = [abcd, acbd, aed]$ the footprint is
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\#$  |  $\to$  |  $\to$  |  $\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\#$  |  $ | $  |  $\to$  |  $\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\#$  |  $\to$  |  $\#$  ||   $d$   |  $\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\#$  |  $\#$  |  $\to$  |  $\#$  |
+|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ | $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
 
 - $T_I$: the set of all first transitions in the log, 
   - in the table, for such transitions we don't have any incoming edges
@@ -129,8 +129,8 @@ With this table, using $\to$ and $| |$ relations we can draw the following graph
 - (a directed edge represents $\to$ relation, undirected double edge represents $| |$)
 Now with this graph can enumerate the maximal sets $A$ and $B$ 
 - recall that for sets $A$ and $B$ 
-  - $\forall a_1, a_2 \in A: a_1 \ \# \ a_2$
-  - $\forall b_1, b_2 \in B: b_1 \ \# \ b_2$
+  - $\forall a_1, a_2 \in A: a_1 \ \\# \ a_2$
+  - $\forall b_1, b_2 \in B: b_1 \ \\# \ b_2$
   - $\forall a_1 \in A, \forall b_1 \in B: a_1 \to b_1$
 
 |    |  $A$  |  $B$   |   (1)   |  $\{a\}$  |  $\{b, e\}$ ||   (2)   |  $\{a\}$  |  $\{c, e\}$ ||   (3)   |  $\{b,e\}$  |  $\{d\}$ ||   (4)   |  $\{c,e\}$  |  $\{d\}$ |
@@ -165,7 +165,7 @@ but here is what $\alpha$ finds:
 reason
 - the step for finding sets $A$ and $B$
 - in this case we want that $b \in A$ and $b \in B$
-- but it cannot happen because $b \ \not \# \ b$
+- but it cannot happen because $b \ \not \\# \ b$
 
 
 ### Loops of Length Two
@@ -249,7 +249,7 @@ Recall that we need to be able to distinguish $a \to b$ and $a \ | | \ b$, which
 
 Same as previously
 - $a > b \iff$ we see trace $...ab...$
-- $a \ \# \ b \iff a \not > b \land b \not > a$
+- $a \ \\# \ b \iff a \not > b \land b \not > a$
 
 New relations
 - $a \ \triangle \ b \iff$ there is a subsequence $...aba...$ in the logs

@@ -196,7 +196,7 @@ x_0 \\ x_1
 Is this indeed the best straight line through these points? 
 - we want to make the overall error as small as possible
 - recall that $\mathbf e$ is our projection error - so we want to minimize it 
-- usually we minimize the square: $\min \|  \mathbf e \|^2 = \min \big\{ e_1^2 + e_2^2 + e_3^2 \big\} $
+- usually we minimize the square: $\min \|  \mathbf e \|^2 = \min \big\\{ e_1^2 + e_2^2 + e_3^2 \big\\} $
 - so we minimize this: $\|  \mathbf e \|^2 = \| A \mathbf x - \mathbf b \|^2$
 - we claim that the solution to $A^T A \mathbf{\hat x} = A^T \mathbf b$ minimizes $\|  A \mathbf x - \mathbf b \|^2$
 

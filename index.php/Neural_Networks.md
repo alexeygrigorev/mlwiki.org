@@ -152,7 +152,7 @@ So we want
 
 
 For training set ${(x^{(i)}, y^{(i)})}$
-- we turn $y$ into one of $\left\{ \left[\begin{matrix} 1 \\ 0 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 1 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 1 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 0 \\ 1\end{matrix} \right] \right\}$  - instead of $y \in \{1, 2, 3, 4\}$, 
+- we turn $y$ into one of $\left\\{ \left[\begin{matrix} 1 \\ 0 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 1 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 1 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 0 \\ 1\end{matrix} \right] \right\\}$  - instead of $y \in \{1, 2, 3, 4\}$, 
 - so, when training, we would like to have $h_{\theta}(x^{(i)}) \approx y^{(i)} \in \mathbb{R}^4$
 - then we select the class with highest $h_{\theta}^{(i)}(x^{(i)})$, as in One-vs-All Classification
 

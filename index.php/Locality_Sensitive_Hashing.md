@@ -125,7 +125,7 @@ Common for almost all LSH families. Outline:
 - input space $P$ 
 - define a family $\mathcal H = \{ h \, P \to \mathbb R \}$ that maps original datapoint to some real value: $h(\mathbf v) \in \mathbb R$
 - next define a family of hash functions $\mathcal G = \{ g: P \to \mathbb R^k \}$ s.t. a $g$ takes $k$ different $h_i \in \mathcal H$ functions: 
-- $g(\mathbf v) = \[ h_1(\mathbf v), h(\mathbf v), \ ... \ , h_k(\mathbf v) \] \in \mathbb R^k$
+- $g(\mathbf v) = [ h_1(\mathbf v), h(\mathbf v), \ ... \ , h_k(\mathbf v) ] \in \mathbb R^k$
 - then take $L$ such $g$ functions from $\mathcal G$: $g_1, g_2, \ ... \ , g_L$ 
 
 

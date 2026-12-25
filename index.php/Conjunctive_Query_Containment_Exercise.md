@@ -31,7 +31,7 @@ Informal reasoning:
 Formal reasoning:
 - $
 D_{Q_1} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_c \\
@@ -52,7 +52,7 @@ D_{Q_1} =
 $Q_2 \subseteq Q_1$?
 - $
 D_{Q_2} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
@@ -67,7 +67,7 @@ D_{Q_2} =
 $Q_1 \subseteq Q_3$?
 - $
 D_{Q_1} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_c \\
@@ -84,7 +84,7 @@ $
 $Q_3 \subseteq Q_1$?
 - $
 D_{Q_3} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & 1 \\
   1 & C_b \\
@@ -101,7 +101,7 @@ $
 $Q_1 \subseteq Q_4$?
 - $
 D_{Q_1} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_c \\
@@ -118,7 +118,7 @@ $
 $Q_4 \subseteq Q_1$?
 - $
 D_{Q_4} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline
@@ -132,7 +132,7 @@ D_{Q_4} =
 $Q_2 \subseteq Q_3$?
 - $
 D_{Q_2} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
@@ -147,7 +147,7 @@ D_{Q_2} =
 $Q_3 \subseteq Q_2$?
 - $
 D_{Q_3} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & 1 \\
   1 & C_b \\
@@ -163,7 +163,7 @@ D_{Q_3} =
 $Q_2 \subseteq Q_4$?
 - $
 D_{Q_2} = 
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
@@ -178,7 +178,7 @@ D_{Q_2} =
 $Q_4 \subseteq Q_2$?
 - $
 D_{Q_4} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline
@@ -192,7 +192,7 @@ D_{Q_4} =
 $Q_3 \subseteq Q_4$?
 - $
 D_{Q_3} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & 1 \\
   1 & C_b \\
@@ -208,7 +208,7 @@ D_{Q_3} =
 $Q_4 \subseteq Q_3$?
 - $
 D_{Q_4} =
-\begin{array}{ |  l l | } |  \hline
+\begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline

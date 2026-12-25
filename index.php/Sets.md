@@ -89,7 +89,7 @@ Differences between a tuple and a set:
 - $A \cup A = A$
 - $A \cup U = U$ and $A \cap U = A$
 - $A \cup \varnothing = A$ and $A \cap \varnothing = \varnothing$
-- $\Bar{\Bar{A}} = A$
+- $\bar{\bar{A}} = A$
 - $\bar{U} = \varnothing$ and $\bar{\varnothing} = U$
 - De Morgan's Laws
   $\overline{A \cup B} = \overline{A} \cap \overline{B}$ and
@@ -125,7 +125,7 @@ By induction:
 
 Step 1: for 1
 
-$N(\overline{\alpha_1}) = N - N(\alpha_1})$
+$N(\overline{\alpha_1}) = N - N(\alpha_1)$
 
 Step 2: for $n - 1$
 

@@ -50,7 +50,7 @@ Goal
 
 Example
 - items ${a,b,c,d,e,f}$
-- 4 transactions $\big\{ \{a,b,c\}, \{a,c,d,e,f\}, \{a,b,c\}, \{d,e\} \big\}$
+- 4 transactions $\big\\{ \\{a,b,c\\}, \\{a,c,d,e,f\\}, \\{a,b,c\\}, \\{d,e\\} \big\\}$
 
 ```
 I = 'abcdef'

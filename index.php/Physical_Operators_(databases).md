@@ -355,7 +355,7 @@ Algo
 - for each block $B_S \in S$
   - load $B_S$ to $N_0$
   - for each tuple $t_S \in N_0$
-    - for each matching tuple $t_R \in \U_i N_i$
+    - for each matching tuple $t_R \in \bigcup_i N_i$
     - output $t_R \Join t_S$
 
 Cost

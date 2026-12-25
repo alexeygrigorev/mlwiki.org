@@ -45,7 +45,7 @@ Examples of Languages:
 Empty Language
 - a language $\{ \epsilon \} $ is not empty: it consists of one empty string
 - a language $\varnothing$ is empty: there's nothing
-- note that $\varnoting \not \equiv \{ \epsilon \} $
+- note that $\varnothing \not \equiv \{ \epsilon \} $
 
 Ways to define languages 
 - verbal description: "sequences containing equal number of 1s and 0s"
@@ -57,7 +57,7 @@ Ways to define languages
 Usually we use the following conventions:
 - $..., w, x, y, z$ - words
 - $a, b, c, ...$ - symbols
-- to distinguish between a word $\texta$ and a character $a$, word is made bold
+- to distinguish between a word $\mathbf a$ and a character $a$, word is made bold
 
 ## Sources
 - [Automata (coursera)](Automata_%28coursera%29)

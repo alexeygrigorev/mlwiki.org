@@ -34,7 +34,7 @@ Initial step:
 - let $H_0 = A$
 
 First step, constructing $P_1$:
-- <math>P_1 = 
+- $$P_1 = 
 \begin{bmatrix}
 1 & 0 & 0 & 0 \\
 0 & \times & \times & \times \\
@@ -43,15 +43,15 @@ First step, constructing $P_1$:
 \end{bmatrix} = 
 \begin{bmatrix}
 1 & \mathbf 0 \\
-\mathbf & I - 2 u_1 u_1^T \\
+\mathbf 0 & I - 2 u_1 u_1^T \\
 \end{bmatrix}
-</math>
+$$
 - so the actual Householder Matrix is in the lower right block
 - hence $H_1 = P_1 H_0 P_1^T$
 
 Second step, $P_2$: 
 - same, but go one lever down:
-- <math>P_2 = 
+- $$P_2 = 
 \begin{bmatrix}
 1 & 0 & 0 & 0 \\
 0 & 1 & 0 & 0 \\
@@ -63,7 +63,7 @@ Second step, $P_2$:
 0 & 1 & \mathbf 0 \\
 \mathbf 0 & \mathbf 0 & I - 2 u_2 u_2^T \\
 \end{bmatrix}
-</math>
+$$
 - again, the Householder Matrix is in the lower right block 
 - $H_2 = P_2 H_1 P_2^T$
 

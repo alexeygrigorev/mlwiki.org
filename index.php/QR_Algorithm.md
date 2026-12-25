@@ -152,12 +152,12 @@ Note that because of the shifts, the order in which we get the eigenvalues may b
 
 Deflation 
 $H$ is a Hessenberg Matrix 
-<math>H = 
+$$H = 
 \begin{bmatrix} 
 H_{11} & H_{12} \\
 0 & H_{22} \\
 \end{bmatrix}
-</math>
+$$
 Then we can decompose the problem into two parts and find eigenvalues 
 of $H_{11}$ and $H_{22}$ separately
 

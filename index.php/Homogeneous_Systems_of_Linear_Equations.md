@@ -159,11 +159,11 @@ I & F \\
 \end{bmatrix}$
 - Columns of $N$ are our special solutions
 - let's take a closer look at one of these columns $\begin{bmatrix}
-\mathop{\mathbf x_\text{pivot}}\limits_\mathop{\mathbf x_\text{free}}\limits_\end{bmatrix}$. The system is $\begin{bmatrix}
+\mathop{\mathbf x_\text{pivot}}\limits_{\mathop{\mathbf x_\text{free}}}\end{bmatrix}$. The system is $\begin{bmatrix}
 I & F \\
 0 & 0 \\
 \end{bmatrix} \cdot \begin{bmatrix}
-\mathop{\mathbf x_\text{pivot}}\limits_\mathop{\mathbf x_\text{free}}\limits_\end{bmatrix} = \mathbf 0$ 
+\mathop{\mathbf x_\text{pivot}}\limits_{\mathop{\mathbf x_\text{free}}}\end{bmatrix} = \mathbf 0$ 
 - $\Rightarrow$ $I  x_\text{pivot} + F x_\text{free} = \mathbf 0$ or $x_\text{pivot} = - F x_\text{free}$
 - where for $x_\text{free}$ we use "special" choices $\mathbf e_1, \mathbf e_2, ...$ (columns of $I$)
 

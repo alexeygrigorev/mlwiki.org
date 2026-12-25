@@ -66,13 +66,13 @@ What happens if we have never seen a certain word $w_0$ during the training trai
 
 How we can avoid that? Laplace Smoothing is a simple and popular technique for that. We add some number $\lambda$ to each count: 
 
-$$\hat P(w_i \mid \text{cat}) = \cfrac{ \text{count($w_i$ in cat) + \lambda} }{\sum_j \left( \text{count($w_j$ in cat) + \lambda \right) }}$$
+$$\hat P(w_i \mid \text{cat}) = \cfrac{ \text{count($w_i$ in cat)} + \lambda }{\sum_j \left( \text{count($w_j$ in cat)} + \lambda \right) }$$
 
-Thus, unseen words will have estimated probability $$\hat P(w_0 \mid \text{cat})  = \cfrac{ \lambda} }{\sum_j \left( \text{count($w_j$ in cat) + \lambda \right) }} \ne 0$.
+Thus, unseen words will have estimated probability $$\hat P(w_0 \mid \text{cat})  = \cfrac{ \lambda }{\sum_j \left( \text{count($w_j$ in cat)} + \lambda \right) } \ne 0$.
 
 We can further rewrite this as 
 
-$\hat P(w_i \mid \text{cat}) = \cfrac{ \text{count($w_i$ in cat) + \lambda} }{\sum_j \left( \text{count($w_j$ in cat) + \lambda \right) }} = \cfrac{ \text{count($w_i$ in cat) + \lambda} }{\sum_j \text{count($w_j$ in cat) + \sum_j \lambda }}$ 
+$\hat P(w_i \mid \text{cat}) = \cfrac{ \text{count($w_i$ in cat)} + \lambda }{\sum_j \left( \text{count($w_j$ in cat)} + \lambda \right) } = \cfrac{ \text{count($w_i$ in cat)} + \lambda }{\sum_j \text{count($w_j$ in cat)} + \sum_j \lambda }$ 
 
 We can move the $\lambda$ out of this sum and then recognize that in $\sum_j \lambda$ the index $j$ goes over all seen words, so $\sum_j \lambda = \text{# distinct words} \cdot \lambda$:
 
