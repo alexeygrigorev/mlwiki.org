@@ -40,6 +40,11 @@ The Laplace distribution is also called the double exponential distribution. On 
 - mean, median and mode are all equal to $\mu$
 - the excess kurtosis is 3, for every $b$: the tails are heavier than the normal tails
 
+Compute $P(|X| \leqslant 1)$ for $\mu = 0$, $b = 1$ step by step:
+- by symmetry it is $1 - 2 P(X > 1)$
+- the right tail is exponential: $P(X > 1) = \dfrac{1}{2} e^{-1}$
+- thus $P(|X| \leqslant 1) = 1 - e^{-1} \approx 0.632$
+
 <!-- calculator pending component: type=laplace is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

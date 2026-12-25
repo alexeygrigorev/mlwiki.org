@@ -38,6 +38,11 @@ The Gumbel distribution models maxima: the largest value in a sample, the highes
 - the mean is to the right of the mode $\mu$, by $0.577 \, \beta$: the long right tail pulls it there
 - the median is $\mu - \beta \ln(\ln 2) \approx \mu + 0.367 \, \beta$, between the mode and the mean
 
+Compute $F(0)$ for $\mu = 0$, $\beta = 1$ step by step:
+- $F(x) = \exp\left(-\exp\left(-\dfrac{x - \mu}{\beta}\right)\right)$
+- at $x = 0$: $F(0) = \exp(-\exp(0)) = e^{-1} \approx 0.368$
+- the constant $\gamma \approx 0.5772$ in the mean is the Euler-Mascheroni constant
+
 <!-- calculator pending component: type=gumbel is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

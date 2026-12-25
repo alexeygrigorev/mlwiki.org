@@ -38,6 +38,11 @@ Probability mass function:
 - $\text{Var}(D) = \sum_{d=1}^{9} d^2 \cdot P(D = d) - E[D]^2 \approx 6.057$
 - for comparison, a uniform digit would have mean 5: the Benford mean is much smaller, because small digits are more likely
 
+Compute $P(1)$ step by step:
+- $P(d) = \log_{10}\left(1 + \dfrac{1}{d}\right)$
+- for $d = 1$: $P(1) = \log_{10} 2 \approx 0.301$
+- the digit $1$ leads about 6.6 times more often than the digit $9$: $0.301$ against $0.046$
+
 <!-- calculator pending component: type=benford is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

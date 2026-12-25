@@ -37,6 +37,11 @@ Probability mass function:
 - $\text{Var}(X) = \dfrac{n \alpha \beta (\alpha + \beta + n)}{(\alpha + \beta)^2 (\alpha + \beta + 1)} = n p (1 - p) \cdot \dfrac{\alpha + \beta + n}{\alpha + \beta + 1}$
 - the factor $\dfrac{\alpha + \beta + n}{\alpha + \beta + 1}$ is larger than 1, so the variance is always larger than the binomial variance $n p (1 - p)$
 
+Compute $P(X = 0)$ for $n = 10$, $\alpha = \beta = 2$ step by step:
+- $P(X = 0) = \dfrac{B(\alpha, \beta + n)}{B(\alpha, \beta)} = \dfrac{B(2, 12)}{B(2, 2)}$
+- $B(2, 12) = \dfrac{1! \cdot 11!}{13!} = \dfrac{1}{12 \cdot 13} = \dfrac{1}{156}$, and $B(2, 2) = \dfrac{1! \cdot 1!}{3!} = \dfrac{1}{6}$
+- thus $P(X = 0) = \dfrac{6}{156} = \dfrac{1}{26} \approx 0.0385$
+
 <!-- calculator pending component: type=betaBinomial is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

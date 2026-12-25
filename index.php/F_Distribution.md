@@ -37,6 +37,14 @@ The F distribution is the distribution of a ratio of two variances. It is the re
 - the mean does not depend on $d_1$, and it is always above 1
 - as $d_2$ grows, the mean approaches 1 and the distribution concentrates around it
 
+How an $F$ variable is built:
+- take $U$ with the [Chi-Squared Distribution](Chi-Squared_Distribution) with $df_1$ degrees of freedom and $V$ with the chi-squared distribution with $df_2$ degrees of freedom, independent
+- $X = \dfrac{U / df_1}{V / df_2}$ has the $F$ distribution with parameters $df_1$ and $df_2$
+- in ANOVA the $F$ statistic is a ratio of two variance estimates built exactly like this, and its values are taken from tables: for $df_1 = 5$, $df_2 = 10$ the 90% point is $2.52$, i.e. $F(2.52) \approx 0.900$
+
+In R:
+- `rf(n, df1, df2)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
+
 <!-- calculator pending component: type=f is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

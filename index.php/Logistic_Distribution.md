@@ -20,7 +20,9 @@ This page is about the distribution. It is not [Logistic Regression](Logistic_Re
 | **Mean** | $E[X] = \mu$ |
 | **Variance** | $\text{Var}(X) = \dfrac{\pi^2 s^2}{3}$ |
 
-The logistic distribution looks like the [Normal Distribution](Normal_Distribution): symmetric, bell-shaped, centered at $\mu$. The difference is the tails: they are heavier, and they fall off exponentially rather than like a Gaussian. Its CDF is the logistic function, the sigmoid, which is where the name comes from.
+- looks like the [Normal Distribution](Normal_Distribution): symmetric, bell-shaped, centered at $\mu$
+- the difference is the tails: heavier, they fall off exponentially, not like a Gaussian
+- its CDF is the logistic function, the sigmoid -- the name comes from it
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{e^{-(x - \mu)/s}}{s \left( 1 + e^{-(x - \mu)/s} \right)^2}$
@@ -39,6 +41,13 @@ The logistic distribution looks like the [Normal Distribution](Normal_Distributi
 - $\text{Var}(X) = \dfrac{\pi^2 s^2}{3}$, so the standard deviation is $\dfrac{\pi s}{\sqrt{3}} \approx 1.814 \, s$
 - mean, median and mode are all equal to $\mu$
 - the excess kurtosis is $6/5$, for every $s$: the tails are heavier than the normal tails
+
+- the CDF itself is the logistic function: $F(x) = \dfrac{1}{1 + e^{-(x - \mu) / s}}$
+- the odds form: $\dfrac{F(x)}{1 - F(x)} = e^{(x - \mu) / s}$, i.e. the log-odds grow linearly in $x$
+- this is where [Logistic Regression](Logistic_Regression) takes its name from, the distribution itself is a distribution of a continuous variable
+
+In R:
+- `rlogis(n, location = mu, scale = s)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
 <!-- calculator pending component: type=logistic is not yet in the distribution-calculator component; the slot is here, after Moments -->
 

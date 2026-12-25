@@ -18,7 +18,9 @@ last_updated: 2026-12-25
 | **Mean** | does not exist |
 | **Variance** | does not exist |
 
-The Cauchy distribution looks like the [Normal Distribution](Normal_Distribution): a symmetric bell centered at $x_0$. The difference is in the tails: they fall off so slowly that very large values are not rare. Because of these tails, the distribution has no mean and no variance. This is its main fact.
+- looks like the [Normal Distribution](Normal_Distribution): a symmetric bell centered at $x_0$
+- the difference is the tails: they fall off so slowly that very large values are not rare
+- because of the tails there is no mean and no variance -- this is the main fact of this distribution
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{1}{\pi \gamma \left[ 1 + \left( \dfrac{x - x_0}{\gamma} \right)^2 \right]} = \dfrac{1}{\pi} \cdot \dfrac{\gamma}{(x - x_0)^2 + \gamma^2}$
@@ -36,6 +38,14 @@ The Cauchy distribution looks like the [Normal Distribution](Normal_Distribution
 - $\text{Var}(X)$ does not exist either
 - the median and the mode do exist, and both are equal to $x_0$
 - the average of independent Cauchy variables has the same Cauchy distribution as one variable: averaging does not help, the sample mean does not settle down
+
+Compute $F(1)$ step by step:
+- $F(x) = \dfrac{1}{2} + \dfrac{1}{\pi} \arctan\left(\dfrac{x - x_0}{\gamma}\right)$
+- at $x = 1$, $x_0 = 0$, $\gamma = 1$: $F(1) = \dfrac{1}{2} + \dfrac{1}{\pi} \cdot \dfrac{\pi}{4} = 0.75$
+- half of the probability sits in $[-1, 1]$, and half outside it -- the tails are that heavy
+
+In R:
+- `rcauchy(n, location = x0, scale = gamma)` generates $n$ values, see [Simulation Basics in R](Simulation_Basics_in_R)
 
 <!-- calculator pending component: type=cauchy is not yet in the distribution-calculator component; the slot is here, after Moments -->
 

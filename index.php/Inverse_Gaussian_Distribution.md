@@ -38,6 +38,11 @@ The inverse Gaussian distribution is a continuous probability distribution for p
 - $\text{Var}(X) = \dfrac{\mu^3}{\lambda}$
 - the variance grows with the cube of the mean: with $\lambda$ fixed, doubling the mean makes the variance 8 times larger
 
+Compute $f(1)$ for $\mu = 1$, $\lambda = 2$ step by step:
+- $f(x) = \sqrt{\dfrac{\lambda}{2 \pi x^3}} \exp\left(-\dfrac{\lambda (x - \mu)^2}{2 \mu^2 x}\right)$
+- at $x = 1 = \mu$ the exponent is $0$
+- thus $f(1) = \sqrt{\dfrac{2}{2 \pi}} = \dfrac{1}{\sqrt{\pi}} \approx 0.564$
+
 <!-- calculator pending component: type=inverseGaussian is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

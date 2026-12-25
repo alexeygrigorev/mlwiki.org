@@ -18,7 +18,9 @@ last_updated: 2026-12-25
 | **Mean** | $E[X_i] = \dfrac{\alpha_i}{\alpha_0}$ |
 | **Variance** | $\text{Var}(X_i) = \dfrac{\alpha_i \, (\alpha_0 - \alpha_i)}{\alpha_0^2 \, (\alpha_0 + 1)}$ |
 
-The Dirichlet distribution is a distribution over distributions. A value drawn from it is not a number but a whole probability vector: $K$ positive numbers that sum to 1, i.e. the probabilities of a [Multinomial Distribution](Multinomial_Distribution). It is used as a prior for such vectors: before seeing data we say what probability vectors are plausible, and after seeing counts we update the parameters.
+- a distribution over distributions: a draw is not a number but a whole probability vector
+- the vector is the set of probabilities of a [Multinomial Distribution](Multinomial_Distribution)
+- used as a prior for such vectors: after seeing counts, the counts are added to the parameters
 
 [Probability density function](Distribution_Function):
 - $f(x_1, \dots, x_K; \boldsymbol\alpha) = \cfrac{1}{B(\boldsymbol\alpha)} \prod_{i=1}^{K} x_i^{\alpha_i - 1}$
@@ -38,6 +40,10 @@ The Dirichlet distribution is a distribution over distributions. A value drawn f
 - the components are negatively correlated: if one component grows, the others must shrink, because they sum to 1
 - $\alpha_0$ works as a count of pseudo-observations: the larger it is, the smaller the variance
 - $E[\ln X_i] = \psi(\alpha_i) - \psi(\alpha_0)$, where $\psi$ is the digamma function
+
+Compute the example step by step:
+- the constant is $\dfrac{\Gamma(2 + 2 + 2)}{\Gamma(2) \Gamma(2) \Gamma(2)} = \dfrac{120}{1} = 120$
+- at $(0.2, 0.3, 0.5)$: $f = 120 \cdot 0.2 \cdot 0.3 \cdot 0.5 = 120 \cdot 0.03 = 3.6$
 
 <!-- calculator pending component: type=dirichlet is not yet in the distribution-calculator component; the slot is here, after Moments -->
 

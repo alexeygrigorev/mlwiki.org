@@ -37,6 +37,12 @@ The categories themselves are labels, so the moments are stated for the one-hot 
 - $\text{Var}(X_i) = p_i (1 - p_i)$
 - $\text{Cov}(X_i, X_j) = -p_i p_j$ for $i \ne j$: if the draw falls into category $i$, it cannot fall into category $j$
 
+How the moments are computed:
+- write the outcome as a one-hot vector $(X_1, \dots, X_k)$: $X_i = 1$ if category $i$ came out, and $X_i = 0$ otherwise
+- $P(X_i = 1) = p_i$, the same construction as on the [Binomial Distribution](Binomial_Distribution) page
+- thus $E[X_i] = p_i$ and $\text{Var}(X_i) = p_i (1 - p_i)$
+- for $p = (0.5, 0.3, 0.2)$: the variances are $0.25$, $0.21$ and $0.16$
+
 <!-- calculator pending component: type=categorical is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

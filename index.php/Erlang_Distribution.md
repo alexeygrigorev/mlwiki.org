@@ -38,6 +38,15 @@ The Erlang distribution is a continuous probability distribution that describes 
 - $\text{Var}(X) = \dfrac{k}{\lambda^2}$
 - both follow from the sum: each exponential term has mean $\dfrac{1}{\lambda}$ and variance $\dfrac{1}{\lambda^2}$, and there are $k$ terms
 
+*Proof* for the moments:
+- let $X$ be the time until the $k$-th event of a Poisson process
+  - $X = X_1 + X_2 + ... + X_k$,
+  - where $X_i$ is the time between event $i - 1$ and event $i$
+- the $X_i$ are independent exponential variables with rate $\lambda$
+- $E[X_i] = \dfrac{1}{\lambda}$, thus $E[X] = \dfrac{k}{\lambda}$
+- $\text{Var}(X_i) = \dfrac{1}{\lambda^2}$, thus $\text{Var}(X) = \dfrac{k}{\lambda^2}$
+- the same computation as on the [Gamma Distribution](Gamma_Distribution) page, only $k$ is an integer here
+
 <!-- calculator pending component: type=erlang is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

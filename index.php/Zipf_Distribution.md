@@ -38,6 +38,11 @@ Probability mass function:
 - $\text{Var}(X) = \dfrac{\zeta(s - 2)}{\zeta(s)} - \left( \dfrac{\zeta(s - 1)}{\zeta(s)} \right)^2$, finite only for $s > 3$
 - for $1 < s \leqslant 2$ even the mean is infinite: the tail is too heavy
 
+Compute $P(X = 1)$ for $s = 2$ step by step:
+- the constant is $\zeta(2) = \sum_{k = 1}^{\infty} \dfrac{1}{k^2} = \dfrac{\pi^2}{6} \approx 1.645$
+- $P(X = 1) = \dfrac{1}{\zeta(2)} = \dfrac{6}{\pi^2} \approx 0.608$
+- the other values follow from it: $P(X = k) = \dfrac{P(X = 1)}{k^2}$, so $P(X = 2) \approx 0.152$ and $P(X = 3) \approx 0.0675$
+
 <!-- calculator pending component: type=zipf is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

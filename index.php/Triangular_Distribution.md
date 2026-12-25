@@ -18,7 +18,9 @@ last_updated: 2026-12-25
 | **Mean** | $E[X] = \dfrac{a + b + c}{3}$ |
 | **Variance** | $\text{Var}(X) = \dfrac{a^2 + b^2 + c^2 - ab - ac - bc}{18}$ |
 
-The triangular distribution is used when little is known about a quantity except three numbers: the smallest value it can take, the largest, and the most likely one. It is a common input in simulations and project estimates, where an expert gives exactly these three numbers. The density is the simplest shape that uses all three: a triangle.
+- used when little is known about a value: only the smallest value, the largest, and the most likely one
+- an expert gives exactly these three numbers, e.g. in project estimates
+- the density is the simplest shape that uses all three: a triangle
 
 [Probability density function](Distribution_Function):
 - $f(x) = \dfrac{2(x - a)}{(b - a)(c - a)}$ for $a \leqslant x \leqslant c$
@@ -38,6 +40,12 @@ The triangular distribution is used when little is known about a quantity except
 - $\text{Var}(X) = \dfrac{a^2 + b^2 + c^2 - ab - ac - bc}{18}$
 - in the symmetric case $c = \dfrac{a + b}{2}$ the mean is $\dfrac{a + b}{2}$ and the variance is $\dfrac{(b - a)^2}{24}$
 - the mode is $c$ by construction, and in general it is not equal to the mean: the mean averages all three parameters
+
+Compute $F(0.5)$ for $a = 0$, $b = 2$, $c = 1$ from the picture:
+- on $[0, 1]$ the density grows in a straight line from $0$ to the peak $1$
+- at $x = 0.5$ the density is $0.5$
+- $F(0.5)$ is the area of the small triangle with base $0.5$ and height $0.5$: $\dfrac{0.5 \cdot 0.5}{2} = 0.125$
+- and $F(1) = 0.5$: the left half of the big triangle is half of its total area $1$
 
 <!-- calculator pending component: type=triangular is not yet in the distribution-calculator component; the slot is here, after Moments -->
 

@@ -38,6 +38,11 @@ There is no closed form for the CDF of a random matrix, and probabilities of reg
 - $\text{Var}(X_{ij}) = n \left( v_{ij}^2 + v_{ii} v_{jj} \right)$
 - for a diagonal entry this gives $\text{Var}(X_{ii}) = 2 n \, v_{ii}^2$
 
+Compute the example step by step:
+- $E[W] = n V$: with $n = 4$ and $V = I$ this is $4 I$, so $E[W_{11}] = 4$
+- $\text{Var}(W_{ij}) = n (V_{ij}^2 + V_{ii} V_{jj})$: for $i = j = 1$ and $V = I$ it is $4 \cdot (1 + 1) = 8$
+- so even without the density, the first two moments of every entry are known in closed form
+
 <!-- calculator pending component: type=wishart is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example

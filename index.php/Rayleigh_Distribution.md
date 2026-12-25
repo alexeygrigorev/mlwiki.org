@@ -35,6 +35,11 @@ The Rayleigh distribution answers a simple question: if a point lands at $(X, Y)
 - $\text{Var}(X) = \dfrac{4 - \pi}{2} \, \sigma^2 \approx 0.429 \, \sigma^2$
 - the mode is $\sigma$ and the median is $\sigma \sqrt{2 \ln 2} \approx 1.177 \, \sigma$
 
+*Proof* for the CDF:
+- $F(x) = \int_0^x \dfrac{t}{\sigma^2} e^{-t^2 / (2 \sigma^2)} dt$
+- substitute $u = t^2 / (2 \sigma^2)$: the integral becomes $\int_0^{x^2 / (2 \sigma^2)} e^{-u} du$
+- thus $F(x) = 1 - e^{-x^2 / (2 \sigma^2)}$
+
 <!-- calculator pending component: type=rayleigh is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
