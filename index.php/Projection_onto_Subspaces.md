@@ -251,6 +251,14 @@ What if $m = n$?
 - why is it useful? because it enables us to decompose a vectors into perpendicular pieces 
 - this is the foundation of the [Fourier Transformation](Fourier_Transformation)
  |
+## Worked Example
+$\mathbf b = \begin{bmatrix} 2 \\ 3 \end{bmatrix}$, project on the line through $\mathbf a = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$
+- $x = \cfrac{\mathbf a^T \mathbf b}{\mathbf a^T \mathbf a} = \cfrac{2 + 3}{1 + 1} = \cfrac{5}{2}$
+- $\mathbf p = x \mathbf a = \begin{bmatrix} 5/2 \\ 5/2 \end{bmatrix}$
+- $\mathbf e = \mathbf b - \mathbf p = \begin{bmatrix} -1/2 \\ 1/2 \end{bmatrix}$
+- check: $\mathbf a^T \mathbf e = -1/2 + 1/2 = 0$, i.e. $\mathbf e \; \bot \; \mathbf a$
+
+
 ## Applications
 - Normal Equation in Linear Least Squares
 - Fourier Transformation

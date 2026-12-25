@@ -87,9 +87,25 @@ while (|  converged) { |  val Ax = A %*% x |  var x_new = Ax.collect(::, 0)
 ```
 
 
+## Worked Example
+$A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$, $\mathbf x_0 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$
+- $A \mathbf x_0 = \begin{bmatrix} 2 \\ 1 \end{bmatrix}$, norm $\sqrt 5$
+- $\mathbf x_1 = \cfrac{1}{\sqrt 5} \begin{bmatrix} 2 \\ 1 \end{bmatrix} \approx \begin{bmatrix} 0.894 \\ 0.447 \end{bmatrix}$, Rayleigh quotient $\mathbf x_1^T A \mathbf x_1 = 2.8$
+- $A \mathbf x_1 = \cfrac{1}{\sqrt 5} \begin{bmatrix} 5 \\ 4 \end{bmatrix}$
+- $\mathbf x_2 = \cfrac{1}{\sqrt{41}} \begin{bmatrix} 5 \\ 4 \end{bmatrix} \approx \begin{bmatrix} 0.781 \\ 0.625 \end{bmatrix}$, Rayleigh quotient $\cfrac{122}{41} \approx 2.976$
+- limit: $\lambda_1 = 3$, $\mathbf q_1 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\ 1 \end{bmatrix} \approx \begin{bmatrix} 0.707 \\ 0.707 \end{bmatrix}$
+
+
 ## Applications
 - [Principal Component Analysis](Principal_Component_Analysis)
 - [Stochastic Matrices](Stochastic_Matrices) and PageRank
+
+
+## See Also
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
+- [Eigendecomposition](Eigendecomposition)
+- [Singular Value Decomposition](Singular_Value_Decomposition)
+- [Principal Component Analysis](Principal_Component_Analysis)
 
 
 ## Sources

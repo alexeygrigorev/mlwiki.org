@@ -373,6 +373,15 @@ error of the rank-1 approximation: 0.5143005806586443
 
 rank-1 approximation: keep $\sigma_1$ only. error = $\sigma_2$ = 0.51
 
+## Worked Example
+$A = \begin{bmatrix} 3 & 4 \\ 0 & 0 \end{bmatrix}$
+- $A^T A = \begin{bmatrix} 9 & 12 \\ 12 & 16 \end{bmatrix}$
+- eigenvalues of $A^T A$: $25$ and $0$
+- singular values: $\sigma_1 = \sqrt{25} = 5$, $\sigma_2 = 0$
+- $\lambda = 25$: $\mathbf v_1 = \begin{bmatrix} 3/5 \\ 4/5 \end{bmatrix}$ (from $(A^T A - 25 I) \mathbf v = \mathbf 0$)
+- $\mathbf u_1 = A \mathbf v_1 / \sigma_1 = \begin{bmatrix} 5 \\ 0 \end{bmatrix} / 5 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$
+- $\sigma_1 \mathbf u_1 \mathbf v_1^T = 5 \begin{bmatrix} 1 \\ 0 \end{bmatrix} \begin{bmatrix} 3/5 & 4/5 \end{bmatrix} = \begin{bmatrix} 3 & 4 \\ 0 & 0 \end{bmatrix} = A$
+
 
 ## Applications
 ### [Dimensionality Reduction](Dimensionality_Reduction)

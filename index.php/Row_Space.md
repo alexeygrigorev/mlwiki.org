@@ -27,6 +27,18 @@ Why the row space remains the same?
 - and cleanest form of the row space is the rows from $R$ 
 
 
+## Worked Example
+$A = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 1 & 1 & 1 \end{bmatrix}$
+- [Gaussian Elimination](Gaussian_Elimination) gives $R = \begin{bmatrix} 1 & 0 & -1 \\ 0 & 1 & 2 \\ 0 & 0 & 0 \end{bmatrix}$ (Row Reduced Echelon Form)
+- row operations do not change the row space: $C(A^T) = C(R^T)$
+- basis: non-zero rows of $R$, i.e. $(1, 0, -1)$ and $(0, 1, 2)$
+- dim $C(A^T) = 2 = $ rank of $A$
+
+## Applications
+- Row space and [Nullspace](Nullspace) are orthogonal complements in $\mathbb R^n$ (see [Space Orthogonality](Space_Orthogonality)): $\mathbf x \in C(A^T)$ iff $\mathbf x$ is orthogonal to all solutions of $A \mathbf x = \mathbf 0$
+- The basis from $R$ gives the rank of $A$ and shows which variables are pivot variables in $A \mathbf x = \mathbf b$
+
+
 ## See Also
 - Four Fundamental Subspaces
 

@@ -43,6 +43,23 @@ We can look differently at the results of Eigendecomposition of $A$
 - so symmetric matrix can be represented as a combination of mutually orthogonal projection matrices
 
 
+## Worked Example
+$A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ (symmetric)
+- $\lambda_1 = 3$, eigenvector $\begin{bmatrix} 1 \\ 1 \end{bmatrix}$
+- $\lambda_2 = 1$, eigenvector $\begin{bmatrix} 1 \\ -1 \end{bmatrix}$
+- normalize: $\mathbf q_1 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\ 1 \end{bmatrix}$, $\mathbf q_2 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\ -1 \end{bmatrix}$
+- $Q = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$, $\Lambda = \begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$
+- $Q \Lambda Q^T = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} \begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix} = A$
+
+## Computation
+For symmetric $A$:
+- eigenvalues from $\det(A - \lambda I) = 0$
+- eigenvectors from $(A - \lambda I) \mathbf x = \mathbf 0$, one eigenvalue at a time
+- normalize each eigenvector, put them in columns of $Q$
+- eigenvalues go to the diagonal of $\Lambda$, in the same order
+- $A = Q \Lambda Q^T$, and $Q^{-1} = Q^T$ (columns of $Q$ are orthonormal)
+
+
 ## Applications
 [Principal Component Analysis](Principal_Component_Analysis)
 - The Spectral Theorem guarantees that we will find an orthogonal basis in PCA

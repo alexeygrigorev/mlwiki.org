@@ -21,6 +21,13 @@ Basis of a vector space is a sequence of vectors $\mathbf v_1, \mathbf v_2, ...,
 - span the entire space 
 
 
+## Properties
+- $\mathbf v = c_1 \mathbf v_1 + \ ... \ + c_d \mathbf v_d$: the $c_i$ are unique (coordinates of $\mathbf v$)
+  - two ways to write $\mathbf v$? subtract them: $(c_1 - d_1) \mathbf v_1 + \ ... \ + (c_d - d_d) \mathbf v_d = \mathbf 0$, independence gives $c_i - d_i = 0$
+- basis = minimal spanning set: drop a vector, the rest does not span
+- basis = maximal independent set: add a vector, the set is dependent
+
+
 ## Examples
 Standard Basis: 
 - the identity $I_d$,
@@ -73,6 +80,11 @@ Also,
 
 ## Dimension
 Every space has some basis, and each basis of this space has the same number of vectors. The number of vectors in the basis is the *dimension* of this space.
+
+## Applications
+- Coordinates: once a basis is fixed, each vector is recorded by its coordinates in that basis, and calculations with vectors become calculations with their coordinate vectors
+- [Gaussian Elimination](Gaussian_Elimination) produces bases for the [Column Space](Column_Space), the [Row Space](Row_Space) and the [Nullspace](Nullspace) of a matrix
+
 
 ## See Also
 - [Vector Spaces](Vector_Spaces)

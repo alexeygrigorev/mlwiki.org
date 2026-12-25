@@ -45,6 +45,17 @@ This series of blog posts is based on the report I wrote for the "Hot Topics in 
 
 The course is a part of the IT4BI program I participate it, and if you would like to learn more about this program, you can check posts tagged with ["IT4BI"](http://www.itshared.org/search/label/IT4BI) on this website. For detailed description of classes we took at TU Berlin, see the post ["IT4BI: Distributed and Large-Scale Business Intelligence"](http://www.itshared.org/2015/01/it4bi-distributed-and-large-scale.html).
 
+## Properties
+Suppose we have an $m \times n$ matrix of rank $r$
+
+- $\text{dim } C(A) = r$, there are $r$ pivot columns
+- $\text{dim } C(A^T) = r = \text{dim } C(A)$, there are $r$ pivot rows - the same dim as for Column Space
+- $\text{dim } N(A) = n - r$ - the number of free variables
+- $\text{dim } N(A^T) = m - r$
+- Nullspace of $A$ is orthogonal to the row space: $N(A) \; \bot \; C(A^T)$
+- Left nullspace of $A$ is orthogonal to the column space: $N(A^T) \; \bot \; C(A)$
+
+
 ## See Also
 - [Four Fundamental Subspaces](Four_Fundamental_Subspaces)
 - [Column Space](Column_Space)

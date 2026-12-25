@@ -17,6 +17,13 @@ $\require{cancel}$
 - It's *an one-step learning* algorithm (as opposed to [Gradient Descent](Gradient_Descent))
 
 
+## Properties
+Theorem: $A^T A$ is invertible if and only if $A$ has linearly independent columns
+- $A$ is invertible when $A$ has independent columns
+- i.e. $N(A) = \{ \mathbf 0 \}$
+- so if $N(A) = \{ \mathbf 0 \}$, then $A^T A$ is square, symmetric and invertible
+
+
 ## [Multivariate Linear Regression](Multivariate_Linear_Regression) Problem
 Suppose we have
 - $m$ training examples $(\mathbf x_i, y_i)$

@@ -100,6 +100,11 @@ Can also apply SVD to show that:
 - so it also shows that sum of [eigenvalues](Eigenvalues_and_Eigenvectors) is the trace of the matrix
 
 
+## Worked Example
+Example: $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$
+- $\| A \|_F = \sqrt{1^2 + 2^2 + 3^2 + 4^2} = \sqrt{30} \approx 5.48$
+
+
 ## Application
 This is used for [Reduced Rank Approximation](Reduced_Rank_Approximation) to show that SVD gives the best approximation in terms of Total Least Squares
 

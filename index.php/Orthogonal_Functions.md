@@ -19,5 +19,27 @@ Two functions $f$ and $g$ are orthogonal if their [inner product](Dot_Product) i
 - this is a [vector space](Vector_Spaces), but "vectors" are functions: they have inner product with $\int$ instead of $\sum$, and they also have [orthogonality](Orthogonality)
 
 
+## Worked Example
+Take $f(x) = \sin x$ and $g(x) = \cos x$ on $[0, 2\pi]$
+- $\langle f, g \rangle = \int\limits_0^{2\pi} \sin x \, \cos x \, dx = \Big[ 0.5 (\sin x)^2 \Big]_0^{2\pi} = 0 - 0 = 0$
+- so $\sin x$ and $\cos x$ are orthogonal
+
+Take $f(x) = \sin x$ and $h(x) = \sin 2x$ on the same interval
+- $\langle f, h \rangle = \int\limits_0^{2\pi} \sin x \, \sin 2x \, dx = 0$
+- so $\sin x$ and $\sin 2x$ are orthogonal as well
+
+## Applications
+Goal: to expand a function $f(x)$
+- i.e. write it as a linear combination
+- $f(x) = a_0 + a_1 \cos x + b_1 \sin x + a_2 \cos 2x + b_2 \sin 2x + \ ...$
+
+
+## See Also
+- [Fourier Transformation](Fourier_Transformation)
+- [Orthogonality](Orthogonality)
+- [Vector Spaces](Vector_Spaces)
+- [Dot Product](Dot_Product)
+
+
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

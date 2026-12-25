@@ -102,6 +102,14 @@ A vector may be on the left of the matrix as well
 - Can transpose both parts and get $A^T \mathbf b  = \mathbf x$
 - and we're back to the normal column-vector case 
 
+## Properties
+- $A (\mathbf x + \mathbf y) = A \mathbf x + A \mathbf y$
+- $A (c \mathbf x) = c A \mathbf x$
+- $A \mathbf x \in C(A)$: a combination of columns of $A$ (see Column at a Time above)
+- $A \mathbf x = \mathbf 0$ iff $\mathbf x \in N(A)$, the [Nullspace](Nullspace) of $A$
+
+
+
 ## See Also
 - [Matrix Multiplication](Matrix_Multiplication)
 - [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication)

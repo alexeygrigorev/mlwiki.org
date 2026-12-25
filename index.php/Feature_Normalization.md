@@ -39,6 +39,20 @@ Example
 - So 73K becomes 1.225 
 
 
+## Properties
+Min-Max:
+- all values land in $[\text{new_min}_A, \text{new_max}_A]$
+- order is kept: larger value, larger normalized value
+
+$Z$-score:
+- transformed values have [Mean](Mean) $0$ and standard deviation $1$
+- order is kept, but values are not bounded: far from $\mu_A$ means a large $|z|$
+
+Both:
+- one feature at a time
+- parameters ($\text{min}_A$, $\text{max}_A$, $\mu_A$, $\sigma_A$) are computed from the values of that feature
+
+
 ## Usages
 - to help [Gradient Descent](Gradient_Descent) converge faster, typically normalize to $[-1, 1]$ 
 

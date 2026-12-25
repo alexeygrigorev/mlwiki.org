@@ -93,6 +93,28 @@ For symmetric $A$
 
 
 
+## Worked Example
+Let $A = \begin{bmatrix}
+3 & 1 \\
+1 & 3 \\
+\end{bmatrix}$
+- $\text{det}(A - \lambda I) = \begin{bmatrix}
+3 - \lambda & 1 \\
+1 & 3- \lambda \\
+\end{bmatrix} = (3 - \lambda)^2 - 1 = 0$
+- or $(3 - \lambda)^2 = 1$
+- $3 - \lambda = \pm 1$
+- $\lambda_1 = 4, \lambda_2 = 2$
+
+Now can find eigenvectors
+- $(A - \lambda_1 I) \mathbf x_1 = (A - 4 I) \mathbf x_1 = 0$, so $x_1 = \begin{bmatrix} 1 \\ 1 \end{bmatrix} \in N(A - 4 I)$
+- $(A - \lambda_2 I) \mathbf x_2 = (A - 2 I) \mathbf x_2 = 0$, so $x_2 = \begin{bmatrix} -1 \\ 1 \end{bmatrix} \in N(A - 2 I)$
+
+- $S = \begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ (eigenvectors as columns), $\Lambda = \begin{bmatrix} 4 & 0 \\ 0 & 2 \end{bmatrix}$
+- $S^{-1} = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ -1 & 1 \end{bmatrix}$
+- $S \Lambda S^{-1} = \begin{bmatrix} 4 & -2 \\ 4 & 2 \end{bmatrix} \cdot \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 3 & 1 \\ 1 & 3 \end{bmatrix} = A$
+
+
 ## Use Cases
 ### Calculating Powers: $A^k$
 - if $A \mathbf x = \lambda \mathbf x$ then 

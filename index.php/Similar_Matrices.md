@@ -70,6 +70,18 @@ $M$ *does* change
 Suppose $A$ has a family of similar matrices
 - then the Jordan Form is the most diagonal matrix of the family
 
+## Worked Example
+Take $A = \begin{bmatrix} 2 & 1 \\ 0 & 3 \end{bmatrix}$ and $M = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$
+- $M^{-1} = \begin{bmatrix} 1 & -1 \\ 0 & 1 \end{bmatrix}$
+- $A M = \begin{bmatrix} 2 & 3 \\ 0 & 3 \end{bmatrix}$
+- $B = M^{-1} A M = \begin{bmatrix} 1 & -1 \\ 0 & 1 \end{bmatrix} \begin{bmatrix} 2 & 3 \\ 0 & 3 \end{bmatrix} = \begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$
+- so $A$ is similar to the diagonal matrix $B$, and both have eigenvalues $2$ and $3$
+
+## Applications
+- Two matrices that represent the same linear transformation in different bases are similar, so similarity is the matrix form of a change of basis
+- When a matrix is similar to a diagonal matrix, its powers are computed from the powers of the diagonal entries, as in [Eigendecomposition](Eigendecomposition)
+
+
 ## See Also
 - [Eigendecomposition](Eigendecomposition)
 - [Schur Decomposition](Schur_Decomposition)
