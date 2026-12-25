@@ -108,7 +108,7 @@ Based on the $p$-value make a verdict:
   - $\Rightarrow$ conclude that the data is consistent with the $H_0$
 - $p$-value is small
   - $\Rightarrow$ then we have sufficient evidence against $H_0$ to reject it in favor of $H_A$
-  - we say "we fail to reject $H_0$"
+  - we say "we reject $H_0$"
 
 
 Strength of the evidence: 

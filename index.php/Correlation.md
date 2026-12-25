@@ -27,8 +27,8 @@ $| \text{cov}(X, Y)| \leqslant \sigma(X) \sigma(Y)$
 <details>
 <summary>Derivation of $\text{Var}(Z_1) = 2\sigma^2(X)\sigma^2(Y) - 2\sigma(X)\sigma(Y) \text{cov}(X, Y)$</summary>
 
-- $\text{Var}(Z_1) = \mathbb{E}[Z_1]^2 - \mathbb{E}^2[Z_1] = \mathbb{E}[\sigma(Y) X - \sigma(X) Y]^2 - \mathbb{E}^2[\sigma(Y) X - \sigma(X) Y] = $
-- $\mathbb{E}[\sigma^2(Y) X^2 - 2\sigma(X)\sigma(Y)XY + \sigma^2(X) Y^2] + [\sigma(Y) \mathbb{E}[X] - \sigma(X) \mathbb{E}[Y]]^2 = $
+- $\text{Var}(Z_1) = \mathbb{E}[Z_1^2] - \mathbb{E}^2[Z_1] = \mathbb{E}[\sigma(Y) X - \sigma(X) Y]^2 - \mathbb{E}^2[\sigma(Y) X - \sigma(X) Y] = $
+- $\mathbb{E}[\sigma^2(Y) X^2 - 2\sigma(X)\sigma(Y)XY + \sigma^2(X) Y^2] - [\sigma(Y) \mathbb{E}[X] - \sigma(X) \mathbb{E}[Y]]^2 = $
 - $\sigma^2(Y) \mathbb{E}[X^2] - 2\sigma(X)\sigma(Y) \mathbb{E}[XY] + \sigma^2(X) \mathbb{E}[Y^2]$ $ - \sigma^2(Y) \mathbb{E}^2[X] - \sigma(X)\sigma(Y) \mathbb{E}[X]\mathbb{E}[Y] + \sigma^2(X) \mathbb{E}^2[Y] = $
 - $\sigma^2(Y)(\mathbb{E}[X^2] - \mathbb{E}^2[X]) - $ $ 2\sigma(X)\sigma(Y) (\mathbb{E}[XY] - \mathbb{E}[X]\mathbb{E}[Y]) + \sigma^2(X)(\mathbb{E}[Y^2] - \mathbb{E}^2[Y]) =$
 - $2\sigma^2(X)\sigma^2(Y) - 2\sigma(X)\sigma(Y) \text{cov}(X, Y)$

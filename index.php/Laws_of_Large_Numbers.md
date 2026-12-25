@@ -10,7 +10,7 @@ The general idea behind the laws of large numbers is the combined effect of a la
 
 A sequence of [random variables](Random_Variable) $X_1, X_2, ..., X_n$ satisfies the law of large numbers if
 
-$\cfrac{X_1, X_2, ..., X_n}{n} - \cfrac{\mathbb{E}[X_1], \mathbb{E}[X_2], ..., \mathbb{E}[X_n]}{n} \rightarrow_{p} 0$ as $n \rightarrow \infty$
+$\cfrac{X_1 + X_2 + ... + X_n}{n} - \cfrac{\mathbb{E}[X_1] + \mathbb{E}[X_2] + ... + \mathbb{E}[X_n]}{n} \rightarrow_{p} 0$ as $n \rightarrow \infty$
 
 
 Types of laws of large numbers:

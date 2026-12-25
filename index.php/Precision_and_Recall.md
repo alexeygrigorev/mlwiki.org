@@ -29,7 +29,8 @@ Given a test collection, the quality of an IR system is evaluated with:
 More formally, 
 - given a collection of documents $C$ 
 - If $X \subseteq C$ is the output of the IR system  and $Y \subseteq C$ is the list of all relevant documents then define
-- *precision* as $P = \cfrac- both $P$ and $R$ are defined w.r.t a set of retrieved documents 
+- *precision* as $P = \cfrac{| X \cap Y |}{| X |}$ and *recall* as $R = \cfrac{| X \cap Y |}{| Y |}$
+- both $P$ and $R$ are defined w.r.t a set of retrieved documents 
 
 
 
@@ -57,8 +58,8 @@ Top-$k$-precision is insensitive to change of ranks of relevant documents among 
 
 how to measure overall performance of an IR system? 
 
-$\text{avg P} = \cfrac{1}{K} \sum_{k = 1}^K \cfrac{k}{r_k}$ 
-- where $r_i$ is the rank of $k$th relevant document in the result 
+$\text{avg P} = \cfrac{1}{K} \sum_{k = 1}^K P(r_k)$ 
+- where $r_k$ is the rank of $k$th relevant document in the result and $P(r_k)$ is the precision at that rank
 
 Since in a test collection we usually have a set of queries, we calcuate the average over them 
 and get Mean Average Precision: MAP

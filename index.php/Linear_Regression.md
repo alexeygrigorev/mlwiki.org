@@ -91,8 +91,8 @@ So we get
   $b_1 = R \cfrac{s_y}{s_x}$
 
 where
-- $s_x = \sqrt{\cfrac{1}{n - 1} \sum (x_i - \bar{x}) }$ and
-- $s_y = \sqrt{\cfrac{1}{n - 1} \sum (y_i - \bar{y}) }$
+- $s_x = \sqrt{\cfrac{1}{n - 1} \sum (x_i - \bar{x})^2 }$ and
+- $s_y = \sqrt{\cfrac{1}{n - 1} \sum (y_i - \bar{y})^2 }$
 - $R = \cfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \sum (y_i - \bar{y})^2 }}$ is the [*correlation coefficient*](Correlation)
 
 
@@ -100,7 +100,7 @@ where
 *Residuals* is the difference between actual values and predicted values
 
 $i$th residual is:
-- $e_i = y_i - (b_0 + b_1 x_i) = y_i - b_0 - b_1 x_1 $
+- $e_i = y_i - (b_0 + b_1 x_i) = y_i - b_0 - b_1 x_i $
 
 ### Residual Analysis
 <!-- Main: Residual Analysis -->
@@ -138,7 +138,7 @@ Example
 - $n = 400$
 - $b_1 = 0.41$
 - $\sum e_i^2 = 78132$
-- $\sum(x_i - \bar{x}) = 8992$
+- $\sum(x_i - \bar{x})^2 = 8992$
 
 
 We're interested to calculate 95% CI:
@@ -149,7 +149,7 @@ We're interested to calculate 95% CI:
 We may want to ask if there is any linear relationship.
 
 So the following test gives an answer:
-- $H_0: \beta_1 = 0, H_A: \beta_1 \neq 1$
+- $H_0: \beta_1 = 0, H_A: \beta_1 \neq 0$
 
 
 For the example above we have

@@ -51,7 +51,7 @@ What about the triangle inequality?
 - ED is a proper metric 
 
 There's a connection between Cosine Distance end Euclidean Distance
-- consider two unit-normalized vectors $\mathbf x_1 = \mathbf d_1 / \|  \mathbf d_1 \|$ and $\mathbf x_2 = \mathbf d_1 / \| \mathbf d_1 \|$
+- consider two unit-normalized vectors $\mathbf x_1 = \mathbf d_1 / \|  \mathbf d_1 \|$ and $\mathbf x_2 = \mathbf d_2 / \| \mathbf d_2 \|$
 - $\|  \mathbf x_1 - \mathbf x_2 \|^2 = (\mathbf x_1 - \mathbf x_2)^T (\mathbf x_1 - \mathbf x_2) = \mathbf x_1^T \mathbf x_1 - 2 \, \mathbf x_1^T \mathbf x_2 + \mathbf x_2^T \mathbf x_2 = \| \mathbf x_1 \|^2 - 2 \, \mathbf x_1^T \mathbf x_2 + \| \mathbf x_2 \|^2 = 2 - 2 \, \mathbf x_1^T \mathbf x_2$
 - if vectors are unit-normalized, cosine = dot product, so we have 
 - $\|  \mathbf x_1 - \mathbf x_2 \|^2 = 2 \, (1 -  \mathbf x_1^T \mathbf x_2) = 2 \, \big(1 - \text{cosine}(x_1, x_2)\big) = 2 \, d_c(x_1, x_2)$

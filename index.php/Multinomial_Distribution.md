@@ -31,7 +31,7 @@ There is no closed form: the cumulative distribution is the sum of the probabili
 - we want to maximize it s.t. $P(w \mid \theta)$ is a Probability Distribution i.e. $\sum_{w \in V} P(w \mid \theta) = 1$
 - use Lagrange Multipliers to convert this constrained [optimization](Optimization) problem into an unconstrained one
 - so let $L(\theta, \lambda) = \log P(D \mid \theta) + \lambda \left(1 - \sum P(w \mid \theta) \right) = \sum_{w \in V} c(w, D) \, \log P(w \mid \theta) + \lambda \left(1 - \sum P(w \mid \theta) \right)$ 
-- by solving it, we get $P(w \mid \hat \theta) = \cfrac{c(w, D)}
+- by solving it, we get $P(w \mid \hat \theta) = \cfrac{c(w, D)}{\sum_{w' \in V} c(w', D)}$
 
 ## Relations
 - it is the generalization of the [Binomial Distribution](Binomial_Distribution): the binomial distribution is its case with $k = 2$ outcomes

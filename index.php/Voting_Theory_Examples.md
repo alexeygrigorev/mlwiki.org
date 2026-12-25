@@ -14,7 +14,7 @@ This is an example in which different voting mechanisms of Voting Theory produce
 
 
 Consider this example:
-- $N = 24$
+- $N = 27$
 - $A = \{ t, x, y, z \}$
 
 Votes:

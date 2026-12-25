@@ -32,7 +32,7 @@ Since $E\big[X - E[X] \big] = 0$, we need another way to describe the spread of 
 ## Variance
 *Variance of a Random Variable* is a measure of spread that describes how far away values get from the expected value
 
-$\text{Var}[X] = E \big[X - E[X] \big]^2 = \big[x_1 - E[X] \big]^2 \cdot p_1 + \big[x_2 - E[X] v]^2 \cdot p_2 + ... + \big[x_n - E[X] \big]^2 \cdot p_n$
+$\text{Var}[X] = E \big[X - E[X] \big]^2 = \big[x_1 - E[X] \big]^2 \cdot p_1 + \big[x_2 - E[X] \big]^2 \cdot p_2 + ... + \big[x_n - E[X] \big]^2 \cdot p_n$
 
 
 ### Formula for computing variance

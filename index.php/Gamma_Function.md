@@ -14,7 +14,7 @@ what if $x$ is not an integer?
 
 can use the Gamma Function:
 
-$x! = \Gamma(x) = \int\limits_{t=0}^\infty t^x\, e^{-t}\, dt$
+$x! = \Gamma(x + 1) = \int\limits_{t=0}^\infty t^x\, e^{-t}\, dt$
 
 ## Worked Example
 

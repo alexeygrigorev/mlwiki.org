@@ -21,11 +21,11 @@ A *common divisor* of numbers $a_1, a_2, ..., a_n$ is a number that divides all 
 
 $168 = 2^3 \cdot 3^1 \cdot 7^1$
 
-$180 = 2^2 \cdot 3^7 \cdot 5^1$
+$180 = 2^2 \cdot 3^2 \cdot 5^1$
 
-$3014 = 2^4 \cdot 3^3 \cdot 7^1$
+$3014 = 2^1 \cdot 11^1 \cdot 137^1$
 
-$GCD(168, 180, 3014) = 2^3 \cdot 3^1 = 12$
+$GCD(168, 180, 3014) = 2^1 = 2$
 
 ## Euclidean Algorithm
 

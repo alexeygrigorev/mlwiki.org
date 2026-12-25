@@ -96,7 +96,7 @@ We have:
 - each $x = [x_0, ..., x_n]^T \in \mathbb{R}^{n + 1}$ where $n$ is a number of features, 
 - all $x_0 = 1 $
 - and all $y \in \{0, 1\}$
-- the model is $h_{\theta} = \cfrac{1}{1 - e^{-\theta^T x}}$
+- the model is $h_{\theta} = \cfrac{1}{1 + e^{-\theta^T x}}$
 - How to choose parameters $\theta$? 
 
 

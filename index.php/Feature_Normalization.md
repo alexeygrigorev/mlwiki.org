@@ -26,7 +26,7 @@ Min-max normalization
 Example
 - income range between 12K to 98K
 - want to normalize to $[0.0, 1.0]$. 
-- so, for 73K have $\cfrac{73-12}{98-12} \approx 0.716$
+- so, for 73K have $\cfrac{73-12}{98-12} \approx 0.709$
 
 
 ## $Z$-score Normalization
@@ -36,7 +36,7 @@ $v'= \cfrac{v - \mu_A}{\sigma_A}$
 
 Example 
 - Assume that $\mu = 54K$ and $\sigma = 16K$
-- So 73K becomes 1.225 
+- So 73K becomes 1.19 
 
 
 ## Properties

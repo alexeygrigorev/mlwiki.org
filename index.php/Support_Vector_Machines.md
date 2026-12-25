@@ -179,14 +179,14 @@ These similarity functions are called *Kernels*
 
 ## Gaussian Kernel
 As a similarity function we  may use a *Gaussian Kernel*: 
-- $\text{similarity}(x, l) = \exp \left( \cfrac{\|  x - l \|^2 }{2 \cdot \sigma^2} \right)$
+- $\text{similarity}(x, l) = \exp \left( -\cfrac{\|  x - l \|^2 }{2 \cdot \sigma^2} \right)$
 - where $\|  x - l \|^2 = \sum_{j = 1}^n (x_j - l_j)^2$
 Similarity
 - Suppose $x$ is close to $l^{(1)}$, i.e. $x \approx l^{(1)}$,
   - then the [Euclidean distance](Euclidean_Distance) will be close to 0
   - or $f_1 \approx e^0 \approx 1$
 - if $x$ is far from $l^{(1)}$ then 
-  - $f_1 \approx \exp \left( \cfrac{(\text{large number})^2}{2 \sigma^2} \right) \to 0$
+  - $f_1 \approx \exp \left( -\cfrac{(\text{large number})^2}{2 \sigma^2} \right) \to 0$
 
 So each $l^{(1)}, l^{(2)}, l^{(3)}$ defines a feature $f^{(1)}, f^{(2)}, f^{(3)}$ respectively 
 

@@ -12,7 +12,7 @@ title: Neural Networks
 
 Say we have 100 features ($n = 100$) and we want to fit, a multiplication of each pair of features
 - i.e. we will have $x_1^2, x_1 x_2, ..., x_1 x_{100}, ... x_2^2, x_2 x_3, ..., $
-- this gives us $\approx$ 5000 features (it grows as $O(n)$)
+- this gives us $\approx$ 5000 features (it grows as $O(n^2)$)
 - for [combinations](Combinations) of triples we'll have $\approx$ 170 000 features
  |Next, suppose we have a computer vision problem: car detection
 - we show it cars, then show it not cars, and then test
