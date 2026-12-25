@@ -56,7 +56,7 @@ SELECT * FROM R2
 
 Example:
 
-$\begin{array}{ c |  c }  A & B \\
+$$\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
@@ -77,7 +77,7 @@ $\begin{array}{ c |  c }  A & B \\
   a_2 & b_1 \\
   a_3 & b_3 \\
 \end{array}
-$
+$$
 
 
 ### Set-Based Difference
@@ -96,7 +96,7 @@ SELECT * FROM R2
 
 
 Example: 
-- $\begin{array}{ c |  c }  A & B \\
+- $$\begin{array}{ c |  c }  A & B \\
   \hline \hline
   a_1 & b_1 \\ 
   a_2 & b_1 \\
@@ -112,7 +112,7 @@ Example:
   \hline \hline
   a_2 & b_1 \\
 \end{array}
-$
+$$
 
 
 ### Set-Based Intersection
@@ -133,7 +133,7 @@ SELECT * FROM R2
 
 Example
 
-$\begin{array}{ c |  c }  A & B \\
+$$\begin{array}{ c |  c }  A & B \\
   \hline
   \hline
   a_1 & b_1 \\ 
@@ -152,7 +152,7 @@ $\begin{array}{ c |  c }  A & B \\
   \hline
   a_1 & b_1 \\ 
 \end{array}
-$
+$$
 
 
 Can be expressed via [Union](#set-based-union) and [Difference](#set-based-difference)
@@ -173,7 +173,7 @@ SELECT ... FROM R WHERE {condition}
 
 For example
 - $\sigma_\theta(\text{Relation})$
-- $\sigma_{A \geqslant 3} \left (
+- $$\sigma_{A \geqslant 3} \left (
 \begin{array}{ c |  c }  A & B \\
   \hline \hline
   1 & 2 \\ 
@@ -185,7 +185,7 @@ For example
   \hline \hline
   3 & 4 \\
 \end{array}
-$
+$$
 
 
 A condition can be anything
@@ -212,7 +212,7 @@ example
 
 
 Note that for set-based projection there are no duplicated in the output:
-- $\pi_{A, C} \left( 
+- $$\pi_{A, C} \left( 
 \begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 3 & 4 \\ 
@@ -226,7 +226,7 @@ Note that for set-based projection there are no duplicated in the output:
   1 & 3 \\ 
   3 & 5 \\
   5 & 3 \\
-\end{array}$
+\end{array}$$
 
 
 
@@ -245,7 +245,7 @@ SELECT * FROM R1, R2
 ```
 
 Example:
-- $\begin{array}{ c |  c}  A & B \\
+- $$\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -267,7 +267,7 @@ Example:
   3 & 4 & 3 & 7 \\
   3 & 4 & 4 & 9 \\
 \end{array}
-$
+$$
 
 
 ### Natural Join
@@ -279,7 +279,7 @@ $R \Join S$
 - if they don't have attributes in common - the result is the same as $R \times S$ ([Cartesian Product](#cartesian-product))
 
 Example:
-- $\begin{array}{ c |  c}  A & B \\
+- $$\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -297,8 +297,8 @@ Example:
   1 & 2 & 6 \\
   3 & 4 & 9 \\
 \end{array}
-$
-- $\begin{array}{ c |  c}  A & B \\
+$$
+- $$\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -320,7 +320,7 @@ $
   3 & 4 & 3 & 7 \\
   3 & 4 & 4 & 9 \\
 \end{array}
-$
+$$
 
 ### Theta Join
 $R_1 \Join_{\theta} R_2$
@@ -331,7 +331,7 @@ $R_1 \Join_{\theta} R_2$
 
 Examples
 - $R_1 \Join_{\theta} R_2 = \sigma_{\Theta}{R_1 \times R_2}$ 
-- $\begin{array}{ c |  c}  A & B \\
+- $$\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -349,7 +349,7 @@ Examples
   1 & 2 & 2 & 6 \\
   3 & 4 & 4 & 9 \\
 \end{array}
-$
+$$
 
 
 ### Anti-Join
@@ -365,7 +365,7 @@ Difference between $R \AntiJoin S$ and $R - S$ ([Difference](#set-based-differen
 - if $R$ and $S$ have the same schema, then $R \AntiJoin S \equiv R - S$
 
 Example
-- $\begin{array}{ c |  c}  A & B \\
+- $$\begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
@@ -384,7 +384,7 @@ Example
   3 & 4 \\
   6 & 7 \\
 \end{array}
-$
+$$
 
 
 
@@ -401,7 +401,7 @@ SELECT * FROM Relation R
 ```
 
 Example 
-- $\rho_T \left( 
+- $$\rho_T \left( 
 \begin{array}{ c |  c}  A & B \\
   \hline \hline
   1 & 2 \\ 
@@ -413,7 +413,7 @@ Example
   \hline \hline
   1 & 2 \\ 
   3 & 4 \\
-\end{array}$
+\end{array}$$
 
 
 ### Examples
@@ -473,7 +473,7 @@ $\gamma_{\text{grouping_attribute}, \ \text{func}(A) \ \to \ \text{name}}(R)$
 - function $\text{func}$ is applied to each group, and the result is written to attribute $\text{name}$
 - *NB*: all other (non-mentioned) attributes are not output to the result
  |Example
-- $\gamma_{A, \ \text{min}(B) \ \to \ D} \left(
+- $$\gamma_{A, \ \text{min}(B) \ \to \ D} \left(
 \begin{array}{ c |  c | c }  A & B & C \\
   \hline \hline
   1 & 2 & a \\
@@ -489,7 +489,7 @@ $\gamma_{\text{grouping_attribute}, \ \text{func}(A) \ \to \ \text{name}}(R)$
   1 & 2 \\
   2 & 3 \\
 \end{array}
-$
+$$
 
 
 
@@ -499,7 +499,7 @@ $
 
 
 In Extended RA we also can allow renaming in projection
-- $\pi_{A, C \to D} \left( 
+- $$\pi_{A, C \to D} \left( 
 \begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
@@ -519,8 +519,8 @@ In Extended RA we also can allow renaming in projection
   3 & 3 \\
   3 & 3 \\
 \end{array}
-$ (bag semantics)
-- $\pi_{A, C \to D} \left( 
+$$ (bag semantics)
+- $$\pi_{A, C \to D} \left( 
 \begin{array}{ c |  c | c | c}  A & B & C & D \\
   \hline \hline
   1 & 2 & 2 & 6 \\
@@ -536,7 +536,7 @@ $ (bag semantics)
   1 & 2 \\
   3 & 3 \\
 \end{array}
-$ (set semantics)
+$$ (set semantics)
 - $C$ is renamed to $D$
 
 ## Translating SQL to RA

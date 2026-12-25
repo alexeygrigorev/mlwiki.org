@@ -39,7 +39,7 @@ Alternative vector form:
 ### Example
 Suppose we have the following database
 
-$
+$$
 R \\
 \begin{array}{cc}  \hline
   1 & 2 \\
@@ -50,15 +50,15 @@ R \\
   5 & 5 \\
   \hline
 \end{array}
-$
-$
+$$
+$$
 S \\
 \begin{array}{c}  \hline
   2 \\
   7 \\
   \hline
 \end{array}
-$
+$$
 
 the query $Q(x, y) \leftarrow R(x, y), R(y, 5), S(y)$ wants to retrieve all pairs $(x, y)$ s.t.
 - $(x, y)$ occurs in $R$

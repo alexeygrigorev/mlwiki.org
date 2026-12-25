@@ -29,7 +29,7 @@ Informal reasoning:
 
 
 Formal reasoning:
-- $
+- $$
 D_{Q_1} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -37,7 +37,7 @@ D_{Q_1} =
   C_b & C_c \\
   C_c & C_y \\
   \hline
-\end{array}$
+\end{array}$$
   - note that instead of creating a [database](Database) with the body of $Q_1$, we created constant that correspond to the variables (to avoid confusion)
 - Evaluate $Q_2(D_{Q_1})$:
 - $Q_2(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, c)}_{(3)}, \underbrace{Q(c, y)}_{(4)}$
@@ -50,14 +50,14 @@ D_{Q_1} =
 
 
 $Q_2 \subseteq Q_1$?
-- $
+- $$
 D_{Q_2} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_1(D_{Q_2})$
 - $Q_1(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, y)}_{(3)}$
 - For head we map $x \mapsto C_x$, $y \mapsto C_y$, for (1): $a \mapsto C_a$, for (2) $b \mapsto C_b$, for (3) we would have to map $y \mapsto C_c$, but we cannot do it since we already have mapped $y \mapsto C_y$.
@@ -65,7 +65,7 @@ D_{Q_2} =
 
 
 $Q_1 \subseteq Q_3$?
-- $
+- $$
 D_{Q_1} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -74,7 +74,7 @@ D_{Q_1} =
   C_c & C_y \\
   \hline
 \end{array}
-$
+$$
 - We evaluate $Q_3(D_{Q_1})$
 - $Q_3(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, 1)}_{(2)}, \underbrace{Q(1, b)}_{(3)}, \underbrace{Q(b, y)}_{(4)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_a$, but for (2) there's no tuple $(C_a, 1)$ in $D_{Q_1}$ so we cannot find a matching.
@@ -82,7 +82,7 @@ $
 
 
 $Q_3 \subseteq Q_1$?
-- $
+- $$
 D_{Q_3} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -91,7 +91,7 @@ D_{Q_3} =
   C_b & C_y \\
   \hline
 \end{array}
-$
+$$
 - We evaluate $Q_1(D_{Q_3})$
 - $Q_1(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, y)}_{(3)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_a$, for (2) $b \mapsto C_1$, but for (3) we would have to map $y \mapsto C_b$, and we already established $y \mapsto C_y$
@@ -99,7 +99,7 @@ $
 
 
 $Q_1 \subseteq Q_4$?
-- $
+- $$
 D_{Q_1} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -108,7 +108,7 @@ D_{Q_1} =
   C_c & C_y \\
   \hline
 \end{array}
-$
+$$
 - Evaluate $Q_4(D_{Q_1})$
 - $Q_4(x, y) \leftarrow \underbrace{Q(x, y)}_{(1)}, \underbrace{Q(y, x)}_{(2)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, and for (1) we would have to map $y \mapsto C_a$, but we already established $y \mapsto C_y$.
@@ -116,13 +116,13 @@ $
 
 
 $Q_4 \subseteq Q_1$?
-- $
+- $$
 D_{Q_4} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_1(D_{Q_4})$
 - $Q_1(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, y)}_{(3)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_y$, for (2) $b \mapsto C_x$ and atom (3) matches tuple $(C_x, C_y)$.
@@ -130,14 +130,14 @@ D_{Q_4} =
 
 
 $Q_2 \subseteq Q_3$?
-- $
+- $$
 D_{Q_2} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_3(D_{Q_2})$
 - $Q_3(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, 1)}_{(2)}, \underbrace{Q(1, b)}_{(3)}, \underbrace{Q(b, y)}_{(4)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_a$, but for (2) there's no tuple $(C_a, 1)$ in $D_{Q_2}$, so there's no matching. 
@@ -145,7 +145,7 @@ D_{Q_2} =
 
 
 $Q_3 \subseteq Q_2$?
-- $
+- $$
 D_{Q_3} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -153,7 +153,7 @@ D_{Q_3} =
   1 & C_b \\
   C_b & C_y \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_2(D_{Q_3})$
 - $Q_2(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, c)}_{(3)}, \underbrace{Q(c, y)}_{(4)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_a$, for (2), $b \mapsto 1$, for (3) $c \mapsto C_b$, and atom (4) matches tuple $(C_b, C_y)$
@@ -161,14 +161,14 @@ D_{Q_3} =
 
 
 $Q_2 \subseteq Q_4$?
-- $
+- $$
 D_{Q_2} = 
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
   C_a & C_b \\
   C_b & C_y \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_4(D_{Q_2})$
 - $Q_4(x, y) \leftarrow \underbrace{Q(x, y)}_{(1)}, \underbrace{Q(y, x)}_{(2)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) we would have to map  $y \mapsto C_a$, but we've already established $y \mapsto C_y$.
@@ -176,13 +176,13 @@ D_{Q_2} =
 
 
 $Q_4 \subseteq Q_2$?
-- $
+- $$
 D_{Q_4} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_2(D_{Q_4})$
 - $Q_2(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, b)}_{(2)}, \underbrace{Q(b, c)}_{(3)}, \underbrace{Q(c, y)}_{(4)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_y$, for (2) $b \mapsto C_x$, for (3) $c \mapsto C_y$, but for (4) there's no tuple $(C_y, C_y)$ in $D_{Q_4}$.
@@ -190,7 +190,7 @@ D_{Q_4} =
 
 
 $Q_3 \subseteq Q_4$?
-- $
+- $$
 D_{Q_3} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_a \\
@@ -198,7 +198,7 @@ D_{Q_3} =
   1 & C_b \\
   C_b & C_y \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_4(D_{Q_3})$
 - $Q_4(x, y) \leftarrow \underbrace{Q(x, y)}_{(1)}, \underbrace{Q(y, x)}_{(2)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) we would have to map  $y \mapsto C_a$, but we've already established $y \mapsto C_y$.
@@ -206,13 +206,13 @@ D_{Q_3} =
 
 
 $Q_4 \subseteq Q_3$?
-- $
+- $$
 D_{Q_4} =
 \begin{array}{ |  l l | }  \hline
   C_x & C_y \\
   C_y & C_x \\
   \hline
-\end{array}$
+\end{array}$$
 - Evaluate $Q_3(D_{Q_4})$
 - $Q_3(x, y) \leftarrow \underbrace{Q(x, a)}_{(1)}, \underbrace{Q(a, 1)}_{(2)}, \underbrace{Q(1, b)}_{(3)}, \underbrace{Q(b, y)}_{(4)}$
 - For head we have $x \mapsto C_x$, $y \mapsto C_y$, for (1) $a \mapsto C_y$, but for (2) there's no tuple $(C_y, 1)$ in $D_{Q_4}$.
