@@ -25,3 +25,33 @@ Figure 2.17: A tree diagram of the smallpox data set.
 Useful when 2 or more processes occur in a sequence and each process is conditioned in its predecessors 
 
 Foundation for [Decision Tree (Decision Theory)](Decision_Tree_%28Decision_Theory%29)
+
+## Formula
+
+- probability of a path = product of the probabilities along the path
+- probability of an event = sum of the probabilities of its paths
+
+## Worked Example
+
+P(rain) = 0.3. P(umbrella | rain) = 0.9, P(umbrella | no rain) = 0.2.
+- path rain + umbrella: 0.3 x 0.9 = 0.27
+- path no rain + umbrella: 0.7 x 0.2 = 0.14
+- P(umbrella) = 0.27 + 0.14 = 0.41
+
+## Properties
+
+- branches out of one node sum to 1
+- one complete path = one outcome of the whole sequence
+- the tree explodes quickly: it is only practical for short sequences
+
+## Applications
+
+- multi stage experiments, e.g. draws without replacement
+- medical test: disease status first, test result second
+- event tree behind a decision analysis
+
+## See Also
+
+- [Conditional Probability](Conditional_Probability)
+- [Law of Total Probability](Law_of_Total_Probability)
+- [Bayes Theorem](Bayes_Theorem)

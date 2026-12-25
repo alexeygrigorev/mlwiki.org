@@ -18,6 +18,33 @@ Types of laws of large numbers:
 - [Bernoulli Theorem](Bernoulli_Theorem) - the simplest law of large numbers
 - [Central Limit Theorem](Central_Limit_Theorem)
 
+## Worked Example
+
+take a die. roll it 10 times: 2, 5, 3, 6, 1, 4, 4, 6, 3, 5
+sum is 39, so the average is 3.9
+the expected value for one roll is 3.5
+
+so 3.9 is already not far. roll 1000 times and the average will be very close to 3.5, almost surely. with 10 rolls it does not have to be.
+
+## Properties
+
+- average -> expected value when n grows
+- finite expected value needed. and independence in most versions (weak dependence is sometimes ok)
+- for fixed small n it says nothing
+
+## Applications
+
+- casino / insurance: everything is averages over many clients
+- polls, A/B tests: bigger n, average closer to the population
+- monte carlo simulation is exactly this
+
+## See Also
+
+- [Weak Law of Large Numbers](Weak_Law_of_Large_Numbers)
+- [Bernoulli Theorem](Bernoulli_Theorem)
+- [Central Limit Theorem](Central_Limit_Theorem)
+- [Expected Value](Expected_Value)
+
 
 For a dice the true mean is 3.5: (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6. After 200 draws (seed 42) the running mean in the simulator below is 3.455.
 

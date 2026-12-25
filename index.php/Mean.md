@@ -20,3 +20,30 @@ Robustness
 <pre class="brush: r">
 mean(..., trim=0.1)
 </pre>
+
+## Worked Example
+
+4, 8, 15, 16, 23, 42
+- sum = 108, n = 6
+- mean = 108 / 6 = 18
+
+18 is not in the data. ok: the mean does not have to be an observed value.
+
+## Properties
+
+- every value counts: change one -> the mean changes
+- sum of (x_i - mean) over all i = 0
+- not robust (see above): one huge value pulls it up
+
+## Applications
+
+- average score / price / measurement, values roughly symmetric
+- expected value, variance: both built from means
+- group comparison: average revenue per user etc.
+
+## See Also
+
+- [Summary Statistics](Summary_Statistics)
+- [Expected Value](Expected_Value)
+- [Variance](Variance)
+- [Outliers](Outliers)

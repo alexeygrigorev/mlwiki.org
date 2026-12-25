@@ -52,6 +52,25 @@ There are 40 people in a building. Does there exist a month in which at least 4 
 - Objects - people (40 = 12 * 3 + 4)
 - There exists a box with at least 3 + 1 objects
 
+## Properties
+
+- n + 1 objects, n boxes -> a box with >= 2
+- general: N objects, k boxes -> a box with >= ceil(N / k)
+- existence only. which box? not said
+
+## Applications
+
+- 13 people, 12 months -> shared birth month
+- hashing: keys > buckets -> collision guaranteed, handle it
+- socks, 3 colors, pick 4 -> a pair
+
+## See Also
+
+- [Sets](Sets)
+- [Combinations](Combinations)
+- [Hash Tables](Hash_Tables)
+
+
 ## Sources
 - Genkin S.A., Itenberg I.V., Fomin D.V. Leningrad Mathematical Circles, 1994.
 - Pigeonhole Principle, http://bars-minsk.narod.ru/teachers/dirichle.html

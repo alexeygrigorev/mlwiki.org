@@ -59,6 +59,25 @@ Example
   - this is a Confounding Variable that is likely to have caused the effect
 
 
+## Properties
+
+- no assignment by the researcher: groups form by themselves
+- association: measurable. causation: no, not from this alone
+- main threat: confounding variables
+
+## Applications
+
+- epidemiology: randomization unethical here (smoking etc.)
+- market research: surveys, purchase records
+- cohorts: same people, followed over time
+
+## See Also
+
+- [Statistical Experiment](Statistical_Experiment)
+- [Data Collection](Data_Collection)
+- [Confounding Variables](Confounding_Variables)
+- [Lurking Variables](Lurking_Variables)
+
 
 ## Sources
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

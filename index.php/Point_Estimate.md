@@ -33,6 +33,19 @@ A point estimate - is a single plausible value for a parameter
 - Confidence Intervals
 - [Sampling Distribution](Sampling_Distribution)
 
+## Properties
+
+- one number, and no statement about its own accuracy. that is why the standard error / a confidence interval usually goes with it
+- unbiased estimator: expected value of the estimator = the parameter
+- two unbiased estimators? take the one with smaller variance: its values sit closer to the parameter
+
+## Applications
+
+- poll: sample proportion as the estimate of the population proportion
+- experiment: sample mean as the estimate of the average treatment effect
+- forecast: plug the estimate in, e.g. expected demand next month
+
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
 - http://onlinestatbook.com/2/glossary/point_estimate.html

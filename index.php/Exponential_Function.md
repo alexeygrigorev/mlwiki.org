@@ -33,5 +33,24 @@ Euler's Formula:
 ## [Taylor Expansion](Taylor_Series)
 Can expand $e^x = 1 + x + \cfrac{1}{2!}\, x^2 + \cfrac{1}{3!}\, x^3 + \cfrac{1}{4!}\, x^4 + \ ... \ = \sum\limits_{k=0}^{\infty} \cfrac{1}{k!} x^k$ 
 
+## Worked Example
+
+e^2 = 7.389...
+with base 2 it is easier to see: 2^3 * 2^4 = 8 * 16 = 128 = 2^7. exponents add.
+
+## Applications
+
+- growth and decay: populations, radioactive decay
+- exponential distribution, poisson process
+- compound interest
+
+## See Also
+
+- [Exponential](Exponential)
+- [Taylor Series](Taylor_Series)
+- [Polynomial Functions](Polynomial_Functions)
+- [Geometric Series](Geometric_Series)
+
+
 ## Sources
 - [Calculus: Single Variable (coursera)](Calculus__Single_Variable_%28coursera%29)

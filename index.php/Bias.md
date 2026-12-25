@@ -24,3 +24,31 @@ Data-snooping bias comes from the misuse of data mining techniques.
 https://en.wikipedia.org/wiki/Bias_%28statistics%29
 https://en.wikipedia.org/wiki/Bias_of_an_estimator
 http://stats.stackexchange.com/questions/108998/what-is-statistical-bias
+
+## Worked Example
+
+survey about income, sent by email to customers of one premium shop:
+- people without email never get the survey
+- people who shop elsewhere never get it either
+- high income customers are over represented
+
+result: sample mean income > population mean income. and more responses do not fix it - the selection itself is biased.
+
+## Properties
+
+- bias is systematic: a bigger sample does not remove it
+- not the same as random error: random error changes from sample to sample and shrinks with n
+- a biased procedure can still hit the true value once, by luck. bias is about the average over many samples
+
+## Applications
+
+- check a survey design for selection / non-response bias before collecting data
+- training data vs the population the model will actually score: same problem
+- reading studies: how were the subjects chosen? how were they measured?
+
+## See Also
+
+- [Biased Estimators](Biased_Estimators)
+- [Sampling](Sampling)
+- [Data Collection](Data_Collection)
+- [Confounding Variables](Confounding_Variables)
