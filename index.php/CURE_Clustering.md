@@ -25,6 +25,20 @@ CURE eliminates outliers by discarding small slowly growing clusters
 - but it has a notion of center - not all shapes has natural center
 
 
+## Training and parameters
+- $c$: number of representative points per cluster
+- $\alpha$: shrinking factor (see above)
+- input is usually a random sample; for large data: partition the sample, cluster each partition, merge in a second pass
+
+## Applications
+- large databases (Guha et al., see References)
+- spatial data, clusters of non-spherical shape
+
+## See also
+- [Cluster Analysis](Cluster_Analysis)
+- [Hierarchical Clustering](Hierarchical_Clustering)
+- [DBSCAN](DBSCAN)
+
 == References == 
 - Guha, Sudipto, Rajeev Rastogi, and Kyuseok Shim. "Cure: an efficient clustering algorithm for large databases." (2001) [link](http://www.cs.sfu.ca/CourseCentral/459/han/papers/guha98.pdf)
 

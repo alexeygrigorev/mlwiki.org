@@ -51,6 +51,14 @@ Simultaneous clustering of rows and columns is called [Co-Clustering](Co-Cluster
 - simplest way is to use [Non-Negative Matrix Factorization](Non-Negative_Matrix_Factorization)
 
 
+## Applications
+- reducing the term space before document clustering (see [Two-Phase Document Clustering](Two-Phase_Document_Clustering))
+- query expansion in search: terms of one cluster are related terms for a query term
+
+## See also
+- [Two-Phase Document Clustering](Two-Phase_Document_Clustering)
+- [Term Contribution](Term_Contribution)
+
 ## References
 - Slonim, Noam, and Naftali Tishby. "Document clustering using word clusters via the information bottleneck method." 2000. [link](http://lsa3.colorado.edu/LexicalSemantics/slonim00document.pdf)
 

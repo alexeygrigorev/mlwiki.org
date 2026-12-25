@@ -8,6 +8,8 @@ title: Budget Pacing
 last_updated: 2026-09-23
 ---
 ## Budget Pacing
+
+Budget pacing: spreading the spend of an advertising campaign over a fixed period (e.g. a day) instead of spending the whole budget on the first suitable requests. Input: total budget $B$ and a delivery schedule. Output: bid / no-bid decisions and bid prices, corrected slot by slot from the spend observed so far.
 Budget pacing control:
 - take the daily budget as input
 - calculate the delivery schedule
@@ -173,6 +175,18 @@ solution:
  db <-> train CTR/AR models
     <-> compute good bid rate
 
+
+## Worked example
+$B = 100$; 3 slots; $p = (0.5, 0.3, 0.2)$ (history-based, see Budget Schedule)
+
+- $s(1) = 40$
+- left: $100 - 40 = 60$
+- slot 2, ideal: $60 \cdot \cfrac{0.3}{0.3+0.2} = 36$
+- bid rate of slot 2 is set to spend $\approx 36$
+
+## See also
+- [Logistic Regression](Logistic_Regression) - CTR/AR models (see Models)
+- [Optimization](Optimization)
 
 ## Sources
 - Real Time Bid Optimization with Smooth Budget Delivery in Online Advertising: https://arxiv.org/abs/1305.3011

@@ -385,6 +385,15 @@ We decide to use $X < 1.5$ to split the data
 
 {% include model-playground.html mode="tree" title="Decision tree" %}
 
+## Applications
+- classification with mixed numeric and categorical features, e.g. credit scoring, medical diagnosis
+- a first model on a new dataset: the tree can be shown to non-technical users and checked by hand
+
+## See also
+- [Information Gain](Information_Gain)
+- [Rule-Based Classifier](Rule-Based_Classifier)
+- [Cost-Complexity Pruning](Cost-Complexity_Pruning)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - [Introduction to Data Science (coursera)](Introduction_to_Data_Science_%28coursera%29)

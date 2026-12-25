@@ -159,6 +159,17 @@ Algorithms
 
 
 
+## Applications
+- customers: segmentation
+- documents: [Term Clustering](Term_Clustering), document groups
+- images: segmentation
+- genes: groups by expression profile
+
+## See also
+- [K-Means](K-Means)
+- [Hierarchical Clustering](Hierarchical_Clustering)
+- [DBSCAN](DBSCAN)
+
 ## Sources
 - http://en.wikipedia.org/wiki/Cluster_analysis
 - Jing, Liping. "Survey of text clustering." (2008). [link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.112.3476&rep=rep1&type=pdf)

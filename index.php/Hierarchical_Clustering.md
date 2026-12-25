@@ -54,6 +54,43 @@ Reading Z:
 So with 2 clusters we get {0, 1} and {2, 3, 4}
 
 
+## Worked example
+points 1, 3, 10, 12 (1D), single linkage
+
+- closest pairs: (1, 3), (10, 12) - distance 2 - merge
+- $d(\{1, 3\}, \{10, 12\}) = \min = |10 - 3| = 7$ - merge at 7
+
+dendrogram: merges at height 2, 2, 7
+
+## Training and parameters
+no training. Choices:
+
+- linkage: single / complete / average / Ward
+- metric: e.g. [Euclidean Distance](Euclidean_Distance)
+- cut of the dendrogram: by number of clusters, or by height
+
+## Advantages and limitations
+advantages:
+
+- $k$ not fixed in advance: one dendrogram - every $k$
+- full merge history is visible
+
+limitations:
+
+- merges are final: a bad merge stays
+- distance matrix: $O(n^2)$ memory
+- single linkage: chaining (long thin clusters)
+
+## Applications
+- taxonomies (species, documents)
+- document clustering
+- gene expression: clusters of genes / of samples
+
+## See also
+- [Agglomerative Clustering](Agglomerative_Clustering)
+- [Cluster Analysis](Cluster_Analysis)
+- [DBSCAN](DBSCAN)
+
 ## Links
 - http://www.cs.princeton.edu/courses/archive/spr08/cos424/slides/clustering-2.pdf
 

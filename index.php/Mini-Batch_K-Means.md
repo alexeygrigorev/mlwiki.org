@@ -56,3 +56,19 @@ title: Mini-Batch K-Means
 
 {% include model-playground.html mode="kmeans" title="Mini-batch k-means" %}
 
+
+## Worked example
+$\mu_1 = 0$, $\mu_2 = 10$; batch: 1, 9; $v = (0, 0)$
+
+- 1 -> $\mu_1$: $v_1 = 1$, $\eta = 1$, $\mu_1 = 1$
+- 9 -> $\mu_2$: $v_2 = 1$, $\eta = 1$, $\mu_2 = 9$
+
+next updates: $\eta = 1/v$ - smaller and smaller
+
+## Applications
+- documents: $\mathcal D$ in the algorithm = document collection
+- data too large for full [K-Means](K-Means) passes
+
+## See also
+- [K-Means](K-Means)
+- [Cluster Analysis](Cluster_Analysis)

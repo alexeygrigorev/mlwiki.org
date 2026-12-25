@@ -132,6 +132,13 @@ When we have multi-class classifiers we can use:
   - see Evaluation of Multiclass Classifiers
 
 
+## Applications
+used for:
+
+- choosing between classifiers (same data, same test set)
+- choosing the threshold of one classifier
+- classes are skewed - Accuracy is meaningless then, see Skewed Classes
+
 ## See Also
 - Statistical Tests of Significance
 

@@ -73,3 +73,30 @@ http://i.stack.imgur.com/5M8QP.png
 
 {% include model-playground.html mode="ridge" title="Ridge regression" %}
 
+
+## Training and parameters
+- $\lambda \geqslant 0$: $\lambda = 0$ - OLS; larger $\lambda$ - more shrinkage
+- $\lambda$: by [Cross-Validation](Cross-Validation)
+- scale features first: penalty $\lambda \sum_j \theta_j^2$ is per-coefficient, scales must be comparable
+- intercept $\theta_0$: usually not penalized
+
+## Advantages and limitations
+advantages:
+
+- collinear features: OLS variance explodes (see above); ridge: some bias, much smaller variance
+- $X^T X + \lambda I$: invertible even if $X^T X$ is not
+
+limitations:
+
+- coefficients biased, never exactly 0: all features stay in the model
+- depends on scaling, on $\lambda$
+
+## Applications
+- many correlated predictors
+- more features than observations
+
+## See also
+- [Regularization](Regularization)
+- [OLS Regression](OLS_Regression)
+- [Multivariate Linear Regression](Multivariate_Linear_Regression)
+- [Kernel Linear Regression](Kernel_Linear_Regression)

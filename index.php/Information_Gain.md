@@ -101,6 +101,20 @@ Suppose we have a data set of customers
 - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/ufrt/kddm/discretization-entropy-ex.png" alt="Image">
 
 
+## Advantages and limitations
+advantages:
+
+- computed from counts only; no model is trained
+
+limitations:
+
+- biased towards attributes with many distinct values: they split the data into small pure subsets and get a high gain even when they are useless (a unique ID is the extreme case); gain ratio is the standard correction
+
+## See also
+- [Decision Tree (Data Mining)](Decision_Tree_%28Data_Mining%29)
+- [Feature Filtering](Feature_Filtering)
+- [Entropy-Based Ranking](Entropy-Based_Ranking)
+
 ## Links
 - http://en.wikipedia.org/wiki/Information_gain_in_decision_trees
 - http://en.wikipedia.org/wiki/Mutual_information

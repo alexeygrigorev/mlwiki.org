@@ -96,5 +96,24 @@ Notes:
 Can use Approximate K-Means or [Mini-Batch K-Means](Mini-Batch_K-Means)
 
 
+## Applications
+- approximate nearest neighbors in high dimensions: exact indexes degrade to a linear scan (see [KNN](KNN))
+- large document collections: NN queries over millions of documents
+
+## Advantages and limitations
+advantages:
+
+- per query only a few clusters are probed - far below a full scan
+
+limitations:
+
+- approximate: the true NN can be missed
+- quality: depends on #clusters and on #clusters probed per query
+
+## See also
+- [Locality Sensitive Hashing](Locality_Sensitive_Hashing)
+- [K-Means](K-Means)
+- [KNN](KNN)
+
 ## Sources
 - Paulevé, Loïc, et al. "Locality sensitive hashing: A comparison of hash function types and querying mechanisms." 2010. [link](https://hal.inria.fr/inria-00567191/document)

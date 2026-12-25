@@ -114,6 +114,11 @@ Similarly, for Gradient Descent we have
 
 {% include model-playground.html mode="ridge" title="Regularized linear regression" %}
 
+## Applications
+- [Ridge Regression](Ridge_Regression) - L2, linear regression
+- [Logistic Regression](Logistic_Regression) - see Usage
+- neural nets: weight decay, i.e. L2
+
 ## See also
 - Overfitting
 - Gradient Descent

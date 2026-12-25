@@ -23,6 +23,26 @@ Disadvantages
 - can find clusters of different shapes, but can't find clusters of different densities
 
 
+## Worked example
+1D points: 1, 2, 3, 10, 11, 20; $\epsilon = 1.5$, $\text{min\_pts} = 2$ (the point itself counts)
+
+- 2: neighbors 1, 2, 3 - core
+- 1, 3: 2 neighbors each - core
+- 10, 11: each other - core
+- 20: only itself - noise
+
+clusters $\{1, 2, 3\}$, $\{10, 11\}$; noise: 20
+
+## Applications
+- spatial / geographic data
+- noise points -> candidates for [Anomaly Detection](Anomaly_Detection)
+- clusters of irregular shape
+
+## See also
+- [Cluster Analysis](Cluster_Analysis)
+- [Hierarchical Clustering](Hierarchical_Clustering)
+- [Anomaly Detection](Anomaly_Detection)
+
 ## Extensions
 ### [SNN Clustering](SNN_Clustering)
 - an extension of DBSCAN that words better for high-dimensional data

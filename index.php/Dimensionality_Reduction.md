@@ -65,6 +65,25 @@ Non-Linear
 - Locally Linear Embedding
 
 
+## Advantages and limitations
+advantages:
+
+- fewer features: less storage, faster models, less overfitting (see above)
+
+limitations:
+
+- information is lost - reduction is lossy by definition
+- extracted features = combinations of the original ones: meaning is lost (principal components, e.g.)
+
+## Applications
+- visualization: 2-3 dimensions, plot
+- preprocessing: reduce, then cluster / classify
+- compression: e.g. term vectors of documents
+
+## See also
+- [Principal Component Analysis](Principal_Component_Analysis)
+- [Feature Selection](Feature_Selection)
+
 ## Links
 - http://www.public.asu.edu/~jtang20/publication/feature_selection_for_classification.pdf
 - http://www.public.asu.edu/~jtang20/publication/FSClustering.pdf

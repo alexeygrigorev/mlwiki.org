@@ -64,6 +64,22 @@ For details, see Slonim2000
 
 
 
+## Applications
+- large document collections with a huge vocabulary: phase one reduces the term space before any document clustering starts
+
+## Advantages and limitations
+advantages:
+
+- term clusters are far fewer than terms: phase two works on a much smaller representation
+
+limitations:
+
+- phase one errors are final: terms grouped wrongly stay grouped
+
+## See also
+- [Term Clustering](Term_Clustering)
+- [Document Classification](Document_Classification)
+
 ## References
 - Slonim, Noam, and Naftali Tishby. "Document clustering using word clusters via the information bottleneck method." 2000. [link](http://lsa3.colorado.edu/LexicalSemantics/slonim00document.pdf)
 

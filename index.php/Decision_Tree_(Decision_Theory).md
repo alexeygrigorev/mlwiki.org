@@ -63,6 +63,9 @@ To be able to decide on the decision nodes, a decision maker needs to be able to
 - this way he may rank all possible alternatives (lotteries) of the decision nodes and take the best decision
 
 
+## Applications
+- decision analysis: choosing between actions under uncertainty, e.g. take a marketing campaign or not (see [Decision Tree Exercises](Decision_Tree_Exercises))
+
 ## See Also
 - [Decision Tree Exercises](Decision_Tree_Exercises)
 

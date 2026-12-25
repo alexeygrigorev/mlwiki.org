@@ -31,6 +31,14 @@ Anomaly detection (also called outlier detection) is the task of identifying obs
 - fault detection in industrial systems
 - [Data Cleaning](Data_Cleaning) — detecting noise and bad records before analysis; part of the data preparation stage in [CRISP-DM](CRISP-DM)
 
+## Worked example
+values: 10, 11, 10, 12, 11, 10, 11, 50; IQR fences (see Approaches)
+
+- sorted: 10, 10, 10, 11, 11, 11, 12, 50
+- $Q_1 = 10$ - median of lower half; $Q_3 = 11.5$ - median of upper half
+- $\text{IQR} = 1.5$; fences: $10 - 1.5 \cdot 1.5 = 7.75$ and $11.5 + 1.5 \cdot 1.5 = 13.75$
+- 50 is outside - anomaly; the rest are inside
+
 ## Evaluation
 
 When ground-truth labels for anomalies are available, detection quality is typically evaluated with precision/recall curves and ROC analysis — see [ROC Analysis](ROC_Analysis).

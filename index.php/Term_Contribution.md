@@ -26,6 +26,18 @@ It's slow - $O(n^2)$
 
 
 
+## Worked example
+$d_1 = (a: 2, b: 1)$, $d_2 = (a: 1, b: 1)$
+
+- $\text{similarity}(d_1, d_2) = \sum_t f(t, d_1) f(t, d_2) = 2 \cdot 1 + 1 \cdot 1 = 3$
+- $a$ contributes 2, $b$ contributes 1
+
+usage (Liu et al.): feature selection for text clustering - keep terms with large TC
+
+## See also
+- [Feature Selection](Feature_Selection)
+- [Term Clustering](Term_Clustering)
+
 ## Sources
 - Liu, Tao, et al. "An evaluation on feature selection for text clustering." ICML. Vol. 3. 2003. [link](http://www.aaai.org/Papers/ICML/2003/ICML03-065.pdf)
 - Aggarwal, Charu C., and ChengXiang Zhai. "A survey of text clustering algorithms." Mining Text Data. Springer US, 2012. [link](http://ir.nmu.org.ua/bitstream/handle/123456789/144935/d1784ebed3eab2708026b202b2b65309.pdf?sequence=1#page=90)

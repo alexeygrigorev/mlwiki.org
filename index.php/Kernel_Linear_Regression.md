@@ -57,6 +57,25 @@ We can use kernels to make our Ridge Regression non-linear. Suppose we have a ke
 — \phi(\mathbf x_n) \,— 
 \end{bmatrix}$ 
 
+## Advantages and limitations
+advantages:
+
+- nonlinear regression with linear regression machinery: the dual form needs only kernel values
+- the ridge penalty (see above) keeps the dual solution stable
+
+limitations:
+
+- prediction uses the training points: there is no small parametric model
+- kernel and $\lambda$ have to be chosen; the kernel matrix is $n \times n$
+
+## Applications
+- nonlinear regression where a kernel for the data is known, e.g. text data with semantic kernels (see [Latent Semantic Kernels](Latent_Semantic_Kernels))
+
+## See also
+- [Ridge Regression](Ridge_Regression)
+- [Kernel Methods](Kernel_Methods)
+- [Regularization](Regularization)
+
 ## References
 
 - Machine Learning I class at TU Berlin

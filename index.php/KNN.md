@@ -81,6 +81,28 @@ Pre-aggregating data:
 
 {% include model-playground.html mode="knn" title="KNN" %}
 
+## Worked example
+train: (1, 1) red, (2, 1) red, (5, 5) blue, (6, 5) blue; query (2, 2); $k = 3$
+
+- $d((2,2), (2,1)) = 1$
+- $d((2,2), (1,1)) = \sqrt{2} \approx 1.41$
+- $d((2,2), (5,5)) = \sqrt{18} \approx 4.24$
+- $d((2,2), (6,5)) = 5$
+
+3 nearest: red, red, blue -> red
+
+## Training and parameters
+training: none - store the data, search at query time
+
+- $k$: by [Cross-Validation](Cross-Validation); small $k$ - noisy, large $k$ - smooth
+- metric: Euclidean, [Cosine Similarity](Cosine_Similarity), ...
+- scaling: large-scale features dominate $d$
+
+## See also
+- [Euclidean Distance](Euclidean_Distance)
+- [Distance Functions](Distance_Functions)
+- [Locality Sensitive Hashing](Locality_Sensitive_Hashing)
+
 ## References
 - Weber, Roger, Hans-Jörg Schek, and Stephen Blott. "A quantitative analysis and performance study for similarity-search methods in high-dimensional spaces." 1998. [link](http://www.vldb.org/conf/1998/p194.pdf)
 - Nearest-Neighbor Methods in Learning and Vision: Theory and Practice [link](http://people.csail.mit.edu/gregory/annbook/book.html)

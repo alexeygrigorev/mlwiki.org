@@ -82,6 +82,22 @@ We can combine Kernels:
 - Gaussian Kernel: $k'(\mathbf x, \mathbf z) = \exp \left( \cfrac{k(\mathbf x, \mathbf x) - 2 \, k(\mathbf x, \mathbf z) + k(\mathbf z, \mathbf z)}{\sigma^2} \right)$
 
 
+## Advantages and limitations
+advantages:
+
+- linear algorithm + kernel instead of dot product = nonlinear model; the algorithm itself does not change
+- kernels for non-vector data: strings, graphs, text
+
+limitations:
+
+- kernel matrix is $n \times n$: memory / time grow as $n^2$
+- bad kernel (bad parameters) - bad model
+
+## See also
+- [Support Vector Machines](Support_Vector_Machines)
+- [Kernel Linear Regression](Kernel_Linear_Regression)
+- [Latent Semantic Kernels](Latent_Semantic_Kernels)
+
 ## References
 - Hofmann, Thomas, Bernhard Schölkopf, and Alexander J. Smola. "Kernel methods in [machine learning](Machine_Learning)." 2008. [link](http://www.kernel-machines.org/publications/pdfs/0701907.pdf)
 

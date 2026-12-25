@@ -41,5 +41,30 @@ The implementation is straightforward
 - Matlab/Octave implementation can be found [here](http://code.google.com/p/stolzen/source/browse/trunk/courses/coursera/Machine%20Learning/week04/mlclass-ex3/predictOneVsAll.m)
 
 
+## Training and parameters
+- base learner: any binary classifier, e.g. [Logistic Regression](Logistic_Regression)
+- one classifier per class: training cost grows with the number of classes
+- each binary problem is imbalanced: one class is positive, all the rest are negative
+
+## Advantages and limitations
+advantages:
+
+- reuses binary classifiers for a multiclass problem
+- classifiers are independent: they can be trained in parallel
+
+limitations:
+
+- scores of different classifiers are not calibrated against each other, but the prediction compares them directly: $\max_i h_{\theta}^{(i)}(x)$
+- regions where several classifiers fire, or none fires, are ambiguous
+
+## Applications
+- multiclass classification with binary-only learners
+- text categorization with many classes
+
+## See also
+- [Logistic Regression](Logistic_Regression)
+- [Support Vector Machines](Support_Vector_Machines)
+- [Machine Learning](Machine_Learning)
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)

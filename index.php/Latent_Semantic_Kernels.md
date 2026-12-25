@@ -90,5 +90,14 @@ Bottleneck:
 
 
 
+## Applications
+- text classification / clustering with LSI kernel (see above)
+- retrieval: query $\ne$ document words, same topic - still a match
+
+## See also
+- [Kernel Methods](Kernel_Methods)
+- [Latent Semantic Analysis](Latent_Semantic_Analysis)
+- [Kernel Linear Regression](Kernel_Linear_Regression)
+
 ## Sources
 - Cristianini, Nello, John Shawe-Taylor, and Huma Lodhi. "Latent semantic kernels." 2002. [link](http://eprints.soton.ac.uk/259781/1/LatentSemanticKernals_JIIS_18.pdf)

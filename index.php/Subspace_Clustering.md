@@ -84,6 +84,24 @@ Adaptive subspace iteration:
 - identify subspaces
 
 
+## Advantages and limitations
+advantages:
+
+- finds clusters that are invisible in the full space: a cluster can exist in a subspace only
+
+limitations:
+
+- the search space explodes with dimensionality: bottom-up search needs the monotonicity trick (see above); top-down search needs a good initial partitioning
+- one point can sit in several clusters in different subspaces: the result is not a partition and is harder to present
+
+## Applications
+- gene expression data: groups of genes active only under some conditions
+- document clustering (see Document Subspace Clustering above)
+
+## See also
+- [Cluster Analysis](Cluster_Analysis)
+- [Dimensionality Reduction](Dimensionality_Reduction)
+
 ## Sources
 - Jing, Liping. "Survey of text clustering." (2008). [link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.112.3476&rep=rep1&type=pdf)
 - http://en.wikipedia.org/wiki/Clustering_high-dimensional_data

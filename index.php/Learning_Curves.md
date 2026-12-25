@@ -67,6 +67,20 @@ $\Rightarrow$ if a learning algorithm is suffering from high [variance](Variance
 
 
 
+## Advantages and limitations
+advantages:
+
+- one plot answers two practical questions: will more data help, and is the problem bias or variance (see the diagnoses above)
+
+limitations:
+
+- the model is retrained for every training set size: expensive
+- for small $m$ the CV error is noisy: the curves can mislead
+
+## Applications
+- deciding between collecting more data and changing the model
+- estimating how much training data a target error needs
+
 ## See also
 - Machine Learning Diagnosis
 - [Model Selection](Model_Selection)

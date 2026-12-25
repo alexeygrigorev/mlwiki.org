@@ -46,6 +46,20 @@ Solutions:
 - [SNN Clustering](SNN_Clustering): also use [KNN](KNN)
 
 
+## Training and parameters
+- $k$ of the [KNN](KNN) graph (step 1)
+- min sub-cluster size for partitioning (step 2)
+- thresholds: relative interconnectivity, relative closeness (step 3) - merge only if both are high
+
+## Applications
+- clusters of different density / shape
+- spatial data
+
+## See also
+- [Hierarchical Clustering](Hierarchical_Clustering)
+- [Cluster Analysis](Cluster_Analysis)
+- [SNN Clustering](SNN_Clustering)
+
 == References == 
 - Karypis, George, Eui-Hong Han, and Vipin Kumar. "Chameleon: Hierarchical clustering using dynamic modeling." (1999). [link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.44.5847&rep=rep1&type=pdf)
 

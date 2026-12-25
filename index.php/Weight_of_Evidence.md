@@ -48,3 +48,31 @@ http://www.scoringmodeling.com/rpackage/smbinning/index.php?src=dsc20150221 smbi
 http://robotics.stanford.edu/users/sahami/papers-dir/disc.pdf
 
 http://kevinmeurer.com/a-simple-guide-to-entropy-based-discretization/
+
+## Worked example
+totals: 100 good, 100 bad. Bin "age < 30": 30 good, 10 bad
+
+- shares: good $30/100 = 0.3$; bad $10/100 = 0.1$
+- $\text{WoE} = \ln(0.3 / 0.1) = \ln 3 \approx 1.10$
+- IV of the bin: $(0.3 - 0.1) \cdot 1.10 \approx 0.22$
+
+WoE > 0: "good" is over-represented in this bin
+
+## Advantages and limitations
+advantages:
+
+- one number per bin: usable in [Logistic Regression](Logistic_Regression) as is
+- no linearity assumption: each bin has its own WoE
+
+limitations:
+
+- binning decides the numbers: other bins - other WoE
+- bin with 0 good or 0 bad: WoE = $\pm \infty$ - merge / smooth such bins
+
+## Applications
+- credit scoring: scorecards, good / bad customers (links above)
+
+## See also
+- [Information Gain](Information_Gain)
+- [Logistic Regression](Logistic_Regression)
+- [Data Discretization](Data_Discretization)

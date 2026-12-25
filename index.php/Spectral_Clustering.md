@@ -26,3 +26,30 @@ Criteria:
 
 - when applied to [documents](Document_Clustering), under certain conditions resulting eigenspaces are equivalent to semantic spaces found by [Latent Semantic Analysis](Latent_Semantic_Analysis) 
 - but also like in LSA, usually found directions don't correspond to clusters directly, need to do additional clustering afterwards (e.g. by [K-Means](K-Means))
+
+## Training and parameters
+- graph: $k$NN graph / $\epsilon$-graph / full graph, Gaussian similarity
+- scale: $\sigma$ in $\exp(-\|x-y\|^2 / 2\sigma^2)$
+- #eigenvectors kept = #clusters $k$
+- last step: clustering in the eigenspace, usually [K-Means](K-Means)
+
+## Advantages and limitations
+advantages:
+
+- clusters need not be convex: two interleaved half-moons - separated; [K-Means](K-Means) fails there
+- input = similarities only; original coordinates are not needed
+
+limitations:
+
+- eigendecomposition, $n \times n$ matrix: large $n$ - expensive
+- bad graph / bad $\sigma$ - bad clusters
+
+## Applications
+- image segmentation: Normalized Cut (Shi, Malik - see above)
+- documents: eigenspaces $\approx$ semantic spaces of [Latent Semantic Analysis](Latent_Semantic_Analysis) (see above)
+- community detection in graphs
+
+## See also
+- [Cluster Analysis](Cluster_Analysis)
+- [K-Means](K-Means)
+- [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
