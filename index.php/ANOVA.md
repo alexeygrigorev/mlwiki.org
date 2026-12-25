@@ -39,6 +39,9 @@ If not Normal, use these non-parametric tests
 - http://www.personality-project.org/r/r.anova.html
 
 
+## See Also
+- [F Distribution](F_Distribution)
+
 ## Sources
 - [Data Mining (UFRT)](Data_Mining_%28UFRT%29)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

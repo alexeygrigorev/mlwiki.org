@@ -139,6 +139,9 @@ Probability of getting to the same bucket:
 - $P_{\mathbf a, b} = P \Big [ h_{\mathbf a, b}(\mathbf p) = h_{\mathbf a, b}(\mathbf q)  \Big] = \int\limits_{0}^{w} \frac{1}{\mathbf u} \cdot f_p(\frac{t}{\mathbf u}) \, (1 - \frac{t}{w}) , \text{d}t$
 
 
+## See Also
+- [Cauchy Distribution](Cauchy_Distribution)
+
 ## Sources
 - Slaney, Malcolm, and Michael Casey. "Locality-sensitive hashing for finding nearest neighbors [lecture notes]." 2008. [link](http://web.iitd.ac.in/~sumeet/Slaney2008-LSHTutorial.pdf)
 - Datar, Mayur, et al. "Locality-sensitive hashing scheme based on p-stable distributions." 2004. [link](http://www.cs.princeton.edu/courses/archive/spring05/cos598E/bib/p253-datar.pdf)

@@ -46,6 +46,9 @@ Most important parameters for an RV $X$ are:
 
 
 
+## See Also
+- [Uniform Distribution](Uniform_Distribution)
+
 ## Sources
 - Gmurman V.E., Probability Theory and Mathematical Statistics -- 9th edition. Moscow: Vysshaya Shkola, 2003. (in Russian)
 - http://en.wikipedia.org/wiki/Probability_distribution

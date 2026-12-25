@@ -165,5 +165,8 @@ Matlab/Octave implementation:
 - Regularization
 - [Neural Networks](Neural_Networks)
 
+## See Also
+- [Logistic Distribution](Logistic_Distribution)
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)

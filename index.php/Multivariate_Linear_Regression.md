@@ -100,5 +100,8 @@ Next, suppose we have the following relationship between data
 - http://stats.stackexchange.com/questions/16381/what-is-a-complete-list-of-the-usual-assumptions-for-linear-regression
 
 
+## See Also
+- [Multivariate Normal Distribution](Multivariate_Normal_Distribution)
+
 ## Sources
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)

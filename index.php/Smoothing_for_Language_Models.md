@@ -224,5 +224,10 @@ Explorer: put in counts, set α. Get the smoothed probability of each word and t
 - Chen, Stanley F., and Joshua Goodman. "An empirical study of smoothing techniques for language modeling." 1996 [and 1999 [link](http://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf)(http://arxiv.org/pdf/cmp-lg/9606011.pdf]).
 
 
+## See Also
+- [Beta Distribution](Beta_Distribution)
+- [Dirichlet Distribution](Dirichlet_Distribution)
+- [Zipf Distribution](Zipf_Distribution)
+
 ## Sources
 - Zhai, ChengXiang. "Statistical language models for information retrieval." 2008.

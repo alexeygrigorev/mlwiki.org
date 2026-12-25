@@ -120,6 +120,13 @@ qqline(fdims$hgt, lwd=2)
 ```
 
 
+## See Also
+- [Log-Normal Distribution](Log-Normal_Distribution)
+- [Multivariate Normal Distribution](Multivariate_Normal_Distribution)
+- [Rayleigh Distribution](Rayleigh_Distribution)
+- [Inverse Gaussian Distribution](Inverse_Gaussian_Distribution)
+- [Logistic Distribution](Logistic_Distribution)
+
 ## Sources
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)
 - [Statistics: Making Sense of Data (coursera)](Statistics__Making_Sense_of_Data_%28coursera%29)

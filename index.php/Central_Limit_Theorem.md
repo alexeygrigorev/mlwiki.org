@@ -175,6 +175,9 @@ $
 - [Normal Distribution](Normal_Distribution)
 - [Weak Law of Large Numbers](Weak_Law_of_Large_Numbers)
 
+## See Also
+- [Log-Normal Distribution](Log-Normal_Distribution)
+
 ## Sources
 - [Law of Large Numbers on exponenta.ru](http://www.exponenta.ru/educat/class/courses/tv/theme0/10.asp)
 - [OpenIntro Statistics (book)](OpenIntro_Statistics_%28book%29)

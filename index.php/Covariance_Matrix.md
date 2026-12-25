@@ -23,5 +23,6 @@ Usual way to compute is
 - [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
 - [Singular Value Decomposition](Singular_Value_Decomposition)
 
+- [Multivariate Normal Distribution](Multivariate_Normal_Distribution)
 ## Sources
 - http://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Mei.pdf
