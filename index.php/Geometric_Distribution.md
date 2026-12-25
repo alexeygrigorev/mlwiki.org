@@ -31,7 +31,7 @@ Thus, for each $k = 0, 1, 2, ...$ we obtain a geometric progression, where $p$ i
 $p, qp, q^2 p, ..., q^{k - 1} p, ...$
 
 ## Moments
-- $E[X] = \cfrac{p}{1 - p}$
+- $E[X] = \cfrac{1}{p}$
 - $\text{Var}[X] = \cfrac{q}{p^2}$
 
 
