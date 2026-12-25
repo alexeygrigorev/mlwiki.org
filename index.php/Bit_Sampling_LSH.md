@@ -124,5 +124,16 @@ Total projection time
 
 
 
+## Complexity
+$n$ - points, $L$ - hash tables
+
+indexing: $L$ hash values per point, $O(n \cdot L)$ hash computations
+query: $L$ hash values of the query, scan the $L$ selected buckets. points outside are never compared
+space: 1 copy per table, $O(n \cdot L)$
+
+## See also
+- [Locality Sensitive Hashing](Locality_Sensitive_Hashing)
+- [Euclidean LSH](Euclidean_LSH)
+
 ## Sources
 - Gionis, Aristides, Piotr Indyk, and Rajeev Motwani. "Similarity search in high dimensions via hashing." 1999. [link](http://www.cs.princeton.edu/courses/archive/spring13/cos598C/Gionis.pdf)

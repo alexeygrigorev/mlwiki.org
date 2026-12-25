@@ -8,6 +8,11 @@ title: Inverted Index
 last_updated: 2026-09-23
 ---
 ## Inverted Index
+
+An inverted index: term -> list of documents with this term.
+- normal index: document -> its terms
+- inverted: query term -> matching documents directly
+
 ### Indexing for [Information Retrieval](Information_Retrieval)
 In [Databases](Databases), [indexing](Indexing_%28databases%29) is needed to speed up queries
 - want to avoid full table scan 
@@ -51,6 +56,45 @@ Build a dictionary: a "posting" list
 - sorting - because it's easier to take union: just merge the posting list 
 
 
+
+## Worked example
+documents:
+- doc 1: "cat dog bird"
+- doc 2: "dog bird"
+- doc 3: "cat fish"
+
+posting lists:
+- bird: [1, 2]
+- cat: [1, 3]
+- dog: [1, 2]
+- fish: [3]
+
+query "cat" AND "dog": intersect [1, 3] with [1, 2] -> [1]. only doc 1
+
+## Complexity
+$t$ - total number of term occurrences in the collection
+
+building:
+- one pass over all documents
+- $O(t)$ postings appended in total
+
+lookup of one term:
+- read its posting list, cost = length of the list
+
+query with several terms:
+- merge / intersect the posting lists of the terms
+- cost = total length of these lists, not the size of the collection
+
+space: one posting per term occurrence, $O(t)$ before compression
+
+## Variants
+- positional index: a posting also stores the positions of the term in the document. needed for phrase queries (terms next to each other)
+- weighted postings: postings carry weights (e.g. tf-idf), so documents can be ranked, not only matched
+
+## See also
+- [Indexing (databases)](Indexing_%28databases%29)
+- [TF-IDF](TF-IDF)
+- [Hash Tables](Hash_Tables)
 
 == Sources == 
 - [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29)

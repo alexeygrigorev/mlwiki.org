@@ -131,12 +131,30 @@ So,
 
 
 
+## See also
+- [Kd-Trees](Kd-Trees)
+- [R-Tree](R-Tree)
+- [KNN](KNN)
+
 ## References
 - Uhlmann, Jeffrey K. "Metric trees." 1991. [link](http://trac.astrometry.net/export/20934/trunk/documents/papers/dstn-review/papers/uhlmann1991b.pdf)
 - Omohundro, Stephen M. "Bumptrees for efficient function, constraint, and classification learning." 1991. [link](http://www1.icsi.berkeley.edu/ftp/pub/techreports/1991/tr-91-009.pdf)
 - Achlioptas, Dimitris. "[Database](Database)-friendly random projections: Johnson-Lindenstrauss with binary coins." 2003. [link](http://www.sciencedirect.com/science/article/pii/S0022000003000254)
 
 
+
+## Complexity
+$N$ - points
+
+construction:
+- one level partitions all points once, median split -> depth $O(\log N)$
+- exact pivots: $O(n^2)$ distances at a node with $n$ points. hence the heuristic
+
+search (MT-DFS): descend + backtrack only where pruning cannot exclude the node
+- worst case: all $N$ points visited
+- practice: most nodes pruned once a good neighbor is found. most time goes to verifying the answer (see above)
+
+space: $O(N)$, each point in one leaf + boundary and sphere per internal node
 
 ## Sources
 - Liu, Ting, et al. "An investigation of practical approximate nearest neighbor algorithms." 2004. [link](http://machinelearning.wustl.edu/mlpapers/paper_files/NIPS2005_187.pdf)

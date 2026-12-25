@@ -112,5 +112,22 @@ Find: the GCD of $m$ and $n$, $d = GCD(m, n)$, and two numbers $a$ and $b$ such 
 
 Proof: see Knuth, vol. 1, p. 33
 
+## Worked example
+$GCD(48, 18)$, Euclidean algorithm:
+
+- $48 = 2 \cdot 18 + 12$
+- $18 = 1 \cdot 12 + 6$
+- $12 = 2 \cdot 6 + 0$
+
+last non-zero remainder: 6. so $GCD(48, 18) = 6$
+check: $48 = 6 \cdot 8$, $18 = 6 \cdot 3$; 8 and 3 share no divisor > 1
+
+## Complexity
+Euclidean algorithm:
+- each step: larger number replaced by a remainder
+- at least every two steps the remainder drops below half of the larger number
+- number of steps: $O(\log \min(a, b))$
+- one division per step
+
 ## Sources
 - D. Knuth "The Art of Computer Programming", vol. 1

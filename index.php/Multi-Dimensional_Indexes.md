@@ -63,6 +63,18 @@ Problem
 - [Quad Trees](Quad_Trees)
 - [R-Tree](R-Tree)
 
+## Complexity
+depends on the structure. two reference points:
+
+- composite 1-d index ([B-Tree](B-Tree) on concatenated attributes): point query $O(\log n)$. partial match without the first attribute: no index order, scan
+- space partitioning ([Kd-Trees](Kd-Trees), [Quad Trees](Quad_Trees)): point query = 1 path, $O(\log n)$ if balanced. range query: all nodes overlapping the range
+
+## See also
+- [Multiple-Key Index](Multiple-Key_Index)
+- [Grid File Index](Grid_File_Index)
+- [Kd-Trees](Kd-Trees)
+- [R-Tree](R-Tree)
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)
 - [Database](Database) Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom

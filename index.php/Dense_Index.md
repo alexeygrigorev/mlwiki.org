@@ -66,6 +66,19 @@ Suppose we have duplicate keys in our [database](Database). How to build index?
 
 
 
+## Complexity
+$n$ - records, $n$ index entries (1 per record)
+
+lookup: binary search in the index, $O(\log n)$ + 1 data block. index in memory -> lookup = 1 block access
+existence: answered from the index alone, no data block read
+insert / delete: $O(\log n)$ to find the position + shift entries, update the block
+space: $n$ entries
+
+## Variants
+- duplicates option 1: entry per record
+- duplicates option 2: entry per distinct key, first occurrence only. file must be sorted by this key
+- as [Secondary Index](Secondary_Index): file not sorted by the key, dense form is the standard one there
+
 ## See also
 - Indexing (databases)
 - Sparse Index

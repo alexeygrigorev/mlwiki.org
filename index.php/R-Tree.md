@@ -78,6 +78,25 @@ Also
 - often used in practice
 
 
+## Complexity
+$N$ - number of rectangles, $M$ - max entries in a node
+
+height: $O(\log_M N)$
+
+lookup:
+- follow every child whose rectangle overlaps the query region
+- sibling rectangles can overlap -> worst case visits all $N$ entries
+- with little overlap only a few paths are followed: close to $O(\log_M N)$ + number of results
+
+insert:
+- descend one path to a leaf: $O(\log_M N)$ node accesses
+- + splits on the way back up when a node overflows
+
+## Variants
+- R+ tree: objects are clipped and can be stored in several leaves, leaf rectangles do not overlap, a point query follows one path. price: duplicated entries, harder updates
+- R* tree: subtree choice by overlap and area, forced reinsertion from overflowing nodes. the variant most database systems implement
+- Hilbert R-tree: objects ordered by the Hilbert value of their centers and packed like in a [B-Tree](B-Tree)
+
 ## See also
 - B-Tree and Binary Search Trees
 - Multi-Dimensional Indexes

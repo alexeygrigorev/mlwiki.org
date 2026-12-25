@@ -130,6 +130,32 @@ the tree below starts with 8, 3, 10, 1, 6, 14, 4, 7, 13 in it. insert, search an
 
 {% include algorithm-explorer.html mode="bst" %}
 
+## Worked example
+insert 8, 3, 10, 1, 6 into an empty tree, in this order:
+
+- 8: becomes the root
+- 3: 3 < 8, left child of 8
+- 10: 10 > 8, right child of 8
+- 1: 1 < 8, 1 < 3, left child of 3
+- 6: 6 < 8, 6 > 3, right child of 3
+
+search for 6:
+- at 8: 6 < 8, go left
+- at 3: 6 > 3, go right
+- 6 found. visited nodes: 8, 3, 6
+
+## Complexity
+$h$ - height, $n$ - nodes
+
+all operations walk 1 path down from the root: $O(h)$
+- search, insert, delete, min, max, predecessor, select
+
+cases:
+- balanced: $h = O(\log n)$. $n = 15$ -> $h = 3$
+- sorted insert (1, 2, 3, ...): each key goes to the right child of the previous one. a chain, $h = n$, operations $O(n)$
+
+in-order traversal: $O(n)$, every node once
+
 ## See also
 - [Heap](Heap)
 - [Red-Black Trees](Red-Black_Trees)

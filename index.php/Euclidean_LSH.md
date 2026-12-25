@@ -139,7 +139,16 @@ Probability of getting to the same bucket:
 - $P_{\mathbf a, b} = P \Big [ h_{\mathbf a, b}(\mathbf p) = h_{\mathbf a, b}(\mathbf q)  \Big] = \int\limits_{0}^{w} \frac{1}{\mathbf u} \cdot f_p(\frac{t}{\mathbf u}) \, (1 - \frac{t}{w}) , \text{d}t$
 
 
-## See Also
+## Complexity
+$n$ - points, $L$ - tables, $k$ - projections per hash value
+
+indexing: $L$ hash values per point, each from $k$ projections: $O(n \cdot L \cdot k)$ projections
+query: $L$ hash values of the query, scan the selected buckets only
+space: $O(n \cdot L)$. expected query cost sublinear in $n$, as in other LSH schemes
+
+## See also
+- [Locality Sensitive Hashing](Locality_Sensitive_Hashing)
+- [Bit Sampling LSH](Bit_Sampling_LSH)
 - [Cauchy Distribution](Cauchy_Distribution)
 
 ## Sources

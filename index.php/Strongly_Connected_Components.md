@@ -153,6 +153,21 @@ public class StronglyConnectedComponents {
 ```
 
 
+## Complexity
+$n$ - vertices, $m$ - edges
+
+Kosaraju = 2 DFS passes (reversed graph, then original), each $O(n + m)$
+total: $O(n + m)$. reversed graph: $O(n + m)$ time and space to build
+
+## Variants
+- Tarjan's algorithm: one DFS pass. keeps an index and a lowlink per vertex, pops a component from a stack when the root of the component finishes. same $O(n + m)$, no reversed graph
+- Gabow's algorithm: also one pass, two stacks (current DFS path + candidate component roots)
+
+## Applications
+- condensing a directed graph: replace each component by one vertex. the result is a DAG, process it in topological order
+- 2-SAT: a 2-CNF formula is unsatisfiable iff some variable and its negation are in the same component of the implication graph
+- groups of pages / modules that reach each other: link analysis, compiler call graphs
+
 ## See also
 - [Depth-First Search](Depth-First_Search)
 

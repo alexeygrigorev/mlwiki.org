@@ -60,6 +60,27 @@ The described algorithm is for Main Memory, not for disk
   - For example, a node and it's descendants
 
 
+## Complexity
+$n$ - number of points
+
+point lookup / insert:
+- one path from the root to a leaf
+- balanced tree: $O(\log n)$ node visits
+- bad insertion order -> tree degenerates: $O(n)$
+
+range query:
+- visit every node whose region overlaps the range + one visit per reported point
+- worst case $O(n)$
+
+nearest neighbor:
+- descend to the leaf with the query point, backtrack into subtrees that can still hold a closer point
+- average on low-dimensional data: $O(\log n)$, worst case $O(n)$
+
+## Variants
+- octree: 3-dimensional relative of the quad tree, 8 children per internal node, one per octant
+- ball tree: a node stores a hypersphere with its points instead of an axis-aligned region. works better in higher dimensions
+- [Metric Trees](Metric_Trees): split by distance to two pivots, no coordinate axes
+
 ## See also
 - Binary Search Trees
 - [Quad Trees](Quad_Trees)

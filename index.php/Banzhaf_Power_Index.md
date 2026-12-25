@@ -67,6 +67,17 @@ In this example all the power in equally distributed withing the 3 first distric
 ## Links
 - http://en.wikipedia.org/wiki/Banzhaf_power_index
 
+## Complexity
+$n$ - number of players
+
+counting swings of one player:
+- list all coalitions of the other $n - 1$ players: $2^{n-1}$ coalitions
+- check each one against the quota
+
+for all $n$ players: $O(n \cdot 2^n)$ coalition checks
+- exact Banzhaf index is computed directly only for small $n$
+- for larger voting bodies it is estimated by sampling
+
 ## See also
 - Shapley Value
 

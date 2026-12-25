@@ -33,5 +33,12 @@ $\alpha = 0.5$
 - how to determine and justify $\alpha$?
 
 
+## Complexity
+$|A|$ - number of alternatives, $|E|$ - number of states of nature
+
+- per alternative: min and max over its $|E|$ outcomes, combine them with $\alpha$: $O(|E|)$ work
+- score all alternatives and take the max: $O(|A| \cdot |E|)$ in total
+- i.e. linear in the size of the payoff table
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

@@ -90,6 +90,21 @@ Cons
 [Linear Hashing](Linear_Hashing) is another alternative that can handle growing files better
 
 
+## Complexity
+lookup: 2 block accesses
+- 1 for the directory entry (0 if the directory is in memory)
+- 1 for the bucket
+
+insert, bucket has room: as lookup
+
+insert, bucket full:
+- local depth < global depth: split the bucket, rehash its records. 1 bucket of work
+- local depth = global depth: directory doubles first. $d = 2$ -> 4 entries become 8, $d = 3$ -> 8 become 16
+
+delete: 1 bucket access. merge / halve when buckets get sparse
+
+average operation: $O(1)$ accesses. the directory, $2^d$ entries, is the price
+
 ## See also
 - Open Hashing Index
 - Linear Hashing

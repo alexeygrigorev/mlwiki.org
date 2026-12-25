@@ -26,5 +26,19 @@ title: Big O
 ## Links
 - [Plain English explanation of Big O (stackoverflow)](http://stackoverflow.com/questions/487258/plain-english-explanation-of-big-o)
 
+## Worked example
+show that $T(n) = 3n^2 + 5n$ is $O(n^2)$
+
+take $c = 4$, $n_0 = 5$. for all $n \geqslant 5$:
+- $5n \leqslant n^2$ (because $n \geqslant 5$)
+- so $3n^2 + 5n \leqslant 3n^2 + n^2 = 4n^2 = c \cdot n^2$
+
+the bound holds for all $n \geqslant n_0$ with this $c$, so $T(n) = O(n^2)$ by the definition above
+
+## See also
+- [Divide and Conquer](Divide_and_Conquer)
+- [Orders of Growth](Orders_of_Growth)
+- [Graphs](Graphs)
+
 ## Sources
 - [Algorithms Design and Analysis Part 1 (coursera)](Algorithms_Design_and_Analysis_Part_1_%28coursera%29)

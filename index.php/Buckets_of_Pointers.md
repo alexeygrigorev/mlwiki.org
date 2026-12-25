@@ -41,6 +41,14 @@ SELECT * FROM Emp where dept = 'Toy' AND floor = 2
 - and this is before reading from disk
 
 
+## Complexity
+$n$ - records, $k$ - records with the key
+
+lookup: index search $O(\log n)$ + bucket + $k$ record accesses
+buckets are read before data blocks: intersect pointer sets of several keys first, read only the intersection (Emp example above)
+
+space: 1 entry per distinct key + 1 pointer per record
+
 ## See also
 - [Indexing (databases)](Indexing_%28databases%29)
 - [Secondary Index](Secondary_Index)

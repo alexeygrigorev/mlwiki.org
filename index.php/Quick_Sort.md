@@ -141,6 +141,33 @@ quick sort on an array you type in. pivot - the last element. step by step, comp
 
 {% include algorithm-explorer.html mode="sort" algorithm="quick" %}
 
+## Worked example
+sort [6, 3, 8, 1], pivot = first element
+
+partition around 6:
+- 3 < 6: left part
+- 8 > 6: right part
+- 1 < 6: swapped to the left part
+- array now [1, 3, 6, 8], 6 at index 2. left [1, 3], right [8]
+
+partition [1, 3] around 1: 3 > 1, nothing moves, 1 is final
+[8]: one element, done
+
+result: [1, 3, 6, 8]
+
+## Complexity
+$n$ - length of the array
+
+average / best: pivot splits the array in two comparable parts
+- $O(\log n)$ recursion levels, $O(n)$ partitioning work per level
+- total $O(n \log n)$
+
+worst: pivot is always min or max. one part empty, other $n - 1$
+- total $O(n^2)$
+- e.g. sorted input + first element as pivot. hence randomized pivot
+
+space: in place, no auxiliary array. stack $O(\log n)$ average, $O(n)$ worst
+
 ## See also
 - Divide and Conquer
 - Merge Sort

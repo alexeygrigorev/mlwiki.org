@@ -8,6 +8,12 @@ title: Secondary Index
 last_updated: 2026-09-23
 ---
 ## Secondary Index
+
+A secondary index is an index on an attribute the file is *not* sorted by.
+- the file is sorted by the primary key
+- search by another attribute needs its own index
+- copying and re-sorting the whole table for it is too expensive
+
 What if we want to support efficient search by some other attribute (not one that is already indexed)
 - then the file is not sequentially sorted by this other attribute (it's sorted on the pk)
 - we can make a copy of the entire table - but it's too expensive
@@ -60,6 +66,29 @@ Also saves space
 
 This idea is used in [Buckets of Pointers](Buckets_of_Pointers)
 
+
+## Operations
+lookup: search the dense index -> follow pointer / bucket -> read records
+
+insert: record into the file, entry (or pointer in the bucket) into the index
+
+delete: record out of the file, entry / pointer out of the index. empty bucket is removed
+
+## Complexity
+$n$ - records, $k$ - records with the searched key
+
+lookup:
+- dense index search: $O(\log n)$
+- then $k$ record accesses, each possibly a separate block (records are not stored together)
+
+buckets of pointers: key stored once, read the bucket list, then the records
+
+space: 1 entry per distinct key + 1 pointer per record
+
+## Variants
+- dense index with repeated keys: one entry per record (wastes space on long keys)
+- variable-length records: key stored once, with a variable-length list of pointers
+- buckets of pointers: key stored once, points to a bucket with the pointers. see [Buckets of Pointers](Buckets_of_Pointers)
 
 ## See also
 - [Indexing (databases)](Indexing_%28databases%29)

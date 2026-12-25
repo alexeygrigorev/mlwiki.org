@@ -95,6 +95,13 @@ To be able to better cope with growth, there are other approaches:
   - [Linear Hashing](Linear_Hashing)
 
 
+## Complexity
+$n$ - records, $b$ - buckets, $\alpha = n / b$
+
+lookup: hash -> home bucket, 1 access + overflow chain. average $O(1 + \alpha)$ accesses
+insert / delete: as lookup + write the block
+worst case: bad hash, most records in one chain: $O(n)$
+
 ## See also
 - Indexing (databases)
 - http://dblab.cs.toronto.edu/courses/443/2013/06.hash-index.html

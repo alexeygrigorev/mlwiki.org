@@ -31,6 +31,21 @@ Algorithm
 Lookups, Insertions and Deletions are very similar to [kd-Trees](kd-Trees)
 
 
+## Complexity
+$n$ - points, $h$ - depth
+
+lookup / insert / delete: follow 1 path down, $O(h)$
+
+depth depends on the points:
+- spread out: a level quarters the area, 4 children cover 1/4 each. $h = O(\log n)$
+- clustered: 100 points in one small square -> that square is split again and again, $h$ grows towards $O(n)$
+
+range query: overlap nodes + reported points
+
+## Variants
+- octree: 3-dimensional version, 8 children per internal node, one per octant of a cube
+- point quadtree: a node stores one point and splits the region at this point, like a [Binary Search Tree](Binary_Search_Trees) in two dimensions. the region quadtree above is the other main form
+
 ## See also
 - Binary Search Trees
 - kd-Trees

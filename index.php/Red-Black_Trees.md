@@ -25,6 +25,10 @@ Idea
 All the operations expect insert and delete are performed as usual in Binary Search Trees
 
 
+## Variants
+- AVL trees: stricter balance, heights of the two subtrees of a node differ by at most 1. lookups a bit faster, insert / delete need more rotations on average
+- [B-Tree](B-Tree): same idea (keep a search tree balanced) generalized to many keys per node, so one node fills one disk block
+
 ## See also
 - Binary Search Trees
 

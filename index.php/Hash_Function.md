@@ -40,6 +40,14 @@ A *collision* is
 Well-known issue: Birthday paradox
 
 
+## Complexity
+$h(x)$: time ~ size of $x$. fixed-size key: $O(1)$
+
+chaining, $m$ objects / $n$ buckets, $\alpha = m/n$:
+- lookup scans the chain of 1 bucket
+- average chain: $\alpha$. worst chain: $m$ (all in one bucket)
+- average lookup $O(1 + \alpha)$, worst $O(m)$
+
 ## See also
 - Hash Tables
 

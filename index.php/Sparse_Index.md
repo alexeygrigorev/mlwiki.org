@@ -106,6 +106,28 @@ We may point to previous values, so we know the range
 - so in the index we indicate the *first new* (not seen previously) key from block
 
 
+## Complexity
+$n$ - number of records, $b$ - records per data block
+
+lookup:
+- search the index level by level: one block per level
+- then read one data block
+- with $L$ levels: $L + 1$ block accesses
+- one level: 2 accesses (index block + data block)
+
+size of the index:
+- one entry per data block, so $n / b$ entries
+- $b$ times fewer entries than a [Dense Index](Dense_Index) on the same file
+
+insert / delete:
+- same search as lookup + update the block
+- insert into a full block: move records to the next blocks or use an overflow block (see Insertion above)
+
+## Variants
+- multi-level sparse index: sparse index on top of a sparse index (see Nested Levels above)
+- sparse index with overflow blocks: no reorganization at insert time, overflow goes to a chained block
+- on a key the file is not sorted by a sparse index does not work: use a [Secondary Index](Secondary_Index) (dense index + sparse index on top of it)
+
 ## See also
 - Indexing (databases)
 - Dense Index

@@ -25,6 +25,20 @@ running time $O(n + m)$
 - [Topological Ordering](Topological_Ordering)
 - [Strongly Connected Components](Strongly_Connected_Components)
 
+## Worked example
+undirected graph: 1-2, 1-3, 2-4, 3-4. adjacency in increasing order. DFS from 1:
+
+- 1 -> go to 2 (first unexplored neighbor)
+- 2 -> go to 4 (1 already explored)
+- 4 -> go to 3 (2 already explored)
+- 3: neighbors 1, 4 explored. backtrack
+
+order: 1, 2, 4, 3. all visited -> graph is connected
+
+## Variants
+- iterative DFS: recursion replaced by an explicit stack of vertices. no recursion depth limit on deep graphs, same vertices visited
+- DFS on a tree: a tree has no cycles, no vertex is reached twice, explored marks are not needed. preorder / inorder / postorder traversals are the tree forms of DFS
+
 ## See also
 - [Graphs](Graphs)
 - Graph Search and Breadth-First Search

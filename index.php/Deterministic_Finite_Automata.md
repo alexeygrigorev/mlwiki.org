@@ -167,6 +167,22 @@ In [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata) (NFAs)
   - Computers are always deterministic
  |
 
+## Complexity
+$n$ - length of the word, $|Q|$ - states
+
+run on a word: 1 transition per symbol, $O(n)$ time, $O(1)$ extra space (current state only)
+transition table: $|Q| \cdot |\Sigma|$ entries
+
+## Variants
+- [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata): from a state on one symbol several transitions are possible (or none). every NFA has an equivalent DFA
+- Mealy and Moore machines: DFA + output. Mealy outputs on transitions, Moore outputs on states
+- incomplete DFA: transition function is partial, a missing transition means rejection. add one dead state to make it complete
+
+## See also
+- [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata)
+- [Regular Languages](Regular_Languages)
+- [Formal Languages](Formal_Languages)
+
 ## Sources
 - [Automata (coursera)](Automata_%28coursera%29)
 - [XML and Web Technologies (UFRT)](XML_and_Web_Technologies_%28UFRT%29)

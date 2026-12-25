@@ -8,6 +8,8 @@ title: Dot Graph Examples
 ---
 ## Dot Graph Examples
 
+Examples of graphs written in DOT, the plain text graph language of Graphviz. each example: DOT source + the picture it produces.
+
 ### Triangle
 A triangle with large margins
 
@@ -119,3 +121,8 @@ digraph G {
 ```
 
 <img src="http://habrastorage.org/files/f84/5d8/269/f845d826920c4289ae0376767482c798.png" alt="Image">
+
+## See also
+- [Dot for Petri Nets](Dot_for_Petri_Nets)
+- [Graphs](Graphs)
+- [Petri Nets](Petri_Nets)

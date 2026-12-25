@@ -54,6 +54,24 @@ ConnectedComponents(graph $G$):
 
 Running time also $O(n + m)$
 
+## Worked example
+graph: 1-2, 1-3, 2-4, 3-4. start at 1.
+
+| step | out of queue | new vertices | dist | queue after |
+|---|---|---|---|---|
+| 0 | - | 1 | 0 | [1] |
+| 1 | 1 | 2, 3 | 1, 1 | [2, 3] |
+| 2 | 2 | 4 | 2 | [3, 4] |
+| 3 | 3 | none (1, 4 seen) | - | [4] |
+| 4 | 4 | none | - | [] |
+
+distances from 1: 0, 1, 1, 2. vertex 4 sits in layer 2
+
+## Variants
+- multi-source BFS: several start vertices in the queue at distance 0. result: distance to the nearest start vertex (e.g. closest facility for every location)
+- bidirectional BFS: search from the start and from the target at the same time (backward search on reversed edges). for shortest paths between two given vertices, explores fewer vertices when both frontiers stay small
+- 0-1 BFS: every edge weight is 0 or 1. a deque replaces the queue: weight 0 neighbors to the front, weight 1 to the back
+
 ## See also
 - [Graphs](Graphs)
 - Graph Search and [Depth-First Search](Depth-First_Search)

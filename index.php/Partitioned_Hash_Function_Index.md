@@ -53,6 +53,17 @@ And
 - less space wasted than in [Grid File Index](Grid_File_Index)
 
 
+## Complexity
+$p$ - number of partitions
+
+point query, partition determined by the query attributes:
+- compute partition, hash inside it, 1 bucket. $O(1)$ average, as a plain hash index
+
+point query, partition not fixed:
+- check the matching bucket in every partition. cost grows with $p$
+
+range query on the partitioned attribute: only overlapping partitions are scanned
+
 ## See also
 - Grid File Index
 

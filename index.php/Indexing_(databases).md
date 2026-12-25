@@ -85,6 +85,20 @@ Indexing can also be applied to unstructured data such as text
 
 
 
+## Complexity
+cost depends on the index type ($n$ - size of the file):
+
+- no index: lookup = full scan, $O(n)$ block accesses
+- conventional index (dense / sparse) on a sorted file: binary search over the index, $O(\log n)$ comparisons, + 1 data block
+- tree-based index, e.g. [B-Tree](B-Tree): lookup / insert / delete = $O(\log n)$ block accesses, base of the logarithm = fanout of a node
+- hash-based index: lookup / insert / delete = $O(1)$ bucket accesses on average. no range queries: hashing destroys the order of keys
+
+## See also
+- [B-Tree](B-Tree)
+- [Dense Index](Dense_Index)
+- [Sparse Index](Sparse_Index)
+- [Hash Tables](Hash_Tables)
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)
 - [Database](Database) Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom

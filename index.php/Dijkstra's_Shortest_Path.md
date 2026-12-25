@@ -50,6 +50,21 @@ Non-example
 - won't compute the shortest path for non-negative edges
 - <img src="https://raw.githubusercontent.com/alexeygrigorev/wiki-figures/master/legacy/1ivblqfc6cju4p352nbq9mmad2.png" alt="Image" />
 
+## Worked example
+directed graph, source $A$:
+- $A \to B$ length 2, $A \to C$ length 5
+- $B \to C$ length 1, $B \to D$ length 4
+- $C \to D$ length 1
+
+run:
+- $X = \{A\}$, $A[A] = 0$
+- minimizing edge from $X$: $A \to B$, score 2. add $B$, $A[B] = 2$
+- candidates now: $A \to C$ = 5, $B \to C$ = 2 + 1 = 3, $B \to D$ = 2 + 4 = 6. minimum is $B \to C$. add $C$, $A[C] = 3$
+- remaining: $C \to D$ = 3 + 1 = 4, against 6 for $D$ from before. add $D$, $A[D] = 4$
+
+result: $A = 0$, $B = 2$, $C = 3$, $D = 4$
+note: the direct edge $A \to C$ (length 5) is on no shortest path, via $B$ it is 3
+
 ## Implementation notes
 - don't need the $B$ array
 - $\Theta(mn)$ - naive implementation of Dijkstra's
@@ -181,6 +196,11 @@ dist from s:
 
 prev: a from s, b from a, c from b. path to c: s, a, b, c
 
+
+## Variants
+- Bellman-Ford: handles negative edge lengths (Dijkstra does not allow them). $O(n \cdot m)$, also detects negative cycles reachable from the source
+- A* search: Dijkstra directed at one target vertex, guided by a heuristic estimate of the remaining distance. vertices are extracted by $A[v] + h(v)$ instead of $A[v]$
+- bidirectional Dijkstra: run from the source and from the target at the same time, stop when the searches meet
 
 ## See also
 - [Graphs](Graphs)

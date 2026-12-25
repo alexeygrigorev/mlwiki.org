@@ -203,6 +203,11 @@ public class UndirectedGraph {
 }
 ```
 
+## Variants
+- Stoer-Wagner algorithm: deterministic, global min cut in an undirected weighted graph. $O(n \cdot m + n^2 \log n)$, always returns the minimum cut
+- Karger-Stein algorithm: faster random contraction. contract two copies of the graph partway, recurse on both - higher success probability for the same running time
+- s-t min cut: the cut must separate two given vertices $s$ and $t$. solved exactly by a max flow computation
+
 ## See also
 - Graphs
 

@@ -22,6 +22,14 @@ Remarks:
 
 
 
+## Complexity
+$n$ - nodes, $m$ - arcs
+
+check a candidate $K$:
+- nodes in $K$: no arc to another node of $K$?
+- nodes outside $K$: at least one arc from $K$?
+- both checks = one scan of nodes and arcs: $O(n + m)$
+
 ## Usage
 - [ELECTRE](ELECTRE) methods of [MCDA](MCDA).
 

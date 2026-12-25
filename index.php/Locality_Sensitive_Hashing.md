@@ -271,6 +271,22 @@ Jégou, Hervé, et al. "Query adaptative locality sensitive hashing." 2008. [lin
 
 
 
+## Complexity
+for an $(r, cr, p_1, p_2)$-sensitive family let $\rho = \log(1/p_1) / \log(1/p_2)$. as $p_1 > p_2$, $\rho < 1$
+
+query:
+- with $L = n^\rho$ hash tables: $O(n^\rho)$ distance computations in expectation
+- sublinear in $n$ ($n$ - number of points)
+
+indexing: each point goes into all $L$ tables, $O(n \cdot L)$ hash computations
+
+space: $O(n^{1 + \rho})$ entries in all tables together
+
+## See also
+- [Bit Sampling LSH](Bit_Sampling_LSH)
+- [Euclidean LSH](Euclidean_LSH)
+- [Hash Tables](Hash_Tables)
+
 ## Sources
 - Slaney, Malcolm, and Michael Casey. "Locality-sensitive hashing for finding nearest neighbors [lecture notes]." 2008. [link](http://web.iitd.ac.in/~sumeet/Slaney2008-LSHTutorial.pdf)
 - Gionis, Aristides, Piotr Indyk, and Rajeev Motwani. "Similarity search in high dimensions via hashing." 1999. [link](http://www.cs.princeton.edu/courses/archive/spring13/cos598C/Gionis.pdf)

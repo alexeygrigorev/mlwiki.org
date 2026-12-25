@@ -33,6 +33,20 @@ The main idea is a nested index:
   - easy - provided individual indexes support range queries 
 
 
+## Complexity
+$n$ - records
+
+first attribute given: first-level index -> subindex. tree indexes: $O(\log n)$ per level + matching records
+
+partial match, first attribute not given: every subindex must be searched. scan of the first level + 1 search per entry
+
+range: cheap if the ranged attribute is first. otherwise search every subindex on the path
+
+## See also
+- [Multi-Dimensional Indexes](Multi-Dimensional_Indexes)
+- [Secondary Index](Secondary_Index)
+- [B-Tree](B-Tree)
+
 ## Sources
 - [Database Systems Architecture (ULB)](Database_Systems_Architecture_%28ULB%29)
 - [Database](Database) Systems: The Complete Book (2nd edition) by H. Garcia-Molina, J. D. Ullman, and J. Widom

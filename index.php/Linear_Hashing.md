@@ -112,6 +112,19 @@ Very Bad Case
 - to reconstruct this chain, $n$ has to reach $111$ (twice more|  )
 - lots of time|  especially when $i$ becomes longer 
 
+## Complexity
+lookup:
+- hash the key, apply the split pointer rule to pick the bucket
+- read the bucket: 1 bucket access
+- + scan of the overflow chain if the bucket has overflow blocks
+
+insert / delete:
+- same 1 bucket access in the average case
+- an insert can trigger a split of one bucket (redistribute its records)
+
+average: $O(1)$ bucket accesses while the load factor is bounded and chains stay short
+worst case: bad hash / skewed keys -> long chains, cost grows towards $O(n)$ for $n$ records
+
 ## See also
 - Open Hashing Index
 - Extensible Hashing

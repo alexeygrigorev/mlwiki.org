@@ -327,6 +327,18 @@ Transformation
 
 
 
+## Complexity
+$n$ - length of the input word, $|Q|$ - number of states
+
+direct simulation:
+- track the set of states the NFA can be in
+- one symbol replaces this set by the union of transitions from its members
+- at most $|Q|$ states in the set, so one symbol costs $O(|Q|^2)$ transition lookups worst case, the whole word $O(n \cdot |Q|^2)$
+
+via subset construction:
+- one DFA state per subset of NFA states that actually occurs, worst case $2^{|Q|}$ states
+- after the conversion, running the DFA on a word costs $O(n)$
+
 ## Summary
 - it's possible to construct equivalent DFA NFA and $\epsilon$-NFA
   - it's also possible to convert $\epsilon$-NFAs to [Regular Expressions](Regular_Expressions)

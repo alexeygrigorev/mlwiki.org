@@ -111,6 +111,17 @@ public class TopologicalOrdering {
 }
 ```
 
+## Complexity
+$n$ - number of vertices, $m$ - number of edges
+
+- DFS solution: every vertex and every edge visited once, $O(n + m)$
+- straightforward sink-removal solution: rescan the graph after removing each vertex, $O(n \cdot (n + m))$ worst case
+- space: $O(n)$ for the marks and the labels, on top of the graph
+
+## Variants
+- Kahn's algorithm: repeatedly output a vertex with in-degree 0 and remove it. such vertices are kept in a queue, running time $O(n + m)$. queue empties before all vertices are output -> the graph has a cycle
+- lexicographically smallest ordering: Kahn's algorithm with a min-heap instead of a queue, $O((n + m) \log n)$
+
 ## See also
 - Depth-First Search
 

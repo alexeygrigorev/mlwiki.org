@@ -63,6 +63,15 @@ Recall the typical of queries we want to answer for Multi-Dimensional Indexes
   - need to have a good algorithm that splits the space 
 
 
+## Complexity
+point query: cell from the key values -> directory -> 1 data block (no overflow)
+
+range query: all buckets whose cells overlap the range. cost grows with the number of cells
+
+insert: as point query if the bucket has room. split = new grid lines + redistribute all buckets along the line, expensive
+
+space: 1 directory entry per cell. skewed data -> many empty cells
+
 ## See also
 - [Partitioned Hash Function Index](Partitioned_Hash_Function_Index)
 

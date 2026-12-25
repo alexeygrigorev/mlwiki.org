@@ -15,6 +15,15 @@ MergeSort(array $a$):
 - sort them recursively
 - merge the result
 
+## Worked example
+sort [5, 2, 4, 1]
+
+- split: [5, 2] | [4, 1]
+- split: [5] [2] [4] [1]
+- merge [5],[2] -> [2, 5]
+- merge [4],[1] -> [1, 4]
+- merge [2, 5],[1, 4]: 1, 2, 4, 5 -> [1, 2, 4, 5]
+
 ## Implementation
 ### Java
 ```
@@ -228,6 +237,16 @@ The merge sort algorith is very easy to extend to sort large amounts of data tha
 put in an array. step through the merges. the counts of comparisons and moves are shown for each step.
 
 {% include algorithm-explorer.html mode="sort" algorithm="merge" %}
+
+## Complexity
+$n$ - length of the array
+
+$T(n) = 2T(n/2) + O(n)$ - two halves + linear merge
+Master Method ([Divide and Conquer](Divide_and_Conquer)): $T(n) = O(n \log n)$
+
+best, average, worst: all the same. split does not depend on values, merge scans both halves fully
+
+space: $O(n)$ auxiliary array, $O(\log n)$ stack
 
 ## See Also
 - Divide and Conquer
