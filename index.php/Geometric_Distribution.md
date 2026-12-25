@@ -5,6 +5,7 @@ tags:
 - distributions
 - probability
 title: Geometric Distribution
+description: "The geometric distribution gives the number of trials needed for the first success in independent Bernoulli trials with probability p: formula, mean, variance, and examples."
 last_updated: 2026-12-25
 ---
 ## Geometric Distribution

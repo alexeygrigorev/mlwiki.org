@@ -5,6 +5,7 @@ tags:
 - linear-algebra
 - matrix-decomposition
 title: Hessenberg Decomposition
+description: "Hessenberg decomposition (reduction) turns a square matrix into Hessenberg form, with zeros below the first subdiagonal: the method and its use in eigenvalue algorithms."
 last_updated: 2026-09-23
 ---
 

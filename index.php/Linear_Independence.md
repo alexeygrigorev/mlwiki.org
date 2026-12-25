@@ -4,6 +4,7 @@ permalink: /Linear_Independence
 tags:
 - linear-algebra
 title: Linear Independence
+description: "Vectors are linearly independent if the only linear combination giving the zero vector is the trivial one: definition, tests, and relation to rank and determinants."
 last_updated: 2026-12-25
 ---
 ## Linear Independence

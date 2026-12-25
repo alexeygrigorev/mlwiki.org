@@ -4,6 +4,7 @@ permalink: /Triangular_Matrices
 tags:
 - linear-algebra
 title: Triangular Matrices
+description: "A triangular matrix is a square matrix whose entries on one side of the main diagonal are all zero: upper and lower triangular matrices and solving systems with them."
 last_updated: 2026-12-25
 ---
 

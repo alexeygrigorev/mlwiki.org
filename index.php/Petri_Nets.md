@@ -6,6 +6,7 @@ tags:
 - concurrency
 - petri-nets
 title: Petri Nets
+description: "Petri nets are a technique for describing and analysing concurrent systems: places, transitions, tokens, firing rules, and reachability."
 last_updated: 2026-09-23
 ---
 ## Petri Nets

@@ -4,6 +4,7 @@ permalink: /Outer_Product
 tags:
 - linear-algebra
 title: Outer Product
+description: "The outer product of two vectors u and v is the matrix A = uv^T whose entries are all pairwise products u_i v_j: definition, properties, and examples."
 last_updated: 2026-12-25
 ---
 ## Outer Product

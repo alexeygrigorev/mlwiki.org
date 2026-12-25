@@ -4,6 +4,7 @@ permalink: /Lift_(Data_Mining)
 tags:
 - rule-mining
 title: Lift (Data Mining)
+description: "Lift is an interestness measure in rule mining: it compares the observed co-occurrence of a rule's two sides with what independence would predict. Above 1 means a positive association."
 last_updated: 2026-09-23
 ---
 ## Lift ([Data Mining](Data_Mining))

@@ -4,6 +4,7 @@ permalink: /CRISP-DM
 tags:
 - data-mining
 title: CRISP-DM
+description: "CRISP-DM is the standard process model for data mining projects: business understanding, data understanding, preparation, modeling, evaluation, and deployment."
 last_updated: 2026-09-23
 ---
 ## Data Mining Process

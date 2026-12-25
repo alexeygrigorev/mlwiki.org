@@ -5,6 +5,7 @@ tags:
 - calculus
 - linear-algebra
 title: Function Spaces
+description: "A function space is a vector space whose elements are functions: examples, inner products on functions, and why function spaces matter in machine learning."
 last_updated: 2026-09-23
 ---
 

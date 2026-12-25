@@ -1,5 +1,6 @@
 {% capture article_html %}{{ content }}{% endcapture %}
-{% assign content_description = article_html | strip_html | normalize_whitespace | truncate: 160 %}
+{% assign first_block = article_html | split: '</p>' | first %}
+{% assign content_description = first_block | strip_html | normalize_whitespace | truncate: 160 %}
 {% if content_description == empty %}{% assign content_description = site.description %}{% endif %}
 {% assign page_description = page.description | default: content_description %}
 <!DOCTYPE html>
