@@ -55,6 +55,7 @@ Information Retrieval Models:
 - the model should be able to represent both objects in the collection and the queries 
 - for documents the most popular one is [Vector Space Model](Vector_Space_Model)
 - but there are other Information Retrieval Models: e.g. [Probabilistic Retrieval Model](Probabilistic_Retrieval_Model)
+- the models themselves are in [Information Retrieval Models](Information_Retrieval_Models)
 
 
 

@@ -8,13 +8,11 @@ title: Information Retrieval Models
 last_updated: 2026-09-23
 ---
 ## Information Retrieval Models
-General goal of an [Information Retrieval](Information_Retrieval) systems: rank relevant items much higher than non-relevant
-- to do it, the items must be scored 
-
-
-*Retrieval function* is a scoring function that's used to rank documents 
-- retrieval function is based on a [retrieval model](Information_Retrieval_Models)
-- Retrieval Model defines the notion of relevance and makes it possible to rank the documents 
+An *information retrieval model* defines
+- how documents and queries are represented
+- and how relevance of a document to a query is scored
+- the model fixes the retrieval function $s: Q \times C \to \mathbb R$ that an [Information Retrieval](Information_Retrieval) system uses for ranking
+- different models define relevance differently - this is what separates one model from another
 
 
 There are 5 categories of IR models

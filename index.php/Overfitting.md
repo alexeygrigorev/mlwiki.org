@@ -11,6 +11,22 @@ title: Overfitting
 - fit the training set very well (with cost function $J(\theta) \approx 0$), 
 - but fail to generalize to new examples (predict for new data)
 
+The expected test error can be decomposed:
+- $\mathbb{E}[(y - \hat{y})^2] = \text{Bias}^2 + \text{Variance} + \sigma^2$
+- bias: tendency to constantly learn the same wrong thing
+- variance: tendency to learn random things irrespective to the input data
+- $\sigma^2$: irreducible noise
+- overfitting is high variance: the hypothesis fits the training set very well, but fails to generalize
+
+### Example
+- 10 points from $y = \sin(2 \pi x)$, $x \in [0, 1]$, with small noise
+- fit a polynomial and measure the mean squared error - on the training points and on the true curve (test error):
+- degree 1: $0.265$ on train, $0.223$ on test - underfits
+- degree 3: $0.015$ on train, $0.007$ on test
+- degree 9: $0.000$ on train, $0.121$ on test
+- degree 9 goes through all the training points - $J \approx 0$ on train
+- but between the points it oscillates - the test error is 17 times larger than for degree 3
+
 
 ## Generalization Error
 ### [Cross-Validation](Cross-Validation)

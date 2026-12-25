@@ -28,6 +28,7 @@ Code [[link](https://stat.ethz.ch/pipermail/r-help/2003-November/041967.html)(ht
 <img src="http://habrastorage.org/files/226/4f4/847/2264f48471de4f249b0db00035fd3261.png" alt="Image">
 
 
+{% include distribution-calculator.html type="normal" title="Normal Distribution Calculator" defaults='{"mean":1500,"sd":300,"x":1800}' %}
 
 
 ## Z-score

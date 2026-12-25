@@ -8,6 +8,12 @@ tags:
 title: Linear Regression
 ---
 ## Regression
+*Linear regression* models the relationship between a dependent variable $Y$ and an independent variable $X$ with a line
+- the line is the one that minimizes the sum of squared residuals - the [method of least squares](Method_of_Least_Squares)
+- for one variable:
+  - $b_1 = \cfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$
+  - $b_0 = \bar{y} - b_1 \bar{x}$
+
 How to understand the linear relationship between data? 
 - dependent (response) variable - $Y$
 - independent (explanatory) variable or predictor - $X$
@@ -30,6 +36,15 @@ Suppose we have $n$ observations
 ### Method of Least Squares
 <!-- Main: Method of Least Squares -->
 To find the slope and the intercept parameters we may use the [method of least squares](Method_of_Least_Squares)
+
+### Example
+- data: $(1, 2), (2, 3), (3, 5), (4, 4), (5, 6)$
+- $\bar{x} = 3$, $\bar{y} = 4$
+- $b_1 = \cfrac{(-2)(-2) + (-1)(-1) + 0 \cdot 1 + 1 \cdot 0 + 2 \cdot 2}{4 + 1 + 0 + 1 + 4} = \cfrac{9}{10} = 0.9$
+- $b_0 = 4 - 0.9 \cdot 3 = 1.3$
+- the line is $y = 1.3 + 0.9 x$
+- predictions: $2.2, 3.1, 4.0, 4.9, 5.8$
+- residuals: $-0.2, -0.1, 1.0, -0.9, 0.2$
 
 
 ### Interpretation

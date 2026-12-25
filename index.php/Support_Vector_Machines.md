@@ -7,6 +7,30 @@ tags:
 title: Support Vector Machines
 ---
 ## Support Vector Machines
+SVM is a *large margin* classifier
+- it separates two classes with a hyperplane
+- and chooses the one with the widest [distance](Distance_Functions) (*margin*) from the closest dataset samples
+- these closest samples are *support vectors* - they define the boundary
+
+The optimization objective is (details in "Math Behind It" below):
+- $\min_{\theta} \cfrac{1}{2} \sum_{j = 1}^{n} \theta_j^2 = \cfrac{1}{2} \| \theta \|^2$, s.t.
+  - $\theta^T x^{(i)} \geqslant 1$ if $y^{(i)} = 1$
+  - $\theta^T x^{(i)} \leqslant -1$ if $y^{(i)} = 0$
+- we predict $y = 1$ if $\theta^T x \geqslant 0$
+- the margin width is $\cfrac{2}{\| \theta \|}$
+
+### Example
+Suppose we have two positive and two negative points:
+- positive: $(2, 1)$ and $(1, 2)$
+- negative: $(-2, -1)$ and $(-1, -2)$
+- let's take $\theta_0 = 0$ - the boundary goes through the origin
+- then $\theta = (\frac{1}{3}, \frac{1}{3})$ satisfies the constraints:
+  - $\theta^T x = \frac{2}{3} + \frac{1}{3} = 1$ for $(2, 1)$
+  - $\theta^T x = -1$ for $(-2, -1)$
+  - and the same for $(1, 2)$ and $(-1, -2)$
+- so all four points are support vectors
+- $\| \theta \| = \frac{\sqrt{2}}{3} \approx 0.47$
+- and the margin is $\frac{2}{\| \theta \|} = 3\sqrt{2} \approx 4.24$
 
 ## SVM vs Logistic Regression
 Recall [Logistic Regression](Logistic_Regression):
