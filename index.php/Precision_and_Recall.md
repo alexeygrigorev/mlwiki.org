@@ -7,6 +7,7 @@ tags:
 - machine-learning
 - model-performance-evaluation
 title: Precision and Recall
+last_updated: 2026-12-25
 ---
 ## Precision and Recall
 Precision and Recall are quality metrics used across many domains:
@@ -316,3 +317,14 @@ You put in the four counts of the table: TP, FP, FN and TN. You get P and R back
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.
 - Information Retrieval (UFRT)
 - Manning, Christopher D., Prabhakar Raghavan, and Hinrich Schütze. "Introduction to information retrieval." 2008. [link](http://informationretrieval.org/)
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>

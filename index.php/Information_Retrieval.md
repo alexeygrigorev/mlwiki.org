@@ -5,6 +5,7 @@ tags:
 - information-retrieval
 - nlp
 title: Information Retrieval
+last_updated: 2026-12-25
 ---
 ## Information Retrieval
 Information Retrieval is about quickly finding materials in a large collection of [unstructured data](Types_of_Data)
@@ -176,3 +177,14 @@ more in [Information Retrieval Models](Information_Retrieval_Models)
 - Information Retrieval (UFRT)
 - Zhai, ChengXiang. "[Statistical language models](Statistical_Language_Models) for information retrieval." 2008.
 - http://datascience.stackexchange.com/questions/1106/how-to-build-a-textual-search-engine
+<div class="mlwiki-newsletter">
+  <h2>DataTalks.Club Weekly</h2>
+  <p>Every Monday, DataTalks.Club sends a weekly email to 155,000+ subscribers with the week's upcoming live events, free course launches, new articles, podcast episodes, and community news. You can subscribe here and unsubscribe at any time.</p>
+  <form class="mlwiki-newsletter-form" data-mlwiki-newsletter-form method="post" action="https://relay.datatalks.club/api/public/lists/dtc-newsletter/subscribe">
+    <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" class="mlwiki-newsletter-hp" aria-hidden="true">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
+</div>
+<script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>
