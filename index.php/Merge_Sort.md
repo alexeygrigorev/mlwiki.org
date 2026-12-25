@@ -225,6 +225,10 @@ public void run() {
 The merge sort algorith is very easy to extend to sort large amounts of data that don't fit into memory - see [External Merge Sort](External_Merge_Sort)
 
 
+put in an array. step through the merges. the counts of comparisons and moves are shown for each step.
+
+{% include algorithm-explorer.html mode="sort" algorithm="merge" %}
+
 ## See Also
 - Divide and Conquer
 - [Quick Sort](Quick_Sort)

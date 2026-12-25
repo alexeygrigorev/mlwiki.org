@@ -168,6 +168,10 @@ public class HashTableNode {
 ```
 
 
+hash table, size and hash function of your choice. keys inserted one by one. probes and collisions counted, load factor shown.
+
+{% include algorithm-explorer.html mode="hash" %}
+
 ## See also
 - [Bloom Filters](Bloom_Filters)
 

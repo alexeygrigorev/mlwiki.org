@@ -126,6 +126,10 @@ Rank:
 - return $a + 1$
 
 
+the tree below starts with 8, 3, 10, 1, 6, 14, 4, 7, 13 in it. insert, search and delete keys in it. comparisons counted as it goes.
+
+{% include algorithm-explorer.html mode="bst" %}
+
 ## See also
 - [Heap](Heap)
 - [Red-Black Trees](Red-Black_Trees)

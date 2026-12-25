@@ -51,6 +51,10 @@ if $x$ wasn't inserted, false positives if
 - all $k$ $h_i(x)$ are already set to 1 by other insertions
 
 
+put in n, m and k. the probability of a false positive comes out, and the k that makes it smallest.
+
+{% include algorithm-explorer.html mode="bloom" %}
+
 ## See also
 - [Hash Tables](Hash_Tables)
 

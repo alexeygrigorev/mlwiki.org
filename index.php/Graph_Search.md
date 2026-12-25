@@ -30,6 +30,10 @@ GenericAlgorithm([graph](Graph) $G$, starting vertex $s$):
 - [Depth-First Search](Depth-First_Search)
 - [Dijkstra's Shortest Path](Dijkstra's_Shortest_Path)
 
+search on a fixed graph, 8 vertices. BFS uses a queue, DFS a stack. visit order shown step by step.
+
+{% include algorithm-explorer.html mode="traverse" %}
+
 ## See also
 - Graphs
 

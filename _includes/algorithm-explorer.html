@@ -1,0 +1,77 @@
+<section class="algorithm-explorer" data-algorithm-explorer data-config='{"mode":"{{ include.mode }}"{% if include.algorithm %}, "algorithm": "{{ include.algorithm }}"{% endif %} }'>
+  <style>
+    .algorithm-explorer { border: 1px solid #ddd; padding: 1em; margin: 1em 0; }
+    .algorithm-explorer label { display: block; margin: 0.4em 0; }
+    .algorithm-explorer .ae-output { font-family: monospace; white-space: pre-wrap; margin-top: 0.6em; }
+    .algorithm-explorer button { margin: 0.2em 0.2em 0.2em 0; }
+  </style>
+  {% case include.mode %}
+  {% when "sort" %}
+    <label>Array (comma-separated)
+      <input type="text" class="ae-array" value="5, 2, 9, 1, 7, 3, 8, 4, 6, 0" size="40">
+    </label>
+    <label>Algorithm
+      <select class="ae-algo">
+        <option value="merge">Merge sort</option>
+        <option value="quick">Quick sort (pivot: last element)</option>
+      </select>
+    </label>
+    <button type="button" class="ae-step">Step</button>
+    <button type="button" class="ae-run">Run</button>
+    <button type="button" class="ae-reset">Reset</button>
+  {% when "traverse" %}
+    <label>Algorithm
+      <select class="ae-algo">
+        <option value="bfs">Breadth-first search</option>
+        <option value="dfs">Depth-first search</option>
+      </select>
+    </label>
+    <button type="button" class="ae-step">Step</button>
+    <button type="button" class="ae-run">Run</button>
+  {% when "bst" %}
+    <label>Key <input type="number" class="ae-key" value="6"></label>
+    <button type="button" class="ae-insert">Insert</button>
+    <button type="button" class="ae-search">Search</button>
+    <button type="button" class="ae-delete">Delete</button>
+  {% when "hash" %}
+    <label>Table size <input type="number" class="ae-size" value="11" min="2"></label>
+    <label>Hash function
+      <select class="ae-fn">
+        <option value="division">Division: h(k) = k mod m</option>
+        <option value="multiplication">Multiplication: h(k) = floor(m * frac(k * 0.618...))</option>
+      </select>
+    </label>
+    <label>Collision handling
+      <select class="ae-hmode">
+        <option value="chaining">Chaining</option>
+        <option value="open">Open addressing (linear probing)</option>
+      </select>
+    </label>
+    <label>Key <input type="number" class="ae-key" value="15"></label>
+    <button type="button" class="ae-insert">Insert</button>
+    <button type="button" class="ae-reset">Reset table</button>
+  {% when "bloom" %}
+    <label>Expected items n <input type="number" class="ae-n" value="1000"></label>
+    <label>Bits m <input type="number" class="ae-m" value="10000"></label>
+    <label>Hash functions k <input type="number" class="ae-k" value="7"></label>
+    <button type="button" class="ae-calc">Calculate</button>
+  {% endcase %}
+  <div class="ae-output" aria-live="polite"></div>
+  <script src="{{ '/assets/js/algorithm-explorer.js' | relative_url }}" defer></script>
+  <noscript>
+    <div class="ae-fallback">
+      {% case include.mode %}
+      {% when "sort" %}
+      <p>The stepper needs JavaScript. Merge sort splits the array in halves, sorts them and merges; quick sort here partitions around the last element as pivot. Both count comparisons and swaps/moves as they go.</p>
+      {% when "traverse" %}
+      <p>The stepper needs JavaScript. On the fixed graph A -&gt; B, C; B -&gt; A, D, E; C -&gt; A, F; D -&gt; B; E -&gt; B, F, G; F -&gt; C, E, H; G -&gt; E; H -&gt; F, starting at A: BFS visits A, B, C, D, E, F, G, H. DFS visits A, B, D, E, F, H, G, C.</p>
+      {% when "bst" %}
+      <p>The simulator needs JavaScript. Search, insert and delete follow the search-tree property: left subtree keys are smaller, right subtree keys are larger. In-order traversal gives the keys in sorted order. Delete with two children uses the predecessor.</p>
+      {% when "hash" %}
+      <p>The simulator needs JavaScript. Division: $h(k) = k \bmod m$. Multiplication: $h(k) = \lfloor m \cdot \text{frac}(k \cdot 0.618\ldots) \rfloor$. Load factor $\alpha = \text{number of keys} / m$. Collisions are handled by chaining or by linear probing.</p>
+      {% when "bloom" %}
+      <p>The calculator needs JavaScript. False-positive probability: $p = (1 - e^{-kn/m})^k$. Optimal $k = (m/n) \ln 2$. For $n = 1000$, $m = 10000$, $k = 7$: $p \approx 0.00819$, optimal $k \approx 6.93$.</p>
+      {% endcase %}
+    </div>
+  </noscript>
+</section>

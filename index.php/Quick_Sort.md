@@ -137,6 +137,10 @@ Best pivot - the median
 - $T(n) = O(n)$
 
 
+quick sort on an array you type in. pivot - the last element. step by step, comparisons and swaps counted.
+
+{% include algorithm-explorer.html mode="sort" algorithm="quick" %}
+
 ## See also
 - Divide and Conquer
 - Merge Sort
