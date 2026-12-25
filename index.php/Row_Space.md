@@ -28,8 +28,8 @@ Why the row space remains the same?
 
 
 ## Worked Example
-$A = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 1 & 1 & 1 \end{bmatrix}$
-- [Gaussian Elimination](Gaussian_Elimination) gives $R = \begin{bmatrix} 1 & 0 & -1 \\ 0 & 1 & 2 \\ 0 & 0 & 0 \end{bmatrix}$ (Row Reduced Echelon Form)
+$A = \begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 1 & 1 & 1 \end{bmatrix}$
+- [Gaussian Elimination](Gaussian_Elimination) gives $R = \begin{bmatrix} 1 & 0 & -1 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 0 \end{bmatrix}$ (Row Reduced Echelon Form)
 - row operations do not change the row space: $C(A^T) = C(R^T)$
 - basis: non-zero rows of $R$, i.e. $(1, 0, -1)$ and $(0, 1, 2)$
 - dim $C(A^T) = 2 = $ rank of $A$

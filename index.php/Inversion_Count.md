@@ -40,7 +40,7 @@ Example:
 
 
 ### Algorithms
-A modification of [Merge Sort](Merge_Sort) can compute the # of inversions in $O(| N| \log |N|)$
+A modification of [Merge Sort](Merge_Sort) can compute the # of inversions in $O(\vert N\vert \log \vert N\vert)$
 - see Merge Sort#Counting Inversions
 
 

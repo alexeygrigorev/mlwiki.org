@@ -34,10 +34,10 @@ $\alpha = 0.5$
 
 
 ## Complexity
-$|A|$ - number of alternatives, $|E|$ - number of states of nature
+$\vert A\vert$ - number of alternatives, $\vert E\vert$ - number of states of nature
 
-- per alternative: min and max over its $|E|$ outcomes, combine them with $\alpha$: $O(|E|)$ work
-- score all alternatives and take the max: $O(|A| \cdot |E|)$ in total
+- per alternative: min and max over its $\vert E\vert$ outcomes, combine them with $\alpha$: $O(\vert E\vert)$ work
+- score all alternatives and take the max: $O(\vert A\vert \cdot \vert E\vert)$ in total
 - i.e. linear in the size of the payoff table
 
 ## Sources

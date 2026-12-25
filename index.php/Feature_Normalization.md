@@ -46,7 +46,7 @@ Min-Max:
 
 $Z$-score:
 - transformed values have [Mean](Mean) $0$ and standard deviation $1$
-- order is kept, but values are not bounded: far from $\mu_A$ means a large $|z|$
+- order is kept, but values are not bounded: far from $\mu_A$ means a large $\vert z\vert$
 
 Both:
 - one feature at a time

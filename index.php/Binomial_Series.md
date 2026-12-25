@@ -15,7 +15,7 @@ Examples:
 
 - $\alpha = 2: 1 + 2x + x^2$
 - $\alpha = -1: (1 - x + x^2 - x^3 + x^4 - \ ...)$ 
-- $\alpha = \cfrac{1}{2}: 1 + \cfrac{1}{2}\, x - \cfrac{1}{8}\, x^2 + \cfrac{1}{16}\, x^3 - \ ...$ (for $|x|<1$)
+- $\alpha = \cfrac{1}{2}: 1 + \cfrac{1}{2}\, x - \cfrac{1}{8}\, x^2 + \cfrac{1}{16}\, x^3 - \ ...$ (for $\vert x\vert<1$)
 
 ## Properties
 

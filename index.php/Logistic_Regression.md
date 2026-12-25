@@ -48,7 +48,7 @@ It inputs [probability](Probability)
 - $h_{\theta}(x) = P(y = 1 \mid x; \theta)$: probability that $y = 1$ given $x$ parametrized by $\theta$
 - As $y = \{0, 1\}$, $P(y = 0\mid x; \theta) =  1 - P(y = 1 \mid x; \theta)$
 
-For example, suppose $x = \left[\begin{matrix} x_0 \\ x_1 \end{matrix} \right] = \left[\begin{matrix} 1 \\ \text{tumor size} \end{matrix} \right]$
+For example, suppose $x = \left[\begin{matrix} x_0 \\\\ x_1 \end{matrix} \right] = \left[\begin{matrix} 1 \\\\ \text{tumor size} \end{matrix} \right]$
 - if $h_{\theta}(x) = 0.7$, there's 70% chance of tumor being malignant 
 
 
@@ -116,7 +116,7 @@ For logistic regression the problem with this approach is that with the sigmoid 
 
 ### Better Cost Function
 We can use:
-- $\text{cost}(h_{\theta}(x), y) = \left\{\begin{array}{l l} -\log(h_{\theta}(x)) & \text{ if } y = 1 \\ - \log(1 - h_{\theta}(x)) & \text{ if } y = 0 \end{array} \right. $
+- $\text{cost}(h_{\theta}(x), y) = \left\{\begin{array}{l l} -\log(h_{\theta}(x)) & \text{ if } y = 1 \\\\ - \log(1 - h_{\theta}(x)) & \text{ if } y = 0 \end{array} \right. $
 - <img src="/assets/images/wiki-figures/legacy/log-reg-cost.png" alt="Image">
 - for the first equation (the left side)
   - $\text{cost} = 0$ if $h_{\theta}(x) = 1$ (and $y = 1$)

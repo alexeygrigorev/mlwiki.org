@@ -18,7 +18,7 @@ http://www.cse.buffalo.edu/faculty/miller/Courses/CSE633/Eric-Mikida-Fall-2011.p
 
 ## Form
 In the plane of two coordinates, a Givens rotation is
-- $G = \begin{pmatrix} c & s \\ -s & c \end{pmatrix}$ with $c = \cos \theta$, $s = \sin \theta$
+- $G = \begin{pmatrix} c & s \\\\ -s & c \end{pmatrix}$ with $c = \cos \theta$, $s = \sin \theta$
 - $G^T G = I$, det $G = 1$: $G$ is orthogonal
 - in $n$ dimensions $G$ is the identity outside the two chosen coordinates
 

@@ -28,7 +28,7 @@ Three observations: $x = (1, 2, 3)$, $y = (2, 4, 5)$.
 - var$(x) = (1 + 0 + 1)/2 = 1$
 - cov$(x, y) = ((-1)(-5/3) + 0 \cdot (1/3) + 1 \cdot (4/3))/2 = (5/3 + 4/3)/2 = 3/2$
 - var$(y) = (25/9 + 1/9 + 16/9)/2 = 7/3$
-- $C = \begin{pmatrix} 1 & 3/2 \\ 3/2 & 7/3 \end{pmatrix}$
+- $C = \begin{pmatrix} 1 & 3/2 \\\\ 3/2 & 7/3 \end{pmatrix}$
 
 ## Applications
 - [PCA](Singular_Value_Decomposition): eigenvectors of $C$ are the directions of largest variance

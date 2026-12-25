@@ -15,7 +15,7 @@ To estimate a cost we use the following [statistics](Statistics) from [Database 
 - $B(R)$ - # of blocks that relation $R$ holds
 - $T(R)$ - # of tuples in $R$
   - typically can be used to calculate $B(R)$ when we know how many bytes we have per block
-- $V(R, A_1, ..., A_n) = |  \delta \pi_{A_1, ..., A_n} (R)  |$ - # of distinct values
+- $V(R, A_1, ..., A_n) = \vert  \delta \pi_{A_1, ..., A_n} (R)  \vert$ - # of distinct values
 ### Parameters
 And also we use 
 - $M$ - number of available main memory buffers 

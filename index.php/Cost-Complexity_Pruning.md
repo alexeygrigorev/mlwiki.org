@@ -30,7 +30,7 @@ Subtrees:
 Pruning a subtree $T_{t}$
 - $R_\alpha(T - T_t) - R_\alpha(T)$ - variation of the cost-complexity function
   - this is the cont-complexity when pruning subtree $T_t$
-- $R_\alpha(T - T_t) - R_\alpha(T) = R(T - T_t) - R(T) + \alpha ( \vert  f(T - T_t) \vert - \vertf(T)\vert ) = R(t) - R(T_t) + \alpha ( 1 - \vertf(T_t)\vert )$
+- $R_\alpha(T - T_t) - R_\alpha(T) = R(T - T_t) - R(T) + \alpha ( \vert  f(T - T_t) \vert - \vert f(T)\vert ) = R(t) - R(T_t) + \alpha ( 1 - \vert f(T_t)\vert )$
 - let $\alpha' = \cfrac{R(t) - R(T_t)}- variation is 
   - null if $\alpha = \alpha'$
   - negative if $\alpha < \alpha'$

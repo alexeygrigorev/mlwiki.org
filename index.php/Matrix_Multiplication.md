@@ -26,7 +26,7 @@ A [Matrix](Matrix) can be multiplied
 ## Scalar Multiplication
 To multiply a matrix on scalar, multiply each element $a_{ij}$ of the matrix on this scalar:
 
-$A = \begin{bmatrix} a_{11} & a_{12} & \cdots & a_{1n}\\ a_{21} & a_{22} & \cdots & a_{2n}\\ \vdots & \vdots &  \ddots & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{bmatrix}$, then
+$A = \begin{bmatrix} a_{11} & a_{12} & \cdots & a_{1n}\\\\ a_{21} & a_{22} & \cdots & a_{2n}\\\\ \vdots & \vdots &  \ddots & \vdots \\\\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{bmatrix}$, then
 $$c \cdot A \begin{bmatrix}
 c \cdot a_{11} & c \cdot a_{12} & \cdots & c \cdot  a_{1n}\\ 
 c \cdot a_{21} & c \cdot a_{22} & \cdots & c \cdot  a_{2n}\\ 
@@ -44,7 +44,7 @@ c \cdot a_{m1} & c \cdot a_{m2} & \cdots & c \cdot  a_{mn}
 Row by column, step by step. For each row of A we calculate a dot product with each column of B - the stepper does one cell at a time and shows every term with the running sum. Entries and sizes are editable.
 
 <div class="matrix-multiplication" data-matrix-multiplication data-preset="worked-example">
-<p>Worked example: $\begin{bmatrix} 2 & 5\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
+<p>Worked example: $\begin{bmatrix} 2 & 5\\\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\\\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\\\ 7 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
 </div>
 <script src="/assets/js/matrix-multiplication.js" defer></script>
 

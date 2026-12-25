@@ -12,7 +12,7 @@ How to choose an alternative in [Decision Under Uncertainty](Decision_Under_Unce
 ### Main idea
 - (using notation from Decision Under Uncertainty)
 - since there is no way to assess probabilities in Decision Under Uncertainty models - assume the uniform [distribution](Distributions)
-- so each state of nature $e \in E$ is expected to happen with [probability](Probability) $1 / | E|$
+- so each state of nature $e \in E$ is expected to happen with [probability](Probability) $1 / \vert E\vert$
 - and we compute the [expected values](Expected_Value) of the consequences based on these probabilities
 
 

@@ -45,7 +45,7 @@ Search space - [Lattice](Lattice)
 Support of itemset $X$
 - proportion of transactions in dataset $D$ that contain $X$
 - $\text{supp}(X, D) = \cfrac{ \big\vert  \{ T \in D \ \vert \ X \subseteq T \} \big\vert }{ \vert D \vert }$
-- or simpler, $\text{supp}(X, D) = \cfrac{ \text{freq}(X, D) }{ |  D | }$
+- or simpler, $\text{supp}(X, D) = \cfrac{ \text{freq}(X, D) }{ \vert  D \vert }$
 Support of an association rule $X \to Y$ 
 - $\text{supp}(X \to Y, D) = \text{supp}(X \cup Y, D)$
 

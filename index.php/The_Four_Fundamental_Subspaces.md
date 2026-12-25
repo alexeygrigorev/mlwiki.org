@@ -30,11 +30,11 @@ Let $A$ be a matrix with $m$ rows and $n$ columns. Then there are four fundament
 - $N(A)$: the *nullspace* of $A$, it contains all solutions to the system $A \mathbf x = \mathbf 0$
 - $N(A^T)$: the *left nullspace* of $A$, it contains all solutions to the system $A^T \mathbf y = \mathbf 0$.
 
-**Example**. Consider a system with $A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 3 & 4 \end{bmatrix}$ and $\mathbf b = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix}$.
+**Example**. Consider a system with $A = \begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 2 & 3 & 4 \end{bmatrix}$ and $\mathbf b = \begin{bmatrix} 0 \\\\ 1 \\\\ 1 \end{bmatrix}$.
 
-The column space $C(A)$ is formed by all linear combinations of columns of $A$: i.e. it is $\alpha_1 \begin{bmatrix} 1 \\ 1 \\ 2 \end{bmatrix} + \alpha_2 \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} + \alpha_3 \begin{bmatrix} 1 \\ 3 \\ 4 \end{bmatrix}$ with all possible choices of $(\alpha_1, \alpha_2, \alpha_3)$.
+The column space $C(A)$ is formed by all linear combinations of columns of $A$: i.e. it is $\alpha_1 \begin{bmatrix} 1 \\\\ 1 \\\\ 2 \end{bmatrix} + \alpha_2 \begin{bmatrix} 1 \\\\ 2 \\\\ 3 \end{bmatrix} + \alpha_3 \begin{bmatrix} 1 \\\\ 3 \\\\ 4 \end{bmatrix}$ with all possible choices of $(\alpha_1, \alpha_2, \alpha_3)$.
 
-The row space $C(A^T)$ is formed by linear combinations of rows of $A$: $\beta_1 \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} + \beta_2 \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} + \beta_3 \begin{bmatrix} 2 \\ 3 \\ 4 \end{bmatrix}$ for all possible choices of $(\beta_1, \beta_2, \beta_3)$. 
+The row space $C(A^T)$ is formed by linear combinations of rows of $A$: $\beta_1 \begin{bmatrix} 1 \\\\ 1 \\\\ 1 \end{bmatrix} + \beta_2 \begin{bmatrix} 1 \\\\ 2 \\\\ 3 \end{bmatrix} + \beta_3 \begin{bmatrix} 2 \\\\ 3 \\\\ 4 \end{bmatrix}$ for all possible choices of $(\beta_1, \beta_2, \beta_3)$. 
 
 We will see examples for $N(A)$ and $N(A^T)$ a bit later.
 
@@ -55,7 +55,7 @@ It means that
 
 How can we see that? 
 
-Let's continue with the example and find the nullspace of $A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 3 & 4 \end{bmatrix}$.
+Let's continue with the example and find the nullspace of $A = \begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 2 & 3 & 4 \end{bmatrix}$.
 
 First, we notice that the third row of $A$ is a sum of the first one and the second one. Thus, the dimensionality of the row space $C(A^T)$ is 2, and it means that the dimensionality of the nullpace $N(A)$ must be $m - r = 3-2=1$. 
 
@@ -73,13 +73,13 @@ If you have Matlab, you can calculate RREF as follows:
 
 	R = rref(A)
 
-Let's get back to our matrix $A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 3 & 4 \end{bmatrix}$ and its RREF is $R = \begin{bmatrix} 1 & 0 & -1 \\ 0 & 1 & 2 \\ 0 & 0 & 0 \end{bmatrix}$
+Let's get back to our matrix $A = \begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 2 & 3 & 4 \end{bmatrix}$ and its RREF is $R = \begin{bmatrix} 1 & 0 & -1 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 0 \end{bmatrix}$
 
 There are two pivot variables, let's these variables $x_1$ and $x_2$. Also, there is one free variable $x_3$ that doesn’t have a pivot: it has $0$ on this position. 
 
-The free variable can take any value, for example, we can assign $x_3 = 1$, so the solution to $A \mathbf x = \mathbf 0$ is $x_n = \begin{bmatrix} x_1 \\ x_2 \\ 1 \end{bmatrix}$. Now we solve  the system and obtain $x_1 = 1, x_2 = -2$, so the solution is $x_n = \begin{bmatrix} 1 \\ -2 \\ 1 \end{bmatrix}$. 
+The free variable can take any value, for example, we can assign $x_3 = 1$, so the solution to $A \mathbf x = \mathbf 0$ is $x_n = \begin{bmatrix} x_1 \\\\ x_2 \\\\ 1 \end{bmatrix}$. Now we solve  the system and obtain $x_1 = 1, x_2 = -2$, so the solution is $x_n = \begin{bmatrix} 1 \\\\ -2 \\\\ 1 \end{bmatrix}$. 
 
-There is nothing special about the choice $x_3 = 1$, so instead we can choose $x_3 = \alpha$, and obtain $x_n = \begin{bmatrix} \alpha \\ -2 \alpha \\ \alpha \end{bmatrix} = \alpha \begin{bmatrix} 1 \\ -2 \\ 1 \end{bmatrix}$. All possible choices of $\alpha$ form the nullspace $N(A)$.
+There is nothing special about the choice $x_3 = 1$, so instead we can choose $x_3 = \alpha$, and obtain $x_n = \begin{bmatrix} \alpha \\\\ -2 \alpha \\\\ \alpha \end{bmatrix} = \alpha \begin{bmatrix} 1 \\\\ -2 \\\\ 1 \end{bmatrix}$. All possible choices of $\alpha$ form the nullspace $N(A)$.
 
 So the nullspace of $A$ is a line.
 
@@ -137,7 +137,7 @@ There are many possible choices of $\mathbf x_p$, but among them only one of the
 
 But sometimes there is no solution. A solution exists only if the right-side $\mathbf b$ belongs to the column space $C(A)$, i.e. when $\mathbf b$ is a linear combination of columns of $A$.
 
-Let's put it more formally: if $\mathbf a_i$ are the columns of $A$, i.e. $A = \left[ \mathop{\mathbf a_1}\limits_\vert^\vert \, \mathop{\mathbf a_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf a_n}\limits_\vert^\vert \right]$, then the solution exists if we can find coefficients $(x_1 , \ ... \ , x_n)$ such that $x_1 \mathbf a_1 + x_2 \mathbf a_2 + \ ... \ + x_n \mathbf a_n = \mathbf b$. If we can, then they form a solution $\mathbf x = \begin{bmatrix} x_1 \\ \vdots \\ x_n \end{bmatrix}$. 
+Let's put it more formally: if $\mathbf a_i$ are the columns of $A$, i.e. $A = \left[ \mathop{\mathbf a_1}\limits_\vert^\vert \, \mathop{\mathbf a_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf a_n}\limits_\vert^\vert \right]$, then the solution exists if we can find coefficients $(x_1 , \ ... \ , x_n)$ such that $x_1 \mathbf a_1 + x_2 \mathbf a_2 + \ ... \ + x_n \mathbf a_n = \mathbf b$. If we can, then they form a solution $\mathbf x = \begin{bmatrix} x_1 \\\\ \vdots \\\\ x_n \end{bmatrix}$. 
 
 You can convince yourself that writing $x_1 \mathbf a_1 + x_2 \mathbf a_2 + \ ... \ + x_n \mathbf a_n = \mathbf b$ is the same as writing $A \mathbf x = \mathbf b$.
 
@@ -147,24 +147,24 @@ We can illustrate this with a diagram:
 
 In this diagram $\mathbf b$ is in the column space  $C(A)$, so there is a solution $\mathbf x$ to the system $A \mathbf x = \mathbf b$. This solution $\mathbf x$ can be expressed as $\mathbf x_r + \mathbf x_n$ such that $\mathbf x_r$ belongs to the row space $C(A^T)$ and $\mathbf x_n$ is from the nullspace $N(A)$. We know that $A \mathbf x_r = \mathbf b$ and $A \mathbf x = \mathbf b$, and we can show that with arrows from $\mathbf x_r$  and $\mathbf x$ to $\mathbf b$.
 
-Let's get back to our example: consider a system $A \mathbf x = \mathbf b$ with $A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 3 & 4 \end{bmatrix}$ and $\mathbf b = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix}$.
+Let's get back to our example: consider a system $A \mathbf x = \mathbf b$ with $A = \begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 2 & 3 & 4 \end{bmatrix}$ and $\mathbf b = \begin{bmatrix} 0 \\\\ 1 \\\\ 1 \end{bmatrix}$.
 
-We already know that the column space is $\alpha_1 \begin{bmatrix} 1 \\ 1 \\ 2 \end{bmatrix} + \alpha_2 \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} + \alpha_3 \begin{bmatrix} 1 \\ 3 \\ 4 \end{bmatrix}$. Now to check if the system has a solution, we need to show that $\mathbf b \in C(A)$. Or, in other words, we need to show that it is possible to find such $\mathbf x = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix}$ that $x_1 \begin{bmatrix} 1 \\ 1 \\ 2 \end{bmatrix} + x_2 \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} + x_3 \begin{bmatrix} 1 \\ 3 \\ 4 \end{bmatrix} = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix}$.
+We already know that the column space is $\alpha_1 \begin{bmatrix} 1 \\\\ 1 \\\\ 2 \end{bmatrix} + \alpha_2 \begin{bmatrix} 1 \\\\ 2 \\\\ 3 \end{bmatrix} + \alpha_3 \begin{bmatrix} 1 \\\\ 3 \\\\ 4 \end{bmatrix}$. Now to check if the system has a solution, we need to show that $\mathbf b \in C(A)$. Or, in other words, we need to show that it is possible to find such $\mathbf x = \begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \end{bmatrix}$ that $x_1 \begin{bmatrix} 1 \\\\ 1 \\\\ 2 \end{bmatrix} + x_2 \begin{bmatrix} 1 \\\\ 2 \\\\ 3 \end{bmatrix} + x_3 \begin{bmatrix} 1 \\\\ 3 \\\\ 4 \end{bmatrix} = \begin{bmatrix} 0 \\\\ 1 \\\\ 1 \end{bmatrix}$.
 
-In this example it is possible: $x_1 = -1, x_2 = 1$ and $x_3 = 0$. So we have  $-1 \begin{bmatrix} 1 \\ 1 \\ 2 \end{bmatrix} + 1 \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} + 0 \begin{bmatrix} 1 \\ 3 \\ 4 \end{bmatrix} = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix}$.
+In this example it is possible: $x_1 = -1, x_2 = 1$ and $x_3 = 0$. So we have  $-1 \begin{bmatrix} 1 \\\\ 1 \\\\ 2 \end{bmatrix} + 1 \begin{bmatrix} 1 \\\\ 2 \\\\ 3 \end{bmatrix} + 0 \begin{bmatrix} 1 \\\\ 3 \\\\ 4 \end{bmatrix} = \begin{bmatrix} 0 \\\\ 1 \\\\ 1 \end{bmatrix}$.
 
-Not only have we established that $\mathbf b \in C(A)$, but also found a solution $\mathbf x_p = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix}$. This solution is not necessarily the row space solution, i.e. it may not belong to the row space $C(A^T)$.
+Not only have we established that $\mathbf b \in C(A)$, but also found a solution $\mathbf x_p = \begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \end{bmatrix} = \begin{bmatrix} 1 \\\\ -1 \\\\ 0 \end{bmatrix}$. This solution is not necessarily the row space solution, i.e. it may not belong to the row space $C(A^T)$.
 
-The nullspace $N(A)$ contains all the solutions to $A \mathbf x = \mathbf 0$. We already know how to find the nullspace solution, and for this example it's $x_n = \begin{bmatrix} \alpha \\ -2 \alpha \\ \alpha \end{bmatrix} = \alpha \begin{bmatrix} 1 \\ -2 \\ 1 \end{bmatrix}$. 
+The nullspace $N(A)$ contains all the solutions to $A \mathbf x = \mathbf 0$. We already know how to find the nullspace solution, and for this example it's $x_n = \begin{bmatrix} \alpha \\\\ -2 \alpha \\\\ \alpha \end{bmatrix} = \alpha \begin{bmatrix} 1 \\\\ -2 \\\\ 1 \end{bmatrix}$. 
 
 The complete solution $\mathbf x$ is a sum of some solution $\mathbf x_p $ and the homogenous solutions $\mathbf x_n$:
-$\mathbf x = \mathbf x_p + \mathbf x_n = \begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix} + \alpha \begin{bmatrix} 1 \\ -2 \\ 1 \end{bmatrix}$. Note that the set of all solutions $\mathbf x$ is just a shifted nullspace $N(A)$.
+$\mathbf x = \mathbf x_p + \mathbf x_n = \begin{bmatrix} 0 \\\\ 1 \\\\ 1 \end{bmatrix} + \alpha \begin{bmatrix} 1 \\\\ -2 \\\\ 1 \end{bmatrix}$. Note that the set of all solutions $\mathbf x$ is just a shifted nullspace $N(A)$.
 
 We can illustrate it with following picture:
 
 ![](http://alexeygrigorev.com/projects/imsem-ws14-lina/img-svg/row-space-x-special3.svg)
 
-Because the rank of $A$ is two, the row space $C(A^T)$ contains only two linearly independent vectors, so it is a plane in $\mathbb R^3$ formed by two rows $\mathbf r_1$ and $\mathbf r_2$. The row space solution $\mathbf x_r$ also belongs to $C(A^T)$, but the solution $\mathbf x_p = \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix}$ does not. 
+Because the rank of $A$ is two, the row space $C(A^T)$ contains only two linearly independent vectors, so it is a plane in $\mathbb R^3$ formed by two rows $\mathbf r_1$ and $\mathbf r_2$. The row space solution $\mathbf x_r$ also belongs to $C(A^T)$, but the solution $\mathbf x_p = \begin{bmatrix} 1 \\\\ -1 \\\\ 0 \end{bmatrix}$ does not. 
 
 Also, maybe this animation will be helpful:
 

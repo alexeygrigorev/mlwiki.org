@@ -34,7 +34,7 @@ Computing Schur Decomposition:
 - $A$ normal $\Rightarrow T$ diagonal: the decomposition is then an eigendecomposition
 
 ## Worked Example
-$A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
+$A = \begin{pmatrix} 2 & 1 \\\\ 1 & 2 \end{pmatrix}$.
 - $A (1, 1)^T = (3, 3)^T = 3 \cdot (1, 1)^T$: eigenvalue 3
 - $A (1, -1)^T = (1, -1)^T$: eigenvalue 1
 - $Q$ from $(1, 1)/\sqrt 2$ and $(1, -1)/\sqrt 2$, $D = $ diag$(3, 1)$: $A = Q D Q^T$

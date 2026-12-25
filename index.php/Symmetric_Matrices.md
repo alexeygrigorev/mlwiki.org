@@ -73,7 +73,7 @@ Let's show that:
 
 
 Let's have a look at $\overline {\mathbf x}^T  \mathbf x$ (when $\ne 0$):
-- $\Big[ \overline x_1 \ \overline x_2 \ \cdots \ \overline x_n \Big] \begin{bmatrix}  x_1  \\ \vdots \\ x_n \end{bmatrix} = \sum \overline x_i x_i$
+- $\Big[ \overline x_1 \ \overline x_2 \ \cdots \ \overline x_n \Big] \begin{bmatrix}  x_1  \\\\ \vdots \\\\ x_n \end{bmatrix} = \sum \overline x_i x_i$
 - for a complex number $c$, $c \cdot \overline c = (a - ib) \cdot (a + ib) = a^2 + b^2 \in \mathbb R$
 - so it's a sum of real numbers|   sum of squared lengths of each component of $\mathbf x$
 - which means that the entire [dot product](Dot_Product) is in $\mathbb R$

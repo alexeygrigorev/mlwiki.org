@@ -80,8 +80,8 @@ This gives a language for describing the growth
 - another for $x \to 0$
 
 Definition: 
-- A [Function](Function) $f$ is in $O(x^n)$ if $| f(x)| < C\, |x^n|$ for some constant $C$
-- more generally: $f \in O \big( g(x) \big)$ if $| f(x)| < C\, |g(x)|$ for some $C$
+- A [Function](Function) $f$ is in $O(x^n)$ if $\vert f(x)\vert < C\, \vert x^n\vert$ for some constant $C$
+- more generally: $f \in O \big( g(x) \big)$ if $\vert f(x)\vert < C\, \vert g(x)\vert$ for some $C$
 
 Interpretation:
 - we care only about the upper border: "how bad can it be?" 

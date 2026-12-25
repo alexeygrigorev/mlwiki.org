@@ -19,7 +19,7 @@ $1 + x + x^2 + x^3 + \ ... \ = \sum\limits_{k=0}^\infty x^k = \cfrac{1}{1 - x}$
 - $y - xy = y\, (1 - x) = 1$
 - so $y = \cfrac{1}{1 - x}$ 
 
-But it holds only for $|x| < 1$
+But it holds only for $\vert x\vert < 1$
 
 Suppose $x = 1$
 - $1 + 1 + 1 + \ ... \ \to \infty$

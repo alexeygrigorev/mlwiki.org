@@ -55,7 +55,7 @@ This is usual [dot product](Dot_Product) multiplication:
 For each column $\mathbf{b}_j$ of $B$ 
 - we multiply each column of $A$ with $\mathbf{b}_j$ - like in column at a time for matrix by vector
 - <img src="/assets/images/habrastorage/fe8ffbfb9ede4ad18a868024f8e791a1.png" alt="Image">
-- $`\mathbf{c}_j = \begin{bmatrix} | & | & & | \\ \mathbf{a}_1 & \mathbf{a}_2 & \cdots & \mathbf{a}_n \\ | & | & & | \end{bmatrix} \times \mathbf{b}_j`$
+- $`\mathbf{c}_j = \begin{bmatrix} \vert & \vert & & \vert \\\\ \mathbf{a}_1 & \mathbf{a}_2 & \cdots & \mathbf{a}_n \\\\ \vert & \vert & & \vert \end{bmatrix} \times \mathbf{b}_j`$
 - so each $\mathbf{c}_j$ is a combination of columns of $A$
 
 
@@ -163,7 +163,7 @@ Full code of Matrix Multiplication in Flink: [link](https://github.com/alexeygri
 Row by column, step by step. For each row of A we calculate a dot product with each column of B - the stepper does one cell at a time and shows every term with the running sum. Entries and sizes are editable.
 
 <div class="matrix-multiplication" data-matrix-multiplication data-preset="three-by-three">
-<p>Example: $\begin{bmatrix} 1 & 2 & 3\\ 4 & 5 & 6\\ 7 & 8 & 10 \end{bmatrix} \cdot \begin{bmatrix} 2 & 0 & 1\\ 1 & 3 & 0\\ 0 & 1 & 2 \end{bmatrix} = \begin{bmatrix} 4 & 9 & 7\\ 13 & 21 & 16\\ 22 & 34 & 27 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
+<p>Example: $\begin{bmatrix} 1 & 2 & 3\\\\ 4 & 5 & 6\\\\ 7 & 8 & 10 \end{bmatrix} \cdot \begin{bmatrix} 2 & 0 & 1\\\\ 1 & 3 & 0\\\\ 0 & 1 & 2 \end{bmatrix} = \begin{bmatrix} 4 & 9 & 7\\\\ 13 & 21 & 16\\\\ 22 & 34 & 27 \end{bmatrix}$. Enable JavaScript to step through the multiplication cell by cell.</p>
 </div>
 <script src="/assets/js/matrix-multiplication.js" defer></script>
 

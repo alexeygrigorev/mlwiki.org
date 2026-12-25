@@ -80,14 +80,14 @@ For example,
 - the log is $L_1 = [abcd, acbd, ef]$
 - $a > b, a > c, b > c, b > d, c > b, c > d, e > f$
 - $a \to b, a \to c, b \to d, c \to d, e \to f$
-- $b \ | | \ c$
+- $b \ \vert \vert \ c$
 
 Consider another example:
 - $L_2 = [abcd, acbd, aed]$
 - The footprint can be represented with a table
 - in rows we have the left-hand-side operand, in columns - the right-hand-side operand
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ | $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
+|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ \vert $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ \vert $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
 
 
 ### $\alpha$ Algorithm
@@ -114,7 +114,7 @@ $\alpha(L):$
 #### Example
 for the log $L_2 = [abcd, acbd, aed]$ the footprint is
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ | $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ | $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
+|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ \vert $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ \vert $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
 
 - $T_I$: the set of all first transitions in the log, 
   - in the table, for such transitions we don't have any incoming edges
@@ -124,9 +124,9 @@ for the log $L_2 = [abcd, acbd, aed]$ the footprint is
   - no outcoming edges, only incoming - in the rows
   - $T_O = \{d\}$
 
-With this table, using $\to$ and $| |$ relations we can draw the following graph:
+With this table, using $\to$ and $\vert \vert$ relations we can draw the following graph:
 - <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-graph.png" alt="Image">
-- (a directed edge represents $\to$ relation, undirected double edge represents $| |$)
+- (a directed edge represents $\to$ relation, undirected double edge represents $\vert \vert$)
 Now with this graph can enumerate the maximal sets $A$ and $B$ 
 - recall that for sets $A$ and $B$ 
   - $\forall a_1, a_2 \in A: a_1 \ \\# \ a_2$
@@ -228,7 +228,7 @@ Recall our example:
 - $[abd, abcbd, abcbcbd]$
 - <img src="/assets/images/wiki-figures/ulb/bpm/pm/short-loop2-res.png" alt="Image">
 
-We see that the problem with these loops is incorrect assumption that $b | | c$.
+We see that the problem with these loops is incorrect assumption that $b \vert \vert c$.
 - because from the logs we see that $b > c$ and $c > b$, therefore we cannot cay $b \to c$ based on the defined relations
 - need to define new relations that can capture such behavior
 
@@ -245,7 +245,7 @@ Example
 
 
 ### New Ordering Relations
-Recall that we need to be able to distinguish $a \to b$ and $a \ | | \ b$, which is not possible for loops of length 2 with the old notion of these relations.
+Recall that we need to be able to distinguish $a \to b$ and $a \ \vert \vert \ b$, which is not possible for loops of length 2 with the old notion of these relations.
 
 Same as previously
 - $a > b \iff$ we see trace $...ab...$

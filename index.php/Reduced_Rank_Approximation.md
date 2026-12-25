@@ -74,7 +74,7 @@ Proof
 - $\|  \mathbf x \mathbf y^T \|^2_F = 1$ because both $\mathbf x$ and $\mathbf y$ are unit vectors
 - $\Sigma \mathbf x \mathbf y^T = \sum_{i=1}^r \sigma_i x_i y_i \leqslant \sum_{i=1}^r \sigma_i \vert  x_i \vert \, \vert y_i \vert \leqslant \sigma_1 \sum_{i=1}^r  \vert x_i \vert \, \vert y_i \vert$
 - recall that in SVD $\sigma_1$ the biggest singular value
-- let $\mathbf x^* = (\vert x_1\vert, \ ... \ , \vertx_r\vert)$ and $\mathbf y^* = (\verty_1\vert, \ ... \ , \verty_r\vert)$
+- let $\mathbf x^* = (\vert x_1\vert, \ ... \ , \vert x_r\vert)$ and $\mathbf y^* = (\vert y_1\vert, \ ... \ , \vert y_r\vert)$
 - so $\sum_{i=1}^r  \vert  x_i \vert \, \vert y_i \vert = \langle \mathbf x^*, \mathbf y^* \rangle$
 - by Cauchy-Schwartz Inequality we have $\langle \mathbf x^*, \mathbf y^* \rangle \leqslant \|  \mathbf x^* \| \,  \| \mathbf y^* \| \leqslant \| \mathbf x \| \,  \| \mathbf y \|= 1$
 - so $\sigma_1 \langle \mathbf x^*, \mathbf y^* \rangle \leqslant \sigma_1$

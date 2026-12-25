@@ -131,7 +131,7 @@ For example, $\ln (1 + x)$
  |
 *Convergence domain*:
 - we used Geometric Series here, so we must be in the domain of convergence of this series 
-- which is $| x| < 1$
+- which is $\vert x\vert < 1$
 - Taylor Series approximates well only on the domain of convergence 
 - <img src="/assets/images/wiki-figures/crs/calc/log-domain-of-conv.png" alt="Image">
 - outside of the domain, we don't get better approximation when we add more terms
@@ -145,7 +145,7 @@ Another example: $\arctan x$
 - $C = 0$ because $\arctan 0 = 0$
   - so $\arctan x = x - \cfrac{1}{3}\, x^3 + \cfrac{1}{5}\, x^5 - \cfrac{1}{7}\, x^7 + \ ...$
 - <img src="/assets/images/wiki-figures/crs/calc/arctan-domain-of-conv.png" alt="Image">
-- the domain of convergence is also $| x| < 1$
+- the domain of convergence is also $\vert x\vert < 1$
 
 
 ## Expansion Points
@@ -158,7 +158,7 @@ Taylor Series of $f(x)$ at $x = a$ is
 - this is polynomial in $(x - a)$ instead of just $x$
 ### Approximation
 <img src="/assets/images/wiki-figures/crs/calc/taylor-approx.png" alt="Image">
-- The bigger $| a - x|$ is, the more high-order terms we need to have good approximation
+- The bigger $\vert a - x\vert$ is, the more high-order terms we need to have good approximation
 - Taylor Series converge only within the domain of convergence - so need to stay within the domain
 
 

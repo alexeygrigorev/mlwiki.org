@@ -109,12 +109,12 @@ Also can see that both $R^T R$ and $R R^T$ have non-negative eigenvalues:
 - $\|  R^T \mathbf u \|^2 = \lambda \| \mathbf u \|^2$
 
 ## Worked Example
-Take $\mathbf a_1 = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$ and $\mathbf a_2 = \begin{bmatrix} 3 \\ 0 \end{bmatrix}$
+Take $\mathbf a_1 = \begin{bmatrix} 1 \\\\ 2 \end{bmatrix}$ and $\mathbf a_2 = \begin{bmatrix} 3 \\\\ 0 \end{bmatrix}$
 - $\langle \mathbf a_1, \mathbf a_1 \rangle = 1 \cdot 1 + 2 \cdot 2 = 5$
 - $\langle \mathbf a_1, \mathbf a_2 \rangle = 1 \cdot 3 + 2 \cdot 0 = 3$
 - $\langle \mathbf a_2, \mathbf a_2 \rangle = 3 \cdot 3 + 0 \cdot 0 = 9$
-- so the Gram matrix is $G = \begin{bmatrix} 5 & 3 \\ 3 & 9 \end{bmatrix}$
-- check with $A = \begin{bmatrix} 1 & 3 \\ 2 & 0 \end{bmatrix}$ (the vectors as columns): $A^T A = \begin{bmatrix} 1 & 2 \\ 3 & 0 \end{bmatrix} \begin{bmatrix} 1 & 3 \\ 2 & 0 \end{bmatrix} = \begin{bmatrix} 5 & 3 \\ 3 & 9 \end{bmatrix} = G$
+- so the Gram matrix is $G = \begin{bmatrix} 5 & 3 \\\\ 3 & 9 \end{bmatrix}$
+- check with $A = \begin{bmatrix} 1 & 3 \\\\ 2 & 0 \end{bmatrix}$ (the vectors as columns): $A^T A = \begin{bmatrix} 1 & 2 \\\\ 3 & 0 \end{bmatrix} \begin{bmatrix} 1 & 3 \\\\ 2 & 0 \end{bmatrix} = \begin{bmatrix} 5 & 3 \\\\ 3 & 9 \end{bmatrix} = G$
 
 
 ## Applications

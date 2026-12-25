@@ -67,7 +67,7 @@ Test:
 
 |   $k$  |  1  |  2  |  3  |  4  |  5  |   $\text{error}(A_1, T_k)$   |  0.12  |  0.15  |  0.14  |  0.16  |  0.11 ||   $\text{error}(A_2, T_k)$   |  0.13  |  0.16  |  0.13  |  0.14  |  0.17 ||   $\delta_k$   |  -0.01  |  -0.01  |  0.01  |  0.02  |  -0.06 ||   $(\delta_k - \delta^*)^2$ with $\delta^* = -0.01$   |  0.0000  |  0.0000  |  0.0004  |  0.0009  |  0.0025 ||   $\cfrac{\delta^*}{\sigma} $  |   -0.73  |   |   |   |    |
 So,
-- $\left|  \cfrac{\delta^*}{\sigma} \right| = 0.73$ and $t_{97.5, 4} = 2.77$
+- $\left\vert  \cfrac{\delta^*}{\sigma} \right\vert = 0.73$ and $t_{97.5, 4} = 2.77$
 - the hypothesis $H_A$ is accepted with 95% confidence	
 
 

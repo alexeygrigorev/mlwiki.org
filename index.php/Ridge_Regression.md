@@ -33,13 +33,13 @@ It also gives better numerical stability. We can get some insights if we look at
 
 Let's diagonalize $X^T X = U \Lambda V$, so $(X^T X)^{-1} = V^{-1} \Lambda^{-1} U^{-1}$
 
-$\Lambda = \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\ 0 & \lambda_2 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \lambda_n \end{bmatrix}$, thus $\Lambda^{-1} = \begin{bmatrix} 1/\lambda_1 & 0 & \cdots & 0 \\ 0 & 1/\lambda_2 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & 1/\lambda_n \end{bmatrix}$
+$\Lambda = \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\\\ 0 & \lambda_2 & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & \lambda_n \end{bmatrix}$, thus $\Lambda^{-1} = \begin{bmatrix} 1/\lambda_1 & 0 & \cdots & 0 \\\\ 0 & 1/\lambda_2 & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & 1/\lambda_n \end{bmatrix}$
 
 We know that first $\lambda_i$'s are big, so $1/\lambda_i$ are small. But lots of $\lambda_i$ are very small, so $1/\lambda_i$ are very large! Thus, in usual regression, small influences in $X^T X$ have big impact on $(X^T X)^{-1}$.
 
 What about $X^T X + \lambda \, I$? $(X^T X + \lambda \, I)^{-1} = V^{-1} (\Lambda + \lambda \, I)^{-1} U^{-1}$ (here we replaced $I = U U^T = U V$)
 
-$\Lambda + \lambda \, I = \begin{bmatrix} \lambda_1 + \lambda & 0 & \cdots & 0 \\ 0 & \lambda_2 + \lambda & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \lambda_n + \lambda \end{bmatrix}$, thus $(\Lambda + \lambda \, I)^{-1} = \begin{bmatrix} \frac{1}{\lambda_1 + \lambda} & 0 & \cdots & 0 \\ 0 & \frac{1}{\lambda_2 + \lambda} & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \frac{1}{\lambda_n + \lambda} \end{bmatrix}$
+$\Lambda + \lambda \, I = \begin{bmatrix} \lambda_1 + \lambda & 0 & \cdots & 0 \\\\ 0 & \lambda_2 + \lambda & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & \lambda_n + \lambda \end{bmatrix}$, thus $(\Lambda + \lambda \, I)^{-1} = \begin{bmatrix} \frac{1}{\lambda_1 + \lambda} & 0 & \cdots & 0 \\\\ 0 & \frac{1}{\lambda_2 + \lambda} & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & \frac{1}{\lambda_n + \lambda} \end{bmatrix}$
 
 This has little effect on big variances, but huge effect on small variances. For example, consider $\lambda_1 = 1000, \lambda_n = 0.0001$ and let $\lambda = 1$. $\frac{1}{\lambda_1 + \lambda} = \frac{1}{1001} \approx \frac{1}{1000} = \frac{1}{\lambda_1}$ - almost no effect on $\lambda_1$. But, $\frac{1}{\lambda_n + \lambda} = \frac{1}{1.0001} \approx 1$ - huge difference with unregularized $\lambda_n$
 

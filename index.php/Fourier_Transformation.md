@@ -84,7 +84,7 @@ $n = 4$
 
 Columns of $F_n$ are orthogonal
 - Let's check it for $n=4$:
-- $\overline{\Big[ 1 \ i \ -1 \ -i \Big]} \begin{bmatrix} 1 \\ -i \\ -1 \\ i \end{bmatrix} = 1 + 1 - 1 - 1 = 0$
+- $\overline{\Big[ 1 \ i \ -1 \ -i \Big]} \begin{bmatrix} 1 \\\\ -i \\\\ -1 \\\\ i \end{bmatrix} = 1 + 1 - 1 - 1 = 0$
 - but they are not orthonormal
 - e.g. for $F_4$ all columns have length 2
 - so let's define a Fourier Matrix $W_4$ as $W_4 = \cfrac{1}{2} F_4$
@@ -112,7 +112,7 @@ Example:
 - <img src="/assets/images/habrastorage/96f2c3858129488290280b709be08893.png" alt="Image">
 
 How can we use this fact? 
-- we want to go from $W_64$ to a matrix $\left[ \begin{array}{c| c}W_{32} & 0 \\ \hline 0 & W_{32} \\ \end{array} \right]$ 
+- we want to go from $W_64$ to a matrix $\left[ \begin{array}{c&#124; c}W_{32} & 0 \\\\ \hline 0 & W_{32} \\\\ \end{array} \right]$ 
 - i.e. factorize $W_{64}$ in terms of $W_{32}$
 - can factorize it as $W_{64} = \begin{bmatrix}
 I_{32} & D_{32} \\

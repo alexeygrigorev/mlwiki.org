@@ -54,9 +54,9 @@ multiplication on scalars ($c$'s are scalars):
 
 ## Example: Coordinate Spaces
 - $\mathbb R^2$ - real numbers ("$x/y$ plane")
-- e.g. $\begin{bmatrix} 3 \\ 2 \end{bmatrix}$, 
-$\begin{bmatrix} 0 \\ 0 \end{bmatrix}$, 
-$\begin{bmatrix} \pi \\ e \end{bmatrix}$, ...
+- e.g. $\begin{bmatrix} 3 \\\\ 2 \end{bmatrix}$, 
+$\begin{bmatrix} 0 \\\\ 0 \end{bmatrix}$, 
+$\begin{bmatrix} \pi \\\\ e \end{bmatrix}$, ...
 - there's a picture that goes with $\mathbb R^2$
 - <img src="/assets/images/habrastorage/774a1e4efbfb4ee9996aa4a14d184659.png" alt="Image">
 - so, we can picture every vector in the space 

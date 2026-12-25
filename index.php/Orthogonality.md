@@ -15,11 +15,11 @@ There are several definitions of *orthogonality*:
 
 
 ## Worked Example
-$\mathbf x = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$, $\mathbf y = \begin{bmatrix} 2 \\ -1 \end{bmatrix}$
+$\mathbf x = \begin{bmatrix} 1 \\\\ 2 \end{bmatrix}$, $\mathbf y = \begin{bmatrix} 2 \\\\ -1 \end{bmatrix}$
 - $\mathbf x^T \mathbf y = 1 \cdot 2 + 2 \cdot (-1) = 0$
 - $\mathbf x \; \bot \; \mathbf y$
 
-$\mathbf z = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$
+$\mathbf z = \begin{bmatrix} 1 \\\\ 1 \end{bmatrix}$
 - $\mathbf x^T \mathbf z = 1 + 2 = 3 \ne 0$
 - not orthogonal
 

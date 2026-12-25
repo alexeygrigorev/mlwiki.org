@@ -83,13 +83,13 @@ $\theta_j = \theta_j \left(1 - \alpha \cfrac{\lambda}{m} \right) - \cfrac{\alpha
 
 #### [Normal Equation](Normal_Equation)
 We have the following input:
-- $X = \left[\begin{matrix} ... (x^{(1)})^T ... \\   ...   \\ ... (x^{(m)})^T ...  \end{matrix} \right] \in \mathbb{R}^{m \times (n + 1)}$
-- $y = \left[\begin{matrix} y_1 \\ \vdots \\ y_m \end{matrix} \right] \in \mathbb{R}^{m}$
+- $X = \left[\begin{matrix} ... (x^{(1)})^T ... \\\\   ...   \\\\ ... (x^{(m)})^T ...  \end{matrix} \right] \in \mathbb{R}^{m \times (n + 1)}$
+- $y = \left[\begin{matrix} y_1 \\\\ \vdots \\\\ y_m \end{matrix} \right] \in \mathbb{R}^{m}$
 
 We find $\theta$ by calculating $\theta = (X^T X + \lambda E^*)^{-1} \cdot X^T \cdot y$
 - where $E^* \in \mathbb{R}^{(n + 1) \times (n + 1)}$
   - and $E$ is almost identity [matrix](Matrix) (1s on the main diagonal, the rest is 0s), except that the very first element is 0
-  - i.e. for $n = 2$ : $\left[\begin{matrix} 0 & 0 & 0 \\ 0 & 1 & 0  \\ 0 & 0 & 1 \\  \end{matrix} \right]$
+  - i.e. for $n = 2$ : $\left[\begin{matrix} 0 & 0 & 0 \\\\ 0 & 1 & 0  \\\\ 0 & 0 & 1 \\\\  \end{matrix} \right]$
 - $(X^T X + \lambda E^*)$ is always invertible
 
 

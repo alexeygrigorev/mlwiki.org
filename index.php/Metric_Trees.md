@@ -24,7 +24,7 @@ Splitting a node:
 - choose two pivot points $p_l$ and $p_r$ from $N(v)$ 
 - ideally these points should be selected s.t. the [distance](Distance_Functions) between them is largest:
   - $(p_l, p_r) = \operatorname{arg max}\limits_{p_1, p_2 \in N(v)} \|  p_1 - p_2 \|$
-- but it takes $O(n^2)$ (where $n = | N(v)|$) to find optimal $p_l, p_r$
+- but it takes $O(n^2)$ (where $n = \vert N(v)\vert$) to find optimal $p_l, p_r$
 - heuristic: 
   - pick a random point $p \in N(v)$
   - then let $p_l$ be point farthest from $p$

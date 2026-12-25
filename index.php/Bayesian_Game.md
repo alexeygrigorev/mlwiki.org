@@ -90,7 +90,7 @@ title: Bayesian Game
       - $\Pi(A_i)$ - probability distribution over actions of your type
     - a choice of x mixed action for player i as a function of his type
     - distribution over actions
-      - $s_i(a_i |  \Theta_i)$
+      - $s_i(a_i \vert  \Theta_i)$
 - [what's the probability that action a_i will be chosen if they happen to be of type $\Theta_i$]
       - the probability under mixed strategy $s_i$ that agent $i$ plays action $a_i$, given that type is $\Theta_i$
 - types
@@ -102,7 +102,7 @@ title: Bayesian Game
     - expected utility
       - $EU_i(s \vert  \Theta_i) = \sum_{\theta_{-i} \in \Theta_{-i}} p (\theta_{-i} \vert \theta{i}) * \sum_{a \in A}(\prod_{j \in N} s_i(a_i \vert \theta_i) * u_i(a, \Theta_i, \Theta_{-i}))$
 - $u_i(a, \Theta_i, \Theta_{-i})$ - utilities evaluated with respect to their types
-      - $\prod_{j \in N} s_i(a_i |  \theta_i)$  - what other players will be doing
+      - $\prod_{j \in N} s_i(a_i \vert  \theta_i)$  - what other players will be doing
 - $\sum_{\theta_{-i) \in \Theta_{-i}} p (\theta_{-i} \vert  \theta{i})$ - sum across all probabilities of types for others
 - $EU_i(s \vert  \Theta_i)$ - what can i expect of he of type \Theta_i and follows s
 - ex-post

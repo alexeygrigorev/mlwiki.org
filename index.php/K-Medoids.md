@@ -33,8 +33,8 @@ Disadvantages
 ## Worked example
 points 1, 2, 3, 10, 11, 12; $k = 2$; medoids 2, 11
 
-- $|1-2|+|2-2|+|3-2| = 2$
-- $|10-11|+|11-11|+|12-11| = 2$
+- $\vert1-2\vert+\vert2-2\vert+\vert3-2\vert = 2$
+- $\vert10-11\vert+\vert11-11\vert+\vert12-11\vert = 2$
 - $J = 4$
 
 ## See also

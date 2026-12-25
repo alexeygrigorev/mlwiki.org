@@ -143,8 +143,8 @@ Let's have a look at the 2nd and 3rd layers of our NN
 What to do if we what to use it for multi-class classification? 
 - We can have multiple output units|   (similar to [One-vs-All Classification](One-vs-All_Classification)) 
 So we want 
-- $h_{\theta}(x) \approx \left[\begin{matrix} 1 \\ 0 \\ 0 \\ 0\end{matrix} \right]$ if an item belongs to 1st category
-- $h_{\theta}(x) \approx \left[\begin{matrix} 0 \\ 1 \\ 0 \\ 0\end{matrix} \right]$ if it belongs to 2nd category 
+- $h_{\theta}(x) \approx \left[\begin{matrix} 1 \\\\ 0 \\\\ 0 \\\\ 0\end{matrix} \right]$ if an item belongs to 1st category
+- $h_{\theta}(x) \approx \left[\begin{matrix} 0 \\\\ 1 \\\\ 0 \\\\ 0\end{matrix} \right]$ if it belongs to 2nd category 
 - and so on
 
 
@@ -152,7 +152,7 @@ So we want
 
 
 For training set ${(x^{(i)}, y^{(i)})}$
-- we turn $y$ into one of $\left\\{ \left[\begin{matrix} 1 \\ 0 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 1 \\ 0 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 1 \\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\ 0 \\ 0 \\ 1\end{matrix} \right] \right\\}$  - instead of $y \in \{1, 2, 3, 4\}$, 
+- we turn $y$ into one of $\left\\{ \left[\begin{matrix} 1 \\\\ 0 \\\\ 0 \\\\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\\\ 1 \\\\ 0 \\\\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\\\ 0 \\\\ 1 \\\\ 0\end{matrix} \right], \left[\begin{matrix} 0 \\\\ 0 \\\\ 0 \\\\ 1\end{matrix} \right] \right\\}$  - instead of $y \in \{1, 2, 3, 4\}$, 
 - so, when training, we would like to have $h_{\theta}(x^{(i)}) \approx y^{(i)} \in \mathbb{R}^4$
 - then we select the class with highest $h_{\theta}^{(i)}(x^{(i)})$, as in One-vs-All Classification
 

@@ -12,17 +12,17 @@ title: Cost Matrix
 Used for comparing two different models
 - A *cost matrix* is a [matrix](Matrix) of the following form:
 
-|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ | +)$  |  $C(+ | -)$ ||   $h_\theta(x) = -$  |  $C(- | +)$  |  $C(- | -)$ |
+|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ \vert +)$  |  $C(+ \vert -)$ ||   $h_\theta(x) = -$  |  $C(- \vert +)$  |  $C(- \vert -)$ |
 
 In general case:
-- $C(i |  j)$
+- $C(i \vert  j)$
 - a cost of classifying an example of class $j$ as class $i$
 - this way we can express that some mispredictions are very costly
 
 
 ### Example
-|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ | +) = -1$  |  $C(+ | -) = 1$ ||   $h_\theta(x) = -$  |  $C(- | +) = 100$  |  $C(- | -) = 0$ |
-- we put $C(- |  +) = 100$ because in this example false negatives are very costly
+|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ \vert +) = -1$  |  $C(+ \vert -) = 1$ ||   $h_\theta(x) = -$  |  $C(- \vert +) = 100$  |  $C(- \vert -) = 0$ |
+- we put $C(- \vert  +) = 100$ because in this example false negatives are very costly
 And assume we're comparing two classifiers $C_1$ and $C_2$
 - below are their [Contingency Table](Contingency_Table)s
 
@@ -47,7 +47,7 @@ Selecting $C_1$
 
 
 ## Properties
-- correct classifications can have zero or negative cost: in the example $C(+ | +) = -1$ is a gain, not a cost
+- correct classifications can have zero or negative cost: in the example $C(+ \vert +) = -1$ is a gain, not a cost
 - total cost of a classifier = sum over the cells: cost entry $\times$ count in the [Contingency Table](Contingency_Table) cell
 - accuracy counts all errors equally, total cost does not: the classifier with higher accuracy can have higher cost (see the example: $C_2$)
 

@@ -50,7 +50,7 @@ given $X = \{ x_1, ..., x_N \}$
 
 
 Example:
-- $d_{SF}(r, r^*) = | 1 - 2| + |2 - 1| + |3 - 5| + |4 - 3| + |5 - 4!= 1 + 1 + 2 + 1 + 1 = 6$
+- $d_{SF}(r, r^*) = \vert 1 - 2\vert + \vert2 - 1\vert + \vert3 - 5\vert + \vert4 - 3\vert + \vert5 - 4!= 1 + 1 + 2 + 1 + 1 = 6$
 
 ### Spearman Distance
 given $X = \{ x_1, ..., x_N \}$
@@ -59,7 +59,7 @@ given $X = \{ x_1, ..., x_N \}$
 
 
 Example:
-- $d_{SF}(r, r^*) = | 1 - 2|^2 + |2 - 1|^2 + |3 - 5|^2 + |4 - 3|^2 + |5 - 4|^2 = 1 + 1 + 4 + 1 + 1 = 8$
+- $d_{SF}(r, r^*) = \vert 1 - 2\vert^2 + \vert2 - 1\vert^2 + \vert3 - 5\vert^2 + \vert4 - 3\vert^2 + \vert5 - 4\vert^2 = 1 + 1 + 4 + 1 + 1 = 8$
 
 ### Spearman's $\rho$ (Rank Correlation Coefficient)
 given $X = \{ x_1, ..., x_N \}$
@@ -99,7 +99,7 @@ $\Gamma$ coefficient is based on the # of correct and incorrect rankings
   - $d^+(r, r^*) = \big\vert  \big\{ (x_i, x_j) \ \vert \ r(x_i) < r(x_j) \land r^*(x_i) < r^*(x_j)  \big\} \big\vert$
 - the number of items at the same relative position in raking
 - "inverted" (as in Kendall's $\tau$)
-  - $d^-(r, r^*) = \big|  \big\{ (x_i, x_j) \ | \ r(x_i) < r(x_j) \land r^*(x_i) > r^*(x_j)  \big\} \big|$
+  - $d^-(r, r^*) = \big\vert  \big\{ (x_i, x_j) \ \vert \ r(x_i) < r(x_j) \land r^*(x_i) > r^*(x_j)  \big\} \big\vert$
 - the number of inversions
 - $\Gamma(r, r^*) = \cfrac{d^+(r, r^*) - d^-(r, r^*)}{d^+(r, r^*) + d^-(r, r^*)}$
 - $\Gamma(r, r^*) \in [-1, 1]$

@@ -68,13 +68,13 @@ title: Coalitional Game
   - with all these axioms
   - for game $G(N, v)$
   - the Shapley value is
-  - $\phi_i(N, v) = \frac{1}{N!} \sum_{S \in N\{i}} \vertS\vert! (\vertN\vert - \vertS\vert - 1)! [v(S \cup {i}] - v(S)] $
+  - $\phi_i(N, v) = \frac{1}{N!} \sum_{S \in N\{i}} \vert S\vert! (\vert N\vert - \vert S\vert - 1)! [v(S \cup {i}] - v(S)] $
 - explanation
 - $\frac{1}{N!}$ - we average over all [combinations](Combinations)
 - sum over all subsets without $i$
-- $| S |   (|N| - |S| - 1)!$ - weighted by how many different ways we could come up with this calculation
-- $|S |  $ - ways the set S could be formed before i's addition
-- $(|N| - |S| - 1)!$ - ways the remaining players could be added
+- $\vert S \vert   (\vert N\vert - \vert S\vert - 1)!$ - weighted by how many different ways we could come up with this calculation
+- $\vert S \vert  $ - ways the set S could be formed before i's addition
+- $(\vert N\vert - \vert S\vert - 1)!$ - ways the remaining players could be added
 - $[v(S \cup {i}] - v(S)]$  - how much $i$ brings if added to the coalition
 - theorem
   - given a coalition game $(N, v)$

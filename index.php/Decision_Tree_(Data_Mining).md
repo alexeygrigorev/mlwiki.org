@@ -136,7 +136,7 @@ Stop when
 
 ## [Information Gain](Information_Gain)
 Given a set $S$ with $K$ classes $C_1, ..., C_K$
-- let $p_k = \cfrac{\vertC_k\vert}{\vertS\vert}$ be the fraction of records belonging to class $C_k$
+- let $p_k = \cfrac{\vert C_k\vert}{\vert S\vert}$ be the fraction of records belonging to class $C_k$
 - $I(S)$ - is a function of impurity that we want to minimize
 
 
@@ -155,7 +155,7 @@ Given a set $S$ with $K$ classes $C_1, ..., C_K$
 ### Information Gain
 - how much information you get when partition the data? 
 - def: $\Delta I = I(S) - p_L \cdot I(S_L) - p_R \cdot I(S_R)$
-- $p_L = \cfrac{\vertS_L\vert}{\vertS\vert}$, $p_R = \cfrac{\vertS_R\vert}{\vertS\vert}$
+- $p_L = \cfrac{\vert S_L\vert}{\vert S\vert}$, $p_R = \cfrac{\vert S_R\vert}{\vert S\vert}$
 - $I$ - a measure of impurity
 
 
@@ -164,7 +164,7 @@ It's easy to generalize IG to Multi-way
 - $\Delta I = I(S) - \sum_k p_k \cdot I(S_k)$
 - $\sum_k p_k \cdot I(S_k)$ is the [Expected Value](Expected_Value) of Entropy in the partitioned dataset
   - $E \big[ I \big( \{ S_1, ..., S_K \} \big) \big] = \sum_k p_k I(S_k) = - \sum_k p_k \log_2 p_k$
-  - with $p_k = \cfrac{\vertS_k\vert}{\vertS\vert}$
+  - with $p_k = \cfrac{\vert S_k\vert}{\vert S\vert}$
 - but if we minimize this $\Delta I$, we end up with $K = N$
   - i.e. we obtain as many subsets as there are records - and a set with just one element is 100% pure
 - use Gain Ratio impurity
@@ -263,10 +263,10 @@ Modification:
 - let $S_0 \subseteq S$ for which we can't evaluate $T$ (i.e. because needed values are missing)
 - if $S_0 \not \equiv \varnothing$
   - calculate the information gain as
-  - $\cfrac{\vertS - S_0\vert}{\vertS\vert} \cdot \Delta I(S - S_0, T)$
+  - $\cfrac{\vert S - S_0\vert}{\vert S\vert} \cdot \Delta I(S - S_0, T)$
 - suppose such $T$ is chosen, what to do with values from $S_0$?
   - add them to all the subsets with weight proportional to the size of these subsets
-  - $w_k = \cfrac{\vertS_k\vert}{\vertS - S_0\vert}$
+  - $w_k = \cfrac{\vert S_k\vert}{\vert S - S_0\vert}$
   - and information gain is computed using sums of weights instead of counts
 
 
@@ -281,10 +281,10 @@ Modification:
 - There is one missing value for $X$:  $(?, 90, \text{Yes}, +)$
 - let $I$ be the misclassification error
 - $I(S - S_0) = 5/13$ (5 in "-", 8 in "+")
-- $I(S - S_0 |  X = a) = 2/5$
-- $I(S - S_0 |  X = b) = 0$
-- $I(S - S_0 |  X = c) = 2/5$
-- calculate IG: $\cfrac{|S - S_0|}{|S|} \cdot \Delta I(S - S_0, X)$
+- $I(S - S_0 \vert  X = a) = 2/5$
+- $I(S - S_0 \vert  X = b) = 0$
+- $I(S - S_0 \vert  X = c) = 2/5$
+- calculate IG: $\cfrac{\vert S - S_0\vert}{\vert S\vert} \cdot \Delta I(S - S_0, X)$
 - $\Delta I = \cfrac{13}{14} \cdot (\cfrac{5}{13} - \cfrac{5}{13} \cdot \cfrac{2}{5} - \cfrac{3}{13} \cdot 0 - \cfrac{5}{13} \cdot \cfrac{2}{5}) = \cfrac{1}{14}$
 
 </td>
@@ -319,7 +319,7 @@ Classification:
   - if $E.X = x_k$
     - then $P(C \mid E,T) = P(C \mid E,T_k)$ where $T_k$ is a subtree of $T$ where $X = x_k$
 - if $E.X$ is unknown,
-    - then $P(C\mid E,T) = \sum_{k=1}^{K} \cfrac{\vertS_k\vert}{\vertS\vert} P(C \mid E,T_k)$
+    - then $P(C\mid E,T) = \sum_{k=1}^{K} \cfrac{\vert S_k\vert}{\vert S\vert} P(C \mid E,T_k)$
     - so we sum up probabilities of belonging to class $C$ from each child of $t$
 - predict that a record belongs to class $C$ by selecting the highest probability $P(C\mid E,T)$
 

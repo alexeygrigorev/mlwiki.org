@@ -23,11 +23,11 @@ Vectors $\mathbf q_1, \ ... \ , \mathbf q_n$ are *orthonormal* if they are [orth
 
 ### Orthogonal Matrix
 What about a [matrix](Matrix) form?
-- The second part of the definition: $\mathbf q_i^T \mathbf q_j = \begin{cases} 1 & \text{if } i \ne j \\ 0 & \text{if } i = j \end{cases}$
+- The second part of the definition: $\mathbf q_i^T \mathbf q_j = \begin{cases} 1 & \text{if } i \ne j \\\\ 0 & \text{if } i = j \end{cases}$
 - how do we put it in a matrix form? 
 - Consider a matrix $Q$ whose columns are vectors $\mathbf q_1, \ ... \ , \mathbf q_n$:
 - let $Q = \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg]$
-- $Q^T Q = \begin{bmatrix} - \ \mathbf q_1^T - \\ - \ \mathbf q_2^T - \\ \\ - \ \mathbf q_n^T - \end{bmatrix} \Bigg[ \mathop{\mathbf q_1}\limits_| ^| \ \mathop{\mathbf q_2}\limits_|^| \ \cdots \  \mathop{\mathbf q_n}\limits_|^| \Bigg] = \begin{bmatrix} |1 & 0 & \cdots & 0 \\ 0 & 1 & \cdots & 0 \\ &  & \ddots &  \\ 0 & 1 & \cdots & 1 \end{bmatrix}$ by our definition
+- $Q^T Q = \begin{bmatrix} - \ \mathbf q_1^T - \\\\ - \ \mathbf q_2^T - \\\\ \\\\ - \ \mathbf q_n^T - \end{bmatrix} \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert \ \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg] = \begin{bmatrix} \vert1 & 0 & \cdots & 0 \\\\ 0 & 1 & \cdots & 0 \\\\ &  & \ddots &  \\\\ 0 & 1 & \cdots & 1 \end{bmatrix}$ by our definition
 - so $Q^T Q = I$
 - such $Q$'s are called *Orthogonal Matrices*
 
@@ -43,30 +43,30 @@ What's special about being square?
 ## Examples
 ### Identity Matrices
 Identity matrices are orthogonal:
-- $Q = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \\ \end{bmatrix} = I$
+- $Q = \begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ \end{bmatrix} = I$
 - $Q^T Q = I I = I$
 
 
 ### [Permutation Matrices](Permutation_Matrices)
 [Permutation Matrices](Permutation_Matrices) are orthogonal
-- consider $Q = \begin{bmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \\ \end{bmatrix}$
-- then $Q^T = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \\ \end{bmatrix}$ and indeed $Q^T Q = I$
+- consider $Q = \begin{bmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ \end{bmatrix}$
+- then $Q^T = \begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ \end{bmatrix}$ and indeed $Q^T Q = I$
 - also note that $Q^T$ is also orthogonal 
 
 
 ### Rotation Matrices
 Rotation Matrices are also orthogonal
-- let $Q = \begin{bmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \\ \end{bmatrix}$
+- let $Q = \begin{bmatrix} \cos \theta & -\sin \theta \\\\ \sin \theta & \cos \theta \\\\ \end{bmatrix}$
 - it's orthogonal
 
 
 ### Not Orthogonal Example
 Not orthogonal:
-- $S = \begin{bmatrix} 1 & 1 \\ 1 & -1 \\ \end{bmatrix}$
-- why? $S^T S = \begin{bmatrix} 1 & 1 \\ 1 & -1 \\ \end{bmatrix} \begin{bmatrix} 1 & 1 \\ 1 & -1 \\ \end{bmatrix} = \begin{bmatrix} 2 & 0 \\ 0 & 2 \\ \end{bmatrix}$
+- $S = \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\\\ \end{bmatrix}$
+- why? $S^T S = \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\\\ \end{bmatrix} \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\\\ \end{bmatrix} = \begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\\\ \end{bmatrix}$
 - how to fix it? they are not unit vectors, so need to normalize it:
-- $Q = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 & 1 \\ 1 & -1 \\ \end{bmatrix}$ 
-- now $Q^T Q = \cfrac{1}{2} \begin{bmatrix} 2 & 0 \\ 0 & 2 \\ \end{bmatrix} = I$
+- $Q = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\\\ \end{bmatrix}$ 
+- now $Q^T Q = \cfrac{1}{2} \begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\\\ \end{bmatrix} = I$
 - this one is orthogonal
 
 

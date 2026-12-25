@@ -17,7 +17,7 @@ A language $L$ is called *regular* if
 
 ## Examples
 ### Example 1
-$L_3 = \big\\{ w \ | \ w \in \\{0, 1\\}^* \land w \mod 23 = 0 \big\\} $
+$L_3 = \big\\{ w \ \vert \ w \in \\{0, 1\\}^* \land w \mod 23 = 0 \big\\} $
 - we can show that this language is regular by building a DFA for it 
 
 Let $A$ be the automata that recognizes $L_3$
@@ -48,4 +48,4 @@ For example,
 Other examples 
 - $a^i \equiv \underbrace{a \ a  ... a }_{i \text{ times}}$
 - $L_1 = \{ 0^n 1^n \ \vert \ n \geqslant 1 \}$
-- $L_2 = \big\{ w \ \vert \ w \in \{(, )\} \land b \text{ is balanced} \big\} $
+- $L_2 = \big\\{ w \ \vert \ w \in \\{(, )\\} \land b \text{ is balanced} \big\\} $

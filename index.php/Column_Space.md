@@ -47,7 +47,7 @@ Column Space $C(A)$ of $A$ is important: the system $A \mathbf x = \mathbf b$ ha
 
 For example: 
 
-$A = \begin{bmatrix} 1 & 1 & 2 \\ 2 & 1 & 3 \\ 3 & 1 & 4 \\ 4 & 1 & 5 \\ \end{bmatrix}$. 
+$A = \begin{bmatrix} 1 & 1 & 2 \\\\ 2 & 1 & 3 \\\\ 3 & 1 & 4 \\\\ 4 & 1 & 5 \\\\ \end{bmatrix}$. 
 - There are 3 columns and they are 4-dim vectors 
 - so $C(A)$ is a subspace $\mathbb R^4$
 - but how big it is? is it the entire $\mathbb R^4$? No - we have only 3 vectors, so it's at most $\mathbb R^3$
@@ -62,7 +62,7 @@ Since there are only 3 columns, in $A \mathbf x = \mathbf b$
 
 For example, the following can solve it:
 - $\mathbf 0_4$, because $\mathbf x = \mathbf 0_3$ will solve it
-- $\begin{bmatrix} 1 \\ 2 \\ 3 \\ 4 \\ \end{bmatrix}$ - one of the columns, so $\mathbf x = \begin{bmatrix} 1 \\ 0 \\ 0 \\ \end{bmatrix}$
+- $\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\\\ 4 \\\\ \end{bmatrix}$ - one of the columns, so $\mathbf x = \begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\\\ \end{bmatrix}$
 
 
 if $\mathbf b \not \in C(A)$ there's no way to solve the system 

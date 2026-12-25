@@ -117,8 +117,8 @@ Now we're solving $\mathbf p = A \mathbf{\hat x}$
   - $\mathbf a_1^T (\mathbf b - A \mathbf{\hat x}) = 0$
   - $\mathbf a_2^T (\mathbf b - A \mathbf{\hat x}) = 0$
 - let's write it in the matrix form:
-  - $A^T = \begin{bmatrix} - \ \mathbf a_1^T - \\ - \ \mathbf a_2^T - \\ \end{bmatrix}$
-  - $\begin{bmatrix} - \ \mathbf a_1^T - \\ - \ \mathbf a_2^T - \\ \end{bmatrix} \cdot (\mathbf b - A \mathbf{\hat x}) = \begin{bmatrix} 0 \\ 0 \\ \end{bmatrix}$ 
+  - $A^T = \begin{bmatrix} - \ \mathbf a_1^T - \\\\ - \ \mathbf a_2^T - \\\\ \end{bmatrix}$
+  - $\begin{bmatrix} - \ \mathbf a_1^T - \\\\ - \ \mathbf a_2^T - \\\\ \end{bmatrix} \cdot (\mathbf b - A \mathbf{\hat x}) = \begin{bmatrix} 0 \\\\ 0 \\\\ \end{bmatrix}$ 
   - or $A^T \mathbf e = \mathbf 0$
 
 
@@ -229,7 +229,7 @@ Let $\mathbf q_1, \ ... \ , \mathbf q_n \in \mathbb R^m$ be a set of orthonormal
 
 
 Thus, to project $\mathbf b$ onto $C(Q)$ we do this: $\mathbf p = P \mathbf b$
-- $\mathbf p = P \mathbf b = Q (Q^T \mathbf b) = \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert  \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg] \begin{bmatrix} \vert\mathbf q_1^T \mathbf b \\ \vdots \\ \mathbf q_n^T \mathbf b \\ \end{bmatrix} = \mathbf q_1 (\mathbf q_1^T \mathbf b) + \ ... \ + \mathbf q_n (\mathbf q_n^T \mathbf b)$
+- $\mathbf p = P \mathbf b = Q (Q^T \mathbf b) = \Bigg[ \mathop{\mathbf q_1}\limits_\vert ^\vert \ \mathop{\mathbf q_2}\limits_\vert^\vert  \cdots \  \mathop{\mathbf q_n}\limits_\vert^\vert \Bigg] \begin{bmatrix} \vert\mathbf q_1^T \mathbf b \\\\ \vdots \\\\ \mathbf q_n^T \mathbf b \\\\ \end{bmatrix} = \mathbf q_1 (\mathbf q_1^T \mathbf b) + \ ... \ + \mathbf q_n (\mathbf q_n^T \mathbf b)$
 
 
 What if $m = n$? 
@@ -240,10 +240,10 @@ What if $m = n$?
 - this is the foundation of the [Fourier Transformation](Fourier_Transformation)
  |
 ## Worked Example
-$\mathbf b = \begin{bmatrix} 2 \\ 3 \end{bmatrix}$, project on the line through $\mathbf a = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$
+$\mathbf b = \begin{bmatrix} 2 \\\\ 3 \end{bmatrix}$, project on the line through $\mathbf a = \begin{bmatrix} 1 \\\\ 1 \end{bmatrix}$
 - $x = \cfrac{\mathbf a^T \mathbf b}{\mathbf a^T \mathbf a} = \cfrac{2 + 3}{1 + 1} = \cfrac{5}{2}$
-- $\mathbf p = x \mathbf a = \begin{bmatrix} 5/2 \\ 5/2 \end{bmatrix}$
-- $\mathbf e = \mathbf b - \mathbf p = \begin{bmatrix} -1/2 \\ 1/2 \end{bmatrix}$
+- $\mathbf p = x \mathbf a = \begin{bmatrix} 5/2 \\\\ 5/2 \end{bmatrix}$
+- $\mathbf e = \mathbf b - \mathbf p = \begin{bmatrix} -1/2 \\\\ 1/2 \end{bmatrix}$
 - check: $\mathbf a^T \mathbf e = -1/2 + 1/2 = 0$, i.e. $\mathbf e \; \bot \; \mathbf a$
 
 

@@ -8,7 +8,7 @@ title: Determinants
 ## Determinants
 A *determinant* is a value associated with a square [matrix](Matrix) $A$
 - it provides important information about [invertability](Inverse_Matrices) of the matrix
-- it's denoted as $\text{det } A$ or sometimes $|  A |$
+- it's denoted as $\text{det } A$ or sometimes $\vert  A \vert$
 
 ## Defining Properties
 These properties <u>define</u> what a determinant is (they don't say how to compute it)
@@ -29,8 +29,8 @@ Consequence of property 2:
 
 ### Property 3: Linearity
 - determinant is a linear function of a row - if all other rows stays the same 
-- 3a) $\begin{vmatrix} t a_{11} & t a_{12} & t a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \\ \end{vmatrix} = t \cdot \begin{vmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \\ \end{vmatrix}$
-- 3b) $\begin{vmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} & a_{13} + a'_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \\ \end{vmatrix} + \begin{vmatrix} a'_{11} & a'_{12} & a'_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \\ \end{vmatrix}$
+- 3a) $\begin{vmatrix} t a_{11} & t a_{12} & t a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} = t \cdot \begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix}$
+- 3b) $\begin{vmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} & a_{13} + a'_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix} + \begin{vmatrix} a'_{11} & a'_{12} & a'_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\\\ \end{vmatrix}$
 - applies to all the rows: we always can put any row to the first position (property 2), then apply the property 3, and then put the row back 
 
 
@@ -45,23 +45,23 @@ These properties are consequences of the defining properties
 ### Property 5: Linear Combinations
 - if we subtract a multiple of row $i$ from the row $k$, the determinant remains the same
 - for [Gaussian Elimination](Gaussian_Elimination) it means that $\text{det } A = \text{det } U$
-- $\begin{vmatrix} a_{11} & a_{12} \\ a_{21} - c a_{11} & a_{22} - c a_{12} \\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix} - c \begin{vmatrix} a_{11} & a_{12} \\ a_{11} & a_{12} \\ \end{vmatrix} \ \mathop{=}\limits^{4^{\circ}} \ \begin{vmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix} - c 0 = \begin{vmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix}$
+- $\begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} - c a_{11} & a_{22} - c a_{12} \\\\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} - c \begin{vmatrix} a_{11} & a_{12} \\\\ a_{11} & a_{12} \\\\ \end{vmatrix} \ \mathop{=}\limits^{4^{\circ}} \ \begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} - c 0 = \begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix}$
 
 
 ### Property 6: Zero Row
 - if we have a rows full of zeros, then $\text{det } A = 0$
-- $c \cdot \begin{vmatrix} a_{11} & a_{12} \\ 0 & 0 \\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} \\ c \cdot 0 & c \cdot 0 \\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} \\ 0 & 0 \\ \end{vmatrix}$
+- $c \cdot \begin{vmatrix} a_{11} & a_{12} \\\\ 0 & 0 \\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} \\\\ c \cdot 0 & c \cdot 0 \\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & a_{12} \\\\ 0 & 0 \\\\ \end{vmatrix}$
 - the only possible way for this to be valid is when the det is 0
 
 
 ### Property 7: Determinant of $U$
 - for upper-triangular matrix $U$, determinant of $U$ is the product of elements on the main diagonal
-- $\begin{vmatrix} d_1 & 0 & 0 \\ a_{21} & d_2 & 0 \\ a_{31} & a_{32} & d_3 \\ \end{vmatrix} = \prod d_i$
+- $\begin{vmatrix} d_1 & 0 & 0 \\\\ a_{21} & d_2 & 0 \\\\ a_{31} & a_{32} & d_3 \\\\ \end{vmatrix} = \prod d_i$
 
 Why?
 - if we can do $LU$ factorization, then we can do $LDU$ factorization as well
 - and by property 5, $\text{det } A = \text{det } U = \text{det } D$
-- $\begin{vmatrix} d_1 & 0 & 0 \\ 0 & d_2 & 0 \\ 0 & 0 & d_3 \\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ d_1 \cdot \begin{vmatrix} 1 & 0 & 0 \\ 0 & d_2 & 0 \\ 0 & 0 & d_3 \\ \end{vmatrix} = d_1 d_2 \cdot \begin{vmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & d_3 \\ \end{vmatrix} = d_1 d_2 d_3 \cdot \text{det } I = \prod d_i$
+- $\begin{vmatrix} d_1 & 0 & 0 \\\\ 0 & d_2 & 0 \\\\ 0 & 0 & d_3 \\\\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ d_1 \cdot \begin{vmatrix} 1 & 0 & 0 \\\\ 0 & d_2 & 0 \\\\ 0 & 0 & d_3 \\\\ \end{vmatrix} = d_1 d_2 \cdot \begin{vmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & d_3 \\\\ \end{vmatrix} = d_1 d_2 d_3 \cdot \text{det } I = \prod d_i$
 
 
 Consequence: 
@@ -92,7 +92,7 @@ Proof:
 - property 3:
   - 3a) multiply row 1 of $A$ by $c$, then row 1 of $AB$ also gets multiplied by $c$
   - 3b) add $[a'_{11}, \ ... \ , a'_{1n}]$ to row 1 of $A$ - then row 1 of $AB$ gets row 1 of $A' B$ (where $A'$ is $A$ with row 1 replaced)
-  - illustration: $\text{det } \begin{bmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} \\ ... & ... \\ \end{bmatrix} \begin{bmatrix} b_{11} & b_{12} \\ b_{21} & b_{22} \\ \end{bmatrix} = $
+  - illustration: $\text{det } \begin{bmatrix} a_{11} + a'_{11} & a_{12} + a'_{12} \\\\ ... & ... \\\\ \end{bmatrix} \begin{bmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\\\ \end{bmatrix} = $
 $$\begin{vmatrix}
 (a_{11} + a'_{11}) b_{11} + (a_{12} + a'_{12}) b_{21} & (a_{11} + a'_{11}) b_{12} + (a_{12} + a'_{12}) b_{22}\\ 
 ... & ... \\ 
@@ -157,37 +157,37 @@ Let's try to find out how we can compute the determinant using the properties
 
 
 ### $2 \times 2$ case
-- $\begin{vmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix} = \ ...$ 
+- $\begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} = \ ...$ 
 - can use the property 3 to divide the problem into smaller parts, and solve them separately
-- $... \ = \begin{vmatrix} a_{11} + 0 & 0 + a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & 0 \\ a_{21} & a_{22} \\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\ a_{21} & a_{22} \\ \end{vmatrix} = \underbrace{\begin{vmatrix} a_{11} & 0 \\ a_{21} & 0 \\ \end{vmatrix}}_{0} + \begin{vmatrix} a_{11} & 0 \\ 0 & a_{22} \\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\ a_{21} & 0 \\ \end{vmatrix} + \underbrace{\begin{vmatrix} 0 & a_{12} \\ 0 & a_{22} \\ \end{vmatrix}}_{0} = \ ...$ 
+- $... \ = \begin{vmatrix} a_{11} + 0 & 0 + a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} \ \mathop{=}\limits^{3^{\circ}} \ \begin{vmatrix} a_{11} & 0 \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{vmatrix} = \underbrace{\begin{vmatrix} a_{11} & 0 \\\\ a_{21} & 0 \\\\ \end{vmatrix}}_{0} + \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & 0 \\\\ \end{vmatrix} + \underbrace{\begin{vmatrix} 0 & a_{12} \\\\ 0 & a_{22} \\\\ \end{vmatrix}}_{0} = \ ...$ 
 - by property 6 (zero row) and 10 (determinant of transpose), we know that some parts are 0. so we're left with 
-- $... \ = \begin{vmatrix} a_{11} & 0 \\ 0 & a_{22} \\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\ a_{21} & 0 \\ \end{vmatrix} = \ ...$
+- $... \ = \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} \\\\ a_{21} & 0 \\\\ \end{vmatrix} = \ ...$
 - now can change the rows of the second summand by property 2 (sign reversal) and get
-- $... \ = \begin{vmatrix} a_{11} & 0 \\ 0 & a_{22} \\ \end{vmatrix} - \begin{vmatrix} a_{21} & 0 \\ 0 & a_{12} \\ \end{vmatrix} = a_{11}a_{22} - a_{21}a_{12}$
+- $... \ = \begin{vmatrix} a_{11} & 0 \\\\ 0 & a_{22} \\\\ \end{vmatrix} - \begin{vmatrix} a_{21} & 0 \\\\ 0 & a_{12} \\\\ \end{vmatrix} = a_{11}a_{22} - a_{21}a_{12}$
 
 
 
 ### $3 \times 3$ case
 Can do the same for $3 \times 3$ matrices
 
-- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\ a_{21} & a_{22} & a_{23}\\ a_{31} & a_{32} & a_{33}\\ \end{vmatrix} = \ ...$
+- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\\\ a_{21} & a_{22} & a_{23}\\\\ a_{31} & a_{32} & a_{33}\\\\ \end{vmatrix} = \ ...$
 - we follow the same [divide and conquer](Divide_and_Conquer) approach 
 - most of the terms will go away because they will be equal to 0
 - the "survivers" will have one non-zero entry from each row 
 - so for $3 \times 3$ we have:
-- $... \ = \begin{vmatrix} a_{11} & 0 & 0\\ 0 & a_{22} & 0\\ 0 & 0 & a_{33}\\ \end{vmatrix} + \begin{vmatrix} a_{11} & 0 & 0\\ 0 & 0 & a_{23}\\ 0 & a_{32} & 0\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} & 0\\ a_{21} & 0 & 0\\ 0 & 0 & a_{33}\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} & 0\\ 0 & 0 & a_{23}\\ a_{31} & 0 & 0\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\ a_{21} & 0 & 0\\ 0 & a_{32} & 0\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\ 0 & a_{22} & 0\\ a_{31} & 0 & 0\\ \end{vmatrix}$
+- $... \ = \begin{vmatrix} a_{11} & 0 & 0\\\\ 0 & a_{22} & 0\\\\ 0 & 0 & a_{33}\\\\ \end{vmatrix} + \begin{vmatrix} a_{11} & 0 & 0\\\\ 0 & 0 & a_{23}\\\\ 0 & a_{32} & 0\\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} & 0\\\\ a_{21} & 0 & 0\\\\ 0 & 0 & a_{33}\\\\ \end{vmatrix} + \begin{vmatrix} 0 & a_{12} & 0\\\\ 0 & 0 & a_{23}\\\\ a_{31} & 0 & 0\\\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\\\ a_{21} & 0 & 0\\\\ 0 & a_{32} & 0\\\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\\\ 0 & a_{22} & 0\\\\ a_{31} & 0 & 0\\\\ \end{vmatrix}$
 - let's have a closer look at each of them 
-  - $\begin{vmatrix} a_{11} & 0 & 0\\ 0 & a_{22} & 0\\ 0 & 0 & a_{33}\\ \end{vmatrix} = a_{11}a_{22}a_{33}$, diagonal and nice
-  - $\begin{vmatrix} a_{11} & 0 & 0\\ 0 & 0 & a_{23}\\ 0 & a_{32} & 0\\ \end{vmatrix} = - a_{11}a_{23}a_{32}$ - need 1 row exchange to transform it to $I$-like form 
-  - $\begin{vmatrix} 0 & a_{12} & 0\\ a_{21} & 0 & 0\\ 0 & 0 & a_{33}\\ \end{vmatrix} = - a_{12}a_{21}a_{33}$ - also 1 flip away
-  - $\begin{vmatrix} 0 & a_{12} & 0\\ 0 & 0 & a_{23}\\ a_{31} & 0 & 0\\ \end{vmatrix} = a_{12}a_{23}a_{31}$ - 2 exchanges, 
-  - $\begin{vmatrix} 0 & 0 & a_{13}\\ a_{21} & 0 & 0\\ 0 & a_{32} & 0\\ \end{vmatrix} = a_{13}a_{21}a_{32}$ - 2 exchanges
-  - $\begin{vmatrix} 0 & 0 & a_{13}\\ 0 & a_{22} & 0\\ a_{31} & 0 & 0\\ \end{vmatrix} = -a_{13}a_{22}a_{31}$ - 3 exchanges
+  - $\begin{vmatrix} a_{11} & 0 & 0\\\\ 0 & a_{22} & 0\\\\ 0 & 0 & a_{33}\\\\ \end{vmatrix} = a_{11}a_{22}a_{33}$, diagonal and nice
+  - $\begin{vmatrix} a_{11} & 0 & 0\\\\ 0 & 0 & a_{23}\\\\ 0 & a_{32} & 0\\\\ \end{vmatrix} = - a_{11}a_{23}a_{32}$ - need 1 row exchange to transform it to $I$-like form 
+  - $\begin{vmatrix} 0 & a_{12} & 0\\\\ a_{21} & 0 & 0\\\\ 0 & 0 & a_{33}\\\\ \end{vmatrix} = - a_{12}a_{21}a_{33}$ - also 1 flip away
+  - $\begin{vmatrix} 0 & a_{12} & 0\\\\ 0 & 0 & a_{23}\\\\ a_{31} & 0 & 0\\\\ \end{vmatrix} = a_{12}a_{23}a_{31}$ - 2 exchanges, 
+  - $\begin{vmatrix} 0 & 0 & a_{13}\\\\ a_{21} & 0 & 0\\\\ 0 & a_{32} & 0\\\\ \end{vmatrix} = a_{13}a_{21}a_{32}$ - 2 exchanges
+  - $\begin{vmatrix} 0 & 0 & a_{13}\\\\ 0 & a_{22} & 0\\\\ a_{31} & 0 & 0\\\\ \end{vmatrix} = -a_{13}a_{22}a_{31}$ - 3 exchanges
 
 
 
 So, the formula for $3 \times 3$:
-- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\ a_{21} & a_{22} & a_{23}\\ a_{31} & a_{32} & a_{33}\\ \end{vmatrix} = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} +  a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31}$
+- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\\\ a_{21} & a_{22} & a_{23}\\\\ a_{31} & a_{32} & a_{33}\\\\ \end{vmatrix} = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} +  a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31}$
 - or, schematically: 
 - <img src="/assets/images/habrastorage/56e046165e374bb99b0a48d859543370.png" alt="Image">
 
@@ -216,15 +216,15 @@ Cofactors give a way to break $n \times n$ determinant to $(n - 1) \times (n - 1
 ### $3 \times 3$ Case: Intuition
 Suppose $A$ is a $3 \times 3$ matrix 
 
-- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\ a_{21} & a_{22} & a_{23}\\ a_{31} & a_{32} & a_{33}\\ \end{vmatrix} = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} +  a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31}$
+- $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\\\ a_{21} & a_{22} & a_{23}\\\\ a_{31} & a_{32} & a_{33}\\\\ \end{vmatrix} = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} +  a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31}$
 - let's group them
 - $\text{det } A = a_{11} (a_{22}a_{33} - a_{23}a_{32}) + a_{12} (-1) (a_{21}a_{33} - a_{23} a_{33}) + a_{13} (a_{21}a_{32} - a_{22}a_{31})$
 - note that now in parentheses we have determinants of smaller matrices
-- for $a_{11}$ we have $a_{22}a_{33} - a_{23}a_{32} = \begin{vmatrix} |a_{22} & a_{23}\\ a_{32} & a_{33}\\ \end{vmatrix}$
-  - for $a_{12}$ we have $- (a_{21}a_{33} - a_{23} a_{33}) = - \begin{vmatrix} a_{21} & a_{23}\\ a_{31} & a_{33}\\ \end{vmatrix}$ (note the $-$ sign|  ) |  - for $a_{13}$ we have $a_{21}a_{32} - a_{22}a_{31} = \begin{vmatrix} |a_{21} & a_{22}\\ a_{31} & a_{32}\\ \end{vmatrix}$
+- for $a_{11}$ we have $a_{22}a_{33} - a_{23}a_{32} = \begin{vmatrix} \vert a_{22} & a_{23}\\\\ a_{32} & a_{33}\\\\ \end{vmatrix}$
+  - for $a_{12}$ we have $- (a_{21}a_{33} - a_{23} a_{33}) = - \begin{vmatrix} a_{21} & a_{23}\\\\ a_{31} & a_{33}\\\\ \end{vmatrix}$ (note the $-$ sign|  ) |  - for $a_{13}$ we have $a_{21}a_{32} - a_{22}a_{31} = \begin{vmatrix} \vert a_{21} & a_{22}\\\\ a_{31} & a_{32}\\\\ \end{vmatrix}$
   - these are co-factors of $a_{11}, a_{12}, a_{13}$ respectively
 - so we can write this as 
-  - $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\ a_{21} & a_{22} & a_{23}\\ a_{31} & a_{32} & a_{33}\\ \end{vmatrix} = \begin{vmatrix} a_{11} & 0 & 0\\ 0 & a_{22} & a_{23}\\ 0 & a_{32} & a_{33}\\ \end{vmatrix} - \begin{vmatrix} 0 & a_{12} & 0\\ a_{21} & 0 & a_{23}\\ a_{31} & 0 & a_{33}\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\ a_{21} & a_{22} & 0\\ a_{31} & a_{32} & 0\\ \end{vmatrix}$
+  - $\begin{vmatrix} a_{11} & a_{12} & a_{13}\\\\ a_{21} & a_{22} & a_{23}\\\\ a_{31} & a_{32} & a_{33}\\\\ \end{vmatrix} = \begin{vmatrix} a_{11} & 0 & 0\\\\ 0 & a_{22} & a_{23}\\\\ 0 & a_{32} & a_{33}\\\\ \end{vmatrix} - \begin{vmatrix} 0 & a_{12} & 0\\\\ a_{21} & 0 & a_{23}\\\\ a_{31} & 0 & a_{33}\\\\ \end{vmatrix} + \begin{vmatrix} 0 & 0 & a_{13}\\\\ a_{21} & a_{22} & 0\\\\ a_{31} & a_{32} & 0\\\\ \end{vmatrix}$
 
 
 ### Cofactors
@@ -232,7 +232,7 @@ a *cofactor* of $a_{ij}$ is $C_{ij}$
 - $C_{ij}$ is a determinant of a $n - 1$ matrix - it's a matrix $A$ with row $i$ and column $j$ removed
 - note that we can have a minus sign before some of the cofactors
 - we have $C_{ij}$ with $-$ if $i+j$ is odd, and $+$ if $i+j$ is even
-- so for $3 \times 3$ matrix we take signs this way: $\begin{vmatrix} + & - & + \\ - & + & - \\ + & - & + \\ \end{vmatrix}$
+- so for $3 \times 3$ matrix we take signs this way: $\begin{vmatrix} + & - & + \\\\ - & + & - \\\\ + & - & + \\\\ \end{vmatrix}$
 
 a *minor* of $a_{ij}$ is $M_{ij}$
 - it's the same as cofactor, but always with the same sign
@@ -254,7 +254,7 @@ through the [Cramer's Rule](Cramer's_Rule):
 
 ### Volume
 $\text{det } A$ = volume of a parallelepiped formed by vector-rows of $A$ 
-- $A = \begin{bmatrix} a_{11} & a_{12} & a_{13}\\ a_{21} & a_{22} & a_{23}\\ a_{31} & a_{32} & a_{33}\\ \end{bmatrix}$
+- $A = \begin{bmatrix} a_{11} & a_{12} & a_{13}\\\\ a_{21} & a_{22} & a_{23}\\\\ a_{31} & a_{32} & a_{33}\\\\ \end{bmatrix}$
 - $\mathbf r_1 = \Big[a_{11} \ \  a_{12} \ \  a_{13} \Big]$
 - $\mathbf r_2 = \Big[a_{21} \ \  a_{22} \ \  a_{23} \Big]$
 - $\mathbf r_3 = \Big[a_{31} \ \  a_{32} \ \  a_{33} \Big]$
@@ -262,7 +262,7 @@ $\text{det } A$ = volume of a parallelepiped formed by vector-rows of $A$
 
 <img src="/assets/images/upload.wikimedia.org/Determinant_parallelepiped.svg" alt="Image">/285px-Determinant_parallelepiped.svg.png
 
-$|  \text{det } A|$ is the volume of the box formed by vectors $\mathbf r_1, \mathbf r_2, \mathbf r_3$
+$\vert  \text{det } A\vert$ is the volume of the box formed by vectors $\mathbf r_1, \mathbf r_2, \mathbf r_3$
 To check if this is indeed true, we need to verify that the volume obeys the 3 defining properties
 - $A = I$ works, the volume is 1
 - property 2: reversing two rows changes the sign (don't care), but the volume remains the same - true
@@ -275,14 +275,14 @@ To check if this is indeed true, we need to verify that the volume obeys the 3 d
 ### Area of Triangle
 We know how to compute the area of a square 
 - so we can compute the area of a triangle
-- let $A$ be $2 \times 2$ matrix, $A = \begin{bmatrix} |a_{11} & a_{12} \\ a_{21} & a_{22} \\ \end{bmatrix}$
+- let $A$ be $2 \times 2$ matrix, $A = \begin{bmatrix} \vert a_{11} & a_{12} \\\\ a_{21} & a_{22} \\\\ \end{bmatrix}$
 - the area of a triangle that starts in origin is $\cfrac{1}{2} \text{det } A = \cfrac{1}{2} (a_{11} \, a_{22} - a_{12} \, a_{21}) $
 - <img src="/assets/images/habrastorage/98a35dd612914966865302c82cbd6524.png" alt="Image">
 
 What is it doesn't start in origin?
 - <img src="/assets/images/habrastorage/c37e3f53894b4f65a936714a1dfa8cf8.png" alt="Image">
 - then we calculate it by taking the following determinant:
-- $\begin{vmatrix} x_1 & y_1 & 1 \\ x_1 & y_1 & 1 \\ x_1 & y_1 & 1 \\ \end{vmatrix}$
+- $\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_1 & y_1 & 1 \\\\ x_1 & y_1 & 1 \\\\ \end{vmatrix}$
 
 ## See Also
 - [Cramer's Rule](Cramer's_Rule)

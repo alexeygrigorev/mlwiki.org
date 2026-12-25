@@ -211,7 +211,7 @@ Using WordNet Domain for building a domain model:
 - then let $\text{senses}(w)$ be a set of all synsets that contain $w$: $\text{senses}(w) = \{c  \mid  c \in \mathcal C, \text{$c$ is a sense of $w$} \}$
 - let $R_s: \mathcal D \times \mathcal C \to \mathbb R$ be a domain relevance function for concepts
 - $\text{dom}(c)$ is a domain assignment function, $\text{dom}(c) \subseteq \mathcal D$: returns a set of domains associated with a synset $c$ 
-- $R_s(D, c) = \begin{cases} 1 / | \text{dom}(c)| & \text{ if } D \in \text{dom}(c) \\  |1 / k & \text{ if } \text{dom}(c) \equiv \{ \text{Factotum} \} \\ 0 & \text{ otherwise } \\ \end{cases}$
+- $R_s(D, c) = \begin{cases} 1 / \vert \text{dom}(c)\vert & \text{ if } D \in \text{dom}(c) \\\\  \vert1 / k & \text{ if } \text{dom}(c) \equiv \{ \text{Factotum} \} \\\\ 0 & \text{ otherwise } \\\\ \end{cases}$
 - Factotum = generic concept for all non-domain words
 - $k$ - cardinality of $\mathcal D$
 - $R_s(D, c) \approx$ estimated prior [probability](Probability) of the domain given the concept 

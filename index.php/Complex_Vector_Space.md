@@ -50,7 +50,7 @@ Can a complex matrix be [orthogonal](Orthogonal_Matrices)?
 - $Q^T Q = I$ is orthogonal matrix for $\mathbb R$
 - what about $\mathbb C$?
 - yes, it's possible: $Q^H Q = I$ and all it's columns $\mathbf q_1, \ ... \ , \mathbf q_n$ are orthonormal 
-- vectors $\mathbf q_1, \ ... \ , \mathbf q_n$ are orthonormal when $\mathbf q_i^H \mathbf q_j = \begin{cases} 1 & \text{ if } i = j \\ 0 & \text{ if } i \ne j \end{cases}$
+- vectors $\mathbf q_1, \ ... \ , \mathbf q_n$ are orthonormal when $\mathbf q_i^H \mathbf q_j = \begin{cases} 1 & \text{ if } i = j \\\\ 0 & \text{ if } i \ne j \end{cases}$
 - but here instead of "orthogonal" they are usually called "unitary" matrices
 
 ## Applications

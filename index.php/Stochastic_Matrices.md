@@ -16,13 +16,13 @@ A stochastic matrix (or Markov matrix) is a square [matrix](Matrix) of transitio
 
 If $\mathbf u_0$ is the distribution of the system over the states at step 0, then after one step the distribution is $\mathbf u_1 = A \mathbf u_0$, and after $k$ steps $\mathbf u_k = A^k \mathbf u_0$.
 
-Example: take $A = \begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix}$ and start in state 1 for sure, $\mathbf u_0 = (1, 0)$. Then $\mathbf u_1 = A \mathbf u_0 = (0.8, 0.2)$: after one step the system is in state 1 with probability 0.8 and in state 2 with probability 0.2. As $k$ grows, $\mathbf u_k$ approaches the steady state $(0.6, 0.4)$ (worked out in Example 1 below).
+Example: take $A = \begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \end{bmatrix}$ and start in state 1 for sure, $\mathbf u_0 = (1, 0)$. Then $\mathbf u_1 = A \mathbf u_0 = (0.8, 0.2)$: after one step the system is in state 1 with probability 0.8 and in state 2 with probability 0.2. As $k$ grows, $\mathbf u_k$ approaches the steady state $(0.6, 0.4)$ (worked out in Example 1 below).
 
 
 ## Properties
 - for any $k$, $A^k$ is also stochastic 
 - its largest [eigenvalue](Eigenvalues_and_Eigenvectors) is $\lambda_1 = 1$
-- all other eigenvalues are $|  \lambda_i | \leqslant 1$, and usually it's strictly less
+- all other eigenvalues are $\vert  \lambda_i \vert \leqslant 1$, and usually it's strictly less
 ### $\lambda_1 = 1$
 Let take any stochastic $A$ 
 - suppose $\lambda = 1$ is an eigenvalue
@@ -55,18 +55,18 @@ If $\lambda_1 < 0$, then $A^k$ for large $k$ will converge to $\mathbf O$ - a ma
 
 ## Example
 ### Example 1
-- $A = \begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix}$
+- $A = \begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \end{bmatrix}$
 - $\lambda_1 = 1, \lambda_2 = 0.5$
 - eigenvectors $\mathbf v_1 = (0.6, 0.4)$ and $(1, -1)$
 - let's apply [Eigendecomposition](Eigendecomposition) of $A$:
-- $A = S \Lambda S^{-1}$: $\begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix} = \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\ 0 & 0.5 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
+- $A = S \Lambda S^{-1}$: $\begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \end{bmatrix} = \begin{bmatrix} 0.6 & 1 \\\\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\\\ 0 & 0.5 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\\\ 0.4 & -0.6 \end{bmatrix}$
 
 Steady state:
 - $A^2$ has the same $S$: $A^2 = S \Lambda S^{-1} \, S \Lambda S^{-1} = S \Lambda^2 S^{-1}$
 - $A^k = S \Lambda^k S^{-1}$
-- Thus, $A^k = \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1^k & 0 \\ 0 & (0.5)^k \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix}$
+- Thus, $A^k = \begin{bmatrix} 0.6 & 1 \\\\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1^k & 0 \\\\ 0 & (0.5)^k \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\\\ 0.4 & -0.6 \end{bmatrix}$
 - as $k$ increases, $0.5^k$ becomes very small, so
-- as $k \to \infty$, $A^k \to \begin{bmatrix} 0.6 & 1 \\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\ 0.4 & -0.6 \end{bmatrix} = \begin{bmatrix} 0.6 & 0.6 \\ 0.4 & 0.4 \end{bmatrix}$
+- as $k \to \infty$, $A^k \to \begin{bmatrix} 0.6 & 1 \\\\ 0.4 & -1 \end{bmatrix} \, \begin{bmatrix} 1 & 0 \\\\ 0 & 0 \end{bmatrix} \, \begin{bmatrix} 1 & 1 \\\\ 0.4 & -0.6 \end{bmatrix} = \begin{bmatrix} 0.6 & 0.6 \\\\ 0.4 & 0.4 \end{bmatrix}$
 
 
 

@@ -67,13 +67,13 @@ $$\begin{bmatrix}
 
 
 Row at a time:
-- $[2 \ 5] \begin{bmatrix} 1 \\ 2 \end{bmatrix} = 2 \cdot 1 + 5 \cdot 2 = 12$
-- $[1 \ 3] \begin{bmatrix} 1 \\ 2 \end{bmatrix} = 1 \cdot 1 + 3 \cdot 2 = 7$
-- so $\begin{bmatrix} 2 & 5\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$
+- $[2 \ 5] \begin{bmatrix} 1 \\\\ 2 \end{bmatrix} = 2 \cdot 1 + 5 \cdot 2 = 12$
+- $[1 \ 3] \begin{bmatrix} 1 \\\\ 2 \end{bmatrix} = 1 \cdot 1 + 3 \cdot 2 = 7$
+- so $\begin{bmatrix} 2 & 5\\\\ 1 & 3 \end{bmatrix} \cdot \begin{bmatrix} 1 \\\\ 2 \end{bmatrix} = \begin{bmatrix} 12 \\\\ 7 \end{bmatrix}$
 
 
 Column at a time
-- $1 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + 2 \begin{bmatrix} 5 \\ 3 \end{bmatrix} = \begin{bmatrix} 12 \\ 7 \end{bmatrix}$
+- $1 \begin{bmatrix} 2 \\\\ 1 \end{bmatrix} + 2 \begin{bmatrix} 5 \\\\ 3 \end{bmatrix} = \begin{bmatrix} 12 \\\\ 7 \end{bmatrix}$
 
 
 ## Applications

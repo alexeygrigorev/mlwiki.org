@@ -36,15 +36,15 @@ $L$
 We can go further and obtain factorization $A = LU = LDU^*$, where $D$ is diagonal. I.e. we factorize $U = DU^*$
 
 ## Worked Example
-- $A = \begin{bmatrix} 1 & 2 & 1\\ 3 & 8 & 1\\ 0 & 4 & 1 \end{bmatrix}$
+- $A = \begin{bmatrix} 1 & 2 & 1\\\\ 3 & 8 & 1\\\\ 0 & 4 & 1 \end{bmatrix}$
 
 Forward elimination (from [Gaussian Elimination](Gaussian_Elimination)):
-- $\begin{bmatrix} \boxed 1 & 2 & 1\\ 0 & \boxed 2 & -2\\ 0 & 4 & 1 \end{bmatrix} \sim \begin{bmatrix} \boxed 1 & 2 & 1\\ 0 & \boxed 2 & -2\\ 0 & 0 & \boxed 5 \end{bmatrix}$
+- $\begin{bmatrix} \boxed 1 & 2 & 1\\\\ 0 & \boxed 2 & -2\\\\ 0 & 4 & 1 \end{bmatrix} \sim \begin{bmatrix} \boxed 1 & 2 & 1\\\\ 0 & \boxed 2 & -2\\\\ 0 & 0 & \boxed 5 \end{bmatrix}$
 
 The matrix is now in the upper-triangular form $U$
 
-- multipliers: $3$ (row 2) and $2$ (row 3), they go into $L$: $L = \begin{bmatrix} 1 & 0 & 0 \\ 3 & 1 & 0 \\ 0 & 2 & 1 \end{bmatrix}$
-- check: $LU = \begin{bmatrix} 1 & 0 & 0 \\ 3 & 1 & 0 \\ 0 & 2 & 1 \end{bmatrix} \begin{bmatrix} 1 & 2 & 1 \\ 0 & 2 & -2 \\ 0 & 0 & 5 \end{bmatrix} = \begin{bmatrix} 1 & 2 & 1 \\ 3 & 8 & 1 \\ 0 & 4 & 1 \end{bmatrix} = A$
+- multipliers: $3$ (row 2) and $2$ (row 3), they go into $L$: $L = \begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 1 & 0 \\\\ 0 & 2 & 1 \end{bmatrix}$
+- check: $LU = \begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 1 & 0 \\\\ 0 & 2 & 1 \end{bmatrix} \begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 2 & -2 \\\\ 0 & 0 & 5 \end{bmatrix} = \begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 8 & 1 \\\\ 0 & 4 & 1 \end{bmatrix} = A$
 
 
 ## See Also

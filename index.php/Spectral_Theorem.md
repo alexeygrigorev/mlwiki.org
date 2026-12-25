@@ -24,7 +24,7 @@ The factorization is [Eigendecomposition](Eigendecomposition)
 ### Sum of [Rank One](Outer_Product) Matrices
 We can look differently at the results of Eigendecomposition of $A$ 
 
-- $A = Q \Lambda Q^T = \begin{bmatrix} |  & & | \\ |\mathbf q_1 & \cdots & \mathbf q_n \\ |  & & | \\ |\end{bmatrix} \begin{bmatrix} \lambda_1 & &  \\ & \ddots &  \\ & & \lambda_n  \\ \end{bmatrix} \begin{bmatrix} - & \mathbf q_1^T & - \\ & \vdots & \\ - & \mathbf q_n^T & - \\ \end{bmatrix}$
+- $A = Q \Lambda Q^T = \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf q_1 & \cdots & \mathbf q_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix} \begin{bmatrix} \lambda_1 & &  \\\\ & \ddots &  \\\\ & & \lambda_n  \\\\ \end{bmatrix} \begin{bmatrix} - & \mathbf q_1^T & - \\\\ & \vdots & \\\\ - & \mathbf q_n^T & - \\\\ \end{bmatrix}$
 - can represent it as $A = Q \Lambda Q^T = \sum \lambda_i \mathbf q_i  \mathbf q_i^T$ - sum of [Outer Product](Outer_Product)s
 - each of these outer products can be seen as a Projection Matrix
 - a projection matrix is $P_i = \cfrac{\mathbf q_i \mathbf q_i^T}{\|  \mathbf q_i \|^2} = \mathbf q_i \mathbf q_i^T$
@@ -32,12 +32,12 @@ We can look differently at the results of Eigendecomposition of $A$
 
 
 ## Worked Example
-$A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ (symmetric)
-- $\lambda_1 = 3$, eigenvector $\begin{bmatrix} 1 \\ 1 \end{bmatrix}$
-- $\lambda_2 = 1$, eigenvector $\begin{bmatrix} 1 \\ -1 \end{bmatrix}$
-- normalize: $\mathbf q_1 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\ 1 \end{bmatrix}$, $\mathbf q_2 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\ -1 \end{bmatrix}$
-- $Q = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$, $\Lambda = \begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$
-- $Q \Lambda Q^T = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} \begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix} = A$
+$A = \begin{bmatrix} 2 & 1 \\\\ 1 & 2 \end{bmatrix}$ (symmetric)
+- $\lambda_1 = 3$, eigenvector $\begin{bmatrix} 1 \\\\ 1 \end{bmatrix}$
+- $\lambda_2 = 1$, eigenvector $\begin{bmatrix} 1 \\\\ -1 \end{bmatrix}$
+- normalize: $\mathbf q_1 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\\\ 1 \end{bmatrix}$, $\mathbf q_2 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\\\ -1 \end{bmatrix}$
+- $Q = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \end{bmatrix}$, $\Lambda = \begin{bmatrix} 3 & 0 \\\\ 0 & 1 \end{bmatrix}$
+- $Q \Lambda Q^T = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \end{bmatrix} \begin{bmatrix} 3 & 0 \\\\ 0 & 1 \end{bmatrix} \begin{bmatrix} 1 & 1 \\\\ 1 & -1 \end{bmatrix} = \begin{bmatrix} 2 & 1 \\\\ 1 & 2 \end{bmatrix} = A$
 
 ## Computation
 For symmetric $A$:

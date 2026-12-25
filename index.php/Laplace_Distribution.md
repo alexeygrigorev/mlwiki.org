@@ -16,14 +16,14 @@ This page is about the distribution. It is not the [Laplace Rule](Laplace_Rule),
 | **Definition** | Two exponential distributions joined back to back at $\mu$: a symmetric distribution with a sharp peak at $\mu$ and exponential tails |
 | **Parameters** | $\mu$, location (real); $b > 0$, scale (real) |
 | **Support** | $x \in (-\infty, \infty)$ |
-| **PDF** | $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{\vertx - \mu\vert}{b} \right)$ |
+| **PDF** | $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{\vert x - \mu\vert}{b} \right)$ |
 | **Mean** | $E[X] = \mu$ |
 | **Variance** | $\text{Var}(X) = 2b^2$ |
 
 The Laplace distribution is also called the double exponential distribution. On each side of $\mu$ the density is an [Exponential Distribution](Exponential_Distribution), so the tails are heavier than the normal tails but lighter than the Cauchy tails. The peak at $\mu$ is sharp: the density is not smooth there.
 
 [Probability density function](Distribution_Function):
-- $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{|x - \mu|}{b} \right)$
+- $f(x) = \dfrac{1}{2b} \exp \left( -\dfrac{\vert x - \mu\vert}{b} \right)$
 - the height at the peak is $f(\mu) = \dfrac{1}{2b}$
 - the density is symmetric around $\mu$
 - $b$ is the mean absolute deviation from $\mu$: on average, values are $b$ away from the center
@@ -40,19 +40,19 @@ The Laplace distribution is also called the double exponential distribution. On 
 - mean, median and mode are all equal to $\mu$
 - the excess kurtosis is 3, for every $b$: the tails are heavier than the normal tails
 
-Compute $P(|X| \leqslant 1)$ for $\mu = 0$, $b = 1$ step by step:
+Compute $P(\vert X\vert \leqslant 1)$ for $\mu = 0$, $b = 1$ step by step:
 - by symmetry it is $1 - 2 P(X > 1)$
 - the right tail is exponential: $P(X > 1) = \dfrac{1}{2} e^{-1}$
-- thus $P(\vertX\vert \leqslant 1) = 1 - e^{-1} \approx 0.632$
+- thus $P(\vert X\vert \leqslant 1) = 1 - e^{-1} \approx 0.632$
 
 {% include distribution-calculator.html type="laplace" title="Laplace Distribution Calculator" defaults='{"mu":0,"b":1,"x":1}' %}
 
 ### Example
-Take $\mu = 0$ and $b = 1$. The density at the center is $f(0) = 0.5$. The probability of falling within one unit of the center is $P(|X| \leqslant 1) = 1 - e^{-1} \approx 0.632$. The mean is $E[X] = 0$ and the variance is $\text{Var}(X) = 2$. By symmetry, $F(1) = 1 - \dfrac{1}{2} e^{-1} \approx 0.816$.
+Take $\mu = 0$ and $b = 1$. The density at the center is $f(0) = 0.5$. The probability of falling within one unit of the center is $P(\vert X\vert \leqslant 1) = 1 - e^{-1} \approx 0.632$. The mean is $E[X] = 0$ and the variance is $\text{Var}(X) = 2$. By symmetry, $F(1) = 1 - \dfrac{1}{2} e^{-1} \approx 0.816$.
 
 ## Relations
 - the difference of two independent [Exponential Distribution](Exponential_Distribution) variables with the same scale $b$ follows the Laplace distribution with that $b$
-- $|X - \mu|$ follows the [Exponential Distribution](Exponential_Distribution) with mean $b$
+- $\vert X - \mu\vert$ follows the [Exponential Distribution](Exponential_Distribution) with mean $b$
 - Laplace noise is the noise added by the Laplace mechanism in differential privacy, with $b$ set by the sensitivity of the query and the privacy budget
 - like the [Normal Distribution](Normal_Distribution) it is symmetric, but the peak is sharp and the tails are exponential, not Gaussian
 

@@ -40,7 +40,7 @@ Recall [Logistic Regression](Logistic_Regression):
 
 ### Cost Function
 Logistic Regression cost function is 
-- $\text{cost}(h_{\theta}(x), y) = \left\{\begin{array}{l l} -\log(h_{\theta}(x)) & \text{ if } y = 1 \\ - \log(1 - h_{\theta}(x)) & \text{ if } y = 0 \end{array} \right. $
+- $\text{cost}(h_{\theta}(x), y) = \left\{\begin{array}{l l} -\log(h_{\theta}(x)) & \text{ if } y = 1 \\\\ - \log(1 - h_{\theta}(x)) & \text{ if } y = 0 \end{array} \right. $
 - let's have a look at contribution of each part of the cost function:
   - $- \log \cfrac{1}{1 + e^{-z}}$: if $y = 1$, it gives $\theta^T x \gg 0$
   - $- \log \left(1 - \cfrac{1}{1 + e^{-z}} \right)$: if $y = 0$, it gives $\theta^T x \ll 0$
@@ -75,7 +75,7 @@ Finally we have:
 The final difference is that 
 - Logistic Regression outputs probabilities 
 - but for SVM out hypothesis is 
-  $h_{\theta}(x) = \left\{ \begin{array}{l l} 1 & \text{ if  } \theta^T x \geqslant 0 \\ 0 & \text{ otherwise }   \end{array} \right.$
+  $h_{\theta}(x) = \left\{ \begin{array}{l l} 1 & \text{ if  } \theta^T x \geqslant 0 \\\\ 0 & \text{ otherwise }   \end{array} \right.$
 
 
 ## Large Margin

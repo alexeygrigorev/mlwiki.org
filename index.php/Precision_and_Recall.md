@@ -42,7 +42,7 @@ More formally,
 
 
 Let $k$ be the number of retrieved documents 
-- then by varying $k$ from $0$ to $N = | C|$ we can draw $P$ vs $R$ and obtain the Precision/recall curve:
+- then by varying $k$ from $0$ to $N = \vert C\vert$ we can draw $P$ vs $R$ and obtain the Precision/recall curve:
 - <img src="/assets/images/habrastorage/26bc1ea381424262b9d966c63f418661.png" alt="Image"> source: [link](http://www.searchtechnologies.com/precision-recall)
 - the closer the curve to the $(1, 1)$ point - the better the IR system performance
 - <img src="/assets/images/habrastorage/010ded77e8d0454b99f0cafd3d962613.png" alt="Image"> source: [Information Retrieval (UFRT)](Information_Retrieval_%28UFRT%29) lecture 2

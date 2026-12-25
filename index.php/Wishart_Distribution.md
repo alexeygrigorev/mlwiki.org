@@ -47,7 +47,7 @@ Compute the example step by step:
 
 ### Example
 Take $p = 2$, $n = 4$ and $\mathbf{V} = \mathbf{I}$, the identity matrix.
-- $E[\mathbf{W}] = n \mathbf{V} = 4 \mathbf{I} = \begin{pmatrix} 4 & 0 \\ 0 & 4 \end{pmatrix}$
+- $E[\mathbf{W}] = n \mathbf{V} = 4 \mathbf{I} = \begin{pmatrix} 4 & 0 \\\\ 0 & 4 \end{pmatrix}$
 - $\text{Var}(W_{11}) = 2n = 8$
 
 The density exists for this case, but it is not evaluated by hand: the distribution is used through these moments.

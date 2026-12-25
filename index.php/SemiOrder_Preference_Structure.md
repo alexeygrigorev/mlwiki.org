@@ -11,7 +11,7 @@ This is a preference structure for [Modeling Preferences](Modeling_Preferences) 
 Also called semi-order
 $\forall a,b \in A:$
 - $a \ P \ b \iff g(a) > g(b) + q$
-- $a \ I \ b \iff |  g(a) - g(b) | \leqslant q$
+- $a \ I \ b \iff \vert  g(a) - g(b) \vert \leqslant q$
 $q$ - some threshold
 
 

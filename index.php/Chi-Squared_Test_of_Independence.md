@@ -55,7 +55,7 @@ Calculate
 - $E_{ij} = \cfrac{\text{row $j$ total}}{\text{table total}} \cdot \text{column $i$ total}$
 
 or, in vectorized form, 
-- $[ r_1 \ r_2 \ ...  \ r_n ] \times \left[\begin{matrix} c_1 \\ \vdots \\ c_m \end{matrix} \right] \times \cfrac{1}{N}$ 
+- $[ r_1 \ r_2 \ ...  \ r_n ] \times \left[\begin{matrix} c_1 \\\\ \vdots \\\\ c_m \end{matrix} \right] \times \cfrac{1}{N}$ 
 - with $n$ rows and $m$ columns
 
 

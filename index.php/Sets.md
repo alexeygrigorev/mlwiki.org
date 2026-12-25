@@ -25,8 +25,8 @@ Sets are divided into *finite* sets (for example, the number of residents of a c
   $A = \{a_1, a_2, ..., a_n\}$
 
 - Characteristic properties:
-  $A = \{ x |  P(x) \}$, where $P(x)$ is a property possessed by elements $x \in A$ and not possessed by $x \notin A$.
-  - For example, $X = \{x |  x^2 - 3x + 2 = 0\}$
+  $A = \{ x \vert  P(x) \}$, where $P(x)$ is a property possessed by elements $x \in A$ and not possessed by $x \notin A$.
+  - For example, $X = \{x \vert  x^2 - 3x + 2 = 0\}$
 ### Subsets
 If every element of set $A$ is also an element of set $B$, then $A$ is a *subset* of $B$. This is denoted $A \subset B$.
 
@@ -47,27 +47,27 @@ The *universal set* $U$ is a set that includes all possible elements. That is, f
 ### Intersection
 The *intersection* (product) of sets $A$ and $B$ is the set consisting of elements that belong to both $A$ and $B$ simultaneously.
 
-$A \cap B = \{ x |  x \in A \mbox{~and~} x \in B\}$
+$A \cap B = \{ x \vert  x \in A \mbox{~and~} x \in B\}$
 ### Union
 The *union* (sum) of $A$ and $B$ is the set of all elements belonging to at least $A$ or $B$.
 
-$A \cup B = \{ x |  x \in A \mbox{~and~} x \in B\}$
+$A \cup B = \{ x \vert  x \in A \mbox{~and~} x \in B\}$
 ### Difference
 The *difference* of $A$ and $B$ is the set consisting of all elements that belong to $A$ and do not belong to $B$.
 
-$A \backslash B = \{ x |  x \in A \mbox{~or~} x \notin B\}$
+$A \backslash B = \{ x \vert  x \in A \mbox{~or~} x \notin B\}$
 The *symmetric difference* of $A$ and $B$ is the set of elements belonging to either $A$ or $B$, but not to both $A$ and $B$ simultaneously.
 
 The *complement* of set A with respect to the universal set U is the set of all elements not belonging to set A, denoted $\bar{A}$.
 
-$\bar{A} = U \backslash A = \{ x |  x \in A \mbox{~and~} x \notin U \}$
+$\bar{A} = U \backslash A = \{ x \vert  x \in A \mbox{~and~} x \notin U \}$
 ### Cartesian Product
 The Cartesian product of sets $A$ and $B$ is the set of all ordered pairs $(a, b)$ such that $x \in A, y \in B$:
 
-$A \times B = \{ (x, y) |  x \in A, y \in B \}$
+$A \times B = \{ (x, y) \vert  x \in A, y \in B \}$
 Given $n$ sets $X_1, X_2, ..., X_n$, the Cartesian product $X_1 \times X_2 \times ... \times X_n$ is the set of all possible ordered tuples $\alpha = (x_1, x_2, ..., x_n)$ such that $x_1 \in X_1, x_2 \in X_2, ..., x_n \in X_n$:
 
-$X_1, X_2, ..., X_n = \{ (x_1, x_2, ..., x_n) |  x_i \in X_i, i = 1, ..., n \}$
+$X_1, X_2, ..., X_n = \{ (x_1, x_2, ..., x_n) \vert  x_i \in X_i, i = 1, ..., n \}$
 Each tuple $\alpha = (x_1, x_2, ..., x_n)$ is called a tuple of length $n$, composed of elements of the set $X^n = X \times X \times ... \times X$. The element $x_i$ is called the $i$-th component of the tuple.
 
 Differences between a tuple and a set:

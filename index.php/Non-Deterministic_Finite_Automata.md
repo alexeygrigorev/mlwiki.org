@@ -134,7 +134,7 @@ Next, we define the transition function $\delta_D$ as
 
 
 Problem:
-- the number of states in DFA is exponential to $|  Q |$
+- the number of states in DFA is exponential to $\vert  Q \vert$
 - so it may also be very expensive to transform NFA to DFA
 - it gets very hard to visualize
 
@@ -170,7 +170,7 @@ Here we can show that
 - (recall that $\delta_N(q_0, w)$ returns a set, and $\delta_D( \{q_0\}, w)$ returns a state which also can be seen as a set)
 
 
-Proof by induction on $|  w |$
+Proof by induction on $\vert  w \vert$
 - IH: $\delta_N(q_0, w) \equiv \delta_D( \{q_0\}, w)$
 - basis: $w = \epsilon$
   - $\delta_N(q_0, \epsilon) \equiv \delta_D( \{q_0\}, \epsilon) \equiv \{q_0\}$
@@ -328,15 +328,15 @@ Transformation
 
 
 ## Complexity
-$n$ - length of the input word, $|Q|$ - number of states
+$n$ - length of the input word, $\vert Q\vert$ - number of states
 
 direct simulation:
 - track the set of states the NFA can be in
 - one symbol replaces this set by the union of transitions from its members
-- at most $|Q|$ states in the set, so one symbol costs $O(|Q|^2)$ transition lookups worst case, the whole word $O(n \cdot |Q|^2)$
+- at most $\vert Q\vert$ states in the set, so one symbol costs $O(\vert Q\vert^2)$ transition lookups worst case, the whole word $O(n \cdot \vert Q\vert^2)$
 
 via subset construction:
-- one DFA state per subset of NFA states that actually occurs, worst case $2^{|Q|}$ states
+- one DFA state per subset of NFA states that actually occurs, worst case $2^{\vert Q\vert}$ states
 - after the conversion, running the DFA on a word costs $O(n)$
 
 ## Summary

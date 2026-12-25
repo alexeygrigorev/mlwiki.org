@@ -12,7 +12,7 @@ The nullspace of $A$ contains all $\mathbf x$ that solve the [system](System_of_
 
 
 ### Example
-$A = \begin{bmatrix} 1 & 1 & 2 \\ 2 & 1 & 3 \\ 3 & 1 & 4 \\ 4 & 1 & 5 \\ \end{bmatrix}$, $\mathbf x = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix}$, $\mathbf b = \mathbf 0_4 = \begin{bmatrix} 0 \\ 0 \\ 0 \\ 0 \end{bmatrix}$
+$A = \begin{bmatrix} 1 & 1 & 2 \\\\ 2 & 1 & 3 \\\\ 3 & 1 & 4 \\\\ 4 & 1 & 5 \\\\ \end{bmatrix}$, $\mathbf x = \begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \end{bmatrix}$, $\mathbf b = \mathbf 0_4 = \begin{bmatrix} 0 \\\\ 0 \\\\ 0 \\\\ 0 \end{bmatrix}$
 - There are 3 columns and they are 4-dim vectors 
 - the [Column Space](Column_Space) $C(A)$ is a subspace of $\mathbb R^4$, but $\text{dim } C(A) = 2$ (because the rank of this matrix is 2)
 - since there are only 3 columns, the number of unknowns is 3 - so $N(A)$ is a subspace of $\mathbb R^3$
@@ -21,7 +21,7 @@ $A = \begin{bmatrix} 1 & 1 & 2 \\ 2 & 1 & 3 \\ 3 & 1 & 4 \\ 4 & 1 & 5 \\ \end{bm
 Let's find what's inside $N(A)$
 - i.e. all such $\mathbf x$ that solve $A \mathbf x = \mathbf 0$ 
 - $\mathbf 0 \in N(A)$ always
-- $\begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix}$ or any multiple of this vector $c \cdot \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix}$
+- $\begin{bmatrix} 1 \\\\ 1 \\\\ -1 \end{bmatrix}$ or any multiple of this vector $c \cdot \begin{bmatrix} 1 \\\\ 1 \\\\ -1 \end{bmatrix}$
 - so it's a subspace - a line in $\mathbb R^3$ through the origin
 
 
@@ -59,7 +59,7 @@ $\big[ - \, \mathbf y^T - \big] \Bigg[ ~ ~ ~ ~ ~ {A} ~ ~ ~ ~ ~ \Bigg] = \big[ - 
 Let's consider this example 
 
 Let $A$ be some rectangular matrix and we find it's rref $R$
-- $A = \begin{bmatrix} 1 & 2 & 3 & 1 \\ 1 & 1 & 2 & 1 \\ 2 & 3 & 5 & 2 \\ \end{bmatrix} \leadsto \begin{bmatrix} 1 & 0 & 1 & 1 \\ 0 & 1 & 1 & 0 \\ 0 & 0 & 0 & 0 \\ \end{bmatrix} = R$
+- $A = \begin{bmatrix} 1 & 2 & 3 & 1 \\\\ 1 & 1 & 2 & 1 \\\\ 2 & 3 & 5 & 2 \\\\ \end{bmatrix} \leadsto \begin{bmatrix} 1 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & 0 \\\\ 0 & 0 & 0 & 0 \\\\ \end{bmatrix} = R$
 - we see that one of the rows are $\mathbf 0$ - so the nullspace of $A^T$ should have something apart from $\mathbf 0$
 
 
@@ -72,9 +72,9 @@ How to best find this left nullspace?
   - but since $A$ is rectangular, it has no inverse 
 
 Example cont'd 
-- $\left[ \begin{array}{cccc| ccc} |1 & 2 & 3 & 1 & 1 & 0 & 0 \\ 1 & 1 & 2 & 1 & 0 & 1 & 0 \\ 2 & 3 & 5 & 2 & 0 & 0 & 1 \\ \end{array}\right] \leadsto \left[ \begin{array}{cccc| ccc} |1 & 0 & 1 & 1 & -1 & 2 & 0 \\ 0 & 1 & 1 & 0 & 1 & -1 & 0 \\ 0 & 0 & 0 & 0 & -1 & 0 & 1 \\ \end{array}\right]$
-- now if we take $E = \begin{bmatrix} -1 & 2 & 0 \\ 1 & -1 & 0 \\ -1 & 0 & 1 \\ \end{bmatrix}$ and multiply it by $A$, we get 
-  - $\begin{bmatrix} -1 & 2 & 0 \\ 1 & -1 & 0 \\ -1 & 0 & 1 \\ \end{bmatrix} \cdot \begin{bmatrix} 1 & 2 & 3 & 1 \\ 1 & 1 & 2 & 1 \\ 2 & 3 & 5 & 2 \\ \end{bmatrix} = \begin{bmatrix} - & - & - & - \\ - & - & - & - \\ 0 & 0 & 0 & 0 \\ \end{bmatrix}$
+- $\left[ \begin{array}{cccc&#124; ccc} \vert1 & 2 & 3 & 1 & 1 & 0 & 0 \\\\ 1 & 1 & 2 & 1 & 0 & 1 & 0 \\\\ 2 & 3 & 5 & 2 & 0 & 0 & 1 \\\\ \end{array}\right] \leadsto \left[ \begin{array}{cccc&#124; ccc} \vert1 & 0 & 1 & 1 & -1 & 2 & 0 \\\\ 0 & 1 & 1 & 0 & 1 & -1 & 0 \\\\ 0 & 0 & 0 & 0 & -1 & 0 & 1 \\\\ \end{array}\right]$
+- now if we take $E = \begin{bmatrix} -1 & 2 & 0 \\\\ 1 & -1 & 0 \\\\ -1 & 0 & 1 \\\\ \end{bmatrix}$ and multiply it by $A$, we get 
+  - $\begin{bmatrix} -1 & 2 & 0 \\\\ 1 & -1 & 0 \\\\ -1 & 0 & 1 \\\\ \end{bmatrix} \cdot \begin{bmatrix} 1 & 2 & 3 & 1 \\\\ 1 & 1 & 2 & 1 \\\\ 2 & 3 & 5 & 2 \\\\ \end{bmatrix} = \begin{bmatrix} - & - & - & - \\\\ - & - & - & - \\\\ 0 & 0 & 0 & 0 \\\\ \end{bmatrix}$
   - so indeed we manage to get the last row with zeros 
 - so we need the last row of $E$ to get $\mathbf 0^T$
   - recall the row picture from [Matrix Multiplication](Matrix_Multiplication)

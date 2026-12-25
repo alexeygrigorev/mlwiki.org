@@ -168,10 +168,10 @@ In [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata) (NFAs)
  |
 
 ## Complexity
-$n$ - length of the word, $|Q|$ - states
+$n$ - length of the word, $\vert Q\vert$ - states
 
 run on a word: 1 transition per symbol, $O(n)$ time, $O(1)$ extra space (current state only)
-transition table: $|Q| \cdot |\Sigma|$ entries
+transition table: $\vert Q\vert \cdot \vert\Sigma\vert$ entries
 
 ## Variants
 - [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata): from a state on one symbol several transitions are possible (or none). every NFA has an equivalent DFA

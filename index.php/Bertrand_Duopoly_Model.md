@@ -20,8 +20,8 @@ Consider a market with two firms $1$ and $2$ that produce identical products
 - the restrictions are $c_1 > 0, c_2 > 0, c_1 \ne c_2$
 
 The earned money of each firm:
-- $\pi_1 = \left\{\begin{matrix} A - p_1 & \text{if } p_1 < p_2 \\ \cfrac{A - p_1}{2} & \text{if } p_1 = p_2 \\ 0 &  \text{if } p_1 > p_2 \end{matrix}\right.$
-- $\pi_2 = \left\{\begin{matrix} A - p_2 & \text{if } p_2 < p_1 \\ \cfrac{A - p_2}{2} & \text{if } p_2 = p_1 \\ 0 &  \text{if } p_2 > p_1 \end{matrix}\right.$
+- $\pi_1 = \left\{\begin{matrix} A - p_1 & \text{if } p_1 < p_2 \\\\ \cfrac{A - p_1}{2} & \text{if } p_1 = p_2 \\\\ 0 &  \text{if } p_1 > p_2 \end{matrix}\right.$
+- $\pi_2 = \left\{\begin{matrix} A - p_2 & \text{if } p_2 < p_1 \\\\ \cfrac{A - p_2}{2} & \text{if } p_2 = p_1 \\\\ 0 &  \text{if } p_2 > p_1 \end{matrix}\right.$
 
 
 But we need to take into account the cost of production.

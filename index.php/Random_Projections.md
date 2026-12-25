@@ -25,7 +25,7 @@ by Johnson-Lidenstrauss Lemma (see Achlioptas2003) know that
 ### Example
 $\mathbf x = (3, 4)$, $R = (1, 1) / \sqrt{2}$
 
-$R \mathbf x = 7/\sqrt{2} \approx 4.95$, $||\mathbf x|| = 5$
+$R \mathbf x = 7/\sqrt{2} \approx 4.95$, $\vert\vert\mathbf x\vert\vert = 5$
 
 ## Applications
 - $k \ll n$: cluster / classify $R \mathbf x \in \mathbb R^k$ instead of $\mathbf x \in \mathbb R^n$

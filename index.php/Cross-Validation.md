@@ -23,7 +23,7 @@ it's better to choose examples for training/testing [sets](Sets) randomly
   - Test Error: $J_{\text{test}}(\theta) = \cfrac{1}{m_{\text{test}}} \sum \text{error} \big(h_{\theta}(x_{\text{test}}^{(i)}), y_{\text{test}}^{(i)} \big)$
   - $\text{error}(h_{\theta}(x), y)$
     - Average Square Error: $\text{error}(h_{\theta}(x), y) = \cfrac{1}{2} (h_{\theta}(x) - y)^2$
-    - Misclassification Error: $\text{error}(h_{\theta}(x), y) = \left\{\begin{array}{l} 0 \text { if classification is correct} \\ 1 \text{ otherwise} \end{array}\right.$
+    - Misclassification Error: $\text{error}(h_{\theta}(x), y) = \left\{\begin{array}{l} 0 \text { if classification is correct} \\\\ 1 \text{ otherwise} \end{array}\right.$
 
 
 ## Cross-Validation

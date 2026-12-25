@@ -14,10 +14,10 @@ How to connect [Hypothesis Testing](Statistical_Tests_of_Significance) and [Conf
 Observations:
 - $n = 1000$
 - $\hat{p} = 0.576$
-- under $H_0$, is difference $|  \hat{p} - p | = | \hat{p} - 0.5 | = 0.076$ too large to reject H_0?
+- under $H_0$, is difference $\vert  \hat{p} - p \vert = \vert \hat{p} - 0.5 \vert = 0.076$ too large to reject H_0?
 
 We calculate $p$-value
-  $P(\mid \hat{p} - 0.5\mid \geqslant 0.076) \approx P(\mid N(0, 1)| \geqslant 4.81 ) \approx 1 / 663000 \leqslant 0.05$
+  $P(\mid \hat{p} - 0.5\mid \geqslant 0.076) \approx P(\mid N(0, 1)\vert \geqslant 4.81 ) \approx 1 / 663000 \leqslant 0.05$
 And reject the $H_0$ because the $p$-value is small
 
 
@@ -31,7 +31,7 @@ Suppose we have a test of the following form
 - $H_0: \mu = \mu_0, H_A: \mu \neq \mu_0$
 - Our observations are: $n$, $\bar{X}$, $s$, 
 - We're interested in the difference between observed mean and the true mean:
-  $\Delta = | \bar{X} - \mu_0|$
+  $\Delta = \vert \bar{X} - \mu_0\vert$
 So we reject $H_0$ if
 - $P(\mid \bar{X} - \mu_0\mid \geqslant \Delta) \leqslant \alpha$
 - $P\left(\left\vert  \cfrac{\bar{X} - \mu_0}{\sqrt{s^2 / n}} \right\vert \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) = P\left(\left\vert t_{n - 1} \right\vert \geqslant \cfrac{\Delta}{\sqrt{s^2 / n}} \right) \leqslant \alpha$
@@ -44,7 +44,7 @@ This will only happen if
 And $(1 - \alpha)$ Confidence Intervals for $\mu$ is
 - $\bar{X} \pm T_{\alpha/2, n-1} \cdot \sqrt{s^2 / n}$
 - This misses $\mu_0$ when 
-  $| \bar{X} - \mu_0 | \geqslant T_{\alpha/2, n-1} \cdot \sqrt{s^2 / n}$
+  $\vert \bar{X} - \mu_0 \vert \geqslant T_{\alpha/2, n-1} \cdot \sqrt{s^2 / n}$
 
 So these are equivalent:
   Reject $H_0$ when C.I. misses $\mu_0$

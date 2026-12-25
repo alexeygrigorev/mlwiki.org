@@ -249,7 +249,7 @@ We have the following test
 $p$-value:
 - $P(\mid \bar{X}_1 - \bar{X}_2 \mid \geqslant  4.2 ) = $
 - $P \left( \left\vert  \cfrac{(\bar{X}_1 - \bar{X}_2) - (\mu_1 - \mu_2)}{\sqrt{s_1^2 / n_1 + s_2^2 / n_2}} \right\vert  \geqslant  \cfrac{4.2}{\sqrt{s_1^2 / n_1 + s_2^2 / n_2}} \right) \approx $
-- $P\left( | t_\text{df} |  \geqslant \cfrac{4.2}{\sqrt{181.5 / 281 + 231 / 119}} \right) = 0.0097$
+- $P\left( \vert t_\text{df} \vert  \geqslant \cfrac{4.2}{\sqrt{181.5 / 281 + 231 / 119}} \right) = 0.0097$
 pretty small, so we reject the $H_0$.
 
 
@@ -271,7 +271,7 @@ Our test:
 $p$-value:
 - $P(\mid \bar{X}_1 - \bar{X}_2 \mid \geqslant  6.1 ) = $
 - $P \left( \left\vert  \cfrac{(\bar{X}_1 - \bar{X}_2) - (\mu_1 - \mu_2)}{\sqrt{s_1^2 / n_1 + s_2^2 / n_2}} \right\vert  \geqslant  \cfrac{6.1}{\sqrt{s_1^2 / n_1 + s_2^2 / n_2}} \right) \approx $
-- $P ( | t_\text{df} |  \geqslant 1.90 ) \approx 0.09$
+- $P ( \vert t_\text{df} \vert  \geqslant 1.90 ) \approx 0.09$
 Not so small - we can't reject the $H_0$, it might be true that $\mu_0 = \mu_1$
 
 

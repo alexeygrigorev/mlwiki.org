@@ -208,10 +208,10 @@ Another way:
 ## Representation
 ### Partitioned Matrices
 Let's have a look at $A = U \Sigma V^T$ for $m \times n$ matrix $A$: 
-- $A = \left[ \begin{array}{cccc| ccc}  ||  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r & \mathbf u_{r+1} & \cdots & \mathbf u_m \\ |  & | & & | & | & & | \\ ||  & | & & | & | & & | \\ |\end{array} \right] \left[ \begin{array}{cccc| ccc}  |\sigma_1            &        &           &        & \\ &          \sigma_2 &        &           &        & \\ &          &          \ddots   &           &        & \\ &          &          &        \sigma_r  &        & \\ \hline &          &          &        &           0        & \\ &          &          &        &           & \ddots & \\ &          &          &        &           &        & 0 \\ \end{array} \right] \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \hline - & \mathbf v_{r+1}^T & - \\ & \vdots &  \\ - & \mathbf v_n^T & - \\ \end{bmatrix}$ 
+- $$A = \left[ \begin{array}{cccc| ccc}  ||  & | & & | & | & & | \\\\ ||  & | & & | & | & & | \\\\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r & \mathbf u_{r+1} & \cdots & \mathbf u_m \\\\ |  & | & & | & | & & | \\\\ ||  & | & & | & | & & | \\\\ |\end{array} \right] \left[ \begin{array}{cccc| ccc}  |\sigma_1            &        &           &        & \\\\ &          \sigma_2 &        &           &        & \\\\ &          &          \ddots   &           &        & \\\\ &          &          &        \sigma_r  &        & \\\\ \hline &          &          &        &           0        & \\\\ &          &          &        &           & \ddots & \\\\ &          &          &        &           &        & 0 \\\\ \end{array} \right] \begin{bmatrix} - & \mathbf v_1^T & - \\\\ & \vdots &  \\\\ - & \mathbf v_1^T & - \\\\ \hline - & \mathbf v_{r+1}^T & - \\\\ & \vdots &  \\\\ - & \mathbf v_n^T & - \\\\ \end{bmatrix}$$
 - Then using [Matrix Multiplication](Matrix_Multiplication) for block-partitioned matrices, we see that 
-- $A = \begin{bmatrix} |  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ |  & | & & | \\ |\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\ &          \sigma_2 &        & \\ &          &          \ddots   & \\ &          &          &        \sigma_r \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \end{bmatrix} + \begin{bmatrix} |  & & | \\ |\mathbf u_{r+1} & \cdots & \mathbf u_m \\ |  & & | \\ |\end{bmatrix} \begin{bmatrix} 0 &        &   \\ & \ddots &   \\ &        & 0 \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_{r+1}^T & - \\ & \vdots &  \\ - & \mathbf v_n^T & - \\ \end{bmatrix}$
-- so, $A = \begin{bmatrix} |  & | & & | \\ |\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\ |  & | & & | \\ |\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\ &          \sigma_2 &        & \\ &          &          \ddots   & \\ &          &          &        \sigma_r \\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\ & \vdots &  \\ - & \mathbf v_1^T & - \\ \end{bmatrix} $
+- $A = \begin{bmatrix} \vert  & \vert & & \vert \\\\ \vert\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\\\ \vert  & \vert & & \vert \\\\ \vert\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\\\ &          \sigma_2 &        & \\\\ &          &          \ddots   & \\\\ &          &          &        \sigma_r \\\\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\\\ & \vdots &  \\\\ - & \mathbf v_1^T & - \\\\ \end{bmatrix} + \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf u_{r+1} & \cdots & \mathbf u_m \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix} \begin{bmatrix} 0 &        &   \\\\ & \ddots &   \\\\ &        & 0 \\\\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_{r+1}^T & - \\\\ & \vdots &  \\\\ - & \mathbf v_n^T & - \\\\ \end{bmatrix}$
+- so, $A = \begin{bmatrix} \vert  & \vert & & \vert \\\\ \vert\mathbf u_1 & \mathbf u_2 & \cdots & \mathbf u_r \\\\ \vert  & \vert & & \vert \\\\ \vert\end{bmatrix} \begin{bmatrix} \sigma_1            &        & \\\\ &          \sigma_2 &        & \\\\ &          &          \ddots   & \\\\ &          &          &        \sigma_r \\\\ \end{bmatrix} \begin{bmatrix} - & \mathbf v_1^T & - \\\\ & \vdots &  \\\\ - & \mathbf v_1^T & - \\\\ \end{bmatrix} $
 
 - so only first $r$ $\mathbf v_i$'s and $\mathbf u_i$'s contribute something
 - now $U$ and $V$ become rectangular and $\Sigma$ square:
@@ -313,13 +313,13 @@ error of the rank-1 approximation: 0.5143005806586443
 rank-1 approximation: keep $\sigma_1$ only. error = $\sigma_2$ = 0.51
 
 ## Worked Example
-$A = \begin{bmatrix} 3 & 4 \\ 0 & 0 \end{bmatrix}$
-- $A^T A = \begin{bmatrix} 9 & 12 \\ 12 & 16 \end{bmatrix}$
+$A = \begin{bmatrix} 3 & 4 \\\\ 0 & 0 \end{bmatrix}$
+- $A^T A = \begin{bmatrix} 9 & 12 \\\\ 12 & 16 \end{bmatrix}$
 - eigenvalues of $A^T A$: $25$ and $0$
 - singular values: $\sigma_1 = \sqrt{25} = 5$, $\sigma_2 = 0$
-- $\lambda = 25$: $\mathbf v_1 = \begin{bmatrix} 3/5 \\ 4/5 \end{bmatrix}$ (from $(A^T A - 25 I) \mathbf v = \mathbf 0$)
-- $\mathbf u_1 = A \mathbf v_1 / \sigma_1 = \begin{bmatrix} 5 \\ 0 \end{bmatrix} / 5 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$
-- $\sigma_1 \mathbf u_1 \mathbf v_1^T = 5 \begin{bmatrix} 1 \\ 0 \end{bmatrix} \begin{bmatrix} 3/5 & 4/5 \end{bmatrix} = \begin{bmatrix} 3 & 4 \\ 0 & 0 \end{bmatrix} = A$
+- $\lambda = 25$: $\mathbf v_1 = \begin{bmatrix} 3/5 \\\\ 4/5 \end{bmatrix}$ (from $(A^T A - 25 I) \mathbf v = \mathbf 0$)
+- $\mathbf u_1 = A \mathbf v_1 / \sigma_1 = \begin{bmatrix} 5 \\\\ 0 \end{bmatrix} / 5 = \begin{bmatrix} 1 \\\\ 0 \end{bmatrix}$
+- $\sigma_1 \mathbf u_1 \mathbf v_1^T = 5 \begin{bmatrix} 1 \\\\ 0 \end{bmatrix} \begin{bmatrix} 3/5 & 4/5 \end{bmatrix} = \begin{bmatrix} 3 & 4 \\\\ 0 & 0 \end{bmatrix} = A$
 
 
 ## Applications

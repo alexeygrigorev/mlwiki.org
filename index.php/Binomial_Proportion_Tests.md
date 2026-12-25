@@ -266,7 +266,7 @@ $p$-value (under $H_0$):
 - $P(\mid \hat{p}_1 - \hat{p}_2 \mid \geqslant 0.04 ) = $
 - $P \left( \left\vert  \cfrac{  (\hat{p}_1 - \hat{p}_2) - (p_1 - p_2)  }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right\vert \geqslant \cfrac{ 0.04 }{\sqrt{\hat{p} (1 - \hat{p})(1/n_1 + 1/n_2)}} \right) \approx $
 - $P \left( \vert  N(0, 1) \vert \geqslant \cfrac{ 0.04 }{\sqrt{0.506 (1 - 0.506)(1/1010 + 1/563)}} \right) \approx $
-- $P( \mid N(0, 1) | \geqslant 1.52 ) \approx 0.129 $
+- $P( \mid N(0, 1) \vert \geqslant 1.52 ) \approx 0.129 $
 Not so unlikely, so we cannot reject $H_0$. Perhaps no drop.
 
 

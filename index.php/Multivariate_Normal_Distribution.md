@@ -44,7 +44,7 @@ last_updated: 2026-12-25
 <!-- calculator pending component: type=multivariateNormal is not yet in the distribution-calculator component; the slot is here, after Moments -->
 
 ### Example
-The bivariate case, $\boldsymbol{\mu} = (0, 0)$ and $\Sigma = \begin{pmatrix} 1 & 0.5 \\ 0.5 & 1 \end{pmatrix}$, so $\rho = 0.5$.
+The bivariate case, $\boldsymbol{\mu} = (0, 0)$ and $\Sigma = \begin{pmatrix} 1 & 0.5 \\\\ 0.5 & 1 \end{pmatrix}$, so $\rho = 0.5$.
 
 Compute $f(0, 0)$ step by step:
 - $\det \Sigma = 1 - 0.5^2 = 0.75$

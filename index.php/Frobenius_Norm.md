@@ -24,7 +24,7 @@ Is a norm for [Matrix Vector Spaces](Matrix_Vector_Spaces): a [vector space](Vec
 What about the norm of two rank-1 matrices?
 - let $A = \mathbf x \mathbf y^T$ and $B = \mathbf u \mathbf v^T$ 
 - then $\langle A, B \rangle = \langle \mathbf x \mathbf y^T, \mathbf u \mathbf v^T \rangle$
-- $\mathbf x \mathbf y^T = \begin{bmatrix} |  & & | \\ |\mathbf x y_1 & \cdots & \mathbf x y_n \\ |  & & | \\ |\end{bmatrix}$ and $\mathbf u \mathbf v^T = \begin{bmatrix} |  & & | \\ |\mathbf u v_1 & \cdots & \mathbf u v_n \\ |  & & | \\ |\end{bmatrix}$
+- $\mathbf x \mathbf y^T = \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf x y_1 & \cdots & \mathbf x y_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix}$ and $\mathbf u \mathbf v^T = \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf u v_1 & \cdots & \mathbf u v_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix}$
 - thus, $\langle \mathbf x \mathbf y^T, \mathbf u \mathbf v^T \rangle = \sum\limits_i \langle \mathbf x y_i , \mathbf u v_i \rangle = \langle \mathbf x, \mathbf u \rangle \sum_i y_i v_i = \langle \mathbf x, \mathbf u \rangle  \langle \mathbf y, \mathbf v \rangle$
 
 
@@ -51,7 +51,7 @@ Same applies if $\mathbf y_i$ are orthogonal/orthonormal
 ## Norm of Matrices
 ### [Rank-1 Matrices](Outer_Product)
 Suppose $A$ is a rank-1 [matrix](Matrix), i.e. $A = \mathbf x \mathbf y^T$
-- $A = \mathbf x \mathbf y^T = \begin{bmatrix} |  & & | \\ |\mathbf x y_i & \cdots & \mathbf x y_n \\ |  & & | \\ |\end{bmatrix} = \begin{bmatrix} - & x_1 \mathbf y & - \\ & \vdots &  \\ - & x_n \mathbf y & - \end{bmatrix} = \begin{bmatrix} x_1 y_1 & \cdots & x_1 y_n \\ \vdots & \ddots & \vdots \\ x_n y_1 & \cdots & x_n y_n \\ \end{bmatrix}$ 
+- $A = \mathbf x \mathbf y^T = \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf x y_i & \cdots & \mathbf x y_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix} = \begin{bmatrix} - & x_1 \mathbf y & - \\\\ & \vdots &  \\\\ - & x_n \mathbf y & - \end{bmatrix} = \begin{bmatrix} x_1 y_1 & \cdots & x_1 y_n \\\\ \vdots & \ddots & \vdots \\\\ x_n y_1 & \cdots & x_n y_n \\\\ \end{bmatrix}$ 
 - thus $\|  A \|^2_F = \sum_i \| y_i \mathbf x \|^2 = \sum_i \| x_i \mathbf y \|^2 = \sum_{ij} (x_i y_j)^2$
 - can simplify it further: $\|  A \|^2_F = \sum_i \| y_i \mathbf x \|^2 = \sum_i y_i^2 \| \mathbf x \|^2 = \| \mathbf x \|^2 \sum_i y_i^2 = \| \mathbf x \|^2 \| \mathbf y \|^2$
 
@@ -85,7 +85,7 @@ Can also apply SVD to show that:
 
 
 ## Worked Example
-Example: $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$
+Example: $A = \begin{bmatrix} 1 & 2 \\\\ 3 & 4 \end{bmatrix}$
 - $\| A \|_F = \sqrt{1^2 + 2^2 + 3^2 + 4^2} = \sqrt{30} \approx 5.48$
 
 

@@ -68,7 +68,7 @@ We see that we need to enumerate all possible join orderings
 - in how many ways we can put ()s?
 - how many [permutations](Permutations) are there?
 
-$\Rightarrow$ the number of possible orderings is $n|   \times T(n)$
+$\Rightarrow$ the number of possible orderings is $n\vert   \times T(n)$
 - $n!$ - number of ways to permute $n$ relations
 - $T(n)$ ways to create a binary [tree](Tree) over $n$ leaf nodes
 - $T(1) = 1, T(n) = \sum_{i = 1}^{n - 1} T(i) \times T(n - 1)$

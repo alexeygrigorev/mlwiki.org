@@ -76,7 +76,7 @@ Both definitions are equivalent.
 I.e. $\vec v \cdot \vec w = \mathbf v^T \mathbf w = \|  \vec v \| \| \vec w \| \cos \theta = \sum\limits_{i = 1}^n v_i w_i$
 Why? 
 - let $\vec e_1, \ ... \ , \vec e_n$ be the standard basis in $\mathbb R^n$
-- these vectors are orthonormal, i.e. $\vec e_i \cdot \vec e_j = \begin{cases} 1 & \text{if } i = j \\ 0 & \text{if } i \ne j \\ \end{cases}$
+- these vectors are orthonormal, i.e. $\vec e_i \cdot \vec e_j = \begin{cases} 1 & \text{if } i = j \\\\ 0 & \text{if } i \ne j \\\\ \end{cases}$
 - let's consider a dot product $\vec v \cdot \vec e_i$: $\vec v \cdot \vec e_i = \|  \vec v \| \cos \theta = v_i$ - it's a projection of $\vec v$ onto $ \vec e_i$ - which is $i$th component of $\vec v$
 - we can project $\vec v$ and $\vec w$ onto the entire basis and get
 - $\vec v = \sum\limits_{i = 1}^n v_i \cdot \vec e_i$ and $\vec w = \sum\limits_{i = 1}^n w_i \cdot \vec e_i$

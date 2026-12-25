@@ -60,7 +60,7 @@ Example:
 ## Sequential Pattern Mining
 Like in Local Pattern Discovery, we have the notion of Support
 - the support of sequence $s$ w.r.t to dataset $D$ is the # of sequenced in $D$ that support $s$ 
-- $\text{supp}(s, D) = \big|  \{ s' \in D \ : \ s \sqsubseteq s' \} \big|$
+- $\text{supp}(s, D) = \big\vert  \{ s' \in D \ : \ s \sqsubseteq s' \} \big\vert$
 Frequent patterns:
 - a sequence $s$ is frequent if $\text{supp}(s, D) \geqslant \theta$
 - where $\theta$ is the desired minimal support (parameter)

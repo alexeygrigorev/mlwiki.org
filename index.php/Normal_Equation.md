@@ -29,11 +29,11 @@ Suppose we have
 - $m$ training examples $(\mathbf x_i, y_i)$
 - $n$ features, $\mathbf x_i = \big[x_{i1}, \ ... \ , x_{in} \big]^T \in \mathbb{R}^n$
 - We can put all such $\mathbf x_i$ as rows of a [matrix](Matrix) $X$ (sometimes called a *design matrix*)
-- $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{11} & \cdots & x_{1n}  \\ &  \ddots &  \\ x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix}$
-- the observed values: $\mathbf y = \begin{bmatrix} y_1 \\ \vdots \\ y_m \end{bmatrix} \in \mathbb{R}^{m}$
+- $X = \begin{bmatrix} - \ \mathbf x_1^T - \\\\ \vdots  \\\\ - \ \mathbf x_m^T -   \\\\ \end{bmatrix} = \begin{bmatrix} x_{11} & \cdots & x_{1n}  \\\\ &  \ddots &  \\\\ x_{m1} & \cdots & x_{mn}  \\\\ \end{bmatrix}$
+- the observed values: $\mathbf y = \begin{bmatrix} y_1 \\\\ \vdots \\\\ y_m \end{bmatrix} \in \mathbb{R}^{m}$
 - Thus, we expressed our problem in the matrix form: $X \mathbf w = \mathbf y$
 - Note that there's usually additional feature $x_{i0} = 1$ - the slope, 
-  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ - \ \mathbf x_2^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{10} & x_{11} & \cdots & x_{1n}  \\ x_{20} & x_{21} & \cdots & x_{2n}  \\ & &  \ddots &  \\ x_{m0} & x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix} \in \mathbb R^{m \times n + 1}$
+  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix} - \ \mathbf x_1^T - \\\\ - \ \mathbf x_2^T - \\\\ \vdots  \\\\ - \ \mathbf x_m^T -   \\\\ \end{bmatrix} = \begin{bmatrix} x_{10} & x_{11} & \cdots & x_{1n}  \\\\ x_{20} & x_{21} & \cdots & x_{2n}  \\\\ & &  \ddots &  \\\\ x_{m0} & x_{m1} & \cdots & x_{mn}  \\\\ \end{bmatrix} \in \mathbb R^{m \times n + 1}$
 
 
 Thus we have a system 
@@ -137,12 +137,12 @@ Suppose we have the following dataset:
 - ${\cal D} = \{ (1,1), (2,2), (3,2) \}$
 
 so we have this system:
-- $\left\{\begin{array}{l} x_0 +   x_1 = 1\\ x_0 + 2 x_1 = 2\\ x_0 + 2 x_1 = 3\\ \end{array}\right.$
+- $\left\{\begin{array}{l} x_0 +   x_1 = 1\\\\ x_0 + 2 x_1 = 2\\\\ x_0 + 2 x_1 = 3\\\\ \end{array}\right.$
 - first column is always 1 because it's our intercept term $x_0$, and $x_1$ is the slope
-- the matrix form is $\begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} \begin{bmatrix} x_0 \\ x_1 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 2 \end{bmatrix}$
+- the matrix form is $\begin{bmatrix} 1 & 1\\\\ 1 & 2\\\\ 1 & 3\\\\ \end{bmatrix} \begin{bmatrix} x_0 \\\\ x_1 \end{bmatrix} = \begin{bmatrix} 1 \\\\ 2 \\\\ 2 \end{bmatrix}$
 - no line goes through these points at once
 - so we solve $A^T A \mathbf{\hat x} = A^T \mathbf b$ 
-- $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ \end{bmatrix} \begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} = \begin{bmatrix} 3 & 6\\ 6 & 14\\ \end{bmatrix}$
+- $\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ \end{bmatrix} \begin{bmatrix} 1 & 1\\\\ 1 & 2\\\\ 1 & 3\\\\ \end{bmatrix} = \begin{bmatrix} 3 & 6\\\\ 6 & 14\\\\ \end{bmatrix}$
 - this system is invertible, so we solve it and get $\hat x_0 = 2/3, \hat x_1 = 1/2$
 - thus the best line is $y = x_0 + x_1 t = 2/3 + 1/2 t$
 
@@ -160,11 +160,11 @@ Is this indeed the best straight line through these points?
 
 
 Let's check if $\mathbf p \; \bot \; \mathbf e$
-- $\mathbf{\hat x} = \begin{bmatrix} \hat x_0 \\ \hat x_1 \end{bmatrix} = \begin{bmatrix} 2/3 \\ 1/2 \end{bmatrix}$
-- thus $\mathbf p = A \mathbf{ \hat x } = \begin{bmatrix} p_1 \\ p_2 \\ p_3 \end{bmatrix} = \begin{bmatrix} 7/6 \\ 5/3 \\ 13/6 \end{bmatrix}$
-- $\mathbf p + \mathbf e = \mathbf b$, so $\mathbf e = \mathbf b - \mathbf p = \begin{bmatrix} 1 - 7/6 \\ 2 - 5/3 \\ 2 - 13/6 \end{bmatrix} = \begin{bmatrix} - 1/6 \\ 2/3 \\ -1/6 \end{bmatrix} $
+- $\mathbf{\hat x} = \begin{bmatrix} \hat x_0 \\\\ \hat x_1 \end{bmatrix} = \begin{bmatrix} 2/3 \\\\ 1/2 \end{bmatrix}$
+- thus $\mathbf p = A \mathbf{ \hat x } = \begin{bmatrix} p_1 \\\\ p_2 \\\\ p_3 \end{bmatrix} = \begin{bmatrix} 7/6 \\\\ 5/3 \\\\ 13/6 \end{bmatrix}$
+- $\mathbf p + \mathbf e = \mathbf b$, so $\mathbf e = \mathbf b - \mathbf p = \begin{bmatrix} 1 - 7/6 \\\\ 2 - 5/3 \\\\ 2 - 13/6 \end{bmatrix} = \begin{bmatrix} - 1/6 \\\\ 2/3 \\\\ -1/6 \end{bmatrix} $
 - $\mathbf p \; \bot \; \mathbf e$ $\Rightarrow$ $\mathbf p^T \mathbf e = 0$. 
-- Check: $\begin{bmatrix} 7/6 & 5/3 & 13/6 \end{bmatrix} \begin{bmatrix} - 1/6 \\ 2/3 \\ -1/6 \end{bmatrix} = - 7/6 \cdot 1/6 + 5/3 \cdot 2/3 - 13/6 \cdot 1/6 = 0$
+- Check: $\begin{bmatrix} 7/6 & 5/3 & 13/6 \end{bmatrix} \begin{bmatrix} - 1/6 \\\\ 2/3 \\\\ -1/6 \end{bmatrix} = - 7/6 \cdot 1/6 + 5/3 \cdot 2/3 - 13/6 \cdot 1/6 = 0$
 
 
 We can also verify that $\mathbf e \; \bot \; C(A)$ 
@@ -264,7 +264,7 @@ So we reduced OLS Regression problem to a diagonal form
 
 Minimization $\|  \Sigma \mathbf v - \mathbf z\|$:
 - $\text{diag}(\Sigma) = (\sigma_1, \ ... \ , \sigma_r, 0, \ ... \ , 0)$
-- $\Sigma \mathbf v = \begin{bmatrix} \sigma_1 \mathbf v_1 \\ \vdots \\ \sigma_r \mathbf v_r \\ 0 \\ \vdots \\ 0 \end{bmatrix}$ and therefore $\Sigma \mathbf v - \mathbf z = \begin{bmatrix} \sigma_1 v_1 - z_1 \\ \vdots \\ \sigma_r v_r - z_r \\ -z_{r+1} \\ \vdots \\ -z_{m} \end{bmatrix}$
+- $\Sigma \mathbf v = \begin{bmatrix} \sigma_1 \mathbf v_1 \\\\ \vdots \\\\ \sigma_r \mathbf v_r \\\\ 0 \\\\ \vdots \\\\ 0 \end{bmatrix}$ and therefore $\Sigma \mathbf v - \mathbf z = \begin{bmatrix} \sigma_1 v_1 - z_1 \\\\ \vdots \\\\ \sigma_r v_r - z_r \\\\ -z_{r+1} \\\\ \vdots \\\\ -z_{m} \end{bmatrix}$
 - since we minimizing it w.r.t. $\mathbf v$, only first $r$ components of $\Sigma \mathbf v - \mathbf z$ matter
   - we can make these $\sigma_i v_i - z_i$ as small as possible by using $v_i = z_i / \sigma_i$
   - so first $r$ components become 0, and the rest are $-c_i$, thus, $\|  \Sigma \mathbf v - \mathbf z \|^2 = \sum\limits_{i = r+1}^m c_i^2$
@@ -286,7 +286,7 @@ Compact solution:
 We find $\mathbf w$ by calculating $\mathbf w = (X^T X + \lambda E^*)^{-1} \cdot X^T \cdot y$
 - where $E^* \in \mathbb{R}^{(n + 1) \times (n + 1)}$
   - and $E$ is almost identity matrix (1s on the main diagonal, the rest is 0s), except that the very first element is 0
-  - i.e. for $n = 2$ : $\left[\begin{matrix} 0 & 0 & 0 \\ 0 & 1 & 0  \\ 0 & 0 & 1 \\  \end{matrix} \right]$
+  - i.e. for $n = 2$ : $\left[\begin{matrix} 0 & 0 & 0 \\\\ 0 & 1 & 0  \\\\ 0 & 0 & 1 \\\\  \end{matrix} \right]$
   - because we don't regularize for the bias input $x_{i0} = 1$
 - $(X^T X + \lambda E^*)$ is always invertible
 

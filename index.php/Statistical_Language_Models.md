@@ -40,7 +40,7 @@ LMs:
 Can't enumerate all possible sentences, so need to make some assumptions to simplify the model
 
 Notation:
-- $V = \{w_1, \ ... \ , w_N\}$ is the vocabulary, $| V!= N$
+- $V = \{w_1, \ ... \ , w_N\}$ is the vocabulary, $\vert V!= N$
 
 
 ## Unigrams

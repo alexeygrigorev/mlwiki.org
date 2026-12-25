@@ -45,14 +45,14 @@ Eigenvalue Decomposition:
 ### Intuition
 Suppose we have $n$ linearly independent eigenvectors $\mathbf x_i$ of $A$
 - let's put them in columns of a matrix $S$ - eigenvector matrix 
-- $S = \begin{bmatrix} |  & & | \\ |\mathbf x_1 & ... & \mathbf x_n \\ |  & & | \\ |\end{bmatrix}$
+- $S = \begin{bmatrix} \vert  & & \vert \\\\ \vert\mathbf x_1 & ... & \mathbf x_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix}$
 
 
 Now what if we multiply $AS$? 
 - since all these $\mathbf x_i$ are eigenvectors, $A \mathbf x_i = \lambda_i \mathbf x_i$ 
-- thus, $AS = A \begin{bmatrix} |  & | & & | \\ |\mathbf x_1 & \mathbf x_2 & ... & \mathbf x_n \\ |  & | & & | \\ |\end{bmatrix} = \begin{bmatrix} |  & | & & | \\ |\lambda_1 \, \mathbf x_1 & \lambda_2 \, \mathbf x_2 & ... & \lambda_m \, \mathbf x_n \\ |  & | & & | \\ |\end{bmatrix}$ 
-- ok, now let's take the $\lambda_i$'s out: $\begin{bmatrix} |  & & | \\ |\lambda_1 \, \mathbf x_1 &  \lambda_2 \, \mathbf x_2 & ... & \lambda_m \, \mathbf x_n \\ |  & & | \\ |\end{bmatrix} = \begin{bmatrix} |  & | & & | \\ |\mathbf x_1 & \mathbf x_2 & ... & \mathbf x_n \\ |  & | &  & | \\ |\end{bmatrix} \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\ 0 & \lambda_2 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \lambda_n \\ \end{bmatrix}$
-- let's call this diagonal matrix $\Lambda = \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\ 0 & \lambda_2 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & \lambda_n \\ \end{bmatrix}$
+- thus, $AS = A \begin{bmatrix} \vert  & \vert & & \vert \\\\ \vert\mathbf x_1 & \mathbf x_2 & ... & \mathbf x_n \\\\ \vert  & \vert & & \vert \\\\ \vert\end{bmatrix} = \begin{bmatrix} \vert  & \vert & & \vert \\\\ \vert\lambda_1 \, \mathbf x_1 & \lambda_2 \, \mathbf x_2 & ... & \lambda_m \, \mathbf x_n \\\\ \vert  & \vert & & \vert \\\\ \vert\end{bmatrix}$ 
+- ok, now let's take the $\lambda_i$'s out: $\begin{bmatrix} \vert  & & \vert \\\\ \vert\lambda_1 \, \mathbf x_1 &  \lambda_2 \, \mathbf x_2 & ... & \lambda_m \, \mathbf x_n \\\\ \vert  & & \vert \\\\ \vert\end{bmatrix} = \begin{bmatrix} \vert  & \vert & & \vert \\\\ \vert\mathbf x_1 & \mathbf x_2 & ... & \mathbf x_n \\\\ \vert  & \vert &  & \vert \\\\ \vert\end{bmatrix} \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\\\ 0 & \lambda_2 & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & \lambda_n \\\\ \end{bmatrix}$
+- let's call this diagonal matrix $\Lambda = \begin{bmatrix} \lambda_1 & 0 & \cdots & 0 \\\\ 0 & \lambda_2 & \cdots & 0 \\\\ \vdots & \vdots & \ddots & \vdots \\\\ 0 & 0 & \cdots & \lambda_n \\\\ \end{bmatrix}$
 - so $AS = S \Lambda$
 
 
@@ -73,19 +73,19 @@ For symmetric $A$
 
 
 ## Worked Example
-Let $A = \begin{bmatrix} 3 & 1 \\ 1 & 3 \\ \end{bmatrix}$
-- $\text{det}(A - \lambda I) = \begin{bmatrix} 3 - \lambda & 1 \\ 1 & 3- \lambda \\ \end{bmatrix} = (3 - \lambda)^2 - 1 = 0$
+Let $A = \begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\\\ \end{bmatrix}$
+- $\text{det}(A - \lambda I) = \begin{bmatrix} 3 - \lambda & 1 \\\\ 1 & 3- \lambda \\\\ \end{bmatrix} = (3 - \lambda)^2 - 1 = 0$
 - or $(3 - \lambda)^2 = 1$
 - $3 - \lambda = \pm 1$
 - $\lambda_1 = 4, \lambda_2 = 2$
 
 Now can find eigenvectors
-- $(A - \lambda_1 I) \mathbf x_1 = (A - 4 I) \mathbf x_1 = 0$, so $x_1 = \begin{bmatrix} 1 \\ 1 \end{bmatrix} \in N(A - 4 I)$
-- $(A - \lambda_2 I) \mathbf x_2 = (A - 2 I) \mathbf x_2 = 0$, so $x_2 = \begin{bmatrix} -1 \\ 1 \end{bmatrix} \in N(A - 2 I)$
+- $(A - \lambda_1 I) \mathbf x_1 = (A - 4 I) \mathbf x_1 = 0$, so $x_1 = \begin{bmatrix} 1 \\\\ 1 \end{bmatrix} \in N(A - 4 I)$
+- $(A - \lambda_2 I) \mathbf x_2 = (A - 2 I) \mathbf x_2 = 0$, so $x_2 = \begin{bmatrix} -1 \\\\ 1 \end{bmatrix} \in N(A - 2 I)$
 
-- $S = \begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ (eigenvectors as columns), $\Lambda = \begin{bmatrix} 4 & 0 \\ 0 & 2 \end{bmatrix}$
-- $S^{-1} = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ -1 & 1 \end{bmatrix}$
-- $S \Lambda S^{-1} = \begin{bmatrix} 4 & -2 \\ 4 & 2 \end{bmatrix} \cdot \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 3 & 1 \\ 1 & 3 \end{bmatrix} = A$
+- $S = \begin{bmatrix} 1 & -1 \\\\ 1 & 1 \end{bmatrix}$ (eigenvectors as columns), $\Lambda = \begin{bmatrix} 4 & 0 \\\\ 0 & 2 \end{bmatrix}$
+- $S^{-1} = \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\\\ -1 & 1 \end{bmatrix}$
+- $S \Lambda S^{-1} = \begin{bmatrix} 4 & -2 \\\\ 4 & 2 \end{bmatrix} \cdot \cfrac{1}{2} \begin{bmatrix} 1 & 1 \\\\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 3 & 1 \\\\ 1 & 3 \end{bmatrix} = A$
 
 
 ## Use Cases
@@ -121,18 +121,18 @@ Suppose you are given a vector $\mathbf u_0$ and a recurrent formula $\mathbf u_
 - Fibonacci numbers is a sequence 0, 1, 1, 2, 3, 5, 8, 13... 
 - $F_{k + 2} = F_{k+ 1} + F_{k}$
 - it's a second order [Recurrence Equation](Recurrence_Equation)
-- Let's build a system: $\begin{cases} F_{k+2} = F_{k+1} + F_{k} \\ F_{k+1} = F_{k+1} \\ \end{cases}$
-- so let $\mathbf u_k = \begin{bmatrix} F_{k+1} \\ F_{k} \end{bmatrix}$, 
-- then $\mathbf u_{k + 1} = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} \begin{bmatrix} F_{k+1} \\ F_{k} \end{bmatrix} = A \, \mathbf u_k$
+- Let's build a system: $\begin{cases} F_{k+2} = F_{k+1} + F_{k} \\\\ F_{k+1} = F_{k+1} \\\\ \end{cases}$
+- so let $\mathbf u_k = \begin{bmatrix} F_{k+1} \\\\ F_{k} \end{bmatrix}$, 
+- then $\mathbf u_{k + 1} = \begin{bmatrix} 1 & 1 \\\\ 1 & 0 \end{bmatrix} \begin{bmatrix} F_{k+1} \\\\ F_{k} \end{bmatrix} = A \, \mathbf u_k$
 - so we have the recurrence equation $\mathbf u_{k+1} = A \mathbf u_k$
 - note that $A$ is symmetric, so it's diagonalizable 
 - let's find eigenvalues:
-  - $|  A - \lambda I | = \begin{vmatrix} |1 - \lambda & 1 \\ 1  & -\lambda \end{vmatrix} = \lambda^2 - \lambda - 1 = 0$ 
+  - $\vert  A - \lambda I \vert = \begin{vmatrix} \vert1 - \lambda & 1 \\\\ 1  & -\lambda \end{vmatrix} = \lambda^2 - \lambda - 1 = 0$ 
   - or $\lambda_{1,2} = \cfrac{1 \pm \sqrt{1+4}}{2} = \cfrac{1 \pm \sqrt{5}}{2}$ 
   - $\lambda_1 = 0.5 (1 + \sqrt{5}) \approx  1.618$
   - $\lambda_1 = 0.5 (1 - \sqrt{5}) \approx -0.618$
 - so, $\mathbf u_{100} = c_1 \lambda_1^{100} \mathbf v_1 + c_2 \lambda_2^{100} \mathbf v_2$
-  - $\lambda_1 > 1$ so powers of it grow faster, and $| \lambda_2| < 1$, so its powers decay
+  - $\lambda_1 > 1$ so powers of it grow faster, and $\vert \lambda_2\vert < 1$, so its powers decay
 - thus $\lambda_1$ controls everything
 - and we can approximate $F_{100} \approx c_1 \lambda_1^{100}$
 

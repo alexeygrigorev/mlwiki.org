@@ -20,11 +20,11 @@ Suppose we have
 - $m$ training examples $(\mathbf x_i, y_i)$
 - $n$ features, $\mathbf x_i = \big[x_{i1}, \ ... \ , x_{in} \big]^T \in \mathbb{R}^n$
 - We can put all such $\mathbf x_i$ as rows of a [matrix](Matrix) $X$ (sometimes called a *design matrix*)
-- $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{11} & \cdots & x_{1n}  \\ &  \ddots &  \\ x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix}$
-- the observed values: $\mathbf y = \begin{bmatrix} y_1 \\ \vdots \\ y_m \end{bmatrix} \in \mathbb{R}^{m}$
+- $X = \begin{bmatrix} - \ \mathbf x_1^T - \\\\ \vdots  \\\\ - \ \mathbf x_m^T -   \\\\ \end{bmatrix} = \begin{bmatrix} x_{11} & \cdots & x_{1n}  \\\\ &  \ddots &  \\\\ x_{m1} & \cdots & x_{mn}  \\\\ \end{bmatrix}$
+- the observed values: $\mathbf y = \begin{bmatrix} y_1 \\\\ \vdots \\\\ y_m \end{bmatrix} \in \mathbb{R}^{m}$
 - Thus, we expressed our problem in the matrix form: $X \mathbf w = \mathbf y$
 - Note that there's usually additional feature $x_{i0} = 1$ - the slope, 
-  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix} - \ \mathbf x_1^T - \\ - \ \mathbf x_2^T - \\ \vdots  \\ - \ \mathbf x_m^T -   \\ \end{bmatrix} = \begin{bmatrix} x_{10} & x_{11} & \cdots & x_{1n}  \\ x_{20} & x_{21} & \cdots & x_{2n}  \\ & &  \ddots &  \\ x_{m0} & x_{m1} & \cdots & x_{mn}  \\ \end{bmatrix} \in \mathbb R^{m \times n + 1}$
+  - so $\mathbf x_i \in \mathbb{R}^{n+1}$ and $X = \begin{bmatrix} - \ \mathbf x_1^T - \\\\ - \ \mathbf x_2^T - \\\\ \vdots  \\\\ - \ \mathbf x_m^T -   \\\\ \end{bmatrix} = \begin{bmatrix} x_{10} & x_{11} & \cdots & x_{1n}  \\\\ x_{20} & x_{21} & \cdots & x_{2n}  \\\\ & &  \ddots &  \\\\ x_{m0} & x_{m1} & \cdots & x_{mn}  \\\\ \end{bmatrix} \in \mathbb R^{m \times n + 1}$
 
 
 Thus we have a system 
@@ -64,10 +64,10 @@ Alternatively, we can use Gradient Descent:
 ## Example
 Suppose we have the following dataset: 
 - ${\cal D} = \{ (1,1), (2,2), (3,2) \}$
-- the matrix form is $\begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} \begin{bmatrix} w_0 \\ w_1 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 2 \end{bmatrix}$
+- the matrix form is $\begin{bmatrix} 1 & 1\\\\ 1 & 2\\\\ 1 & 3\\\\ \end{bmatrix} \begin{bmatrix} w_0 \\\\ w_1 \end{bmatrix} = \begin{bmatrix} 1 \\\\ 2 \\\\ 2 \end{bmatrix}$
 - no line goes through these points at once
 - so we solve $X^T X \mathbf{\hat w} = X^T \mathbf y$ 
-- $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ \end{bmatrix} \begin{bmatrix} 1 & 1\\ 1 & 2\\ 1 & 3\\ \end{bmatrix} = \begin{bmatrix} 3 & 6\\ 6 & 14\\ \end{bmatrix}$
+- $\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ \end{bmatrix} \begin{bmatrix} 1 & 1\\\\ 1 & 2\\\\ 1 & 3\\\\ \end{bmatrix} = \begin{bmatrix} 3 & 6\\\\ 6 & 14\\\\ \end{bmatrix}$
 - this system is invertible, so we solve it and get $\hat w_0 = 2/3, \hat w_1 = 1/2$
 - thus the best line is $h(t) = w_0 + w_1 t = 2/3 + 1/2 t$
 

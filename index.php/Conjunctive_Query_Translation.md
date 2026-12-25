@@ -48,7 +48,7 @@ We proceed as follows
 
 in this case
 - step 1:
-  - $ \begin{array}{l l} Q(x_{R_1.A}, y_{S_1.B}) \leftarrow & R(x_{R_1.A}, y_{R_1.B}), \\ & R(x_{R_2.A}, y_{R_1.B}), \\ & R(x_{R_3.A}, y_{R_3.B}), \\ & R(y_{S_1.B}, z_{S_1.C}), \\ & R(y_{S_2.B}, z_{S_2.C}) \\ \end{array} $
+  - $ \begin{array}{l l} Q(x_{R_1.A}, y_{S_1.B}) \leftarrow & R(x_{R_1.A}, y_{R_1.B}), \\\\ & R(x_{R_2.A}, y_{R_1.B}), \\\\ & R(x_{R_3.A}, y_{R_3.B}), \\\\ & R(y_{S_1.B}, z_{S_1.C}), \\\\ & R(y_{S_2.B}, z_{S_2.C}) \\\\ \end{array} $
   - in the head we put what we want to see in the output, i.e. the variables specified in the projection
   - variable names like $x_{R_1.A}$ are helpful to keep track of the original names, however it could be anything
   - this query now computes $\rho_{R_1}(R) \times \rho_{R_2}(R) \times \rho_{R_3}(R) \times \rho_{S_1}(S) \times \rho_{S_2}(S)$

@@ -45,8 +45,8 @@ why?
 
 Let's consider only rows from $A$
 - $\mathbf x \in N(A) \Rightarrow A \mathbf x = \mathbf 0$
-- $\begin{bmatrix} — (\text{row 1}) \,— \\ — (\text{row 2}) \,— \\ \vdots   \\ — (\text{row $n$}) \,— \end{bmatrix} \cdot \mathbf x = \begin{bmatrix} 0 \\ 0 \\ \vdots \\ 0 \end{bmatrix}$
-- or $\begin{bmatrix} (\text{row 1})^T \mathbf x = 0 \\ (\text{row 2})^T \mathbf x = 0 \\ \vdots   \\ (\text{row $n$})^T \mathbf x = 0 \\ \end{bmatrix}$
+- $\begin{bmatrix} — (\text{row 1}) \,— \\\\ — (\text{row 2}) \,— \\\\ \vdots   \\\\ — (\text{row $n$}) \,— \end{bmatrix} \cdot \mathbf x = \begin{bmatrix} 0 \\\\ 0 \\\\ \vdots \\\\ 0 \end{bmatrix}$
+- or $\begin{bmatrix} (\text{row 1})^T \mathbf x = 0 \\\\ (\text{row 2})^T \mathbf x = 0 \\\\ \vdots   \\\\ (\text{row $n$})^T \mathbf x = 0 \\ \end{bmatrix}$
 - so $\mathbf x$ is orthogonal to all rows in $A$ 
 
 what else is in the row space? linear [combinations](Combinations) of rows of $A$ 
