@@ -7,7 +7,16 @@ title: Multinomial Distribution
 ---
 
 ## Multinomial Distribution
-It's an extension of [Binomial Distribution](Binomial_Distribution)
+The multinomial distribution is a generalization of the [Binomial Distribution](Binomial_Distribution): it describes the counts of outcomes when an experiment with $k$ possible outcomes is repeated $n$ times, independently and under the same conditions.
+
+In each trial, outcome $i$ occurs with probability $p_i$, where $\sum_i p_i = 1$. Let $X_i$ be the number of trials that end with outcome $i$, so $\sum_i X_i = n$. Then
+
+$P(X_1 = x_1, \ldots, X_k = x_k) = \cfrac{n!}{x_1! \cdots x_k!} \cdot p_1^{x_1} \cdots p_k^{x_k}$
+
+- $\mathbb{E}[X_i] = n \cdot p_i$
+- $\text{Var}(X_i) = n \cdot p_i \cdot (1 - p_i)$
+
+Example: roll a fair die 10 times. The probability of getting exactly two 6s, three 5s and five other outcomes is $\cfrac{10!}{2! \cdot 3! \cdot 5!} \cdot \left( \cfrac{1}{6} \right)^2 \cdot \left( \cfrac{1}{6} \right)^3 \cdot \left( \cfrac{5}{6} \right)^5 = 2520 \cdot \cfrac{1}{7776} \cdot 0.402 \approx 0.13$.
 
 
 ## Maximum Likelihood Estimator
