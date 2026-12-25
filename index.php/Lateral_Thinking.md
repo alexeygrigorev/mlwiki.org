@@ -45,6 +45,12 @@ solving problems through an indirect and creative approach
 - take the opposite view, try to disprove it
 
 ## 6 thinking hats of de Bono
+- white: facts and information
+- red: feelings and intuition
+- black: caution, risks, what can go wrong
+- yellow: optimism, benefits
+- green: creativity, new ideas
+- blue: control of the thinking process
 
 ## further reading
 

@@ -196,8 +196,5 @@ To be able to run the Groovy tests from Maven, add the following to the Surefire
 
 This way Surefire will run not only the Java tests, but all classes that end with Test
 
-## GMaven
-
-
 ## Sources
 - https://github.com/nickmcdowall/JavaAndGroovy

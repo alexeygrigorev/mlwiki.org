@@ -38,6 +38,7 @@ Support Vector Machines
 [Latent Semantic Kernels](Latent_Semantic_Kernels): Use Latent Semantic Analysis
 
 ### [Clustering Analysis](Cluster_Analysis)
+- kernel k-means and [Spectral Clustering](Spectral_Clustering) work with the kernel matrix instead of the original data
 
 
 ### Regression
@@ -46,10 +47,13 @@ Support Vector Regression
 
 
 ### [Anomaly Detection](Anomaly_Detection)
+- one-class SVM: learns the boundary of the normal data in the feature space
 
 ### Gaussian Processes
+- a Gaussian process is specified by a covariance function, which is a kernel $k(\mathbf x, \mathbf z)$
 
 ### Kernel Density Estimation
+- the density at a point is a sum of kernels centered at the data points
 
 
 ## Kernels
@@ -73,6 +77,8 @@ If we have a linear learning machine with parameters $\mathbf w$,
 
 
 ### Mercer Kernels
+- a kernel is a Mercer kernel if every kernel matrix built from it is positive semi-definite
+- then $k(\mathbf x, \mathbf z) = \langle \varphi(\mathbf x), \varphi(\mathbf z) \rangle$ for some feature map $\varphi$ (Mercer's theorem)
 
 
 ### Types

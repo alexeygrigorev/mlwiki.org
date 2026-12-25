@@ -7,7 +7,6 @@ tags:
 - document-clustering
 title: Concept Decomposition
 ---
-<!-- stub -->
 
 ## Concept Decomposition
 We can use clustering for [Dimensionality Reduction](Dimensionality_Reduction) of text data

@@ -58,7 +58,6 @@ How many trials we need?
 - probability that all trials fail is $(1 - \cfrac{1}{n^2}) ^ N$
 - if $N = n^2 \log n$, $Pr[\text{all fail}] = \frac{1}{n}$
 - running time: $\Omega(n^2 m)$
-- TODO: link to proof
 
 
 ### Implementation
@@ -177,7 +176,6 @@ public class UndirectedGraph {
         return adj.get(v);
     }
 
-    // TODO may be implemented more efficiently
     public Pair<Integer, Integer> randomEdge() {
         int[] available = new int[n];
 

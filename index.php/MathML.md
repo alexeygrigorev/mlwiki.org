@@ -104,10 +104,11 @@ Some layout elements are used to add subscripts and superscripts:
 - <code>msup</code> attach a superscript to a base
 - <code>msubsup</code> attach a subscript-superscript pair to a base
 
-And special kinds of scripts (TODO: describe in more details)
+And elements for attaching scripts in other positions:
 - <code>munder</code> attach an underscript to a base
 - <code>mover</code> attach an overscript to a base
 - <code>munderover</code> attach an underscript-overscript pair to a base
+- <code>mmultiscripts</code> attach prescripts and tensor indices to a base
 
 For example, $\vec v$ will be rendered as 
 

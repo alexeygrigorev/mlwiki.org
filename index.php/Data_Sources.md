@@ -20,8 +20,6 @@ Other sources:
 - http://www.kaggle.com/
 
 
-Football:
-- <!-- TODO: share from yadisk/dropbox -->
 
 ### Links with Links
 Also: Data Repositories

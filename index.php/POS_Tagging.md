@@ -17,6 +17,7 @@ This is a classification scheme of linguistic types with 45 tags for tokens and 
 
 ## Applications
 ### Extracting Noun Phrases
+- noun phrases are sequences of adjectives and nouns: the tags mark their boundaries, so they can be extracted for indexing and search
 
 ## [Math-Aware POS Tagging](Math-Aware_POS_Tagging)
 Some tweaking is needed to get POS tagging to work with formulas

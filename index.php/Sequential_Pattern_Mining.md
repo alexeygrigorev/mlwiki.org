@@ -182,7 +182,6 @@ Idea:
 - grow frequent subsequences from them - without generating candidates
 - examine only prefix subsequences 
 
-<!-- TODO: Add description -->
 
 ## See Also
 - Local Pattern Discovery

@@ -35,8 +35,8 @@ And there are four blog posts based on materials from the paper:
 
 1. [The Four Fundamental Subspaces](http://www.itshared.org/2015/04/the-four-fundamental-subspaces.html) (theorem parts 1 and 2)
 2. [The Least Squares: Projection onto Subspaces](Projection_onto_Subspaces) (theorem parts 1 and 2)
-3. Singular Value Decomposition (theorem parts 3 and 4) (To be added)
-4. Pseudoinverse (theorem parts 3 and 4) (To be added)
+3. [Singular Value Decomposition](Singular_Value_Decomposition) (theorem parts 3 and 4)
+4. Pseudoinverse (theorem parts 3 and 4)
 
 Acknowledgments 
 --------------

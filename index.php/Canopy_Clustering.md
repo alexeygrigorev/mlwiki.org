@@ -5,8 +5,6 @@ tags:
 - cluster-analysis
 title: Canopy Clustering
 ---
-<!-- stub -->
-<!-- TODO: see Scalable Data Analytics and Data Mining AIM3 (TUB) lectures -->
 
 ## Canopy Clustering
 

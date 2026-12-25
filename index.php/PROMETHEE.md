@@ -83,7 +83,8 @@ Consequences:
   - $\pi(a_i, a_j)$ is a weighed sum of $\pi_k$ which are always positive
   - this is because the preference functions always return positive values
 - $\pi(a_i, a_j) + \pi(a_j, a_i) \leqslant 1$
-  - *todo*
+  - for each criterion only one of the two differences $d_k(a_i, a_j)$, $d_k(a_j, a_i)$ is positive, so only one of $\pi_k(a_i, a_j)$, $\pi_k(a_j, a_i)$ can be positive, and it is at most 1
+  - a weighted sum of such terms (with weights that sum up to 1) is also at most 1
 
 
 

@@ -6,7 +6,6 @@ tags:
 - feature-filtering
 title: Chi-Squared Ranking
 ---
-<!-- stub -->
 
 ## Chi-Squared Ranking
 [Chi-Squared Test of Independence](Chi-Squared_Test_of_Independence)

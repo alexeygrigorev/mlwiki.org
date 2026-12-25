@@ -20,10 +20,14 @@ Simple and popular method for many areas of [machine learning](Machine_Learning)
 
 
 ### Regression Problem
+- predict the average of the target values of the $k$ nearest neighbors
+- the average can be weighted by distance: closer neighbors contribute more
 
 
 
 ### Classification Problem
+- predict the most frequent class among the $k$ nearest neighbors
+- the neighbors vote, and the majority class wins
 
 
 

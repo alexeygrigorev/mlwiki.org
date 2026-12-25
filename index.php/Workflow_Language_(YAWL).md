@@ -195,11 +195,21 @@ We don't need to transfer data from activity to activity
 
 
 ## Timers
-*TODO*
+Timers model deadlines and timeouts
+- a timer task starts together with the task it controls
+- it completes when the specified duration is over or the deadline is reached
+- if the task is not finished by then, the timer fires and the flow continues from the timer (e.g. an escalation)
+- if the task finishes first, the timer is cancelled (with a cancellation region)
 
 
 ## Resource Perspective
-*TODO*
+The resource perspective describes who executes the tasks
+- tasks are not executed by the engine: an enabled task becomes a *work item*
+- the work item is offered to resources (the participants that can execute it)
+- which resources get the offer is specified per task: by role, position, or capabilities
+- a work item can be offered to many resources, but allocated to only one
+- the allocated resource starts the work item and completes it
+- example: the homework submission (see Examples) is modeled from this perspective
 
 
 ## YAWL Option to Complete

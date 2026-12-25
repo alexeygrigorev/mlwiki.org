@@ -17,7 +17,7 @@ $\lim_{n \rightarrow \infty} P\left(\left| \frac{m}{n} - p\right| < \epsilon\rig
   $P(X_i = 1) = p, P(X_i = 0) = q = 1 - p$
 - All variables are pairwise independent (since the trials are independent)
 - Their variances are bounded
-  $\text{Var}(X_i) = pq$ (since the number of trials $n = 1$) (*TODO*: link)
+  $\text{Var}(X_i) = pq$ (the variance of a [Bernoulli](Bernoulli_Distribution) variable: the number of trials $n = 1$)
   and does not exceed 1/4
   (the product of two factors is maximized when they are equal, i.e. $p = q = 0.5$)
   $\text{Var} \leqslant \frac{1}{4}$, therefore, the variances are bounded by the constant $C = \frac{1}{4}$

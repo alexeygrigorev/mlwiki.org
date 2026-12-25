@@ -140,7 +140,6 @@ Then:
 
 
 ## BM25 Retrieval Function
-{{ Stub }}
 
 Use 2-Poisson Mixture Model with a Term Frequency formula
 

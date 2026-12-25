@@ -65,7 +65,7 @@ The variance has the dimension equal to the square of the dimension of the rando
 - $\text{Var}(x) = \cfrac{1}{n - 1} \sum (x_i - \bar{x})^2$
 - $s(x) = \text{std}(x) = \sqrt{\text{Var}(x)}$
 
-($n - 1$ gives "unbiased" estimate of the variance <!-- TODO: add link -->)
+($n - 1$ gives ["unbiased"](Biased_Estimators) estimate of the variance)
 in R:
 ```
 st.dev = sd(data)

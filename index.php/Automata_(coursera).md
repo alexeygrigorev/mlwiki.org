@@ -22,4 +22,3 @@ Automata Theory
 
 ## Stuff
 - Course page: https://www.coursera.org/course/automata
-- Notes: (add link)

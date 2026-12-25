@@ -6,7 +6,6 @@ tags:
 - feature-filtering
 title: Feature Filtering
 ---
-<!-- stub -->
 
 ## Feature Filtering
 Given $D$ features $f_1, \ ... \ , f_D$ and outcome $Y$

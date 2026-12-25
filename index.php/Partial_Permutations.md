@@ -24,8 +24,11 @@ A scientific society consists of 25 members. A president, vice-president, scient
 $A_{25}^4 = 25 \cdot 24 \cdot 23 \cdot 22 = 303 \ 600$
 
 ## Partial Permutations with Repetitions
+If repetitions are allowed, the choices at the steps do not depend on each other:
+- at each of the $k$ steps we choose from all $n$ objects
+- thus, the number of arrangements is $\bar A_n^k = n^k$
 
-**TODO**
+It is the same as [permutations with replacement](Permutations_with_Replacement) of length $k$.
 
 
 ## See also

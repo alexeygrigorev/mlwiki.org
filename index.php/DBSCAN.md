@@ -5,7 +5,6 @@ tags:
 - cluster-analysis
 title: DBSCAN
 ---
-<!-- stub -->
 
 ## DBSCAN
 It's a density-based clustering algorithm
