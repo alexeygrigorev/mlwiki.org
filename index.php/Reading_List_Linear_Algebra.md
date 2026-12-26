@@ -4,17 +4,16 @@ permalink: /Reading_List_Linear_Algebra
 tags:
 - linear-algebra
 title: Reading List: Linear Algebra
-description: "A first linear algebra reading path on ML Wiki: matrix multiplication, the matrix-matrix product, SVD, outer products, Gram matrices and linear independence, in reading order."
-last_updated: 2027-01-02
-published: false
+description: "A first linear algebra reading path on ML Wiki: matrix multiplication, the matrix-matrix product, SVD, outer products, Gram matrices and linear independence."
+last_updated: 2026-12-26
 ---
 ## Reading List: Linear Algebra
 
-If this is your first pass through linear algebra, read the wiki's six matrix articles below in this order. They start with multiplication, continue with the SVD, the outer product and the Gram matrix, and end with linear independence.
+If you're learning linear algebra for the first time, this is a path through the wiki's matrix articles: start with multiplication, then the SVD, the outer product and the Gram matrix, and end with linear independence.
 
-1. [Matrix Multiplication](Matrix_Multiplication) explains how to multiply two matrices entry by entry, with the rules of the product and its properties. There's also an interactive stepper that walks through the product.
-2. [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication) covers the product of two matrices in full, on its own page.
-3. [Singular Value Decomposition](Singular_Value_Decomposition) covers the SVD factorisation $A = U \Sigma V^T$ and rank-1 approximation. It also has a worked Python example that includes the reconstruction check.
-4. [Outer Product](Outer_Product) is about $A = \mathbf u \mathbf v^T$, where every entry is a pairwise product, $a_{ij} = u_i v_j$. Outer products are the rank-1 building blocks.
-5. [Gram Matrices](Gram_Matrices) introduces the Gram matrix $G = A^T A$ of a set of vectors. It's symmetric and positive definite, and it's connected to the SVD.
-6. [Linear Independence](Linear_Independence) defines a set of vectors as independent when only the trivial combination gives zero. It also shows the matrix form and how independence is connected to rank.
+1. [Matrix Multiplication](Matrix_Multiplication) explains how to multiply two matrices and compute each entry of the result, and gives the rules and properties of the product. The article also has an interactive stepper, which you can use to go through the product step by step.
+2. [Matrix-Matrix Multiplication](Matrix-Matrix_Multiplication) defines the product of two matrices: the entry formula, the size of the result and the properties: associative, distributive, not commutative in general.
+3. [Singular Value Decomposition](Singular_Value_Decomposition) is about the SVD, which factorises a matrix into $A = U \Sigma V^T$, and rank-1 approximation. It also has a worked Python example that includes the reconstruction check.
+4. [Outer Product](Outer_Product) is about $A = \mathbf u \mathbf v^T$, where each entry is a product of one element from each vector: $a_{ij} = u_i v_j$. An outer product has rank 1.
+5. [Gram Matrices](Gram_Matrices) explains what the Gram matrix of a set of vectors is and defines it as $G = A^T A$. This matrix is symmetric and positive definite. The eigenvalues of G are the squares of the singular values of A.
+6. [Linear Independence](Linear_Independence) explains when a set of vectors is independent. It means that the only combination of these vectors that adds up to zero is the trivial one. The article also writes this definition in matrix form, where the vectors are independent exactly when the rank of the matrix is equal to the number of vectors.
