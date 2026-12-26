@@ -26,6 +26,7 @@ For this table
 - it and can be calculated from the contingency table. 
 
 ### Example
+
 | Handedness/Sex | Male | Female | Total |
 |---|---|---|---|
 | Right | 43 | 44 | 87 |

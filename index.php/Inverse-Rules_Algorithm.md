@@ -74,7 +74,11 @@ Inverse Rules of the 1st LAV mapping:
 - $V_1(u,v) \subseteq T(w,u), U(v,w), R(v,u)$
 
 
-|   Rule  |  Mapping  |  FOL   |  $\text{IN}_{1,1}$  |  $V_1(u,v) \subseteq T \big(f_1(u,v), u \big)$  |  $\forall \ u, v \Big[ V_1(u,v) \Rightarrow T \big( f_1(u, v), u \big) \Big]$ ||  $\text{IN}_{1,2}$  |  $V_1(u,v) \subseteq U \big(v, f_1(u,v) \big)$  |  $\forall \ u, v \Big[ V_1(u,v) \Rightarrow U \big(v, f_1(u, v) \big) \Big]$ ||  $\text{IN}_{1,3}$  |  $V_1(u,v) \subseteq R \big(v, u \big)$  |  $\forall \ u, v \Big[ V_1(u,v) \Rightarrow R \big(v, u \big) \Big]$ |
+| Rule | Mapping | FOL |
+|---|---|---|
+| $\text{IN}_{1,1}$ | $V_1(u,v) \subseteq T \big(f_1(u,v), u \big)$ | $\forall \ u, v \Big[ V_1(u,v) \Rightarrow T \big( f_1(u, v), u \big) \Big]$ |
+| $\text{IN}_{1,2}$ | $V_1(u,v) \subseteq U \big(v, f_1(u,v) \big)$ | $\forall \ u, v \Big[ V_1(u,v) \Rightarrow U \big(v, f_1(u, v) \big) \Big]$ |
+| $\text{IN}_{1,3}$ | $V_1(u,v) \subseteq R \big(v, u \big)$ | $\forall \ u, v \Big[ V_1(u,v) \Rightarrow R \big(v, u \big) \Big]$ |
 
 
 ### Algorithm

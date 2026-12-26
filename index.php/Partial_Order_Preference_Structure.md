@@ -15,7 +15,12 @@ Assume:
 - investment $a$ is preferred to investment $b$ if estimates from $a$ are higher than from $b$ (or $a$ [dominates](Dominance) $b$)
 - i.e. there is [Unanimity](Unanimity) between the experts
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |   1   |  10  |  8  |  7  |  6 ||   2   |  9  |  7  |  5  |  6 ||   3   |  12  |  8  |  9  |  4 |
+|  | $a$ | $b$ | $c$ | $d$ |
+|---|---|---|---|---|
+| 1 | 10 | 8 | 7 | 6 |
+| 2 | 9 | 7 | 5 | 6 |
+| 3 | 12 | 8 | 9 | 4 |
+
 We can infer the following relations:
 - $a \ P \ b$ because all three experts agree 
 - but $b \ J \ c$:

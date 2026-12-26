@@ -95,19 +95,25 @@ Reason to use proportional
 #### Stratified Sampling Example
 Assume a company with the following allocation of staff 
 
-|    |  Full Time  |  Part Time  |   Male    |  90  |  18 ||   Female   |  9  |  63 |
+|  | Full Time | Part Time | Male | 90 | 18 |
+|---|---|---|---|---|---|
+| Female | 9 | 63 |  |  |  |
 
 How to build a sample of 40 staff? 
 - Stratified with proportional allocation: according to the distribution
 - total number: $N = 180$
 - calculate the percentage in each group
 
-|    |  Full Time  |  Part Time  |   Male    |  90 / 180 = 50%   |  18 / 180 = 10%  ||   Female   |  9 / 180 = 5%   |  63 / 180 = 35%  |
+|  | Full Time | Part Time | Male | 90 / 180 = 50% | 18 / 180 = 10% |
+|---|---|---|---|---|---|
+| Female | 9 / 180 = 5% | 63 / 180 = 35% |  |  |  |
 
 So we know that 
 - 50% in out sample of 40 should be males, full time
 
-|    |  Full Time  |  Part Time  |   Male    |  20   |  4 ||   Female   |  2   |  14 |
+|  | Full Time | Part Time | Male | 20 | 4 |
+|---|---|---|---|---|---|
+| Female | 2 | 14 |  |  |  |
 
 
 ## Non-Random Sampling

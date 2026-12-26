@@ -140,7 +140,6 @@ The projection $\mathbf p$
 - we need to take all vectors of $C(A)$ (columns of $A$) and scale by $\mathbf{\hat x}$
 - thus we have $\mathbf p = A \mathbf{\hat x} = A (A^T A)^{-1} A^T \mathbf b$
   - recall the 1-dim case: $\mathbf p = x \cdot \mathbf a = \mathbf a \cdot \cfrac{\mathbf a^T \mathbf b}{\mathbf a^T \mathbf a}$ - it's very similar
- |
 
 ## Projection Matrix
 How do we use a nice matrix representation for projecting onto subspaces?
@@ -238,7 +237,6 @@ What if $m = n$?
 - but still, $\mathbf b = \mathbf q_1 (\mathbf q_1^T \mathbf b) + \ ... \ + \mathbf q_n (\mathbf q_n^T \mathbf b)$
 - why is it useful? because it enables us to decompose a vectors into perpendicular pieces 
 - this is the foundation of the [Fourier Transformation](Fourier_Transformation)
- |
 ## Worked Example
 $\mathbf b = \begin{bmatrix} 2 \\\\ 3 \end{bmatrix}$, project on the line through $\mathbf a = \begin{bmatrix} 1 \\\\ 1 \end{bmatrix}$
 - $x = \cfrac{\mathbf a^T \mathbf b}{\mathbf a^T \mathbf a} = \cfrac{2 + 3}{1 + 1} = \cfrac{5}{2}$

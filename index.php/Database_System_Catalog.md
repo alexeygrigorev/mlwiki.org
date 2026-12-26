@@ -16,7 +16,6 @@ This statistics in DBMS is a *system catalog*
 - they are regularly collected (when needed, scheduled, etc) 
 - and regularly revisited 
 - note that this data is kept only for base relations, not for subresults of a query
- |
 ## Statistics
 For base relations we typically have some [Histogram](Histogram)s that show how values are distributed
 
@@ -26,7 +25,9 @@ For base relations we typically have some [Histogram](Histogram)s that show how 
 
 Example 
 
-|   range   |  [1, 10)   |  [11, 20)  |  [21, 30)  |  [31, 40)  |  [41, 50)  ||   # of tuples   |  50  |  2000  |  2000  |  3000  |  2950  |
+| range | [1, 10) | [11, 20) | [21, 30) | [31, 40) | [41, 50) |
+|---|---|---|---|---|---|
+| # of tuples | 50 | 2000 | 2000 | 3000 | 2950 |
 
 
 

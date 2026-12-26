@@ -69,7 +69,14 @@ Consider this example
 - there are 4 criteria: price, power, consumption, comfort
 - there are 6 alternatives
 
-|    |  Price  |  Power  |  Consumption  |  Comfort  |  <font color="grey">Avg A.</font>  |  <font color="grey">18</font>  |  <font color="grey">75</font>  |  <font color="grey">8</font>  |  <font color="grey">3</font> ||  Sport  |  18.5  |  110  |  9  |  2 ||  <font color="red">Avg B.</font>  |  <font color="red">17.5</font>  |  <font color="red">85</font>  |  <font color="red">7</font>  |  <font color="red">3</font> ||  Lux 1  |  24  |  90  |  8.5  |  5 ||  Exonomic  |  12.5  |  50  |  7.5  |  1 ||  Lux 2  |  22.5  |  85  |  9  |  4 |
+|  | Price | Power | Consumption | Comfort |
+|---|---|---|---|---|
+| <font color="grey">Avg A.</font> | <font color="grey">18</font> | <font color="grey">75</font> | <font color="grey">8</font> | <font color="grey">3</font> |
+| Sport | 18.5 | 110 | 9 | 2 |
+| <font color="red">Avg B.</font> | <font color="red">17.5</font> | <font color="red">85</font> | <font color="red">7</font> | <font color="red">3</font> |
+| Lux 1 | 24 | 90 | 8.5 | 5 |
+| Exonomic | 12.5 | 50 | 7.5 | 1 |
+| Lux 2 | 22.5 | 85 | 9 | 4 |
 
 By Dominance principle:
 - We see that *Avg B* is always better than *Avg. A*

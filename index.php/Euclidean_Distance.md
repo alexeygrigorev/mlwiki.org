@@ -31,7 +31,12 @@ Euclidean distance is not always meaningful for high dimensional data
 
 Consider this example:
 
-|    |  $A_1$  |   $A_2$  |   $A_3$  |  $A_4$  |  $A_5$  |  $A_6$  |  $A_7$  |  $A_8$  |  $A_9$  |  $A_{10}$  |  $\mathbf p_1$  |  3  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  0 ||  $\mathbf p_2$  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  4 ||  $\mathbf p_3$  |  3  |  2  |  4  |  0  |  1  |  2  |  3  |  1  |  2  |  0 ||  $\mathbf p_4$  |  0  |  2  |  4  |  0  |  1  |  2  |  3  |  1  |  2  |  4 |
+|  | $A_1$ | $A_2$ | $A_3$ | $A_4$ | $A_5$ | $A_6$ | $A_7$ | $A_8$ | $A_9$ | $A_{10}$ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $\mathbf p_1$ | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| $\mathbf p_2$ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| $\mathbf p_3$ | 3 | 2 | 4 | 0 | 1 | 2 | 3 | 1 | 2 | 0 |
+| $\mathbf p_4$ | 0 | 2 | 4 | 0 | 1 | 2 | 3 | 1 | 2 | 4 |
 
 - distance between $\mathbf p_1$ and $\mathbf p_2$ is $\|  \mathbf p_1 - \mathbf p_2\| = 5$
 - distance between $\mathbf p_3$ and $\mathbf p_4$ is $\|  \mathbf p_3 - \mathbf p_4\| = 5$

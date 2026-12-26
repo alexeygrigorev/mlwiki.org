@@ -58,13 +58,13 @@ Hash-Based Indexes
 - [Typical DB Architecture](Database#classical-dbms-architecture)
 
 ### Ensuring [ACID](ACID)
-; [A](Atomicity_%28databases%29), [C](Consistency_%28databases%29) and [D](Durability_%28databases%29)
+[A](Atomicity_%28databases%29), [C](Consistency_%28databases%29) and [D](Durability_%28databases%29)
 - [Crash Recovery](Crash_Recovery)
 - [Database Transaction Log](Database_Transaction_Log)
   - [Undo Logging](Undo_Logging)
   - [Redo Logging](Redo_Logging)
   - [Undo/Redo Logging](Undo_Redo_Logging)
-; [I](Isolation_%28databases%29)
+**[I](Isolation_%28databases%29)**
 - [Concurrency Control](Concurrency_Control) and [Serializable Scheduling](Serializable_Scheduling)
 - [Scheduler](Scheduler)s:
   - [Lock-Based Scheduler](Lock-Based_Scheduler)

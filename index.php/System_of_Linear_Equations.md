@@ -76,7 +76,6 @@ I.e. we want to find a Linear Combination of these columns.
 - From the vector picture we know that the solution is $[1, 2]^T$, so let's take 
 - <img src="/assets/images/habrastorage/b17368e5e7774f8ca58e054c7b98183e.png" alt="Image">
 - so we take 1 of vector $\mathbf u$ and 2 of vector $\mathbf v$ and end up at exactly $\mathbf b$
- |
 
 ### Python Code
 <details><summary>Python code to reproduce the figures</summary>

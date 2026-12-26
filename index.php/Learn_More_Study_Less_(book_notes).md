@@ -356,4 +356,3 @@ Learn More, Study Less [link](http://www.scotthyoung.com/learnmorestudyless/)
 - The Power of Full Engagement - Energy management.
 - Zen To Done - A spin off of Getting Things Done, this one focuses on slowly building productive habits.
 - How to Be a Straight-A Student & How to Win at College – Both classic books that can help you become more productive and handle the challenges of learning. Definitely worth reading
- |

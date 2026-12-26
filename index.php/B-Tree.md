@@ -92,7 +92,11 @@ for example
 - <img src="/assets/images/wiki-figures/ulb/dbsa/ind/btree-invariants-ex.png" alt="Image">
 - note that for leaf nodes a pointer to the next node counts as well
 
-|    |   max # pointers  |   max # keys  |   max # pointers to data  |   min # keys  |   non-leaf  |  $n + 1$  |  $n$  |  $\left\lceil \cfrac{n + 1}{2} \right\rceil$  |  $\left\lceil \cfrac{n + 1}{2} \right\rceil - 1$ ||   leaf  |  $n + 1$  |  $n$  |  $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$  |  $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$ ||   root  |  $n + 1$  |  $n$  |  2  |  1 |
+|  | max # pointers | max # keys | max # pointers to data | min # keys |
+|---|---|---|---|---|
+| non-leaf | $n + 1$ | $n$ | $\left\lceil \cfrac{n + 1}{2} \right\rceil$ | $\left\lceil \cfrac{n + 1}{2} \right\rceil - 1$ |
+| leaf | $n + 1$ | $n$ | $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$ | $\left\lfloor \cfrac{n + 1}{2} \right\rfloor$ |
+| root | $n + 1$ | $n$ | 2 | 1 |
 
 ## Operations
 Cost of operations are expressed in [I/O Model of Computation](I_O_Model_of_Computation)

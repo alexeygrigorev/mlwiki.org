@@ -12,7 +12,9 @@ title: Cost Matrix
 Used for comparing two different models
 - A *cost matrix* is a [matrix](Matrix) of the following form:
 
-|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ \vert +)$  |  $C(+ \vert -)$ ||   $h_\theta(x) = -$  |  $C(- \vert +)$  |  $C(- \vert -)$ |
+|  | $y = +$ | $y = -$ | $h_\theta(x) = +$ | $C(+ \vert +)$ | $C(+ \vert -)$ |
+|---|---|---|---|---|---|
+| $h_\theta(x) = -$ | $C(- \vert +)$ | $C(- \vert -)$ |  |  |  |
 
 In general case:
 - $C(i \vert  j)$
@@ -21,7 +23,11 @@ In general case:
 
 
 ### Example
-|    |  $y = +$  |  $y = -$  |   $h_\theta(x) = +$  |  $C(+ \vert +) = -1$  |  $C(+ \vert -) = 1$ ||   $h_\theta(x) = -$  |  $C(- \vert +) = 100$  |  $C(- \vert -) = 0$ |
+
+|  | $y = +$ | $y = -$ | $h_\theta(x) = +$ | $C(+ \vert +) = -1$ | $C(+ \vert -) = 1$ |
+|---|---|---|---|---|---|
+| $h_\theta(x) = -$ | $C(- \vert +) = 100$ | $C(- \vert -) = 0$ |  |  |  |
+
 - we put $C(- \vert  +) = 100$ because in this example false negatives are very costly
 And assume we're comparing two classifiers $C_1$ and $C_2$
 - below are their [Contingency Table](Contingency_Table)s

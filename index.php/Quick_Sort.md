@@ -108,11 +108,9 @@ Reduction to sorting
 - apply [merge sort](Merge_Sort)
 - return $i$th element
 - can we do better? yes
- |
 modification for QuickSort:
 - recall Partition procedure
 - pivot is on its position
- |
 how to find $i$th order?
 - suppose need 5th element in $A$ of len 10
 - after partition, pivot in on 3rd position

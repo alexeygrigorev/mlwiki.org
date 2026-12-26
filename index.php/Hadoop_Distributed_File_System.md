@@ -35,7 +35,7 @@ How to maintain [consistency](Consistency_%28databases%29) across all these repl
 
 ### Reading
 When a client needs to read data, it needs to know where this piece of data is:
-; a "read" command is issued with an offset - how many bytes the client wants to read 
+a "read" command is issued with an offset - how many bytes the client wants to read
 1. The *name node* knows where every chunk of data is kept, so the clients read the metadata from it. 
 1. After getting the metadata, the client reads the data from the *data node* (so there's no centralized bottleneck - all reads are in parallel) 
 

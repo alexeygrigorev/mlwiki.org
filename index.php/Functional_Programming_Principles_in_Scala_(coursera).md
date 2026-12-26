@@ -243,7 +243,7 @@ This is called *currying*.
 
 
 ### Example: Finding a Fixed Point
-Finding a Fixed Point [[link](http://mitpress.mit.edu/sicp/full-text/book/book-Z-H-12.html#%_sec_Temp_106)(http://ru.wikipedia.org/wiki/Fixed_point])
+Finding a Fixed Point [link](http://mitpress.mit.edu/sicp/full-text/book/book-Z-H-12.html#%_sec_Temp_106) [link](http://ru.wikipedia.org/wiki/Fixed_point)
 
 $x$ is called a *fixed point* of function $f$ if $f(x) = x$
 

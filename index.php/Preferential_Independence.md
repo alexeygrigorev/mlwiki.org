@@ -29,7 +29,13 @@ if a decision maker says $a \ P \ b$ we know that he bases his opinion on the se
 
 ## Examples
 ### Example 1
-|    |  $g_1$  |  $g_2$  |  $g_3$  |   $a$   |  <font color="blue">45</font>  |  70  |  <font color="blue">100</font> ||   $b$   |  <font color="blue">50</font>  |  70  |  <font color="blue">80</font> ||   $c$   |  <font color="blue">45</font>  |  90  |  <font color="blue">100</font> ||   $d$   |  <font color="blue">50</font>  |  90  |  <font color="blue">80</font> |
+
+|  | $g_1$ | $g_2$ | $g_3$ |
+|---|---|---|---|
+| $a$ | <font color="blue">45</font> | 70 | <font color="blue">100</font> |
+| $b$ | <font color="blue">50</font> | 70 | <font color="blue">80</font> |
+| $c$ | <font color="blue">45</font> | 90 | <font color="blue">100</font> |
+| $d$ | <font color="blue">50</font> | 90 | <font color="blue">80</font> |
 
 criteria $\{g_1, g_3\}$ are preferentially independent 
 - i.e. $a \ P \ b \iff c \ P \ d$
@@ -43,7 +49,10 @@ We're in a restaurant and there are 2 dishes and 2 drinks
 - drinks: red wine, white wine
 - so we have 4 [combinations](Combinations):
 
-|    |  colspan="2" | drinks $\downarrow$  |   rowspan="2" | meal $\to$  |  $(a)$ fish + white  |  $(c)$ fish + red ||  $(b)$ meal + white  |  $(d)$ meal + red |
+|  | colspan="2" | drinks $\downarrow$ | rowspan="2" | meal $\to$ | $(a)$ fish + white | $(c)$ fish + red |
+|---|---|---|---|---|---|---|
+| $(b)$ meal + white | $(d)$ meal + red |  |  |  |  |  |
+
 So we have two criteria: 
 - $g_1$ - meal
 - $g_2$ - drink
@@ -103,7 +112,13 @@ With graphical depiction it's clear:
 ### Example 4
 Consider a case when an employer wants to hire a new worker on the basis of their age, degree and professional experience. 
 
-|   Worker  |  $g_A$: Age  |  $g_D$: Degree  |  $g_E$: Experience   |   $a$   |  25  |  Master  |  No Experience ||   $b$   |  25  |  No Degree  |  3 Years ||   $c$   |  35  |  Master  |  No Experience ||   $d$   |  35  |  No Degree  |  3 Years |
+| Worker | $g_A$: Age | $g_D$: Degree | $g_E$: Experience |
+|---|---|---|---|
+| $a$ | 25 | Master | No Experience |
+| $b$ | 25 | No Degree | 3 Years |
+| $c$ | 35 | Master | No Experience |
+| $d$ | 35 | No Degree | 3 Years |
+
 We see that given $J = \{g_A\}$ and $\overline{J} = \{ g_D, g_e \}$:
 - $g_i(a) = g_i(b), \forall i \not \in J$
 - $g_i(c) = g_i(d), \forall i \not \in J$

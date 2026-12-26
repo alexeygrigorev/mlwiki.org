@@ -146,7 +146,38 @@ It is also possible to represent an automaton with a table
 - columns are input symbols 
 - the cells shows transitions
 
-|  <img src="/assets/images/wiki-figures/crs/automata/automaton-no11.png" alt="Image"> $\Huge \equiv \ $ ||   |     |   |   |   |    |  0  |  1 |      |  $\to$  |  $*$  |  A |   | A  |  B |      |   |   |   $*$   |  B  |   | A  |  C |      |   |   |   |   C  |   | C  |  C |   
+| <img src="/assets/images/wiki-figures/crs/automata/automaton-no11.png" alt="Image"> $\Huge \equiv \ $ |
+|---|
+|  |
+|  |
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+|  |
+| $\to$ |
+| $*$ |
+| A |
+|  |
+| A |
+| B |
+|  |
+|  |
+|  |
+| $*$ |
+| B |
+|  |
+| A |
+| C |
+|  |
+|  |
+|  |
+|  |
+| C |
+|  |
+| C |
+| C |
 
 ## [Language](Formal_Languages) of DFA
 Automata define [Formal Languages](Formal_Languages)
@@ -165,7 +196,6 @@ In [Non-Deterministic Finite Automata](Non-Deterministic_Finite_Automata) (NFAs)
   - NFAs are easier to design than DFAs 
 - but only DFAs can be implemented in practice
   - Computers are always deterministic
- |
 
 ## Complexity
 $n$ - length of the word, $\vert Q\vert$ - states

@@ -25,7 +25,21 @@ Illustrative Example
 - $T_1$ transfers 100 USD from one account to another 
 - $T_2$ gives 6% interest rate to all accounts
 
-|   $T_1$  |  $T_2$  |    |  Read($A, s$)  |   |  read from $A$ to main-memory variable $s$ ||  $s \leftarrow s - 100$  |   |  withdraw 100 USD from $A$ ||  Write($A, s$)  |   |  persist the result to disk ||    |  Read($A, t$)  |   ||    |  $t \leftarrow t \times 1.06$  |  give 6% interest rate to $A$ ||    |  Write($A, t$)  |  note that at this moment the money hasn't appeared at $B$ yet ||    |  Read($B, t$)  |   ||    |  $t \leftarrow t \times 1.06$  |  give 6% interest rate to $B$ ||    |  Write($B, t$)  |   ||  Read($B, s$)  |   |   ||  $s \leftarrow s + 100$  |   |  put 100 USD to $B$ ||  Write($B, s$)  |   |  persist the result to disk |
+| $T_1$ | $T_2$ |  |
+|---|---|---|
+| Read($A, s$) |  | read from $A$ to main-memory variable $s$ |
+| $s \leftarrow s - 100$ |  | withdraw 100 USD from $A$ |
+| Write($A, s$) |  | persist the result to disk |
+| Read($A, t$) |  |  |
+| $t \leftarrow t \times 1.06$ | give 6% interest rate to $A$ |  |
+| Write($A, t$) | note that at this moment the money hasn't appeared at $B$ yet |  |
+| Read($B, t$) |  |  |
+| $t \leftarrow t \times 1.06$ | give 6% interest rate to $B$ |  |
+| Write($B, t$) |  |  |
+| Read($B, s$) |  |  |
+| $s \leftarrow s + 100$ |  | put 100 USD to $B$ |
+| Write($B, s$) |  | persist the result to disk |
+
 Assume both $A$ and $B$ have 100 USD
 - $A$ won't get any interest (no money at the moment of interest calculation)
 - $B$ will get interest only on 100 USD instead of 200 USD
@@ -44,7 +58,19 @@ Example
 - $T_1$ puts 100 USD to both $A$ and $B$ 
 - $T_2$ puts 200 USD to both $A$ and $B$ 
 
-|   $T_1$  |  $T_2$  |  $s \leftarrow 100$  |  ||  Write($A, s$)  |  ||   |  $t \leftarrow 200$ ||   |  Write($A, t$) ||   |  $t \leftarrow 200$ ||   |  Write($B, t$) ||  $s \leftarrow 100$  |  ||  Write($B, s$)  |  |
+| $T_1$ |
+|---|
+| $T_2$ |
+| $s \leftarrow 100$ |
+| Write($A, s$) |
+| $t \leftarrow 200$ |
+| Write($A, t$) |
+| $t \leftarrow 200$ |
+| Write($B, t$) |
+| $s \leftarrow 100$ |
+| Write($B, s$) |
+|  |
+
 We want the transactions to run in some sequence
 - as if they were not allowed to interleave 
 

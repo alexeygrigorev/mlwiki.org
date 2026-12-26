@@ -159,7 +159,7 @@ Solutions for I/O [optimization](Optimization)
 - causes performance degradation - bad for on-line processing
 
 Solution
-- Incremental MapReduce (like in [CouchDB](CouchDB) [[link](http://eagain.net/articles/incremental-mapreduce/)(http://stackoverflow.com/questions/11236676/why-is-mapreduce-in-couchdb-called-incremental]))
+- Incremental MapReduce (like in [CouchDB](CouchDB) [link](http://eagain.net/articles/incremental-mapreduce/) [link](http://stackoverflow.com/questions/11236676/why-is-mapreduce-in-couchdb-called-incremental))
 
 
 ### Bad High Availability

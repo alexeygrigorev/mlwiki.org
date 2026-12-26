@@ -32,7 +32,10 @@ Example:
 So we can depict it with the following pay-off [matrix](Matrix)
 - a cell represents consequences of the decision that both players take
 
-|   $p_2 \leftarrow$ <br/> $p_1 \downarrow$  |  500  |  200   |   500   |  (50, 100)  |  (-100, 200) ||   200   |  (150, -200)  |  (-10, -10) |
+| $p_2 \leftarrow$ <br/> $p_1 \downarrow$ | 500 | 200 | 500 | (50, 100) | (-100, 200) |
+|---|---|---|---|---|---|
+| 200 | (150, -200) | (-10, -10) |  |  |  |
+
 We see that:
 - if both agree on cheap tickets - both will have profits
 - if $p_2$ sells expensive tickets and $p_1$ cheap ones, all go to $p_1$ and $p_2$ will have losses

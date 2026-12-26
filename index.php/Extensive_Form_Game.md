@@ -145,7 +145,7 @@ Translation to Normal Form Game
   - however payoffs may be different
 
 
-; definition
+**definition**
 - $A$ is defined by $(N, A, H, Z, \chi, \rho, \sigma, u, I)$
 - where $I = {I_1, ... I_n}$ - set of equivalent classes
 

@@ -70,7 +70,7 @@ call-by-value (<code>CBV</code>)
 - Haskell
 
 ## Literature
-- Structure and Interpretation of Computer Programs [[link](http://newstar.rinet.ru/~goga/sicp/sicp.pdf)(http://mitpress.mit.edu/sicp/full-text/book/book.html])
+- Structure and Interpretation of Computer Programs [link](http://newstar.rinet.ru/~goga/sicp/sicp.pdf) [link](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - A. Field, P. Harrison, Functional Programming.
 
 ## See Also

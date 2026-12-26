@@ -22,7 +22,7 @@ We expect that the following constraint is satisfied:
 - and the difference in global scores should be as close as possible to the initial differences
 
 
-; The [PROMETHEE](PROMETHEE) property:
+**The [PROMETHEE](PROMETHEE) property:**
 - the netflow score $\Phi(a_i)$ is a centered score $s_i$ ($\forall i$) that minimizes the following $Q$:
 - $Q = \sum_{i=1}^n \sum_{j=1}^n \big[ (s_i - s_j) - (\pi_{ij} - \pi_{ji}) \big]^2 $
 - i.e. $Q$ is the sum of squared deviation and we want to minimize it
@@ -48,7 +48,7 @@ Proof (La Grange Optimization)
 
 
 ### Property 1
-; $\Phi(a_i) \in [-1, 1]$
+**$\Phi(a_i) \in [-1, 1]$**
 Easy to see that by the way we construct $\Phi(a_i)$
 
 
@@ -58,7 +58,7 @@ Want to show that  $\sum_{i = 1}^N \Phi(a_i) = 0$
 - Let's show this property by induction
 
 
-; Proof (by induction)
+**Proof (by induction)**
 
 
 Basis: $N = 2$

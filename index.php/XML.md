@@ -112,7 +112,7 @@ Bigger Example:
 
 <img src="/assets/images/wiki-figures/ufrt/xml/xml-solar-system.png" alt="Image">
 - note that digits under nodes signify the positions 
-- ''positions'' is a way of identifying nodes 
+- *positions* is a way of identifying nodes 
 - to denote the position of the root we use $\epsilon$
 
 

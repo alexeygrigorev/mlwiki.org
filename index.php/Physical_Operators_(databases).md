@@ -27,7 +27,40 @@ To simplify we suppose that the situation is ideal
 
 ## Operators Overview
 
-|   Type $\downarrow$  |   [Bag Union](#bag-union)  |   [Set Union](#set-union)  |   [Set Intersection](#set-intersection)  |   [Bag Intersection](#bag-intersection)  |   [Set Difference](#set-difference)   |   [Bag Difference](#bag-difference)  |   [Join](#join)  |   One-Pass  |  [Yes](#bag-union) ||  [Yes](#one-pass-set-union) ||  [Yes](#one-pass-set-intersection) ||  [Yes](#one-pass-bag-intersection) ||  [Yes](#one-pass-set-difference) ||  [Yes](#one-pass-bag-difference) ||  [Yes](#one-pass-join) ||   Sort-Based   |  No ||  [Yes](#sort-based-set-union) ||  [Yes](#sort-based-set-intersection) ||  [Yes](#sort-based-bag-intersection) ||  [Yes](#sort-based-set-difference) ||  [Yes](#sort-based-bag-difference) ||  [Yes](#sort-based-join) ||   Hash-Based  |  No ||  [Yes](#hash-based-set-union) ||  not here ||  not here ||  not here ||  not here ||  [Yes](#partition-hash-join) |
+| Type $\downarrow$ |
+|---|
+| [Bag Union](#bag-union) |
+| [Set Union](#set-union) |
+| [Set Intersection](#set-intersection) |
+| [Bag Intersection](#bag-intersection) |
+| [Set Difference](#set-difference) |
+| [Bag Difference](#bag-difference) |
+| [Join](#join) |
+| One-Pass |
+| [Yes](#bag-union) |
+| [Yes](#one-pass-set-union) |
+| [Yes](#one-pass-set-intersection) |
+| [Yes](#one-pass-bag-intersection) |
+| [Yes](#one-pass-set-difference) |
+| [Yes](#one-pass-bag-difference) |
+| [Yes](#one-pass-join) |
+| Sort-Based |
+| No |
+| [Yes](#sort-based-set-union) |
+| [Yes](#sort-based-set-intersection) |
+| [Yes](#sort-based-bag-intersection) |
+| [Yes](#sort-based-set-difference) |
+| [Yes](#sort-based-bag-difference) |
+| [Yes](#sort-based-join) |
+| Hash-Based |
+| No |
+| [Yes](#hash-based-set-union) |
+| not here |
+| not here |
+| not here |
+| not here |
+| [Yes](#partition-hash-join) |
+
 Also:
 - For Joins: [#Nested Loop Join](#nested-loop-join)
 
@@ -87,7 +120,6 @@ Idea:
 Problem: 
 - We can do it only when one of the relations fin into memory 
 - usually they don't fit
- |
 ### Sort-Based Set Union
 what if there's no enough memory available? 
 
@@ -137,7 +169,6 @@ Cost:
 - $B(R) + B(S)$ to iterate synchronously to output the results
 - or $2 B(R) \lceil \log_M B(R) \rceil + 2 B(S) \lceil \log_M B(S) \rceil - B(R) - B(S)$
 - we save $B(R) + B(S)$ I/Os
- |
 Note that
 - this optimization is only possible if $k + l \leqslant M$
 - can calculate $k$ and $l$ as

@@ -53,7 +53,19 @@ We have a decision tree:
 ### Decision Trees
 Consider this dataset 
 
-|   Tid  |  Refund  |  Marital Status  |  Income  |  Cheat  |  1  |  Yes  |  Single  |  125K  |  No ||  2  |  No  |  Married  |  100K  |  No ||  3  |  No  |  Single  |  70K  |  No ||  4  |  Yes  |  Married  |  120K  |  No ||  5  |  No  |  Divorced  |  95K  |  Yes ||  6  |  No  |  Married  |  60K  |  No ||  7  |  Yes  |  Divorced  |  220K  |  No ||  8  |  No  |  Single  |  85K  |  Yes ||  9  |  No  |  Married  |  75K  |  No ||  10  |  No  |  Single  |  90K  |  Yes |
+| Tid | Refund | Marital Status | Income | Cheat |
+|---|---|---|---|---|
+| 1 | Yes | Single | 125K | No |
+| 2 | No | Married | 100K | No |
+| 3 | No | Single | 70K | No |
+| 4 | Yes | Married | 120K | No |
+| 5 | No | Divorced | 95K | Yes |
+| 6 | No | Married | 60K | No |
+| 7 | Yes | Divorced | 220K | No |
+| 8 | No | Single | 85K | Yes |
+| 9 | No | Married | 75K | No |
+| 10 | No | Single | 90K | Yes |
+
 There could be several decision trees for this dataset:
 - <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex.png" alt="Image">  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex2.png" alt="Image">
 
@@ -342,7 +354,12 @@ Suppose we have the following data:
 - there are 2 attributes: $X$ and $Y$ 
   - and 2 ways to split each: $X < 1.5, X < 2.5, Y < 1.5, Y < 2.5$
 
-|    |   |  $S_L$  |  $I(S_L)$  |  $S_R$  |  $I(S_R)$  |  $E[I(\{S_L, S_R\})]$  |  $\Delta I$  |   $X < 1.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-1.png" alt="Image"> ||  $2C$  |  0  |  $3C, 3S$  |  1  |  $\frac{2}{8} \cdot 0 + \frac{5}{8} \cdot 1 = 0.75$  |  $0.954 - 0.75 = \fbox{0.204}$ ||   $X < 2.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-2.png" alt="Image"> ||  $3C, 2S$  |  0.971  |  $2C, 1S$  |  0.918  |  $\frac{5}{8} \cdot 0.971 + \frac{3}{8} \cdot 0.918 = 0.951$  |  0.003 ||   $Y < 1.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-3.png" alt="Image"> ||  $2C, 1S$  |  0.918  |  $3C, 2S$  |  0.971  |  0.951  |  0.003 ||   $Y < 2.5$   |  <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-4.png" alt="Image"> ||  $2C$  |  1  |  $3C, 3S$  |  0  |  0.75  |  0.204 |
+|  |  | $S_L$ | $I(S_L)$ | $S_R$ | $I(S_R)$ | $E[I(\{S_L, S_R\})]$ | $\Delta I$ |
+|---|---|---|---|---|---|---|---|
+| $X < 1.5$ | <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-1.png" alt="Image"> | $2C$ | 0 | $3C, 3S$ | 1 | $\frac{2}{8} \cdot 0 + \frac{5}{8} \cdot 1 = 0.75$ | $0.954 - 0.75 = \fbox{0.204}$ |
+| $X < 2.5$ | <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-2.png" alt="Image"> | $3C, 2S$ | 0.971 | $2C, 1S$ | 0.918 | $\frac{5}{8} \cdot 0.971 + \frac{3}{8} \cdot 0.918 = 0.951$ | 0.003 |
+| $Y < 1.5$ | <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-3.png" alt="Image"> | $2C, 1S$ | 0.918 | $3C, 2S$ | 0.971 | 0.951 | 0.003 |
+| $Y < 2.5$ | <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex0-4.png" alt="Image"> | $2C$ | 1 | $3C, 3S$ | 0 | 0.75 | 0.204 |
 
 We decide to use $X < 1.5$ to split the data
 - <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-1.png" alt="Image">
@@ -350,7 +367,11 @@ We decide to use $X < 1.5$ to split the data
 - right part: $3C, 3S$, it's not pure: $I(S) = 1$
 
 
-|    |  $I(S_L)$  |  $I(S_R)$  |  $\Delta I$  |   $X < 2.5$  |  0.918  |  0.918  |  0.082 ||   $Y < 1.5$  |  1  |  1  |  0 ||   $Y < 2.5$  |  0.811  |  0  |  $\fbox{0.459}$ |
+|  | $I(S_L)$ | $I(S_R)$ | $\Delta I$ |
+|---|---|---|---|
+| $X < 2.5$ | 0.918 | 0.918 | 0.082 |
+| $Y < 1.5$ | 1 | 1 | 0 |
+| $Y < 2.5$ | 0.811 | 0 | $\fbox{0.459}$ |
 
 - $Y < 2.5$ - next best splitting criterion
 - <img src="/assets/images/wiki-figures/ufrt/kddm/decision-tree-ex1-2.png" alt="Image">

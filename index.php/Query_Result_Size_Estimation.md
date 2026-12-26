@@ -11,7 +11,6 @@ Choosing a [physical operator](Physical_Operators_%28databases%29) for a [Relati
 - a particular case and [statistics](Statistics) kept in [Database System Catalog](Database_System_Catalog)
 - note that this data is kept only for base relations, not for sub-results
   - but we need to be able to estimate them for sub-results as well
- |
 <img src="/assets/images/wiki-figures/ulb/dbsa/plan-selection-int-res.png" alt="Image">
 - note that these measures depend only on
   - statistics 
@@ -67,7 +66,10 @@ Example
 
 But typically [Databases](Databases) collect some statistics in the Database System Catalog
 
-|   range   |  [1, 10)   |  [11, 20)  |  [21, 30)  |  [31, 40)  |  [41, 50)  ||   # of tuples   |  50  |  2000  |  2000  |  3000  |  2950  |
+| range | [1, 10) | [11, 20) | [21, 30) | [31, 40) | [41, 50) |
+|---|---|---|---|---|---|
+| # of tuples | 50 | 2000 | 2000 | 3000 | 2950 |
+
 - suppose we have equal-width histogram on $A$:
 - then we can estimate $\text{sel}_{A = 10} = \underbrace{\cfrac{50}{10000}}_{50 values} \times \underbrace{\cfrac{1}{10}}_{10 possible values}$
 

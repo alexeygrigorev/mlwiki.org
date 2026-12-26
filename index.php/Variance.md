@@ -13,8 +13,8 @@ Consider the following two RVs
 <table>
 <tr>
 <td>
-|   $X$ !! -0.1  |  0.1  |   $p$ !!  0.5  |  0.5 |</td> |<td>
-|   $Y$ !! -100  |  100  |   $p$ !!  0.5  |  0.5 |</td> |</tr>
+<table><tr><td>$X$</td><td>-0.1</td><td>0.1</td></tr><tr><td>$p$</td><td>0.5</td><td>0.5</td></tr></table></td><td>
+<table><tr><td>$Y$</td><td>-100</td><td>100</td></tr><tr><td>$p$</td><td>0.5</td><td>0.5</td></tr></table></td></tr>
 </table>
 
 In both cases $\mathbb{E}[X] = \mathbb{E}[Y] = 0$
@@ -73,7 +73,9 @@ st.dev = sd(data)
 
 
 ## Worked Example
+
 | $X$ | 1 | 2 | 3 |
+|---|---|---|---|
 | $p$ | 0.25 | 0.5 | 0.25 |
 
 - $\mathbb{E}[X] = 2$

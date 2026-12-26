@@ -30,7 +30,7 @@ Dominance
 - we can remove all *dominated* solutions from the solution space and this will give us the Pareto-optimal set of solutions
 - in MOO this is also called the set of efficient solutions
 
-; dominance
+**dominance**
   $a$ dominates $b$ $\iff \forall i: f_i(a) \geqslant f_i(b)$ and $\exists i: f_j(a) > f_j(b)$
   i.e. for all criteria $a$ is at least as good as $b$, but there's at least one criteria at which $a$ is strictly better than $b$
 
@@ -49,7 +49,15 @@ Another example
 - there are 4 criteria: price, power, consumption, comfort
 - there are 6 alternatives
 
-|    |  Price  |  Power  |  Consumption  |  Comfort  |  <font color="grey">Avg A.</font>  |  <font color="grey">18</font>  |  <font color="grey">75</font>  |  <font color="grey">8</font>  |  <font color="grey">3</font> ||  Sport  |  18.5  |  110  |  9  |  2 ||  <font color="red">Avg B.</font>  |  <font color="red">17.5</font>  |  <font color="red">85</font>  |  <font color="red">7</font>  |  <font color="red">3</font> ||  Lux 1  |  24  |  90  |  8.5  |  5 ||  Exonomic  |  12.5  |  50  |  7.5  |  1 ||  Lux 2  |  22.5  |  85  |  9  |  4 |
+|  | Price | Power | Consumption | Comfort |
+|---|---|---|---|---|
+| <font color="grey">Avg A.</font> | <font color="grey">18</font> | <font color="grey">75</font> | <font color="grey">8</font> | <font color="grey">3</font> |
+| Sport | 18.5 | 110 | 9 | 2 |
+| <font color="red">Avg B.</font> | <font color="red">17.5</font> | <font color="red">85</font> | <font color="red">7</font> | <font color="red">3</font> |
+| Lux 1 | 24 | 90 | 8.5 | 5 |
+| Exonomic | 12.5 | 50 | 7.5 | 1 |
+| Lux 2 | 22.5 | 85 | 9 | 4 |
+
 We see that *Avg B* is always better than *Avg. A*
 - then nobody will ever choose Avg A: A is dominated by B
 
@@ -68,11 +76,11 @@ Notation:
 - $a, b \in A_i$ - two strategies in $A_i$
 - denote $A_{-i}$ as the set of all strategies for other players 
 
-; Strict dominance
-  $a$ * *'strictly'* dominates* $b$ if $\forall c \in A_{-1}: u_i(a, c) > u_i(b, c)$
+**Strict dominance**
+  $a$ *'strictly' dominates* $b$ if $\forall c \in A_{-1}: u_i(a, c) > u_i(b, c)$
   in other words: $a$ strictly dominates $b$ is for every action that other players can take, the action $a$ gives $i$ better payoff than $b$ 
 
-; Weak dominance
+**Weak dominance**
   $a$ *(weakly) dominates* $b$ if $\forall c \in A_{-1}: u_i(a, c) \geqslant u_i(b, c)$
 
 
@@ -123,7 +131,13 @@ Consider this example:
 - $A = \{a, b, c, d\}$
 - $A^* = \{a, c, d\}$ - efficient (pareto-optimal) set of solutions
 
-|   $c$  |  $e_1$  |  $e_2$  |  $e_3$  |  $...$  |  $e_{100}$  |   $a$   |  100  |  100  |  100  |  ...  |  100 ||   $b$   |  99  |  99  |  99  |  ...  |  99 ||   $c$   |  101  |  0  |  0  |  ...  |  0 ||   $d$   |  0  |  101  |  0  |  ...  |  0 |
+| $c$ | $e_1$ | $e_2$ | $e_3$ | $...$ | $e_{100}$ |
+|---|---|---|---|---|---|
+| $a$ | 100 | 100 | 100 | ... | 100 |
+| $b$ | 99 | 99 | 99 | ... | 99 |
+| $c$ | 101 | 0 | 0 | ... | 0 |
+| $d$ | 0 | 101 | 0 | ... | 0 |
+
 But we see that $c$ and $d$ aren't that good, but both are in $A^*$
 - i.e. we should have taken $b$ instead them 
 

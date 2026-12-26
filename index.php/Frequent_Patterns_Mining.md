@@ -14,7 +14,13 @@ This is a part of [Local Pattern Discovery](Local_Pattern_Discovery)
 ### Descriptive Patterns
 Suppose that we have the following table:
 
-|    |  Wings  |  Beak  |  Webfoot  |  Fly  |  Swim  |   Owl  |  Yes  |  Yes  |  No  |  Yes  |  No ||   Parrot  |  Yes  |  Yes  |  No  |  Yes  |  No ||   Flamingo  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes ||   Penguin  |  Yes  |  Yes  |  Yes  |  No  |  Yes |
+|  | Wings | Beak | Webfoot | Fly | Swim |
+|---|---|---|---|---|---|
+| Owl | Yes | Yes | No | Yes | No |
+| Parrot | Yes | Yes | No | Yes | No |
+| Flamingo | Yes | Yes | Yes | Yes | Yes |
+| Penguin | Yes | Yes | Yes | No | Yes |
+
 We can say that the following are descriptive patterns
 - $\text{wings}$
 - $\text{beak}$
@@ -64,7 +70,12 @@ for X in powerset(I):
 
 frequencies:
 
-|   cnt  |  itemsets   |  1  |  $f,ad,ae,af,cd,ce,cf,df,ef,acd,ace,acf,ade,adf,aef,cde,cdf,cef,def,acde,acdf,acef,adef,cdef,acdef$ ||  2  |  $b,d,e,ab,bc,de,abc$ ||  3  |  $a,c,ac$ ||  4  |  $\{\}$ |
+| cnt | itemsets |
+|---|---|
+| 1 | $f,ad,ae,af,cd,ce,cf,df,ef,acd,ace,acf,ade,adf,aef,cde,cdf,cef,def,acde,acdf,acef,adef,cdef,acdef$ |
+| 2 | $b,d,e,ab,bc,de,abc$ |
+| 3 | $a,c,ac$ |
+| 4 | $\{\}$ |
 
 Problems:
 - search space: $2^{\vert I\vert}$ - e.g. only 6 items - 64 [combinations](Combinations)
@@ -96,6 +107,7 @@ There are two ways we can traverse this [lattice](Lattice):
 
 
 |    |  Apriori  |  Eclat  |
+|---|---|---|
 |   $+$   |  - "Perfect" pruning of infrequent candidate itemsets  |  - DFS reduces memory requirements - Usually (considerably) faster  |
 |   $-$  |  - Can require a lot of memory (since all frequent item [sets](Sets) are represented) - Support counting takes very long for large transactions - so not always efficient in practice  |  - Storage of transaction lists  |
 

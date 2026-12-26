@@ -54,7 +54,42 @@ Extension to strings (i.e. Extended $\delta$) is a bit more complex than for DFA
 
 
 ### Example 1
-|  <img src="/assets/images/wiki-figures/crs/automata/nfa-ex.png" alt="Image"> ||  |    |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | dead  |  $\{ k \}$ |    |  |  |   $k$ |  | dead  |  dead |    |  |  |   dead  |  | dead  |  dead |  
+
+| <img src="/assets/images/wiki-figures/crs/automata/nfa-ex.png" alt="Image"> |
+|---|
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+|  |
+| $\to$ |
+| $q$ |
+|  |
+| $ \{ p, q \} $ |
+| $ \{ q \} $ |
+|  |
+|  |
+|  |
+| $p$ |
+|  |
+| dead |
+| $\{ k \}$ |
+|  |
+|  |
+|  |
+| $k$ |
+|  |
+| dead |
+| dead |
+|  |
+|  |
+|  |
+| dead |
+|  |
+| dead |
+| dead |
+
 - in $q$ on 0 it can stay in $q$ or go to $p$ 
 
 
@@ -68,7 +103,33 @@ But since NDA are non-deterministic
 - so we don't need "dead" transitions - we can just reject strings when there's nothing to go next 
 - and we can have something like the following 
 
-|  <img src="/assets/images/wiki-figures/crs/automata/nfa-ex-empty-trans.png" alt="Image"> ||  |   |    |   |  0  |  1 |    |  $\to$  |  $q$  |  | $ \{ p, q \} $  |  $ \{ q \} $ |    |   |  |   $p$  |  | $\varnothing$  |  $\{ k \}$ |    |  |  |   $k$ |  | $\varnothing$  |  $\varnothing$ |  
+| <img src="/assets/images/wiki-figures/crs/automata/nfa-ex-empty-trans.png" alt="Image"> |
+|---|
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+|  |
+| $\to$ |
+| $q$ |
+|  |
+| $ \{ p, q \} $ |
+| $ \{ q \} $ |
+|  |
+|  |
+|  |
+| $p$ |
+|  |
+| $\varnothing$ |
+| $\{ k \}$ |
+|  |
+|  |
+|  |
+| $k$ |
+|  |
+| $\varnothing$ |
+| $\varnothing$ |
 
 the alphabets of these two automata are the same 
 
@@ -142,14 +203,77 @@ Problem:
 #### Example
 Recall the chessboard NFA 
 
-|  <img src="/assets/images/wiki-figures/crs/automata/dna-ex1-cb.png" alt="Image"> ||   |    |   |  State |  |   $r$  |  $b$ |    | $\to$  |  1  |  $\{ 2,4 \}$  |  $\{ 5 \}$ |    |   |  2  |  $\{ 4,6 \}$  |  $\{ 1,3,5 \}$ |    |   |  3  |  $\{ 2,6 \}$  |  $\{ 5 \}$ |    |   |  4  |  $\{ 2,8 \}$  |  $\{ 1,5,6 \}$ |    |   |  5  |  $\{ 2,4,6,8 \}$  |  $\{ 1,3,7,9 \}$ |    |   |  6  |  $\{ 2,8 \}$  |  $\{ 3,5,9 \}$ |    |   |  7  |  $\{ 4,8 \}$  |  $\{ 5 \}$ |    |   |  8  |  $\{ 4,6 \}$  |  $\{ 5,7,9 \}$ |    |  $*$  |  9  |  $\{ 6,9 \}$  |  $\{ 5 \}$ |  
+| <img src="/assets/images/wiki-figures/crs/automata/dna-ex1-cb.png" alt="Image"> |
+|---|
+|  |
+|  |
+| State |
+|  |
+| $r$ |
+| $b$ |
+|  |
+| $\to$ |
+| 1 |
+| $\{ 2,4 \}$ |
+| $\{ 5 \}$ |
+|  |
+|  |
+| 2 |
+| $\{ 4,6 \}$ |
+| $\{ 1,3,5 \}$ |
+|  |
+|  |
+| 3 |
+| $\{ 2,6 \}$ |
+| $\{ 5 \}$ |
+|  |
+|  |
+| 4 |
+| $\{ 2,8 \}$ |
+| $\{ 1,5,6 \}$ |
+|  |
+|  |
+| 5 |
+| $\{ 2,4,6,8 \}$ |
+| $\{ 1,3,7,9 \}$ |
+|  |
+|  |
+| 6 |
+| $\{ 2,8 \}$ |
+| $\{ 3,5,9 \}$ |
+|  |
+|  |
+| 7 |
+| $\{ 4,8 \}$ |
+| $\{ 5 \}$ |
+|  |
+|  |
+| 8 |
+| $\{ 4,6 \}$ |
+| $\{ 5,7,9 \}$ |
+|  |
+| $*$ |
+| 9 |
+| $\{ 6,9 \}$ |
+| $\{ 5 \}$ |
 
 Let's construct a DFA for it
 - we'll do a *lazy* construction of DFA states:
   - that is, instead of generating all elements of $A^Q$ we will add only needed ones on the go
 
 
-|   |   State ||   $r$  |  $b$  |  $\to$ ||   $\{ 1 \}$   |  $\{ 2,4 \}$   |  $\{ 5 \}$  ||  ||   $\{ 2,4 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 1,3,5,7 \}$  ||  ||   $\{ 5 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 1,3,7,9 \}$  ||  ||   $\{ 2,4,6,8 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 1,3,5,7,9 \}$  ||  ||   $\{ 1,3,5,7 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 1,3,5,7,9 \}$  ||  $*$ ||   $\{ 1,3,7,9 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 5 \}$  ||  $*$ ||   $\{ 1,3,5,7,9 \}$   |  $\{ 2,4,6,8 \}$   |  $\{ 1,3,5,7,9 \}$  |
+|  | State |  |
+|---|---|---|
+| $r$ | $b$ | $\to$ |
+| $\{ 1 \}$ | $\{ 2,4 \}$ | $\{ 5 \}$ |
+| $\{ 2,4 \}$ | $\{ 2,4,6,8 \}$ | $\{ 1,3,5,7 \}$ |
+| $\{ 5 \}$ | $\{ 2,4,6,8 \}$ | $\{ 1,3,7,9 \}$ |
+| $\{ 2,4,6,8 \}$ | $\{ 2,4,6,8 \}$ | $\{ 1,3,5,7,9 \}$ |
+| $\{ 1,3,5,7 \}$ | $\{ 2,4,6,8 \}$ | $\{ 1,3,5,7,9 \}$ |
+| $*$ |  |  |
+| $\{ 1,3,7,9 \}$ | $\{ 2,4,6,8 \}$ | $\{ 5 \}$ |
+| $*$ |  |  |
+| $\{ 1,3,5,7,9 \}$ | $\{ 2,4,6,8 \}$ | $\{ 1,3,5,7,9 \}$ |
 
 The way of doing it:
 - in NFA, on $r$ from state 2 we can get to $\{ 4,6 \}$, from 4 - to $\{ 2,8 \}$
@@ -200,7 +324,62 @@ Consider this example
 - but $\epsilon$ is not an input symbol, and $\epsilon \not \in \Sigma$
 
 
-|   <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |   |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
+| <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> |
+|---|
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+| $\epsilon$ |
+|  |
+| $\to$ |
+|  |
+| $A$ |
+|  |
+| $\{ E \}$ |
+| $\{ B \}$ |
+| $\varnothing$ |
+|  |
+|  |
+|  |
+| $B$ |
+|  |
+| $\varnothing$ |
+| $\{ C \}$ |
+| $\{ D \} $ |
+|  |
+|  |
+|  |
+| $C$ |
+|  |
+| $\varnothing$ |
+| $\{ D \}$ |
+| $\varnothing$ |
+|  |
+| $*$ |
+|  |
+| $D$ |
+|  |
+| $\varnothing$ |
+| $\varnothing$ |
+| $\varnothing$ |
+|  |
+|  |
+|  |
+| $E$ |
+|  |
+| $\{ F \}$ |
+| $\varnothing$ |
+| $\{ B,C \} $ |
+|  |
+|  |
+|  |
+| $F$ |
+|  |
+| $\{ D \}$ |
+| $\varnothing$ |
+| $\varnothing$ |
 
 Have a look on $E$:
 - there are two $\epsilon$-transitions to $B$ and $C$
@@ -305,11 +484,114 @@ These construction gives an equivalent NFA
 ### Example
 Consider again this $\epsilon$-NFA:
 
-|  <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> ||  |    |     |   |  0  |  1  |  $\epsilon$ |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |  $\varnothing$ |    |   |  |   $B$  |  | $\varnothing$  |  $\{ C \}$  |  $\{ D \} $ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$  |  $\varnothing$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |  $\varnothing$ |    |   |  |   $E$  |  | $\{ F \}$  |  $\varnothing$  |  $\{ B,C \} $ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$  |  $\varnothing$ |  
+| <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex.png" alt="Image"> |
+|---|
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+| $\epsilon$ |
+|  |
+| $\to$ |
+|  |
+| $A$ |
+|  |
+| $\{ E \}$ |
+| $\{ B \}$ |
+| $\varnothing$ |
+|  |
+|  |
+|  |
+| $B$ |
+|  |
+| $\varnothing$ |
+| $\{ C \}$ |
+| $\{ D \} $ |
+|  |
+|  |
+|  |
+| $C$ |
+|  |
+| $\varnothing$ |
+| $\{ D \}$ |
+| $\varnothing$ |
+|  |
+| $*$ |
+|  |
+| $D$ |
+|  |
+| $\varnothing$ |
+| $\varnothing$ |
+| $\varnothing$ |
+|  |
+|  |
+|  |
+| $E$ |
+|  |
+| $\{ F \}$ |
+| $\varnothing$ |
+| $\{ B,C \} $ |
+|  |
+|  |
+|  |
+| $F$ |
+|  |
+| $\{ D \}$ |
+| $\varnothing$ |
+| $\varnothing$ |
 
 The equivalent NFA without $\epsilon$-transitions is the following:
 
-|  <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex-noeps.png" alt="Image"> ||  |    |     |   |  0  |  1 |    | $\to$ |  |   $A$  |  | $\{ E \}$  |  $\{ B \}$  |    |  ${\color{blue}{*}}$ |  |   $B$  |  | $\varnothing$  |  $\{ C \}$ |    |   |  |   $C$  |  | $\varnothing$  |  $\{ D \}$ |    |  $*$ |  |   $D$  |  | $\varnothing$  |  $\varnothing$  |    |  ${\color{blue}{*}}$ |  |   $E$  |  | $\{ F \}$  |  $\{ C, D \}$ |    |   |  |   $F$  |  | $\{ D \}$  |  $\varnothing$ |  
+| <img src="/assets/images/wiki-figures/crs/automata/nfa-epsilon-trans-ex-noeps.png" alt="Image"> |
+|---|
+|  |
+|  |
+|  |
+| 0 |
+| 1 |
+|  |
+| $\to$ |
+|  |
+| $A$ |
+|  |
+| $\{ E \}$ |
+| $\{ B \}$ |
+|  |
+| ${\color{blue}{*}}$ |
+|  |
+| $B$ |
+|  |
+| $\varnothing$ |
+| $\{ C \}$ |
+|  |
+|  |
+|  |
+| $C$ |
+|  |
+| $\varnothing$ |
+| $\{ D \}$ |
+|  |
+| $*$ |
+|  |
+| $D$ |
+|  |
+| $\varnothing$ |
+| $\varnothing$ |
+|  |
+| ${\color{blue}{*}}$ |
+|  |
+| $E$ |
+|  |
+| $\{ F \}$ |
+| $\{ C, D \}$ |
+|  |
+|  |
+|  |
+| $F$ |
+|  |
+| $\{ D \}$ |
+| $\varnothing$ |
 
 Transformation
 - Here are two interesting closures:
@@ -347,7 +629,6 @@ via subset construction:
   - NFAs are easier to design than DFAs 
 - but only DFAs can be implemented in practice
   - Computers are always deterministic
- |
 ## Sources
 - [Automata (coursera)](Automata_%28coursera%29)
 - [XML and Web Technologies (UFRT)](XML_and_Web_Technologies_%28UFRT%29)

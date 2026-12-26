@@ -169,7 +169,13 @@ Test:
 we approximate each $\mu$ by $\bar{x}$
 
 
-|    |  OF  |  IF  |  DH  |  C  | + [Summary statistics](Summary_Statistics) (source: table 5.27, [OpenIntro](OpenIntro_Statistics_%28book%29)) ||   Sample size ($n_i$)   |  120  |  154  |  14  |  39 ||   Sample mean ($\bar{x}_i$)   |  0.334  |  0.332  |  0.348  |  0.323 ||   Sample SD ($s_i$)   |  0.029  |  0.037  |  0.036  |  0.045 |
+[Summary statistics](Summary_Statistics) (source: table 5.27, [OpenIntro](OpenIntro_Statistics_%28book%29))
+
+|  | OF | IF | DH | C |
+|---|---|---|---|---|
+| Sample size ($n_i$) | 120 | 154 | 14 | 39 |
+| Sample mean ($\bar{x}_i$) | 0.334 | 0.332 | 0.348 | 0.323 |
+| Sample SD ($s_i$) | 0.029 | 0.037 | 0.036 | 0.045 |
 
 <img src="/assets/images/habrastorage/05a241ce52204838a53ad13554c3372d.png" alt="Image">
 (source: fig 5.28, OpenIntro)
@@ -209,11 +215,17 @@ Test:
 <img src="/assets/images/habrastorage/b24e9fd275934951b45bc6114662b2db.png" alt="Image">
 
 
-|   Group  |  $n$  |  Min.  |  Mean  |  Max.  |  Std  |  $A$  |  58  |  44  |  75.10  |  100  |  13.86867 ||  $B$  |  55  |  38  |  71.96  |  100  |  13.77056 ||  $C$  |  51  |  45  |  78.94  |  100  |  13.12008 |
+| Group | $n$ | Min. | Mean | Max. | Std |
+|---|---|---|---|---|---|
+| $A$ | 58 | 44 | 75.10 | 100 | 13.86867 |
+| $B$ | 55 | 38 | 71.96 | 100 | 13.77056 |
+| $C$ | 51 | 45 | 78.94 | 100 | 13.12008 |
 
 We run ANOVA tests and obtain the following summary table:
 
-|    |  Df  |  Sum Sq  |  Mean Sq  |  $F$ value  |  $Pr(>F)$  |  lecture  |  2  |  1290.11  |  645.06  |  3.48  |  0.0330 ||  Residuals  |  161  |  29810.13  |  185.16  |   |   |
+|  | Df | Sum Sq | Mean Sq | $F$ value | $Pr(>F)$ | lecture | 2 | 1290.11 | 645.06 | 3.48 | 0.0330 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Residuals | 161 | 29810.13 | 185.16 |  |  |  |  |  |  |  |  |
 
 The $p$-value is greater than $\alpha=0.05$, so we reject $H_0$
 
@@ -266,7 +278,15 @@ Example from [link](http://courses.statistics.com/software/R/R1way.htm)
 
 The data:
 
-|   Fat1  |  Fat2  |  Fat3  |  Fat4  |  164  |  178  |  175  |  155 ||  172  |  191  |  193  |  166 ||  168  |  197  |  178  |  149 ||  177  |  182  |  171  |  164 ||  156  |  185  |  163  |  170 ||  195  |  177  |  176  |  168 |
+| Fat1 | Fat2 | Fat3 | Fat4 |
+|---|---|---|---|
+| 164 | 178 | 175 | 155 |
+| 172 | 191 | 193 | 166 |
+| 168 | 197 | 178 | 149 |
+| 177 | 182 | 171 | 164 |
+| 156 | 185 | 163 | 170 |
+| 195 | 177 | 176 | 168 |
+
 <img src="/assets/images/habrastorage/f46d8ce0d0e14e4795e96c2ca69760a1.png" alt="Image">
 
 

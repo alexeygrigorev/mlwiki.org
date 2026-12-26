@@ -37,7 +37,7 @@ Recall that a profile $(s^*_1, s^*_2)$ is a Nash Equilibrium if
 - (i.e. we just fix one solution and see if somebody wants to deviate)
 
 
-; Part 1: the found profile is a Nash Equilibrium
+**Part 1: the found profile is a Nash Equilibrium**
 - (by contraction)
 - suppose $(s^*_1, s^*_2)$ is not a Nash Equilibrium
 - i.e. we assume the opposite of the definition (negate it)
@@ -59,7 +59,7 @@ Recall that a profile $(s^*_1, s^*_2)$ is a Nash Equilibrium if
 - (2) is shown analogously to (1) 
 
 
-; Part 2: the equilibrium is unique
+**Part 2: the equilibrium is unique**
 - (by contradiction)
 - assume it's not unique 
 - i.e. there $\exists$ another NE $(\tilde{s}_1, \tilde{s}_2)$ which was removed during the iterative removal 
@@ -81,23 +81,46 @@ This means we never can remove a NE by iterative removal.
 ### Example 1
 Consider this Normal Form Game with 2 players and with 3 actions each 
 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  (1,0)  |  (1,3)  |  (3,0) ||   $M$   |  (0,2)  |  (0,1)  |  (3,0) ||   $B$   |  (0,2)  |  (2,4)  |  (5,3) |
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | (1,0) | (1,3) | (3,0) |
+| $M$ | (0,2) | (0,1) | (3,0) |
+| $B$ | (0,2) | (2,4) | (5,3) |
 
 First we eliminate strategy $R$ for player $p_2$
 - it's dominated by $C$
 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  (1,0)  |  (1,3)  |  <font color="grey">(3,0)</font> ||   $M$   |  (0,2)  |  (0,1)  |  <font color="grey">(3,0)</font> ||   $B$   |  (0,2)  |  (2,4)  |  <font color="grey">(5,3)</font> |
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | (1,0) | (1,3) | <font color="grey">(3,0)</font> |
+| $M$ | (0,2) | (0,1) | <font color="grey">(3,0)</font> |
+| $B$ | (0,2) | (2,4) | <font color="grey">(5,3)</font> |
 
 Then we can remove $M$ for $p_1$
 - it's dominated by $B$ 
 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  (1,0)  |  (1,3)  |  <font color="grey">(3,0)</font> ||   $M$   |  <font color="grey">(0,2)</font>  |  <font color="grey">(0,1)</font>  |  <font color="grey">(3,0)</font> ||   $B$   |  (0,2)  |  (2,4)  |  <font color="grey">(5,3)</font> |
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | (1,0) | (1,3) | <font color="grey">(3,0)</font> |
+| $M$ | <font color="grey">(0,2)</font> | <font color="grey">(0,1)</font> | <font color="grey">(3,0)</font> |
+| $B$ | (0,2) | (2,4) | <font color="grey">(5,3)</font> |
+
 Next, remove $L$ - it's dominated by $C$
 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  <font color="grey">(1,0)</font>  |  (1,3)  |  <font color="grey">(3,0)</font> ||   $M$   |  <font color="grey">(0,2)</font>  |  <font color="grey">(0,1)</font>  |  <font color="grey">(3,0)</font> ||   $B$   |  <font color="grey">(0,2)</font>  |  (2,4)  |  <font color="grey">(5,3)</font> |
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | <font color="grey">(1,0)</font> | (1,3) | <font color="grey">(3,0)</font> |
+| $M$ | <font color="grey">(0,2)</font> | <font color="grey">(0,1)</font> | <font color="grey">(3,0)</font> |
+| $B$ | <font color="grey">(0,2)</font> | (2,4) | <font color="grey">(5,3)</font> |
+
 And finally remove $T$
 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  <font color="grey">(1,0)</font>  |  <font color="grey">(1,3)</font>  |  <font color="grey">(3,0)</font> ||   $M$   |  <font color="grey">(0,2)</font>  |  <font color="grey">(0,1)</font>  |  <font color="grey">(3,0)</font> ||   $B$   |  <font color="grey">(0,2)</font>  |  <font color="blue">(2,4)</font>  |  <font color="grey">(5,3)</font> |
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | <font color="grey">(1,0)</font> | <font color="grey">(1,3)</font> | <font color="grey">(3,0)</font> |
+| $M$ | <font color="grey">(0,2)</font> | <font color="grey">(0,1)</font> | <font color="grey">(3,0)</font> |
+| $B$ | <font color="grey">(0,2)</font> | <font color="blue">(2,4)</font> | <font color="grey">(5,3)</font> |
+
 The action profile $(B, C)$ is the solution
 
 
@@ -105,16 +128,28 @@ The action profile $(B, C)$ is the solution
 ### Example 2
 Consider the following matrix game:
 
-|    |  $C_1$  |  $C_2$  |  $C_3$  |   $R_1$   |  (1, 3)  |  (2, 4)  |  (1, 0) ||   $R_2$   |  (3, 3)  |  (5, 2)  |  (0, 1) ||   $R_3$   |  (2, 5)  |  (2, 0)  |  (1, 8) |
+|  | $C_1$ | $C_2$ | $C_3$ |
+|---|---|---|---|
+| $R_1$ | (1, 3) | (2, 4) | (1, 0) |
+| $R_2$ | (3, 3) | (5, 2) | (0, 1) |
+| $R_3$ | (2, 5) | (2, 0) | (1, 8) |
+
 Remove strategies iteratively:
 - $R_3 \ D \ R_2$ (where $D$ is the dominance relation)
 - $C_2 \ D \ C_1$ 
 - no other elimination can be made
 
-|    |  $C_1$  |  $C_2$  |  $C_3$  |   $R_1$   |  <font color="grey">(1, 3)</font>  |  <font color="grey">(2, 4)</font>  |  <font color="grey">(1, 0)</font> ||   $R_2$   |  (3, 3)  |  <font color="grey">(5, 2)</font>  |  (0, 1) ||   $R_3$   |  (2, 5)  |  <font color="grey">(2, 0)</font>  |  (1, 8) |
+|  | $C_1$ | $C_2$ | $C_3$ |
+|---|---|---|---|
+| $R_1$ | <font color="grey">(1, 3)</font> | <font color="grey">(2, 4)</font> | <font color="grey">(1, 0)</font> |
+| $R_2$ | (3, 3) | <font color="grey">(5, 2)</font> | (0, 1) |
+| $R_3$ | (2, 5) | <font color="grey">(2, 0)</font> | (1, 8) |
+
 So we end with the following matrix: 
 
-|    |  $C_1$  |  $C_3$  |   $R_2$   |  (3, 3)  |  (0, 1) ||   $R_3$   |  (2, 5)  |  (1, 8) |
+|  | $C_1$ | $C_3$ | $R_2$ | (3, 3) | (0, 1) |
+|---|---|---|---|---|---|
+| $R_3$ | (2, 5) | (1, 8) |  |  |  |
 
 The reduced game, as an explorer — change the payoffs and the equilibria are recomputed:
 

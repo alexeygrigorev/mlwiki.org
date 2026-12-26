@@ -28,14 +28,9 @@ It includes several disciplines:
 - [Voting Theory Examples](Voting_Theory_Examples)
 - [Voting Theory Exercises](Voting_Theory_Exercises)
 
-|   Methods  |  Criteria  |  |[Plurality Voting](Plurality_Voting) <br/>
-[Two-Round Voting](Two-Round_Voting) <br/>
-[Borda's Rule](Borda's_Rule) <br/>
-[Condorcet's Rule](Condorcet's_Rule)
-|  |[Monotonicity](Monotonicity) <br/>
-[Independence to Third Alternatives](Independence_to_Third_Alternatives) <br/>
-Condorcet Fairness Criterion <br/>
-[Separability](Separability)
+| Methods | Criteria |
+|---|---|
+| [Plurality Voting](Plurality_Voting) <br/> [Two-Round Voting](Two-Round_Voting) <br/> [Borda's Rule](Borda's_Rule) <br/> [Condorcet's Rule](Condorcet's_Rule) | [Monotonicity](Monotonicity) <br/> [Independence to Third Alternatives](Independence_to_Third_Alternatives) <br/> Condorcet Fairness Criterion <br/> [Separability](Separability) |
 
 Theorems:
 - [May's Theorem](May's_Theorem)
@@ -96,4 +91,4 @@ Decision Under Risk
 ## Info
 - no public webpage
 - http://uv.ulb.ac.be/ course: MATH-H-405, user: <code>visiteur</code>, password: <code>visiteur</code>
-- folder with all the materials: [link](https://www.dropbox.com/sh/gu9dn03vl3y3gk9/u2pLE109sn)(https___www.dropbox.com_sh_gu9dn03vl3y3gk9_u2pLE109sn)
+- folder with all the materials: [link](https://www.dropbox.com/sh/gu9dn03vl3y3gk9/u2pLE109sn)

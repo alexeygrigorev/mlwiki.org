@@ -26,6 +26,7 @@ We see that the solutions showed with a red line are the best alternatives:
 Two equities, uncorrelated returns:
 
 |   | Return | Std. dev. |
+|---|---|---|
 | $X$ | 10% | 20% |
 | $Y$ | 6% | 10% |
 

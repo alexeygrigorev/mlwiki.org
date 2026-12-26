@@ -30,7 +30,16 @@ So the way we do it is:
 
 Example 
 
-|   Transaction $T_1$  |  Log  |  Comment  |     |  $\langle T_1, \text{start} \rangle$  |  when the transaction starts ||  read($A, t$); $t \leftarrow t \times 2$;  |    |  ||  write($A, t$)  |  $\langle T_1, A, 8 \rangle$  |  now it's allowed to output($A$) ||  read($B, t$); $t \leftarrow t \times 2$;  |   |  ||  write($B, t$)  |  $\langle T_1, B, 8 \rangle$  |  now it's allowed to output($B$) ||  output($A$)  |   |  ||  output($B$)  |   |  now all modifications are on disk ||    |   $\langle T_1, \text{commit} \rangle$   |  transaction has finished |
+| Transaction $T_1$ | Log | Comment |
+|---|---|---|
+|  | $\langle T_1, \text{start} \rangle$ | when the transaction starts |
+| read($A, t$); $t \leftarrow t \times 2$; |  |  |
+| write($A, t$) | $\langle T_1, A, 8 \rangle$ | now it's allowed to output($A$) |
+| read($B, t$); $t \leftarrow t \times 2$; |  |  |
+| write($B, t$) | $\langle T_1, B, 8 \rangle$ | now it's allowed to output($B$) |
+| output($A$) |  |  |
+| output($B$) |  | now all modifications are on disk |
+|  | $\langle T_1, \text{commit} \rangle$ | transaction has finished |
 
 The log record's form is:
 - $\langle \text{transaction id}, \text{DB item}, \text{old value} \rangle$
@@ -143,7 +152,28 @@ Periodically do the following
 
 
 Example
-|  $\langle T_1, \text{start} \rangle$  ||  rowspan="8" bgcolor="green" style="text-align: center;" |  this can <br> be removed <br> from logs  ||  $\langle T_1, A, 5 \rangle$ ||  $\langle T_2, \text{start} \rangle$ ||  $\langle T_2, B, 10 \rangle$ ||  $\langle T_2, C, 15 \rangle$ ||  $\langle T_1, D, 20 \rangle$ ||  $\langle T_1, \text{commit} \rangle$ ||  $\langle T_2, \text{commit} \rangle$ ||  bgcolor="green" | $\langle \text{ckpt} \rangle$  ||  bgcolor="green" | ||  $\langle T_3, \text{start} \rangle$ ||  rowspan="3" style="text-align: center;" | undoing only <br> this part ||  $\langle T_3, E, 25 \rangle$ ||  $\langle T_3, F, 30 \rangle$ ||  FAILURE  |  |
+
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+| rowspan="8" bgcolor="green" style="text-align: center;" |
+| this can <br> be removed <br> from logs |
+| $\langle T_1, A, 5 \rangle$ |
+| $\langle T_2, \text{start} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| $\langle T_2, C, 15 \rangle$ |
+| $\langle T_1, D, 20 \rangle$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_2, \text{commit} \rangle$ |
+| bgcolor="green" |
+| $\langle \text{ckpt} \rangle$ |
+| bgcolor="green" |
+| $\langle T_3, \text{start} \rangle$ |
+| rowspan="3" style="text-align: center;" |
+| undoing only <br> this part |
+| $\langle T_3, E, 25 \rangle$ |
+| $\langle T_3, F, 30 \rangle$ |
+| FAILURE |
+|  |
 
 Rollback:
 - If a failure occurs we know that it's enough just to get back to the latest successful checkpoint
@@ -183,14 +213,52 @@ So rollback:
 
 #### Example 1
 
-|  $\langle T_1, \text{start} \rangle$   ||  rowspan="4" bgcolor="red" | can truncate this part ||  $\langle T_1, A, 5 \rangle$ ||  $\langle T_2, \text{start} \rangle$ ||  $\langle T_2, B, 10 \rangle$ ||  bgcolor="green" | $\langle \text{start ckpt} (T_1, T_2) \rangle$  ||  bgcolor="green" | $T_1$ and $T_2$ are active ||  $\langle T_2, C, 15 \rangle$  ||  rowspan="8" | undoing <br> only this part <br><br> note that $T_3$ started <br> after checkpoint ||  $\langle T_3, \text{start} \rangle$  ||  $\langle T_1, D, 20 \rangle$  ||  $\langle T_1, \text{commit} \rangle$ ||  $\langle T_3, E, 25 \rangle$ ||  $\langle T_2, \text{commit} \rangle$ ||  $\langle \text{end ckpt} \rangle$ ||  $\langle T_3, F, 30 \rangle$ ||  FAILURE  |  |
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+| rowspan="4" bgcolor="red" |
+| can truncate this part |
+| $\langle T_1, A, 5 \rangle$ |
+| $\langle T_2, \text{start} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| bgcolor="green" |
+| $\langle \text{start ckpt} (T_1, T_2) \rangle$ |
+| bgcolor="green" |
+| $T_1$ and $T_2$ are active |
+| $\langle T_2, C, 15 \rangle$ |
+| rowspan="8" |
+| undoing <br> only this part <br><br> note that $T_3$ started <br> after checkpoint |
+| $\langle T_3, \text{start} \rangle$ |
+| $\langle T_1, D, 20 \rangle$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_3, E, 25 \rangle$ |
+| $\langle T_2, \text{commit} \rangle$ |
+| $\langle \text{end ckpt} \rangle$ |
+| $\langle T_3, F, 30 \rangle$ |
+| FAILURE |
+|  |
+
 In this case 
 - we undo only $T_3$ 
 - $T_1$ and $T_2$ are not undone - we see their commit records
 
 
 #### Example 2: Failure during checkpoint
-|  $\langle T_1, \text{start} \rangle$  ||  rowspan="10" bgcolor="red" style="text-align: center;" | $\uparrow$ <br> undo to <br> last <br> complete <br> checkpoint <br><br> only <br> not committed  <br> transactions <br> ($T_2$) ||  $\langle T_1, A, 5 \rangle$ ||  $\langle T_2, \text{start} \rangle$ ||  $\langle T_2, B, 10 \rangle$ ||  $\langle \text{start ckpt} (T_1, T_2) \rangle$ ||  $\langle T_2, C, 15 \rangle$ ||  $\langle T_3, \text{start} \rangle$ ||  $\langle T_1, D, 20 \rangle$ ||  $\langle T_1, \text{commit} \rangle$ ||  $\langle T_3, E, 25 \rangle$ ||  FAILURE  |  (before $\text{ckpt}$) |
+
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+| rowspan="10" bgcolor="red" style="text-align: center;" |
+| $\uparrow$ <br> undo to <br> last <br> complete <br> checkpoint <br><br> only <br> not committed  <br> transactions <br> ($T_2$) |
+| $\langle T_1, A, 5 \rangle$ |
+| $\langle T_2, \text{start} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| $\langle \text{start ckpt} (T_1, T_2) \rangle$ |
+| $\langle T_2, C, 15 \rangle$ |
+| $\langle T_3, \text{start} \rangle$ |
+| $\langle T_1, D, 20 \rangle$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_3, E, 25 \rangle$ |
+| FAILURE |
+| (before $\text{ckpt}$) |
 
 In this case:
 - haven't seen $\langle T_3, \text{commit} \rangle$ - undoing $T_3$

@@ -19,7 +19,9 @@ A *relation* is a two-dimension table
 
 For example, Consider a *Movie* relation: 
 
-|   Title  |  Year  |  Length  |  Genre   |  Gone with the Wind  |  1939  |  231  |  Drama  ||  Star Wars  |  1977  |  124  |  Sci-Fi |
+| Title | Year | Length | Genre | Gone with the Wind | 1939 | 231 | Drama |
+|---|---|---|---|---|---|---|---|
+| Star Wars | 1977 | 124 | Sci-Fi |  |  |  |  |
 
 Columns
 - The columns of a relation are named by *attributes*

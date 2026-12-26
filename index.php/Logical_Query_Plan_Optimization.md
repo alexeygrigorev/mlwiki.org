@@ -62,7 +62,6 @@ Example
 - for selections only equalities are used as predicates
 
 And we can optimize this kind of queries
- |
 ### Example
 ```sql
 SELECT movieTitle FROM StarsIn S1

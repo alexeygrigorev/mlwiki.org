@@ -193,7 +193,12 @@ How do we quantify the quality?
 
 So we record the outcomes 
 
-| + observed outcomes ||    |  current  |  test 1  |  test 2  |  total  |   success   |  3511  |  1749  |  1818  |  7078 ||   failure   |  1489  |  751  |  682  |  2922 ||   |  5000  |  2500  |  2500  |  10000 |
+observed outcomes
+
+| current | test 1 | test 2 | total | success | 3511 | 1749 | 1818 | 7078 |
+|---|---|---|---|---|---|---|---|---|
+| failure | 1489 | 751 | 682 | 2922 |  |  |  |  |
+| 5000 | 2500 | 2500 | 10000 |  |  |  |  |  |
 
 The [combinations](Combinations) are binned into a two-way table 
 
@@ -204,7 +209,12 @@ Expected counts
 - i.e. if there is no differences between the groups, 3539 users of the current algorithm group will not perform a new search 
 
 
-| + observed and (expected) outcomes ||    |  current  |  test 1  |  test 2  |  total  |   success   |  3511 (3539)  |  1749 (1769.5)  |  1818 (1769.5)   |  7078 ||   failure   |  1489 (1461)  |  751 (730.5)  |  682 (730.5)  |  2922 ||   |  5000  |  2500  |  2500  |  10000 |
+observed and (expected) outcomes
+
+| current | test 1 | test 2 | total | success | 3511 (3539) | 1749 (1769.5) | 1818 (1769.5) | 7078 |
+|---|---|---|---|---|---|---|---|---|
+| failure | 1489 (1461) | 751 (730.5) | 682 (730.5) | 2922 |  |  |  |  |
+| 5000 | 2500 | 2500 | 10000 |  |  |  |  |  |
 
 Now we can compute the $X^2$ test statistics 
 - $X^2 = \cfrac{( 3511 - 3539 )^2}{ 3539 } + \cfrac{( 1489 - 1461 )^2}{ 1461 } + \cfrac{( 1749 - 1769.5 )^2}{ 1769.5 } + \cfrac{( 751 - 730.5 )^2}{ 730.5 } +  \cfrac{( 1818 - 1769.5 )^2}{ 1769.5 } + \cfrac{( 682 - 730.5 )^2}{ 730.5 } = 6.12$

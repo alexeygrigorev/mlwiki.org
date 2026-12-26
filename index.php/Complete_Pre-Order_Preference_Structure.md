@@ -37,7 +37,11 @@ Suppose there are three sport teams: $a$, $b$, and $c$.
 ### Example 2
 Expected gains of different actions:
 
-|   $a$  |  $b$  |  $c$  |  $d$  |  $e$  |  $f$  |  $g$  |  100  |  100  |  120  |  130  |  130  |  130  |  131 |
+| $a$ | $b$ | $c$ | $d$ | $e$ | $f$ | $g$ |
+|---|---|---|---|---|---|---|
+| 100 | 100 | 120 | 130 | 130 | 130 | 131 |
+|---|---|---|---|---|---|---|
+
 <img src="/assets/images/wiki-figures/ulb/de/mcda/graph-1.png" alt="Image">
 
 

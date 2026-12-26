@@ -16,7 +16,18 @@ Also called *deferred modification*
 
 
 ### Example
-|   Transaction $T_1$  |  Log  |  Comment  |     |  $\langle T_1, \text{start} \rangle$  |  when the transaction starts ||  read($A, t$); $t \leftarrow t \times 2$;  |    |  ||  write($A, t$)  |  $\langle T_1, A, 16 \rangle$  |  $A$'s new value is 16 ||  read($B, t$); $t \leftarrow t \times 2$;  |   |  ||  write($B, t$)  |  $\langle T_1, B, 16 \rangle$  |  $B$'s new value is 16 ||    |   $\langle T_1, \text{commit} \rangle$   |  record in log appear earlier then actual modification ||  output($A$)  |   |  ||  output($B$)  |   |  now all modifications are on disk ||    |   $\langle T_1, \text{end} \rangle$   |  transaction finishes |
+
+| Transaction $T_1$ | Log | Comment |
+|---|---|---|
+|  | $\langle T_1, \text{start} \rangle$ | when the transaction starts |
+| read($A, t$); $t \leftarrow t \times 2$; |  |  |
+| write($A, t$) | $\langle T_1, A, 16 \rangle$ | $A$'s new value is 16 |
+| read($B, t$); $t \leftarrow t \times 2$; |  |  |
+| write($B, t$) | $\langle T_1, B, 16 \rangle$ | $B$'s new value is 16 |
+|  | $\langle T_1, \text{commit} \rangle$ | record in log appear earlier then actual modification |
+| output($A$) |  |  |
+| output($B$) |  | now all modifications are on disk |
+|  | $\langle T_1, \text{end} \rangle$ | transaction finishes |
 
 ## Rules
 ### Redo Logging Rules
@@ -57,7 +68,32 @@ Algo for creating checkpoints:
 
 
 ### Example
-|  $\langle T_1, \text{start} \rangle$  |   |  ||  $\langle T_1, A, 5 \rangle$  |   |   ||  $\langle T_2, \text{start} \rangle$ ||  rowspan="11" bgcolor="red" | $\uparrow$ ||   ||  $\langle T_1, \text{commit} \rangle$  |  ||  $\langle T_2, B, 10 \rangle$  |  ||  bgcolor="green" | $\langle \text{start ckpt} (T_2) \rangle$ ||  $T_2$ is the only active transaction (no $\langle T_2, \text{commit} \rangle$ record) ||  $\langle T_2, C, 15 \rangle$  |  ||  $\langle T_3, \text{start} \rangle$  |  ||  $\langle T_3, D, 20 \rangle$  |  ||  $\langle T_1, \text{end} \rangle$  |  $T_1$ had $\langle T_1, \text{commit} \rangle$, but didn't have $\langle T_1, \text{end} \rangle$ when $\langle \text{start ckpt} \rangle$ was added ||  $\langle \text{end ckpt} \rangle$  |  now $T_1$ ended, it means we can end the checkpoint  ||  $\langle T_2, \text{commit} \rangle$  |  ||  $\langle T_3, \text{commit} \rangle$  |  ||  FAILURE  |   |   |
+
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+|  |
+| $\langle T_1, A, 5 \rangle$ |
+|  |
+| $\langle T_2, \text{start} \rangle$ |
+| rowspan="11" bgcolor="red" |
+| $\uparrow$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| bgcolor="green" |
+| $\langle \text{start ckpt} (T_2) \rangle$ |
+| $T_2$ is the only active transaction (no $\langle T_2, \text{commit} \rangle$ record) |
+| $\langle T_2, C, 15 \rangle$ |
+| $\langle T_3, \text{start} \rangle$ |
+| $\langle T_3, D, 20 \rangle$ |
+| $\langle T_1, \text{end} \rangle$ |
+| $T_1$ had $\langle T_1, \text{commit} \rangle$, but didn't have $\langle T_1, \text{end} \rangle$ when $\langle \text{start ckpt} \rangle$ was added |
+| $\langle \text{end ckpt} \rangle$ |
+| now $T_1$ ended, it means we can end the checkpoint |
+| $\langle T_2, \text{commit} \rangle$ |
+| $\langle T_3, \text{commit} \rangle$ |
+| FAILURE |
+|  |
+|  |
 
 We redo all transactions that:
 - were active and not-committed when the checkpoint begun
@@ -85,7 +121,26 @@ If we see both $\langle \text{start ckpt} (T_1, ..., T_k) \rangle$ and $\langle 
 
 
 ### Example 2
-|  $\langle T_1, \text{start} \rangle$  |   ||  $\langle T_1, A, 5 \rangle$  |   ||  $\langle T_2, \text{start} \rangle$ ||  rowspan="10" bgcolor="red" | $\uparrow$ ||  $\langle T_1, \text{commit} \rangle$ ||  $\langle T_2, B, 10 \rangle$ ||  bgcolor="green" | $\langle \text{start ckpt} (T_2) \rangle$ ||  $\langle T_2, C, 15 \rangle$ ||  $\langle T_3, \text{start} \rangle$ ||  $\langle T_3, D, 20 \rangle$  ||  $\langle T_1, \text{end} \rangle$ ||  $\langle \text{end ckpt} \rangle$   ||  $\langle T_2, \text{commit} \rangle$ ||  FAILURE  |  ||  $\langle T_3, \text{commit} \rangle$  |  |
+
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+| $\langle T_1, A, 5 \rangle$ |
+| $\langle T_2, \text{start} \rangle$ |
+| rowspan="10" bgcolor="red" |
+| $\uparrow$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| bgcolor="green" |
+| $\langle \text{start ckpt} (T_2) \rangle$ |
+| $\langle T_2, C, 15 \rangle$ |
+| $\langle T_3, \text{start} \rangle$ |
+| $\langle T_3, D, 20 \rangle$ |
+| $\langle T_1, \text{end} \rangle$ |
+| $\langle \text{end ckpt} \rangle$ |
+| $\langle T_2, \text{commit} \rangle$ |
+| FAILURE |
+| $\langle T_3, \text{commit} \rangle$ |
+|  |
 
 This case a little bit different 
 - we still have to re-do $T_2$, but not $T_3$ 
@@ -97,7 +152,22 @@ If a failure occurs after $\langle \text{start ckpt} (T_2) \rangle$ but before $
 - you'll have to redo from the previous <u>complete</u> $\langle \text{start ckpt} (...) \rangle$
 - (or from the beginning of the log)
 
-|  $\langle T_1, \text{start} \rangle$  ||  rowspan="10" bgcolor="red" | $\uparrow$ ||  $\langle T_1, A, 5 \rangle$  ||  $\langle T_2, \text{start} \rangle$ ||  $\langle T_1, \text{commit} \rangle$ ||  $\langle T_2, B, 10 \rangle$ ||  bgcolor="green" | $\langle \text{start ckpt} (T_2) \rangle$ ||  $\langle T_2, C, 15 \rangle$ ||  $\langle T_3, \text{start} \rangle$ ||  $\langle T_3, D, 20 \rangle$  ||  $\langle T_1, \text{end} \rangle$ ||  FAILURE  |  |
+| $\langle T_1, \text{start} \rangle$ |
+|---|
+| rowspan="10" bgcolor="red" |
+| $\uparrow$ |
+| $\langle T_1, A, 5 \rangle$ |
+| $\langle T_2, \text{start} \rangle$ |
+| $\langle T_1, \text{commit} \rangle$ |
+| $\langle T_2, B, 10 \rangle$ |
+| bgcolor="green" |
+| $\langle \text{start ckpt} (T_2) \rangle$ |
+| $\langle T_2, C, 15 \rangle$ |
+| $\langle T_3, \text{start} \rangle$ |
+| $\langle T_3, D, 20 \rangle$ |
+| $\langle T_1, \text{end} \rangle$ |
+| FAILURE |
+|  |
 
 Note:
 - for the Non-Quiescent Check Logging records $\langle T_i, \text{end} \rangle$ are redundant 

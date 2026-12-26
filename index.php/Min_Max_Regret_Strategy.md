@@ -46,7 +46,11 @@ Remarks
 ### Example
 Suppose we have the following [matrix](Matrix):
 
-|   $c$  |  $e_1$  |  $e_2$  |  $e_3$  |   $a_1$   |  40  |  70  |  -20 ||   $a_2$   |  -10  |  40  |  100 ||   $a_3$   |  20  |  40  |  -5 |
+| $c$ | $e_1$ | $e_2$ | $e_3$ |
+|---|---|---|---|
+| $a_1$ | 40 | 70 | -20 |
+| $a_2$ | -10 | 40 | 100 |
+| $a_3$ | 20 | 40 | -5 |
 
 - if $e_1$ happens, the regret of choosing $a_1$ is 0 
   - $a_1$ is the best for $e_1$
@@ -56,7 +60,11 @@ Suppose we have the following [matrix](Matrix):
 
 So this way we compute a regret matrix:
 
-|   $R$  |  $e_1$  |  $e_2$  |  $e_3$  |  max   |   $a_1$   |  0  |  0  |  120  |  120 ||   $a_2$   |  50  |  30  |  0  |  <font color="blue">50</font> ||   $a_3$   |  20  |  30  |  105  |  105 |
+| $R$ | $e_1$ | $e_2$ | $e_3$ | max |
+|---|---|---|---|---|
+| $a_1$ | 0 | 0 | 120 | 120 |
+| $a_2$ | 50 | 30 | 0 | <font color="blue">50</font> |
+| $a_3$ | 20 | 30 | 105 | 105 |
 
 In this case the alternative $a_2$ minimizes the maximal possible regret, so we choose it 
 
@@ -70,15 +78,34 @@ This method does not satisfy the principle of [Independence to Third Alternative
 
 Example 
 
-|  |     |   $c$  |  $e_1$  |  $e_2$ |      |  $a_1$ |   | 8  |  0 |      |   $a_2$ |   | 2  |  4 |  |  |     |   $R$  |  $e_1$  |  $e_2$  |  max |      |  $a_1$ |   | 0  |  4  |  <font color="blue">4</font> |      |   $a_2$ |   | 6  |  0  |  6 |  
+|  |  | $c$ | $e_1$ | $e_2$ |
+|---|---|---|---|---|
+|  | $a_1$ |  | 8 | 0 |
+|  | $a_2$ |  | 2 | 4 |
+
+|  |  | $R$ | $e_1$ | $e_2$ | max |
+|---|---|---|---|---|---|
+|  | $a_1$ |  | 0 | 4 | <font color="blue">4</font> |
+|  | $a_2$ |  | 6 | 0 | 6 |
+
 Now $a_1$ wins - so we choose it
 
 
 But what if we add a third alternative?
 
-|  |     |   $c$  |  $e_1$  |  $e_2$ |      |  $a_1$ |   | 8  |  0 |      |   $a_2$ |   | 2  |  4 |      |   $a_3$ |   | 1  |  7 |  |  |     |   $R$  |  $e_1$  |  $e_2$  |  max |      |  $a_1$ |   | 0  |  7  |  7 |      |   $a_2$ |   | 6  |  3  |  <font color="blue">6</font> |      |   $a_3$ |   | 7  |  0  |  7 |  
+|  |  | $c$ | $e_1$ | $e_2$ |
+|---|---|---|---|---|
+|  | $a_1$ |  | 8 | 0 |
+|  | $a_2$ |  | 2 | 4 |
+|  | $a_3$ |  | 1 | 7 |
+
+|  |  | $R$ | $e_1$ | $e_2$ | max |
+|---|---|---|---|---|---|
+|  | $a_1$ |  | 0 | 7 | 7 |
+|  | $a_2$ |  | 6 | 3 | <font color="blue">6</font> |
+|  | $a_3$ |  | 7 | 0 | 7 |
+
 But now $a_2$ wins
- |
 ## Expected Opportunity Lost
 Similar idea:
 - we calculate the [expected value](Expected_Value) on the regret table

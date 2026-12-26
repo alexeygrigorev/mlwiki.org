@@ -145,7 +145,7 @@ These relations are transitive and complete
 
 ## Properties
 ### Justification
-; The PROMETHEE property:
+**The PROMETHEE property:**
 - the netflow score $\Phi(a_i)$ is a centered score $s_i$ ($\forall i$) that minimizes the following $Q$:
 - $Q = \sum_{i=1}^n \sum_{j=1}^n \big[ (s_i - s_j) - (\pi_{ij} - \pi_{ji}) \big]^2 $
 - i.e. $Q$ is the sum of squared deviation and we want to minimize it
@@ -153,7 +153,7 @@ These relations are transitive and complete
 
 
 ### Property 1
-; $\Phi(a_i) \in [-1, 1]$
+**$\Phi(a_i) \in [-1, 1]$**
 Easy to see that by the way we construct $\Phi(a_i)$
 
 
@@ -234,7 +234,16 @@ Based on a GAIA plane can make some observations:
 ### Evaluation Table
 First we establish the following evaluation table:
 
-|    |  # engineers  |  power  |  cost  |  maintenance  |  village  |  security   |   Italy   |  75  |  90  |  600  |  5.4  |  <font color="blue">8</font>  |  5 ||   Belgium   |  65  |  <font color="red">58</font>  |  <font color="blue">200</font>  |  <font color="red">9.7</font>  |  <font color="red">1</font>  |  <font color="red">1</font> ||   Germany   |  83  |  60  |  400  |  7.2  |  4  |  7  ||   Sweden   |  <font color="blue">40</font>  |  80  |  <font color="red">1000</font>  |  7.5  |  7  |  <font color="blue">10</font> ||   Austria   |  52  |  72  |  600  |  <font color="blue">2</font>  |  3  |  8 ||   France   |  <font color="red">94</font>  |  <font color="blue">96</font>  |  700 | 3.6  |  5  |  6 ||      |  min  |  max  |  min  |  min  |  max  |  max |
+|  | # engineers | power | cost | maintenance | village | security |
+|---|---|---|---|---|---|---|
+| Italy | 75 | 90 | 600 | 5.4 | <font color="blue">8</font> | 5 |
+| Belgium | 65 | <font color="red">58</font> | <font color="blue">200</font> | <font color="red">9.7</font> | <font color="red">1</font> | <font color="red">1</font> |
+| Germany | 83 | 60 | 400 | 7.2 | 4 | 7 |
+| Sweden | <font color="blue">40</font> | 80 | <font color="red">1000</font> | 7.5 | 7 | <font color="blue">10</font> |
+| Austria | 52 | 72 | 600 | <font color="blue">2</font> | 3 | 8 |
+| France | <font color="red">94</font> | <font color="blue">96</font> | 700 | 3.6 | 5 | 6 |
+| min | max | min | min | max | max |  |
+
 - <font color="red">red</font> color - worst value in column
 - <font color="blue">blue</font> color - best value in column
 
@@ -245,7 +254,16 @@ First we establish the following evaluation table:
   - what does it mean? 
   - need to normalize this difference to [0, 1] scale - to be able to qualify the difference
 
-|   Unic. pref   |    |    |  0.25   |    |    |    ||    |    |    |  -200   |    |    |    ||   Germany   |  83  |  60   |  400  |  7.2   |  4   |  7 ||    |  Engineers  |  Power  |  Cost  |  Maint.  |  Village  |  Security     |   Austria    |  52  |  72  |  600  |  2  |  3  |  8   ||    |  -31  |  12  |    |  -5.2  |  -1  |  1  ||   Unic. pref   |  1  |  0.75  |    |  1  |  0.3   |   0.63 |
+| Unic. pref |  |  | 0.25 |  |  |  |
+|---|---|---|---|---|---|---|
+|  |  |  | -200 |  |  |  |
+| Germany | 83 | 60 | 400 | 7.2 | 4 | 7 |
+
+|  | Engineers | Power | Cost | Maint. | Village | Security |
+|---|---|---|---|---|---|---|
+| Austria | 52 | 72 | 600 | 2 | 3 | 8 |
+|  | -31 | 12 |  | -5.2 | -1 | 1 |
+| Unic. pref | 1 | 0.75 |  | 1 | 0.3 | 0.63 |
 
 ### Global Preference Degree
 Next step: compute global preference degree for all pairs of alternatives
@@ -257,7 +275,14 @@ Next step: compute global preference degree for all pairs of alternatives
 
 We do this for all pairs and build a preference matrix 
 
-|    |  Italy  |  Belgium  |  Germany  |  Sweden  |  Austria  |  France   |   Italy   |  0  |  0.28  |  0.23  |  0.24  |  0.09  |  0.22 ||   Belgium  |  0.27  |  0  |  0.4  |  0.3  |  0.27  |  0.5 ||   Germany  |  0.22  |  0.19  |  0  |  0.3  |  0.05  |  0.43 ||   Sweden  |  0.43  |  0.55  |  0.33  |  0  |  0.25  |  0.25 ||   Austria  |  0.46  |  0.55  |  0.49  |  0.34  |  0  |  0.46 ||   France  |  0.23  |  0.4  |  0.26  |  0.39  |  0.12  |  0 |
+|  | Italy | Belgium | Germany | Sweden | Austria | France |
+|---|---|---|---|---|---|---|
+| Italy | 0 | 0.28 | 0.23 | 0.24 | 0.09 | 0.22 |
+| Belgium | 0.27 | 0 | 0.4 | 0.3 | 0.27 | 0.5 |
+| Germany | 0.22 | 0.19 | 0 | 0.3 | 0.05 | 0.43 |
+| Sweden | 0.43 | 0.55 | 0.33 | 0 | 0.25 | 0.25 |
+| Austria | 0.46 | 0.55 | 0.49 | 0.34 | 0 | 0.46 |
+| France | 0.23 | 0.4 | 0.26 | 0.39 | 0.12 | 0 |
 
 ### Net Flow Scores
 Next we compute the positive and negative net flow scores:
@@ -276,7 +301,14 @@ Then we calculate if on average $G$ is better than the rest:
 ### PROMETHEE II ranking
   ranking the alternatives based on their netflow scores
 
-|   rank  |  alternative  |  $\Phi(G)$  |  $\Phi^+(G)$  |  $\Phi^-(G)$  |  1  |  Austria  |  0.302  |  0.458  |  0.156 ||  2  |  Sweden  |  0.049  |  0.363  |  0.314 ||  3  |  Belgium  |  -0.041  |  0.347  |  0.397 ||  4  |  Germany  |  -0.096  |  0.238  |  0.334 ||  5  |  France  |  -0.099  |  0.274  |  0.373 ||  6  |  Italy  |  -0.115  |  2.11  |  0.326 |
+| rank | alternative | $\Phi(G)$ | $\Phi^+(G)$ | $\Phi^-(G)$ |
+|---|---|---|---|---|
+| 1 | Austria | 0.302 | 0.458 | 0.156 |
+| 2 | Sweden | 0.049 | 0.363 | 0.314 |
+| 3 | Belgium | -0.041 | 0.347 | 0.397 |
+| 4 | Germany | -0.096 | 0.238 | 0.334 |
+| 5 | France | -0.099 | 0.274 | 0.373 |
+| 6 | Italy | -0.115 | 2.11 | 0.326 |
 
 <img src="/assets/images/wiki-figures/ulb/de/mcda/promethee-plant-loc-barplot.png" alt="Image">
 
@@ -285,7 +317,13 @@ Note that this is a complete ranking:
 
 
 ### PROMETHEE I ranking
-|    |  $\Phi^+$  |  $\Phi^-$  |   $a$   |  0.8  |  0.1 ||   $b$   |  0.5  |  0.05 ||   $c$   |  0.1  |  0.8 |
+
+|  | $\Phi^+$ | $\Phi^-$ |
+|---|---|---|
+| $a$ | 0.8 | 0.1 |
+| $b$ | 0.5 | 0.05 |
+| $c$ | 0.1 | 0.8 |
+
 for both $\Phi^+$ and $\Phi^-$ (applying the Unanimity principle)
 - $a \ P \ c$
 - $b \ P \ c$

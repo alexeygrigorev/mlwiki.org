@@ -10,7 +10,12 @@ In [MCDA](MCDA) a criterion is non-discriminating if for all alternatives we hav
 
 For example,
 
-|    |  $f_1$  |  $f_2$  |  ...  |  $f_k$  |  ...  |  $f_q$  |  $a_1$   |  $f_1(a_1)$  |  $f_2(a_1)$  |  ...  |  $\alpha$  |  ...  |  $f_q(a_1)$ ||  $a_2$   |  $f_1(a_2)$  |  $f_2(a_2)$  |  ...  |  $\alpha$  |  ...  |  $f_q(a_2)$ ||  ...   |  ...  |  ...  |  ...  |  ...  |  ...  |  ... ||  $a_n$   |  $f_1(a_n)$  |  $f_2(a_n)$  |  ...  |  $\alpha$  |  ...  |  $f_q(a_n)$ |
+|  | $f_1$ | $f_2$ | ... | $f_k$ | ... | $f_q$ |
+|---|---|---|---|---|---|---|
+| $a_1$ | $f_1(a_1)$ | $f_2(a_1)$ | ... | $\alpha$ | ... | $f_q(a_1)$ |
+| $a_2$ | $f_1(a_2)$ | $f_2(a_2)$ | ... | $\alpha$ | ... | $f_q(a_2)$ |
+| ... | ... | ... | ... | ... | ... | ... |
+| $a_n$ | $f_1(a_n)$ | $f_2(a_n)$ | ... | $\alpha$ | ... | $f_q(a_n)$ |
 
 $f_k$ is non-discriminating criterion because for all alternatives it evaluates to $\alpha$
 - this criteria is meaningless 

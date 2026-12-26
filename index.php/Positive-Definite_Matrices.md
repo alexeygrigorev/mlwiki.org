@@ -93,7 +93,6 @@ What about $A_1$?
 - $f(\mathbf x) = \mathbf x^T A_1 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 7 x_2^2$
 - let's try to complete the square: $2 \, (x_1 + 3 \, x_2)^2 - 11 \, x_2^2$
 - we have a minus
- |
 ### Matrix vs Function
 Let's have a look again at $A_2$:
 - $f(\mathbf x) = \mathbf x^T A_1 \, \mathbf x = 2 x_1^2 + 12 x_1 x_2 + 20 x_2^2 = 2 \, (x_1 + 3 \, x_2)^2 + 2 \, x_2^2$
@@ -146,7 +145,6 @@ If $A$ and $B$ are both PDM
 - eigenvalues of the inverse are $\lambda^*_i = \frac{1}{\lambda_i}$
 - so eigenvalues are also positive
 - but careful with semi-positive definite matrices: they do not have an inverse
- |
 
 ### $R^T R$ and $R R^T$ Matrices
 They are always semi-positive definite

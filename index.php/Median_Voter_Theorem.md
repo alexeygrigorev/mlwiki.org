@@ -78,15 +78,13 @@ We suppose (without loss of generality) that
 
 Utility functions
 
-|  $s_a < s_b < s_c$ ||  <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-1-alldif.png" alt="Image"> ||  $\left\{\begin{matrix} |u^{(1)}_a(s_a, s_b, s_c) = \cfrac{s_a + s_b}{2} \\ 
-u^{(1)}_b(s_a, s_b, s_c) = 1 - \cfrac{s_b + s_c}{2} \\
-u^{(1)}_c(s_a, s_b, s_c) = \cfrac{s_b + s_c}{2} - \cfrac{s_a + s_b}{2} \\ 
-\end{matrix}\right.$
-|  $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$  ||  $s_a < s_b = s_c$ ||  <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-2-beqc.png" alt="Image"> ||  $\left\{\begin{matrix} \vert u^{(2)}_a(s_a, s_b, s_c) = \cfrac{s_a + s_b}{2} \\\\ u^{(2)}_b(s_a, s_b, s_c) = \cfrac{1 - \cfrac{s_a + s_b}{2}}{2} \\\\ u^{(2)}_c(s_a, s_b, s_c) = u^{(2)}_b(s_a, s_b, s_c) \\\\ \end{matrix}\right.$
-|  $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$  ||  $s_a = s_b < s_c$ ||  <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-3-aeqb.png" alt="Image"> ||  $\left\{\begin{matrix} \vert u^{(3)}_a(s_a, s_b, s_c) = \cfrac{s_b + s_c}{2 \cdot 2} \\\\ u^{(3)}_b(s_a, s_b, s_c) = u^{(3)}_a(s_a, s_b, s_c) \\\\ u^{(3)}_c(s_a, s_b, s_c) = 1 - \cfrac{s_b + s_c}{2} \\\\ \end{matrix}\right.$
-|  $c$ may deviate: $u_c(s_a, s_b, s_c - \epsilon) > u_c(s_a, s_b, s_c)$  ||  $s_a = s_b = s_c \ne 0.5$ ||  <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-5-shared-2.png" alt="Image"> ||  $\left\{\begin{matrix} \vert u^{(4)}_a(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_b(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_c(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ \end{matrix}\right.$
-|  $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$  ||  $s_a = s_b = s_c = 0.5$ ||  <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-4-shared-1.png" alt="Image"> ||  $\left\{\begin{matrix} \vert u^{(4)}_a(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_b(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_c(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ \end{matrix}\right.$
-|  $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$  |
+| $s_a < s_b < s_c$ | <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-1-alldif.png" alt="Image"> | $\left\{\begin{matrix} \vert u^{(1)}_a(s_a, s_b, s_c) = \cfrac{s_a + s_b}{2} \\ u^{(1)}_b(s_a, s_b, s_c) = 1 - \cfrac{s_b + s_c}{2} \\ u^{(1)}_c(s_a, s_b, s_c) = \cfrac{s_b + s_c}{2} - \cfrac{s_a + s_b}{2} \\ \end{matrix}\right.$ | $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$ |
+|---|---|---|---|
+| $s_a < s_b = s_c$ | <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-2-beqc.png" alt="Image"> | $\left\{\begin{matrix} \vert u^{(2)}_a(s_a, s_b, s_c) = \cfrac{s_a + s_b}{2} \\\\ u^{(2)}_b(s_a, s_b, s_c) = \cfrac{1 - \cfrac{s_a + s_b}{2}}{2} \\\\ u^{(2)}_c(s_a, s_b, s_c) = u^{(2)}_b(s_a, s_b, s_c) \\\\ \end{matrix}\right.$ | $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$ |
+| $s_a = s_b < s_c$ | <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-3-aeqb.png" alt="Image"> | $\left\{\begin{matrix} \vert u^{(3)}_a(s_a, s_b, s_c) = \cfrac{s_b + s_c}{2 \cdot 2} \\\\ u^{(3)}_b(s_a, s_b, s_c) = u^{(3)}_a(s_a, s_b, s_c) \\\\ u^{(3)}_c(s_a, s_b, s_c) = 1 - \cfrac{s_b + s_c}{2} \\\\ \end{matrix}\right.$ | $c$ may deviate: $u_c(s_a, s_b, s_c - \epsilon) > u_c(s_a, s_b, s_c)$ |
+| $s_a = s_b = s_c \ne 0.5$ | <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-5-shared-2.png" alt="Image"> | $\left\{\begin{matrix} \vert u^{(4)}_a(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_b(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_c(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ \end{matrix}\right.$ | $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$ |
+| $s_a = s_b = s_c = 0.5$ | <img src="/assets/images/wiki-figures/ulb/de/gt/median-voter3-cases-4-shared-1.png" alt="Image"> | $\left\{\begin{matrix} \vert u^{(4)}_a(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_b(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ u^{(4)}_c(s_a, s_b, s_c) = \cfrac{1}{3} \\\\ \end{matrix}\right.$ | $a$ may deviate: $u_a(s_a + \epsilon, s_b, s_c) > u_a(s_a, s_b, s_c)$ |
+
 So in all cases there is somebody who wants to deviate:
 - No Nash Equilibria 
 

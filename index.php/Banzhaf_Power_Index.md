@@ -49,13 +49,29 @@ The Power:
 
 
 Example:
-|   Voter  |  $BP$  |  Index  |  $D: 101$  |  3  |  3/5 ||  $N: 97$  |  1  |  1/5 ||  $D: 101$  |  1  |  1/5 ||   |  $TBP = 5$  |   |
+
+| Voter | $BP$ | Index |
+|---|---|---|
+| $D: 101$ | 3 | 3/5 |
+| $N: 97$ | 1 | 1/5 |
+| $D: 101$ | 1 | 1/5 |
+| $TBP = 5$ |  |  |
+
 So we see that both $N$ and $E$ are equally important, even though they don't have the same number of shares.
 
 
 ## Example: Nassau County
 Consider the following districts:
-|    |  District  |  Weight  |  (1)  |  Hempstead 1  |  31 ||  (2)  |  Hempstead 2  |  31 ||  (3)  |  Oyster Bay  |  28 ||  (4)  |  North Hempstead  |  21 ||  (5)  |  Long Beach  |  2 ||  (6)  |  Glen Cove  |  2 |
+
+|  | District | Weight |
+|---|---|---|
+| (1) | Hempstead 1 | 31 |
+| (2) | Hempstead 2 | 31 |
+| (3) | Oyster Bay | 28 |
+| (4) | North Hempstead | 21 |
+| (5) | Long Beach | 2 |
+| (6) | Glen Cove | 2 |
+
 The threshold for a law to pass is $Q=58$
 
 In this example all the power in equally distributed withing the 3 first districts (1), (2) and (3). 

@@ -6,7 +6,7 @@ tags:
 title: Arrow's Impossibility Theorem
 ---
 ## Arrow's Impossibility Theorem
-Arrow's Impossibility Theorem is a [Voting Theory](Voting_Theory) theorem (sometimes called ''Arrow's Paradox'')
+Arrow's Impossibility Theorem is a [Voting Theory](Voting_Theory) theorem (sometimes called *Arrow's Paradox*)
 
 In contrast to [May's Theorem](May's_Theorem), in this theorem we assume 3 (and more) candidates, not 2:
 - $A = \{x, y, z\}$
@@ -29,16 +29,16 @@ $S$ is the "at least as good as" relation
 - $x \ S \ y \iff x \ (P \lor I) \ y \Rightarrow {\color{grey}{(1)}} \ x \ P \ y  \lor {\color{grey}{(2)}} \ x \ I \ y \lor {\color{grey}{(3)}} \ y \ P \ x$
 
 
-; We can express $P$ and $I$ only via $S$
+**We can express $P$ and $I$ only via $S$**
 1. $x \ P \ y \equiv [x \ S \ y] \land [y \ \overline{S} \ x]$
 1. $x \ I \ y \equiv [x \ S \ y] \land [y \ S \ x]$
 
 
 ## Axioms
-; Axiom 1: *Completeness*
+**Axiom 1: *Completeness***
   $\forall x, y \in A:$ either  $x \ S \ y$ or $y \ S \ x$
 
-; Axiom 2: *Consistency* (or *Transitivity*)
+**Axiom 2: *Consistency* (or *Transitivity*)**
   $\forall x, y, z \in A: x \ S \ y \land y \ S \ z \Rightarrow x \ S \ z$
 
 
@@ -171,7 +171,7 @@ In other words:
 
 
 ## Theorem
-; Arrow's Impossibility Theorem
+**Arrow's Impossibility Theorem**
   All five conditions cannot be satisfied simultaneously. 
 
 

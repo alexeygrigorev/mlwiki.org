@@ -75,7 +75,10 @@ $\Rightarrow$ the number of possible orderings is $n\vert   \times T(n)$
 
 The resulting space is super-exponential:
 
-|   $n$  |  2  |  3  |  4  |  5  |  6  |  7  |  8 ||   $n! \times T(n)$  |  2  |  12  |  120  |  1680  |  30 240  |  665 580  |  17 297 280 |
+| $n$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|
+| $n! \times T(n)$ | 2 | 12 | 120 | 1680 | 30 240 | 665 580 | 17 297 280 |
+
 The query [optimization](Optimization) must not take longer than the most stupid and naive way of executing it
 - so we disregard the option of trying all possible orderings and infeasible
 
@@ -126,7 +129,6 @@ Suppose:
   - $((R \Join U) \Join T) \Join S$
   - $(3)$ is not better than $(1)$, but $(4)$ (given $(3)$) is better than $(2)$ (given $(1)$)
   - 900 I/Os saved
- |
 ## Exercises
 <!-- Main: Query Plan Selection Exercises -->
 

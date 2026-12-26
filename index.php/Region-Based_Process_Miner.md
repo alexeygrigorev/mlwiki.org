@@ -147,7 +147,13 @@ Consider this log: $L_2 = [abcd, abcdce, acbe, acdbce, acbdce]$
 #### Past with Set Abstraction
 $L_2 = [abcd, abcdce, acbe, acdbce, acbdce]$
 
-|   $abcd$   |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-1.png" alt="Image"> ||   $abcd$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-2.png" alt="Image"> ||   $acbe$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-3.png" alt="Image"> ||   $acdbce$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-4.png" alt="Image"> ||   $acbdce$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-5.png" alt="Image"> |
+| $abcd$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-1.png" alt="Image"> |
+|---|---|
+| $abcd$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-2.png" alt="Image"> |
+| $acbe$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-3.png" alt="Image"> |
+| $acdbce$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-4.png" alt="Image"> |
+| $acbdce$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-5.png" alt="Image"> |
+
 But because of the set abstraction we must have lost some information:
 - <img src="/assets/images/wiki-figures/ulb/bpm/pm/ts-ex1-6.png" alt="Image">
 - there's a self-loop that keeps us in the same state 

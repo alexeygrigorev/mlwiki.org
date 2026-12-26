@@ -11,7 +11,26 @@ title: Simulation Basics in R
 ## Simulation in R
 
 ### [Distributions](Distributions)
-|   Name  |  [Function](Distribution_Function)  |  [Density](Probability_Density_Function)  |   |  <code>rbeta</code>  |  <code>dbeta</code> ||  [Binomial Distribution](Binomial_Distribution)  |  <code>rbinom</code>  |  <code>dbinom</code> ||   |  <code>rcauchy</code>  |  <code>dcauchy</code> ||   |  <code>rchisq</code>  |  <code>dchisq</code> ||   |  <code>rexp</code>  |  <code>dexp</code> ||   |  <code>rf</code>  |  <code>df</code> ||   |  <code>rgamma</code>  |  <code>dgamma</code> ||   |  <code>rgeom</code>  |  <code>dgeom</code> ||   |  <code>rhyper</code>  |  <code>dhyper</code> ||   |  <code>rlogis</code>  |  <code>dlogis</code> ||   |  <code>rlnorm</code>  |  <code>dlnorm</code> ||   |  <code>rnbinom</code>  |  <code>dnbinom</code> ||  [Normal Distribution](Normal_Distribution)  |  <code>rnorm</code>  |  <code>dnorm</code> ||   |  <code>rpois</code>  |  <code>dpois</code> ||   |  <code>rt</code>  |  <code>dt</code> ||  Uniform Distribution  |  <code>runif</code>  |  <code>dunif</code> ||   |  <code>rweibull</code>  |  <code>dweibull</code> |
+
+| Name | [Function](Distribution_Function) | [Density](Probability_Density_Function) |
+|---|---|---|
+|  | <code>rbeta</code> | <code>dbeta</code> |
+| [Binomial Distribution](Binomial_Distribution) | <code>rbinom</code> | <code>dbinom</code> |
+|  | <code>rcauchy</code> | <code>dcauchy</code> |
+|  | <code>rchisq</code> | <code>dchisq</code> |
+|  | <code>rexp</code> | <code>dexp</code> |
+|  | <code>rf</code> | <code>df</code> |
+|  | <code>rgamma</code> | <code>dgamma</code> |
+|  | <code>rgeom</code> | <code>dgeom</code> |
+|  | <code>rhyper</code> | <code>dhyper</code> |
+|  | <code>rlogis</code> | <code>dlogis</code> |
+|  | <code>rlnorm</code> | <code>dlnorm</code> |
+|  | <code>rnbinom</code> | <code>dnbinom</code> |
+| [Normal Distribution](Normal_Distribution) | <code>rnorm</code> | <code>dnorm</code> |
+|  | <code>rpois</code> | <code>dpois</code> |
+|  | <code>rt</code> | <code>dt</code> |
+| Uniform Distribution | <code>runif</code> | <code>dunif</code> |
+|  | <code>rweibull</code> | <code>dweibull</code> |
 
 ### r<code>name</code>: [Distribution Function](Distribution_Function)
 Generates 10 random values from Normal Distribution
@@ -52,7 +71,7 @@ bp = barplot(r)
 xspline(x=bp, y=r, lwd=2, shape=1, border="blue")
 text(x=bp, y=r+0.03, labels=as.character(r), xpd=TRUE, cex=0.7)
 ```
-Code [[link](https://stat.ethz.ch/pipermail/r-help/2003-November/041967.html)(http://stackoverflow.com/a/14264451/861423])
+Code [link](https://stat.ethz.ch/pipermail/r-help/2003-November/041967.html) [link](http://stackoverflow.com/a/14264451/861423)
 
 So we can see that it generates the values of the density function
 - <img src="/assets/images/wiki-figures/crs/da/normal-density.png" alt="Image"> 

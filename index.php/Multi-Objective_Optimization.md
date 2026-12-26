@@ -26,7 +26,14 @@ Example:
 
 ## Multi-Criteria Problem
 We have $q$ criteria and $n$ items
-|     |  Criterion 1  |  Criterion 2  |  ...  |  Criterion $q$  |  Item 1  |  100  |  Medium  |  ...  |  8 ||  Item 2  |  100  |  Medium  |  ...  |  8 ||  ...  |  ...  |  ...  |  ...  |  ... ||  Item $n$  |  55  |  Very Bad  |   |  8 |
+
+|  | Criterion 1 | Criterion 2 | ... | Criterion $q$ |
+|---|---|---|---|---|
+| Item 1 | 100 | Medium | ... | 8 |
+| Item 2 | 100 | Medium | ... | 8 |
+| ... | ... | ... | ... | ... |
+| Item $n$ | 55 | Very Bad |  | 8 |
+
 Goal: to rank the items 
 - there are lots of conflicting criteria (like price and comfort)
 - there are different units and scales
@@ -42,9 +49,14 @@ Formally we can write it as:
 
 ### Link to [Voting Theory](Voting_Theory)
 But it is possible to draw a direct parallel with [Voting Theory](Voting_Theory)
- |
-  Voter 1  |  Voter 2  |  ...  |  Voter $q$  |  Candidate 1  |  100  |  Medium  |  ...  |  8 ||  Candidate 2  |  100  |  Medium  |  ...  |  8 ||  ...  |  ...  |  ...  |  ...  |  ... ||  Candidate $n$  |  55  |  Very Bad  
-  8
+
+|  | Voter 1 | Voter 2 | ... | Voter $q$ |
+|---|---|---|---|---|
+| Candidate 1 | 100 | Medium | ... | 8 |
+| Candidate 2 | 100 | Medium | ... | 8 |
+| ... | ... | ... | ... | ... |
+| Candidate $n$ | 55 | Very Bad | 8 |  |
+
 So these two problems are similar:
 - Each voter ranks all candidates (alternatives)
 - We apply some voting mechanism and find the global preference (the "best" alternative)

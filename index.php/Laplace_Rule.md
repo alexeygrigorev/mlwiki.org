@@ -23,7 +23,11 @@ So,
 ### Example
 Consider this [matrix](Matrix):
 
-|   $c$  |  $e_1$  |  $e_2$  |  $e_4$  |    |   $a_1$   |  40  |  70  |  -20  |  90/3 ||   $a_2$   |  -10  |  40  |  100  |  <font color="blue">130/3</font> ||   $a_3$   |  20  |  40  |  -5  |  55/3 |
+| $c$ | $e_1$ | $e_2$ | $e_4$ |  |
+|---|---|---|---|---|
+| $a_1$ | 40 | 70 | -20 | 90/3 |
+| $a_2$ | -10 | 40 | 100 | <font color="blue">130/3</font> |
+| $a_3$ | 20 | 40 | -5 | 55/3 |
 
 So we choose $a_2$ because it gives the best result on average
 

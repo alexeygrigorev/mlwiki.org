@@ -20,7 +20,13 @@ Idea: Extreme Optimism
 
 
 ### Example: [Decision Under Uncertainty](Decision_Under_Uncertainty)
-|   $c$  |  $e_1$  |  $e_2$  |  $e_3$  |  max  |   |   $a_1$   |  40  |  70  |  -20  |  70   |  best case for $a_1$ ||   $a_2$   |  -10  |  40  |  100  |  <font color="red">100</font>  |  best case for $a_2$ ||   $a_3$   |  20  |  40  |  -5  |  40  |  best case for $a_3$ ||   |   |      |   max   |  100  |  $\to a_2$ |
+
+| $c$ | $e_1$ | $e_2$ | $e_3$ | max |  |
+|---|---|---|---|---|---|
+| $a_1$ | 40 | 70 | -20 | 70 | best case for $a_1$ |
+| $a_2$ | -10 | 40 | 100 | <font color="red">100</font> | best case for $a_2$ |
+| $a_3$ | 20 | 40 | -5 | 40 | best case for $a_3$ |
+|  |  | max | 100 | $\to a_2$ |  |
 
 
 {% include decision-table-explorer.html title="Decision Table Explorer" config='{"rows":["a1","a2","a3"],"cols":["e1","e2","e3"],"cells":[[40,70,-20],[-10,40,100],[20,40,-5]],"focus":"maxmax"}' %}

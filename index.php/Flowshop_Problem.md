@@ -33,6 +33,7 @@ There are two objectives:
 - processing times:
 
 |   | $M_1$ | $M_2$ |
+|---|---|---|
 | $A$ | 3 | 2 |
 | $B$ | 2 | 4 |
 | $C$ | 4 | 1 |

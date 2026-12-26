@@ -262,7 +262,7 @@ Usual Query-Adaptive LSH:
 - relevance could be: distance between the query and the center of the cell 
 
 
-Jégou, Hervé, et al. "Query adaptative locality sensitive hashing." 2008. [link](https://hal.inria.fr/inria-00318614/document)(https___hal.inria.fr_inria-00318614_document)
+Jégou, Hervé, et al. "Query adaptative locality sensitive hashing." 2008. [link](https://hal.inria.fr/inria-00318614/document)
 
 
 ## Comparisons

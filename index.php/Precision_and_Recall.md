@@ -71,7 +71,32 @@ and get Mean Average Precision: MAP
 The precision and recall metrics can also be applied to Machine Learning: to binary classifiers
 
 
-| + Diagnostic Testing Measures  [link](http://en.wikipedia.org/wiki/Template:DiagnosticTesting_Diagram) ||  colspan="2" rowspan="2" style="border:none;"| ||   colspan="2" | Actual Class $y$  |  Positive ||  Negative ||   rowspan="2" | $h_{\theta}(x)$ <br/> Test<br />outcome  |  Test<br />outcome<br />positive || style="background:#ccffcc;"| *True positive*<br/> ($\text{TP}$) || style="background:#eedddd;"| *False positive*<br />($\text{FP}$, Type I error) ||  Precision =<br /> $\cfrac{\\# \text{TP}}{\\# \text{TP} + \\# \text{FP}}$ ||  Test<br />outcome<br />negative || style="background:#eedddd;"| *False negative*<br />($\text{FN}$, Type II error) || style="background:#ccffcc;"| *True negative*<br /> ($\text{TN}$) ||  Negative predictive value =<br /> $\cfrac{\\# \text{TN}}{\\# \text{FN} + \\# \text{TN}}$ || colspan="2" style="border:none;" | ||  Sensitivity =<br /> $\cfrac{\\# \text{TP}}{\\# \text{TP} + \\# \text{FN}}$ ||  Specificity =<br /> $\cfrac{\\# \text{TN}}{\\# \text{FP} + \\# \text{TN}}$ ||  Accuracy =<br /> $\cfrac{\\# \text{TP} + \\# \text{TN}}{\\# \text{TOTAL}}$ |
+Diagnostic Testing Measures  [link](http://en.wikipedia.org/wiki/Template:DiagnosticTesting_Diagram)
+
+| colspan="2" rowspan="2" style="border:none;" |
+|---|
+| colspan="2" |
+| Actual Class $y$ |
+| Positive |
+| Negative |
+| rowspan="2" |
+| $h_{\theta}(x)$ <br/> Test<br />outcome |
+| Test<br />outcome<br />positive |
+| style="background:#ccffcc;" |
+| *True positive*<br/> ($\text{TP}$) |
+| style="background:#eedddd;" |
+| *False positive*<br />($\text{FP}$, Type I error) |
+| Precision =<br /> $\cfrac{\\# \text{TP}}{\\# \text{TP} + \\# \text{FP}}$ |
+| Test<br />outcome<br />negative |
+| style="background:#eedddd;" |
+| *False negative*<br />($\text{FN}$, Type II error) |
+| style="background:#ccffcc;" |
+| *True negative*<br /> ($\text{TN}$) |
+| Negative predictive value =<br /> $\cfrac{\\# \text{TN}}{\\# \text{FN} + \\# \text{TN}}$ |
+| colspan="2" style="border:none;" |
+| Sensitivity =<br /> $\cfrac{\\# \text{TP}}{\\# \text{TP} + \\# \text{FN}}$ |
+| Specificity =<br /> $\cfrac{\\# \text{TN}}{\\# \text{FP} + \\# \text{TN}}$ |
+| Accuracy =<br /> $\cfrac{\\# \text{TP} + \\# \text{TN}}{\\# \text{TOTAL}}$ |
 
 Main values of this [matrix](Matrix):
 - *True Positive* - we predicted "+" and the true class is "+"
@@ -177,7 +202,11 @@ Questions
 Suppose we have 3 algorithms $A_1$, $A_2$, $A_3$, and we captured the following metrics: 
 
 
-|  ||   $P$ !! $R$ !! $\text{Avg}$ !! $F_1$  |  ||   $A_1$  |  0.5  |  0.4  |  0.45  |  0.444  |  $\leftarrow$ our choice ||   $A_2$  |  0.7  |  0.1  |  0.4  |  0.175  |  ||   $A_3$  |  0.02  |  1.0  |  0.54  |  0.0392  |  |
+| $P$ !! $R$ !! $\text{Avg}$ !! $F_1$ |  |  |  |  |  |
+|---|---|---|---|---|---|
+| $A_1$ | 0.5 | 0.4 | 0.45 | 0.444 | $\leftarrow$ our choice |
+| $A_2$ | 0.7 | 0.1 | 0.4 | 0.175 |  |
+| $A_3$ | 0.02 | 1.0 | 0.54 | 0.0392 |  |
 
 Here's the best is $A_1$ because it has the highest $F_1$-score
 
@@ -196,7 +225,9 @@ Errors:
 
 So the confusion matrix is:
 
-|  ||   same  !! different   |   same  |  TP  |  FN ||   different  |  FP  |  TN  |
+| same  !! different | same | TP | FN |
+|---|---|---|---|
+| different | FP | TN |  |
 
 ### Example
 Consider the following example (from the IR book [link](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html))
@@ -208,7 +239,9 @@ Consider the following example (from the IR book [link](http://nlp.stanford.edu/
 
 So have the following contingency table:
 
-|  ||   same !! different   |   same  |  $\text{TP} = 20$  |  $\text{FN} = 24$ ||   different  |  $\text{FP} = 20$  |  $\text{TN} = 72$  |
+| same !! different | same | $\text{TP} = 20$ | $\text{FN} = 24$ |
+|---|---|---|---|
+| different | $\text{FP} = 20$ | $\text{TN} = 72$ |  |
 
 Thus, 
 - $P = 20/40 = 0.5$ and $R = 20/44 \approx 0.455$

@@ -87,7 +87,13 @@ Consider another example:
 - The footprint can be represented with a table
 - in rows we have the left-hand-side operand, in columns - the right-hand-side operand
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ \vert $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ \vert $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
+|  | $a$ | $b$ | $c$ | $d$ | $e$ |
+|---|---|---|---|---|---|
+| $a$ | $\\#$ | $\to$ | $\to$ | $\\#$ | $\to$ |
+| $b$ | $\leftarrow$ | $\\#$ | $ \vert $ | $\to$ | $\\#$ |
+| $c$ | $\leftarrow$ | $ \vert $ | $\\#$ | $\to$ | $\\#$ |
+| $d$ | $\\#$ | $\leftarrow$ | $\leftarrow$ | $\\#$ | $\leftarrow$ |
+| $e$ | $\leftarrow$ | $\\#$ | $\\#$ | $\to$ | $\\#$ |
 
 
 ### $\alpha$ Algorithm
@@ -114,7 +120,13 @@ $\alpha(L):$
 #### Example
 for the log $L_2 = [abcd, acbd, aed]$ the footprint is
 
-|    |  $a$  |  $b$  |  $c$  |  $d$  |  $e$   |   $a$   |  $\\#$  |  $\to$  |  $\to$  |  $\\#$  |  $\to$ ||   $b$   |  $\leftarrow$  |  $\\#$  |  $ \vert $  |  $\to$  |  $\\#$  ||   $c$   |  $\leftarrow$  |  $ \vert $  |  $\\#$  |  $\to$  |  $\\#$  ||   $d$   |  $\\#$  |  $\leftarrow$  |  $\leftarrow$  |  $\\#$  |  $\leftarrow$  ||   $e$   |  $\leftarrow$  |  $\\#$  |  $\\#$  |  $\to$  |  $\\#$  |
+|  | $a$ | $b$ | $c$ | $d$ | $e$ |
+|---|---|---|---|---|---|
+| $a$ | $\\#$ | $\to$ | $\to$ | $\\#$ | $\to$ |
+| $b$ | $\leftarrow$ | $\\#$ | $ \vert $ | $\to$ | $\\#$ |
+| $c$ | $\leftarrow$ | $ \vert $ | $\\#$ | $\to$ | $\\#$ |
+| $d$ | $\\#$ | $\leftarrow$ | $\leftarrow$ | $\\#$ | $\leftarrow$ |
+| $e$ | $\leftarrow$ | $\\#$ | $\\#$ | $\to$ | $\\#$ |
 
 - $T_I$: the set of all first transitions in the log, 
   - in the table, for such transitions we don't have any incoming edges
@@ -133,7 +145,13 @@ Now with this graph can enumerate the maximal sets $A$ and $B$
   - $\forall b_1, b_2 \in B: b_1 \ \\# \ b_2$
   - $\forall a_1 \in A, \forall b_1 \in B: a_1 \to b_1$
 
-|    |  $A$  |  $B$   |   (1)   |  $\{a\}$  |  $\{b, e\}$ ||   (2)   |  $\{a\}$  |  $\{c, e\}$ ||   (3)   |  $\{b,e\}$  |  $\{d\}$ ||   (4)   |  $\{c,e\}$  |  $\{d\}$ |
+|  | $A$ | $B$ |
+|---|---|---|
+| (1) | $\{a\}$ | $\{b, e\}$ |
+| (2) | $\{a\}$ | $\{c, e\}$ |
+| (3) | $\{b,e\}$ | $\{d\}$ |
+| (4) | $\{c,e\}$ | $\{d\}$ |
+
 Note that $b$ and $c$ cannot belong to the same set 
 - they are parallel
 
@@ -142,7 +160,13 @@ Based on these sets
 - and we add 2 more places: the start place $i$ and the final state $o$
 
 
-|    |  $A$  |  $B$  |   |   $p_1$   |  $\{a\}$  |  $\{b, e\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl1.png" alt="Image"> ||    $p_2$   |  $\{a\}$  |  $\{c, e\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl2.png" alt="Image"> ||   $p_3$   |  $\{b,e\}$  |  $\{d\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl3.png" alt="Image"> ||   $p_4$    |  $\{c,e\}$  |  $\{d\}$  |  <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl4.png" alt="Image"> |
+|  | $A$ | $B$ |  |
+|---|---|---|---|
+| $p_1$ | $\{a\}$ | $\{b, e\}$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl1.png" alt="Image"> |
+| $p_2$ | $\{a\}$ | $\{c, e\}$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl2.png" alt="Image"> |
+| $p_3$ | $\{b,e\}$ | $\{d\}$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl3.png" alt="Image"> |
+| $p_4$ | $\{c,e\}$ | $\{d\}$ | <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-pl4.png" alt="Image"> |
+
 So we have:
 - <img src="/assets/images/wiki-figures/ulb/bpm/pm/pm-alpha-ex-complete.png" alt="Image">
 

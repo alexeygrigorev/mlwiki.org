@@ -76,7 +76,6 @@ Suppose we have matrix $A$ that we reduced to $U = \begin{bmatrix} \boxed 1 & 2 
 So now if we take a look at our new system, we have
 - $\left\{\begin{array}{rl} x_1 + 2 x_2 - 2 x_4 & = 0 \\\\ x_3 + 2 x_4 & = 0 \\\\ \end{array}\right.$
 - $A \mathbf x = \mathbf 0$, $U \mathbf x = \mathbf 0$ and $R \mathbf x = \mathbf 0$ - all have the same solutions $\mathbf x$
- |
 Let's rearrange columns in $R$ so first we have the pivot columns, and then the free columns
 - $\begin{bmatrix} 1 & 0 & 2 & -2 \\\\ 0 & 1 & 0 & 2 \\\\ 0 & 0 & 0 & 0 \\\\ \end{bmatrix}$
 - now can distinguish the $I$ part (identity) and the $F$ part (free)

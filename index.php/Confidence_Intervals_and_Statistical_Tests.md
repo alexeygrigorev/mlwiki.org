@@ -25,7 +25,6 @@ Now let's calculate 95% CI:
 - $\hat{p} \pm 1.96 \sqrt{p(1-p)/n} = [0.532, 0.620]$
 - The CI misses 0.5 
 - and this is *not* a coincidence
- |
 ## General Test
 Suppose we have a test of the following form
 - $H_0: \mu = \mu_0, H_A: \mu \neq \mu_0$

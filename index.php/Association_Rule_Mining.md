@@ -32,7 +32,13 @@ Consider this example
 - <img src="/assets/images/wiki-figures/ufrt/kddm/as-rules-ex1.png" alt="Image">
 
 
-|     |  pasta  |  t.souse  |  red wine  |  seafood  |  white wine  |  salami  |   1   |  Yes  |  Yes  |  Yes  |    |    |    ||   2   |  Yes  |    |  Yes  |  Yes  |  Yes  |  Yes ||   3   |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  ||   4   |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes  ||   5   |    |    |    |  Yes  |  Yes  |    |
+|  | pasta | t.souse | red wine | seafood | white wine | salami |
+|---|---|---|---|---|---|---|
+| 1 | Yes | Yes | Yes |  |  |  |
+| 2 | Yes |  | Yes | Yes | Yes | Yes |
+| 3 | Yes | Yes | Yes | Yes | Yes | Yes |
+| 4 | Yes | Yes | Yes | Yes | Yes | Yes |
+| 5 |  |  |  | Yes | Yes |  |
 
 Pattern 1: How to organize supermarket?
 - we see that seafood and white wine usually go together, so put them together 

@@ -20,7 +20,9 @@ These lotteries are compared by the decision maker and he chooses the best optio
 
 
 ## Worked Example
+
 | Lottery | Outcomes | $EV$ |
+|---|---|---|
 | $A$ | 100 w.p. 0.3, 20 w.p. 0.7 | $0.3 \cdot 100 + 0.7 \cdot 20 = 44$ |
 | $B$ | 40 for sure | 40 |
 | $C$ | 200 w.p. 0.1, 0 w.p. 0.9 | $0.1 \cdot 200 = 20$ |

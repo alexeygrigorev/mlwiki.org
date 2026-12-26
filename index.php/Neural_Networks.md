@@ -18,7 +18,6 @@ Say we have 100 features ($n = 100$) and we want to fit, a multiplication of eac
 - we show it cars, then show it not cars, and then test
 - Say we have 50 x 50 pixels image, 2500 pixels in total (7500 if RGB). 
 - If we want to fit polynomials, the number of features is too huge to do this
- |
 So using Logistic Regression is certainly not a good way to handle lots of features, and here Neural Networks can help 
 
 

@@ -35,7 +35,9 @@ rbinom(10, size=10, prob=0.5)
 
 We get different results each time:
 
-|   Trial  |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10  |   Outcome   |  4  |  6  |  7  |  4  |  5  |  3  |  4  |  6  |  3  |  6 |
+| Trial | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Outcome | 4 | 6 | 7 | 4 | 5 | 3 | 4 | 6 | 3 | 6 |
 
 Since we know that theoretically this [Random Variable](Random_Variable) follows [Binomial Distribution](Binomial_Distribution), we can model the sampling distribution as
 

@@ -18,7 +18,9 @@ Which side of the road you drive on?
 - win-win situation only when they both pick the same side 
 - otherwise both lose 
 
-|    |  Left  |  Right  |   Left    |  (1, 1)  |  (0, 0) ||   Right   |  (0, 0)  |  (1, 1) |
+|  | Left | Right | Left | (1, 1) | (0, 0) |
+|---|---|---|---|---|---|
+| Right | (0, 0) | (1, 1) |  |  |  |
 
 Change the payoffs in this matrix and see when the two equilibria survive:
 
@@ -41,7 +43,9 @@ Description:
 - they want to go together
 - but Husband prefers to go to football, and wife wants to see the ballet
 
-|   wife $\to$ <br> husband $\downarrow$  |  $B$  |  $F$  |   $B$   |  <font color="blue">(2, 1)</font>  |  <font color="grey">(0, 0)</font> ||   $F$   |  <font color="grey">(0, 0)</font>  |  <font color="blue">(1, 2)</font> |
+| wife $\to$ <br> husband $\downarrow$ | $B$ | $F$ | $B$ | <font color="blue">(2, 1)</font> | <font color="grey">(0, 0)</font> |
+|---|---|---|---|---|---|
+| $F$ | <font color="grey">(0, 0)</font> | <font color="blue">(1, 2)</font> |  |  |  |
 
 Change the payoffs and see how the two equilibria and the mixed equilibrium move:
 

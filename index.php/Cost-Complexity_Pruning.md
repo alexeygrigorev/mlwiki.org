@@ -90,7 +90,12 @@ Some formulas:
 *Iteration 1:*
 - let $\alpha^{(1)} = 0$
  
-|   $t$  |  $R_(t)$  |  $R(T_t)$  |  $g(t)$  |  $t_1$  |  $\cfrac{8}{16} \cdot \cfrac{16}{16}$  |  $T_{t_1}$ - the entire tree <br/> all leaves are pure <br/> $R(T_{t_1}) = 0$  |  $\cfrac{8/16 - 0}{4 - 1} = \cfrac{1}{6}$  ||  $t_2$  |  $\cfrac{4}{12} \cdot \cfrac{12}{16} = \cfrac{4}{16}$ <br/> (there are 12 records, 4 $\blacksquare$ + 8 $\bigcirc$ )  |  $R(T_{t_2}) = 0$  |  $\cfrac{4/16 - 0}{3 - 1} = \cfrac{1}{8}$ ||  $t_3$  |  $\cfrac{2}{6} \cdot \cfrac{6}{16} = \cfrac{2}{16}$   |  $R(T_{t_3}) = 0$  |   $\cfrac{2/16 - 0}{3 - 1} = \cfrac{1}{8}$ |
+| $t$ | $R_(t)$ | $R(T_t)$ | $g(t)$ |
+|---|---|---|---|
+| $t_1$ | $\cfrac{8}{16} \cdot \cfrac{16}{16}$ | $T_{t_1}$ - the entire tree <br/> all leaves are pure <br/> $R(T_{t_1}) = 0$ | $\cfrac{8/16 - 0}{4 - 1} = \cfrac{1}{6}$ |
+| $t_2$ | $\cfrac{4}{12} \cdot \cfrac{12}{16} = \cfrac{4}{16}$ <br/> (there are 12 records, 4 $\blacksquare$ + 8 $\bigcirc$ ) | $R(T_{t_2}) = 0$ | $\cfrac{4/16 - 0}{3 - 1} = \cfrac{1}{8}$ |
+| $t_3$ | $\cfrac{2}{6} \cdot \cfrac{6}{16} = \cfrac{2}{16}$ | $R(T_{t_3}) = 0$ | $\cfrac{2/16 - 0}{3 - 1} = \cfrac{1}{8}$ |
+
 We want to find the minimal $g(t)$ 
 - it's $g(t_2)$ and $g(t_3)$
 - in case of a tie, we choose the one that prunes fewer nodes
@@ -106,7 +111,9 @@ We want to find the minimal $g(t)$
 - in the tree now we have only candidates: $t_1$ and $t_2$
 
 
-|   $t$  |  $R_(t)$  |  $R(T_t)$  |  $g(t)$  |  $t_1$  |  $\cfrac{8}{16} \cdot \cfrac{16}{16}$  |  $\cfrac{2}{16}$  |  $\cfrac{8/16 - 2/16}{3 - 1} = \cfrac{6}{32}$ ||  $t_2$  |  $\cfrac{4}{12} \cdot \cfrac{12}{16}$  |  $\cfrac{2}{16}$  |  $\cfrac{4/16 - 2/16}{2 - 1} = \cfrac{1}{8}$ |
+| $t$ | $R_(t)$ | $R(T_t)$ | $g(t)$ | $t_1$ | $\cfrac{8}{16} \cdot \cfrac{16}{16}$ | $\cfrac{2}{16}$ | $\cfrac{8/16 - 2/16}{3 - 1} = \cfrac{6}{32}$ |
+|---|---|---|---|---|---|---|---|
+| $t_2$ | $\cfrac{4}{12} \cdot \cfrac{12}{16}$ | $\cfrac{2}{16}$ | $\cfrac{4/16 - 2/16}{2 - 1} = \cfrac{1}{8}$ |  |  |  |  |
 
 Find minimal $g(t)$: 
 - it's $g(t_2) = 1/8$

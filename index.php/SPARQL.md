@@ -72,19 +72,10 @@ Formally,
 ### Example 1
 An example with prefix
 
- |  |
-```turtle
-PREFIX foaf: <http://xmlns.com/foaf/0.1/> 
-SELECT ?name WHERE { 
-  ?x foaf:name ?name
-}
-```
-
- |  |
-result $\to$
-
- |  |
-       |   name |        | Bob |        |  Alice |     
+| name |
+|---|
+| Bob |
+| Alice |
 
 ### Example 2
 Consider this RDF graph [link](http://cs-www.cs.yale.edu/homes/dna/papers/sw-graph-scale.pdf)

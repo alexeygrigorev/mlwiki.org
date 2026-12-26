@@ -40,7 +40,6 @@ so we manually examine the 100 errors and categorize them based on
   - deliberate misspelling 15
   - unusual email routing 16
   - *unusual punctuation 32* - so concentrate on this
- |
 ## Numerical Evaluation
 - Error Analysis may not be helpful for deciding if this is likely to improve performance 
 - The only solution in this case is to try it and see if it works 

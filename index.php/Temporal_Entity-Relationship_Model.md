@@ -23,9 +23,18 @@ If an entity is temporal, we create an additional table EntityLifecycle
 - a lifecycle shows the state at some period of time of this entity
 
 <code>Employee</code>
-|   Name  |  BirthDate  |  Address  |  Salary  |  Projects  |  Peter  |  8/9/64  |  Rue de la Paix  |  5000  |  {MADS, HELIOS} |
+
+| Name | BirthDate | Address | Salary | Projects |
+|---|---|---|---|---|
+| Peter | 8/9/64 | Rue de la Paix | 5000 | {MADS, HELIOS} |
+
 <code>EmployeeLifecycle</code>
-|   Name  |  FromDate  |  ToDate  |  Status  |  Peter  |  7/94  |  6/96  |  Active ||  Peter  |  7/96  |  6/97  |  Suspended ||  Peter  |  7/97  |  6/98  |  Active |
+
+| Name | FromDate | ToDate | Status |
+|---|---|---|---|
+| Peter | 7/94 | 6/96 | Active |
+| Peter | 7/96 | 6/97 | Suspended |
+| Peter | 7/97 | 6/98 | Active |
 
 Note that there could be several type of lifecycle tables
 - Continuous (not intermittent)
@@ -44,15 +53,36 @@ Translating attributes
 
 
 <code>Employee</code>
-|   Name  |  BirthDate  |  Peter  |  8/9/64 |
+
+| Name | BirthDate |
+|---|---|
+| Peter | 8/9/64 |
+
 <code>EmployeeLifecycle</code>
-|   Name  |  FromDate  |  ToDate  |  Peter  |  7/94  |  7/98 |
+
+| Name | FromDate | ToDate |
+|---|---|---|
+| Peter | 7/94 | 7/98 |
+
 <code>EmployeeAddress</code>
-|   Name  |  Address  |  FromTime  |  ToTime   |  Peter  |  Bd St Germain  |  1/85  |  12/87 ||  Peter  |  Bd St Michel  |  1/88  |  12/94 ||  Peter  |  Rue de la Paix  |  1/95  |  now |
+
+| Name | Address | FromTime | ToTime |
+|---|---|---|---|
+| Peter | Bd St Germain | 1/85 | 12/87 |
+| Peter | Bd St Michel | 1/88 | 12/94 |
+| Peter | Rue de la Paix | 1/95 | now |
+
 <code>EmployeeSalary</code>
-|   Name  |  Salary  |  FromTime  |  ToTime  |  Peter  |  4000  |  7/94  |  7/95 ||  Peter  |  5000  |  8/95  |  now |
+
+| Name | Salary | FromTime | ToTime | Peter | 4000 | 7/94 | 7/95 |
+|---|---|---|---|---|---|---|---|
+| Peter | 5000 | 8/95 | now |  |  |  |  |
+
 <code>EmployeeProjects</code>
-|   Name  |  Projects  |  FromTime  |  ToTime  |  Peter  |  {MADS}  |  7/94  |  8/95 ||  Peter  |  {MADS, HELIOS}  |  9/95  |  now |
+
+| Name | Projects | FromTime | ToTime | Peter | {MADS} | 7/94 | 8/95 |
+|---|---|---|---|---|---|---|---|
+| Peter | {MADS, HELIOS} | 9/95 | now |  |  |  |  |
 
 <img src="/assets/images/wiki-figures/ulb/adb/td-er-temp-atr2.png" alt="Image">
 - there's a clock for the <code>manager</code> - so it's temporal
@@ -78,11 +108,29 @@ Temporality is inherited
 - and it has a temporal attribute
 
 <code>Employee</code>
-|   Name  |  BirthDate  |  Address  |  John  |  3/7/55  |  Bd Haussman ||  Peter  |  8/10/64  |  Rue de la Paix |
+
+| Name | BirthDate | Address |
+|---|---|---|
+| John | 3/7/55 | Bd Haussman |
+| Peter | 8/10/64 | Rue de la Paix |
+
 <code>WorksOn</code>
-|   Employee  |  Project  |  Hours   |  John  |  HELIOS  ||   |     |  30  |  x/x/x  |  x/x/x   |   |  John  |  MADS  ||   |     |  25  |  x/x/x  |  x/x/x   |      |  35  |  x/x/x  |  x/x/x   |   |  Peter  |  MADS  ||   |     |  25  |  x/x/x  |  x/x/x   |      |  35  |  x/x/x  |  x/x/x   |   
+
+| Employee | Project | Hours | John | HELIOS |
+|---|---|---|---|---|
+|  |  | 30 | x/x/x | x/x/x |
+|  | John | MADS |  |  |
+| 25 | x/x/x | x/x/x |  | 35 |
+| x/x/x | x/x/x |  | Peter | MADS |
+|  |  | 25 | x/x/x | x/x/x |
+|  | 35 | x/x/x | x/x/x |  |
+
 <code>Project</code>
-|   Name  |  Manager  |  Budget  |  MADS  |  Christine  |  5000 ||  HELIOS  |  Yves  |  6000 |
+
+| Name | Manager | Budget | MADS | Christine | 5000 |
+|---|---|---|---|---|---|
+| HELIOS | Yves | 6000 |  |  |  |
+
 - lifecycles for <code>Employee</code>, <code>WorksOn</code> and <code>Project</code> are not shown here
 - if <code>WorksOn</code> wasn't temporal, it wouldn't have a lifecycle
 - same for <code>Employee</code> and <code>Project</code>

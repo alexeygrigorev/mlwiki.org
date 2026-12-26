@@ -16,7 +16,14 @@ Suppose we have the following table:
 - $a_1, ..., a_n$ are alternatives
 - each criteria is assigned some weight $w_i$
 
-|    |  $f_1$  |  $f_2$  |  ...  |  $f_q$  |   $a_1$    |  $f_1(a_1)$  |  $f_2(a_1)$  |  ...  |  $f_q(a_1)$ ||   $a_2$    |  $f_1(a_2)$  |  $f_2(a_2)$  |  ...  |  $f_q(a_2)$ ||   ...    |  ...  |  ...  |  ...  |  ... ||   $a_n$    |  $f_1(a_n)$  |  $f_2(a_n)$  |  ...  |  $f_q(a_1)$ ||    |  $w_1$  |  $w_2$  |  ...  |  $w_q$ | |
+|  | $f_1$ | $f_2$ | ... | $f_q$ |
+|---|---|---|---|---|
+| $a_1$ | $f_1(a_1)$ | $f_2(a_1)$ | ... | $f_q(a_1)$ |
+| $a_2$ | $f_1(a_2)$ | $f_2(a_2)$ | ... | $f_q(a_2)$ |
+| ... | ... | ... | ... | ... |
+| $a_n$ | $f_1(a_n)$ | $f_2(a_n)$ | ... | $f_q(a_1)$ |
+| $w_1$ | $w_2$ | ... | $w_q$ |  |
+
 We rank alternatives based on the following score:
 - $V(a) = \sum_{i = 1}^{q} w_i f_i (a)$
 - $a_i \ P \ a_j \iff V(a_i) > V(a_j)$
@@ -33,6 +40,7 @@ We consider only one aggregated value, and don't see all the data
 Example: 
 
 |    |  $f_1$  |  $f_2$  |  $f_3$  |  $f_4$  |
+|---|---|---|---|---|
 |   $a$  |  5  |  5  |  5  |  2 |
 |   $b$  |  4  |  4  |  4  |  4 |
 |   $w$  |  0.25  |  0.25  |  0.25  |  0.25  |
@@ -44,7 +52,9 @@ Example:
 
 
 ### Conflicts
+
 |    |  $f_1$  |  $f_2$  |
+|---|---|---|
 |   $a$  |  5  |  5 |
 |   $b$   |  10  |  0 |
 |   $c$   |  0  |  10 |
@@ -59,12 +69,23 @@ $V(a) = V(b) = V(c) = V(d) = 0.5$
 - i.e. $w_p = 2/3, w_q = 1/3$
 - $p$ - production per month
 
-|    |  $p$  |  $q$  |  Score  |   $a$  |  100  |  100  |  100 ||   $b$   |  120  |  80  |  106.6 ||   $w$  |  2/3  |  1/3  |   |
+|  | $p$ | $q$ | Score |
+|---|---|---|---|
+| $a$ | 100 | 100 | 100 |
+| $b$ | 120 | 80 | 106.6 |
+| $w$ | 2/3 | 1/3 |  |
+
 In this case $b$ is better 
 
 
 But suppose now we want to use $p$ - production per week
-|    |  $p$  |  $q$  |  Score  |   $a$  |  25  |  100  |  50 ||   $b$   |  30  |  80  |  46 ||   $w$  |  2/3  |  1/3  |   |
+
+|  | $p$ | $q$ | Score |
+|---|---|---|---|
+| $a$ | 25 | 100 | 50 |
+| $b$ | 30 | 80 | 46 |
+| $w$ | 2/3 | 1/3 |  |
+
 Now all of a sudden $a$ becomes better 
 - because the scale changed
 - need [normalization](Feature_Normalization) 

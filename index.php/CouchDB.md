@@ -441,7 +441,7 @@ This concurrency model allows CouchDB to run effectively even under high load, w
 
 
 ### [B-Tree](B-Tree) storage engine
-B-Tree (CouchDB uses a variation of a B-Tree [[link](http://www.scholarpedia.org/article/B-tree_and_UB-tree)(http://en.wikipedia.org/wiki/B-tree]) called B+[Tree](Tree) [link](http://en.wikipedia.org/wiki/B%2B_tree))
+B-Tree (CouchDB uses a variation of a B-Tree [link](http://www.scholarpedia.org/article/B-tree_and_UB-tree) [link](http://en.wikipedia.org/wiki/B-tree) called B+[Tree](Tree) [link](http://en.wikipedia.org/wiki/B%2B_tree)
 - *B-Tree* is a sorted data structure that allows for searching, insertions and deletion in logarithmic time 
 - Lookup is $O(\log N)$ time, and range is $O(\log N + K)$
 

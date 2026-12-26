@@ -28,7 +28,12 @@ In other words:
 ### Example 1: [Decision Under Uncertainty](Decision_Under_Uncertainty)
 Consider the following example:
 
-|   $c$  |  $e_1$  |  $e_2$  |  $e_3$  |  min  |   |   $a_1$   |  40  |  70  |  -20  |  -20   |  worst case for $a_1$ ||   $a_2$   |  -10  |  40  |  100  |  -10  |  worst case for $a_2$ ||   $a_3$   |  20  |  40  |  -5  |  5  |  worst case for $a_3$ ||   |   |      |   max:   |  5  |  $\to a_3$ |
+| $c$ | $e_1$ | $e_2$ | $e_3$ | min |  |
+|---|---|---|---|---|---|
+| $a_1$ | 40 | 70 | -20 | -20 | worst case for $a_1$ |
+| $a_2$ | -10 | 40 | 100 | -10 | worst case for $a_2$ |
+| $a_3$ | 20 | 40 | -5 | 5 | worst case for $a_3$ |
+|  |  | max: | 5 | $\to a_3$ |  |
 
 In the "min" column shows the worst cases for all alternatives
 - now we select the maximal value from them 
@@ -48,7 +53,11 @@ Downsides
 
 No Compensation
 
-|   $c$  |  $e_1$  |  $e_2$  |  ...  |  $e_{1000}$  |  min  |   $a$   |  -100  |  1000  |  1000  |  ...  |  1000  |  -100 ||   $b$   |  -99  |  -99  |  -99  |  ...  |  -99  |  -99 ||         |       |       |       |       |       |  *-99*   |
+| $c$ | $e_1$ | $e_2$ | ... | $e_{1000}$ | min | $a$ | -100 | 1000 | 1000 | ... | 1000 | -100 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| $b$ | -99 | -99 | -99 | ... | -99 | -99 |  |  |  |  |  |  |
+|  |  |  |  |  | *-99* |  |  |  |  |  |  |  |
+
 In this case we choose $b$ 
 - although it's clear that $a$ is better at everything 
 - it's only a little little bit worse at $e_1$
@@ -61,17 +70,17 @@ Advantages:
 
 
 ## Max Min and Min Max
-; maxmin strategy
+**maxmin strategy**
 - strategy that maximizes player's worst-case payoff
 - when others want to cause the greatest harm
 - i.e. it maximizes the minimal outcome
 - maximin value - guaranteed minimal payoff
 
-; minmax strategy
+**minmax strategy**
 - of player $i$ against player $-i$
 - one that minimizes the maximal value of $-i$
 
-; minimax theorem
+**minimax theorem**
 - in any finite 2-players zero-sum game
 - each player receives a payoff that is equal to both
 - his minimax and his maximin value

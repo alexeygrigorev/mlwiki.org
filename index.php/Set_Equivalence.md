@@ -29,7 +29,7 @@ Suppose that we have two sets
 
 #### Part 1
 Part 1: $S \subseteq T$ 
-; if $w$ is accepted by \mathcal{A}, it has no consecutive 11s 
+**if $w$ is accepted by \mathcal{A}, it has no consecutive 11s**
 
 Proof: Induction of the length of $w$ 
 - there are two accepting states: $A$ and $B$ 
@@ -59,7 +59,7 @@ Induction on $\vert w \vert$ - length of $w$:
 
 #### Part 2
 Part 2: $T \subseteq S$ 
-; if $w$ has no 11's then it will be accepted by $\mathcal{A}$
+**if $w$ has no 11's then it will be accepted by $\mathcal{A}$**
 
 First, we'll restate the in *contrapositive* 
 - (contrapositive  of $A \to B$ is $\lnot B \to \lnot A$)

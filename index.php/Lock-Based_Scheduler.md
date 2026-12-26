@@ -27,12 +27,34 @@ Rule:
 ### Example
 The following is a legal lock-based schedule:
 
-|   $T_1$  |  $T_2$  |   |  $l_1(A), r_1(A)$  |   |  ||  $w_1(A)$  |   |  ||  $l_1(B), u_1(A)$  |   |  ||   |  $l_1(A), r_2(A)$  |  ||   |  $w_2(A)$  |   ||  $l_2(B)$  |   |  lock is denied, $T_2$ pauses ||  $r_1(B), w_1(B)$  |   |  ||  $r_1(B), w_1(B)$  |   |  ||  $u_1(B)$  |   |  $T_1$ releases $B$, $T_2$ can proceed  ||   |  $l_2(B), u_2(A)$  |  ||   |  $r_2(B), w_2(B)$  |  ||   |  $u_2(B)$  |  |
+| $T_1$ | $T_2$ |  |
+|---|---|---|
+| $l_1(A), r_1(A)$ |  |  |
+| $w_1(A)$ |  |  |
+| $l_1(B), u_1(A)$ |  |  |
+|  | $l_1(A), r_2(A)$ |  |
+|  | $w_2(A)$ |  |
+| $l_2(B)$ |  | lock is denied, $T_2$ pauses |
+| $r_1(B), w_1(B)$ |  |  |
+| $r_1(B), w_1(B)$ |  |  |
+| $u_1(B)$ |  | $T_1$ releases $B$, $T_2$ can proceed |
+|  | $l_2(B), u_2(A)$ |  |
+|  | $r_2(B), w_2(B)$ |  |
+|  | $u_2(B)$ |  |
 
 Another example:
 
 $S = $
-|   $T_1$  |  $T_2$  |  $l_1(A), r_1(A), w_1(A), u_1(A),$  |  ||   |  $l_2(A), r_2(A), w_2(A), u_2(A),$ ||   |  $l_2(B), r_2(B), w_2(B), u_2(B),$ ||  $l_1(B), r_1(B), w_1(B), u_1(B)$  |  |
+
+| $T_1$ |
+|---|
+| $T_2$ |
+| $l_1(A), r_1(A), w_1(A), u_1(A),$ |
+| $l_2(A), r_2(A), w_2(A), u_2(A),$ |
+| $l_2(B), r_2(B), w_2(B), u_2(B),$ |
+| $l_1(B), r_1(B), w_1(B), u_1(B)$ |
+|  |
+
 Is it [conflict-serializable](Serializable_Scheduling)? 
 - We build a precedence [graph](Graph):
   - <img src="/assets/images/wiki-figures/ulb/dbsa/pred-graph-3.png" alt="Image">

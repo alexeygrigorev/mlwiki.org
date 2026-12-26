@@ -41,7 +41,6 @@ There are several ways to integrate different application
 <img src="/assets/images/wiki-figures/ulb/bpm/esa-central-p2p.png" alt="Image">
 - every system communicated with all other systems 
 - $N^2$ connections for $N$ systems - a lot
- |
 #### Message-Oriented Middleware
 <img src="/assets/images/wiki-figures/ulb/bpm/esa-mom.png" alt="Image">
 - each client connects to the Integration Application 

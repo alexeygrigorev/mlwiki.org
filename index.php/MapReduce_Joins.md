@@ -51,10 +51,22 @@ We want to have the following join:
 - $\text{Employee} \Join_\text{SSN = emplSSN} \text{Department}$
 
 Our tagged dataset 
-|  Emp  |  Sue  |  999 ||  Emp  |  Tony  |  777 ||  Dep  |  999  |  Accounts  ||  Dep  |  777  |  Sales ||  Dep  |  777  |  Marketing |
+
+| Emp | Sue | 999 |
+|---|---|---|
+| Emp | Tony | 777 |
+| Dep | 999 | Accounts |
+| Dep | 777 | Sales |
+| Dep | 777 | Marketing |
 
 After applying map we get
-|  999  |  (Emp, Sue, 999) ||  777  |  (Emp, Tony, 777) ||  999  |  (Dep, 999, Accounts) ||  777  |  (Dep, 777, Sales) ||  777  |  (Dep, 777, Marketing) |
+
+| 999 | (Emp, Sue, 999) |
+|---|---|
+| 777 | (Emp, Tony, 777) |
+| 999 | (Dep, 999, Accounts) |
+| 777 | (Dep, 777, Sales) |
+| 777 | (Dep, 777, Marketing) |
 
 And finally after the reduce stage we get 
 

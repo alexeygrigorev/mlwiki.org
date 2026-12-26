@@ -27,7 +27,15 @@ For example,
 Consider this table:
 
 Incumbents
-|   SSN  |  PCN  |  FromDate  |  ToDate  |  111223333  |  900225  |  1996-01-01  |  1996-06-01 ||  111223333  |  900225  |  1996-06-01  |  1996-08-01 ||  111223333  |  900225  |  1996-08-01  |  1996-10-01 ||  111223333  |  900225  |  1996-10-01  |  3000-01-01 ||  111223333  |  900225  |  1997-01-01  |  3000-01-01 |
+
+| SSN | PCN | FromDate | ToDate |
+|---|---|---|---|
+| 111223333 | 900225 | 1996-01-01 | 1996-06-01 |
+| 111223333 | 900225 | 1996-06-01 | 1996-08-01 |
+| 111223333 | 900225 | 1996-08-01 | 1996-10-01 |
+| 111223333 | 900225 | 1996-10-01 | 3000-01-01 |
+| 111223333 | 900225 | 1997-01-01 | 3000-01-01 |
+
 This is a valid time table:
 - it has attributes from and to that show when this information is valid
 - special date <code>3000-01-01</code> is used to show "currently valid" (i.e. till now)
@@ -47,7 +55,11 @@ On Valid-Time tables we can query for:
 Consider this table again:
 
 Incumbents
-|   SSN  |  PCN  |  FromDate  |  ToDate  |  111223333  |  900225  |  1996-01-01  |  1996-06-01 ||  111223333  |  900225  |  1996-06-01  |  1996-08-01 |
+
+| SSN | PCN | FromDate | ToDate | 111223333 | 900225 | 1996-01-01 | 1996-06-01 |
+|---|---|---|---|---|---|---|---|
+| 111223333 | 900225 | 1996-06-01 | 1996-08-01 |  |  |  |  |
+
 What are keys that we can use to uniquely identify a record in this table?
 - candidate keys: 
   - <code>(SSN, PCN, FromDate)</code>
@@ -63,6 +75,7 @@ This can only be enforced with [triggers](Active_Databases)
 
 
 |  |```sql
+
 CREATE TRIGGER Seq_Primary_Key ON Incumbents
 FOR INSERT, UPDATE
 AS 
@@ -85,6 +98,7 @@ BEGIN
   rollback transaction 
 END
 ```
+
 |  |We look for intervals with the same key 
 <br>
 that overlap with each over
@@ -109,7 +123,12 @@ Consider this table:
 - each time the salary or title change, the time of the change is captured and new record with this change is added 
 - so we can see the entire history of changes 
 
-|   Name  |  Salary  |  Title  |  BirthDate  |  FromDate  |  ToDate  |  John  |  60.000  |  Assistant  |  9/9/60  |  1/1/95  |  1/6/95 ||  John  |  70.000  |  Assistant  |  9/9/60  |  1/6/95  |  1/10/95 ||  John  |  70.000  |  Lecturer  |  9/9/60  |  1/10/95  |  1/2/96 ||  John  |  70.000  |  Professor  |  9/9/60  |  1/2/96  |  1/1/97 |
+| Name | Salary | Title | BirthDate | FromDate | ToDate |
+|---|---|---|---|---|---|
+| John | 60.000 | Assistant | 9/9/60 | 1/1/95 | 1/6/95 |
+| John | 70.000 | Assistant | 9/9/60 | 1/6/95 | 1/10/95 |
+| John | 70.000 | Lecturer | 9/9/60 | 1/10/95 | 1/2/96 |
+| John | 70.000 | Professor | 9/9/60 | 1/2/96 | 1/1/97 |
 We see how the salary grows and how John changes his title
 
 Now consider these queries:
@@ -297,13 +316,28 @@ However how we now obtain a table of salary and title intervals?
 
 
 EmployeeSal
-|   Name  |  Salary  |  FromDate  |  ToDate  |  John  |  60.000  |  1/1/95  |  1/6/95 ||  John  |  70.000  |  1/6/95  |  1/1/97 |
+
+| Name | Salary | FromDate | ToDate |
+|---|---|---|---|
+| John | 60.000 | 1/1/95 | 1/6/95 |
+| John | 70.000 | 1/6/95 | 1/1/97 |
 
 EmployeeTitle
-|   Name  |  Title  |  FromDate  |  ToDate  |  John  |  Assistant  |  1/1/95  |  1/10/95 ||  John  |  Lecturer  |  1/10/95  |  1/2/96 ||  John  |  Professor  |  1/2/96  |  1/1/97 |
+
+| Name | Title | FromDate | ToDate |
+|---|---|---|---|
+| John | Assistant | 1/1/95 | 1/10/95 |
+| John | Lecturer | 1/10/95 | 1/2/96 |
+| John | Professor | 1/2/96 | 1/1/97 |
 
 EmployeeSal $\Join$ EmployeeTitle
-|   Name  |  Salary  |  Title  |  FromDate  |  ToDate  |  John  |  60.000  |  Assistant  |  1/1/95  |  1/6/95 ||  John  |  70.000  |  Assistant  |  1/6/95  |  1/10/95 ||  John  |  70.000  |  Lecturer  |  1/10/95  |  1/2/96 ||  John  |  70.000  |  Professor  |  1/2/96  |  1/1/97 |
+
+| Name | Salary | Title | FromDate | ToDate |
+|---|---|---|---|---|
+| John | 60.000 | Assistant | 1/1/95 | 1/6/95 |
+| John | 70.000 | Assistant | 1/6/95 | 1/10/95 |
+| John | 70.000 | Lecturer | 1/10/95 | 1/2/96 |
+| John | 70.000 | Professor | 1/2/96 | 1/1/97 |
 
 The idea:
 - to find overlapping intervals and join on them 
@@ -341,6 +375,7 @@ WHERE S.Name = T.Name
   AND T.FromDate >= S.FromDate
   AND T.ToDate <= S.ToDate
 ```
+
 |  |<img src="/assets/images/wiki-figures/ulb/adb/td-temporal-join-idea.png" alt="Image">
 
 

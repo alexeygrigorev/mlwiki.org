@@ -395,7 +395,7 @@ Solutions for I/O [optimization](Optimization)
   - structured file format
   - 20x improvement in Hadoop performance
 - Spark and Flink can do pipelining
-- Incremental MapReduce (like in [CouchDB](CouchDB) [[link](http://eagain.net/articles/incremental-mapreduce/)(http://stackoverflow.com/questions/11236676/why-is-mapreduce-in-couchdb-called-incremental]))
+- Incremental MapReduce (like in [CouchDB](CouchDB) [link](http://eagain.net/articles/incremental-mapreduce/) [link](http://stackoverflow.com/questions/11236676/why-is-mapreduce-in-couchdb-called-incremental))
 
 
 ## Sources

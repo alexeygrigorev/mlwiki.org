@@ -47,7 +47,37 @@ There are several criteria
 - [Separability](Separability)
 
 
-|    |  PV  |  2PV  |  Borda  |  Cond.  |   Monotonicity  |  Yes ||  No  ||  Yes ||  No ||   Solution Existence  |  Yes  |  Yes  |  Yes  |  No ||   Manipulation  |  No ||  No  ||  No  ||  No ||   Separability  |  Yes ||  No  ||  Yes ||  Yes ||   Condorcet Fairness  |  No  ||  No  ||  No  ||  Yes |
+|  |
+|---|
+| PV |
+| 2PV |
+| Borda |
+| Cond. |
+| Monotonicity |
+| Yes |
+| No |
+| Yes |
+| No |
+| Solution Existence |
+| Yes |
+| Yes |
+| Yes |
+| No |
+| Manipulation |
+| No |
+| No |
+| No |
+| No |
+| Separability |
+| Yes |
+| No |
+| Yes |
+| Yes |
+| Condorcet Fairness |
+| No |
+| No |
+| No |
+| Yes |
 
 Other principles:
 - [Unanimity](Unanimity)

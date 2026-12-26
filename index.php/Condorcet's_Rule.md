@@ -144,5 +144,5 @@ Thus, Separability is respected.
 
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
-- Mathematics of Voting, slides [link](http://www.ms.uky.edu/~lee/ma111fa09/slides01.pdf)(http___www.ms.uky.edu_~lee_ma111fa09_slides01.pdf)
+- Mathematics of Voting, slides [link](http://www.ms.uky.edu/~lee/ma111fa09/slides01.pdf)
 - Voting Fairness Criteria [link](http://www.math.unl.edu/~bharbourne1/M203JSpr09/VotingFairnessHandout.pdf)

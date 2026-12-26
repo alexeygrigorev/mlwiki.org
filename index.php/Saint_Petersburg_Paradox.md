@@ -16,7 +16,14 @@ Consider the following game:
 How much a rational should be willing to pay to play the game?
 - [Expected Value](Expected_Value) could be a good model to estimate the costs for entering the game 
 
-|   Seq  |  Gain  |  Prob  |  $T$  |  $2^1$  |  $0.5$ ||  $HT$  |  $2^1$  |  $0.5^2$ ||  $HHT$  |  $2^2$  |  $0.5^3$ ||  ...  |  ...  |  ... ||  $\underbrace{H..H}_{n}T$  |  $2^n$  |  $0.5^n$ |
+| Seq | Gain | Prob |
+|---|---|---|
+| $T$ | $2^1$ | $0.5$ |
+| $HT$ | $2^1$ | $0.5^2$ |
+| $HHT$ | $2^2$ | $0.5^3$ |
+| ... | ... | ... |
+| $\underbrace{H..H}_{n}T$ | $2^n$ | $0.5^n$ |
+
 Let's calculate the expected value
 - $EV = 2 \cdot \cfrac{1}{2} + 2^2 \cdot \cfrac{1}{2^2} + 2^3 \cdot \cfrac{1}{2^3} + ... = \infty$
 - so the expected value is $\infty$ with just 50% chance to win only 2 euro

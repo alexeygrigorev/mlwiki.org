@@ -25,7 +25,6 @@ Example:
   - $(abd \to 7), (abf \to 7)$
 - <img src="/assets/images/wiki-figures/ufrt/kddm/lattice-price.png" alt="Image">
 - note that here when we add an item the price always increases
- |
 ## Properties
 Properties of constraints in [Lattice](Lattice)
 

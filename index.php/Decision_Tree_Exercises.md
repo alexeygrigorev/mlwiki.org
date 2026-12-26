@@ -119,21 +119,37 @@ So the model is:
 
 The evaluation table (in $10^5$ USD):
 
-|   Decision  |  Good Conditions  |  Poor Conditions  |   $E$   |  8  |  5 ||   $M$   |  13  |  -1.5  ||   $S$   |  3.2  |  3.2 |
+| Decision | Good Conditions | Poor Conditions |
+|---|---|---|
+| $E$ | 8 | 5 |
+| $M$ | 13 | -1.5 |
+| $S$ | 3.2 | 3.2 |
 
 ### [Decision Under Uncertainty](Decision_Under_Uncertainty)
 If we are totally uncertain about the outcomes, we may apply the methods from [Decision Under Uncertainty](Decision_Under_Uncertainty)
 
 
 #### [Maximin](Max_Min_Strategy) and [Maximax](Max_Max_Strategy)
-|   $c$  |  $G$  |  $P$  |  max  |  min  |   $E$   |  8   |  5     |  8   |  <font color="blue">5</font> ||   $M$   |  13  |  -1.5  |  <font color="blue">13</font>  |  -1.5 ||   $S$   |  3.2  |  3.2  |  3.2  |  3.2 ||   |    |       |   13  |  5 |
+
+| $c$ | $G$ | $P$ | max | min |
+|---|---|---|---|---|
+| $E$ | 8 | 5 | 8 | <font color="blue">5</font> |
+| $M$ | 13 | -1.5 | <font color="blue">13</font> | -1.5 |
+| $S$ | 3.2 | 3.2 | 3.2 | 3.2 |
+|  |  | 13 | 5 |  |
+
 For maximin we take $E$, for maximax we take $M$
 
 
 #### [Minimax Regret](Min_Max_Regret_Strategy)
 We build the following regret table:
 
-|   $R$  |  $G$  |  $P$  |  max  |   $E$   |  5  |  0  |  <font color="blue">5</font> ||   $M$   |  0  |  6.5  |  6.5 ||   $S$   |  9.8  |  1.8  |  9.8 |
+| $R$ | $G$ | $P$ | max |
+|---|---|---|---|
+| $E$ | 5 | 0 | <font color="blue">5</font> |
+| $M$ | 0 | 6.5 | 6.5 |
+| $S$ | 9.8 | 1.8 | 9.8 |
+
 The option that minimizes the regret is $E$
 
 
@@ -142,7 +158,11 @@ Suppose $\alpha = 0.7$ ($1 - \alpha = 0.3$)
 - $\alpha$ in this case refers to the pessimistic (min) condition
 - usually we put more weight on the min
 
-|   $c$  |  $G$  |  $P$  |  max  |  min  |  index  |   $E$   |  8   |  5     |  8   |  5  |  0.3 * 8 + 0.7 * 5 = <font color="blue">5.9</font> ||   $M$   |  13  |  -1.5  |  13  |  -1.5  |  0.3 * 13 + 0.7 * (-1.5) = 2.89 ||   $S$   |  3.2  |  3.2  |  3.2  |  3.2  |  0.3 * 3.2 + 0.7 * 3.2 = 3.2 |
+| $c$ | $G$ | $P$ | max | min | index |
+|---|---|---|---|---|---|
+| $E$ | 8 | 5 | 8 | 5 | 0.3 * 8 + 0.7 * 5 = <font color="blue">5.9</font> |
+| $M$ | 13 | -1.5 | 13 | -1.5 | 0.3 * 13 + 0.7 * (-1.5) = 2.89 |
+| $S$ | 3.2 | 3.2 | 3.2 | 3.2 | 0.3 * 3.2 + 0.7 * 3.2 = 3.2 |
 
 In this case $E$ is the best option
 
@@ -150,7 +170,11 @@ In this case $E$ is the best option
 We assign equal probabilities to the outcomes
 - $p(G) = p(P) = 0.5$
 
-|   $c$  |  $G$  |  $P$  |  index  |   $E$   |  8   |  5     |  0.5 * 8 + 0.5 * 5 = <font color="blue">6.5</font> ||   $M$   |  13  |  -1.5  |  0.5 * 13 + 0.5 * (-1.5) = 5.75 ||   $S$   |  3.2  |  3.2  |  0.5 * 3.2 + 0.5 * 3.2 = 3.2 |
+| $c$ | $G$ | $P$ | index |
+|---|---|---|---|
+| $E$ | 8 | 5 | 0.5 * 8 + 0.5 * 5 = <font color="blue">6.5</font> |
+| $M$ | 13 | -1.5 | 0.5 * 13 + 0.5 * (-1.5) = 5.75 |
+| $S$ | 3.2 | 3.2 | 0.5 * 3.2 + 0.5 * 3.2 = 3.2 |
 
 Again $E$ is the best option
 

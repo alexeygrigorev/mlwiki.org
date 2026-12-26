@@ -48,7 +48,17 @@ p = set([x for x in permutations('SSSSFF')])
 [x for x in p if x[-1] == 'S']
 ```
 
-|   1   |  F  |  S  |  S  |  F  |  S  |  S ||   2   |  S  |  S  |  F  |  S  |  F  |  S ||   3   |  S  |  F  |  F  |  S  |  S  |  S ||   4   |  F  |  F  |  S  |  S  |  S  |  S ||   5   |  F  |  S  |  F  |  S  |  S  |  S ||   6   |  S  |  F  |  S  |  S  |  F  |  S ||   7   |  S  |  F  |  S  |  F  |  S  |  S ||   8   |  S  |  S  |  F  |  F  |  S  |  S ||   9   |  S  |  S  |  S  |  F  |  F  |  S ||   10   |  F  |  S  |  S  |  S  |  F  |  S |
+| 1 | F | S | S | F | S | S |
+|---|---|---|---|---|---|---|
+| 2 | S | S | F | S | F | S |
+| 3 | S | F | F | S | S | S |
+| 4 | F | F | S | S | S | S |
+| 5 | F | S | F | S | S | S |
+| 6 | S | F | S | S | F | S |
+| 7 | S | F | S | F | S | S |
+| 8 | S | S | F | F | S | S |
+| 9 | S | S | S | F | F | S |
+| 10 | F | S | S | S | F | S |
 
 There are 10 sequences that lead to this outcome 
 - note that Success is always last

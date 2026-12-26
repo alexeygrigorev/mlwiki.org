@@ -99,7 +99,6 @@ Assume it wasn't the part of the CR
   - it processes one token and outputs it
   - <img src="/assets/images/wiki-figures/ulb/bpm/yawl/yawl-cr-booking-3-2tok3.png" alt="Image">
   - but now it can fire the second time
- |
 
 ## Applications
 Exception handling is where cancellation regions earn their money. A customer cancels an order, and everything that belongs to the order is still running, packing, the delivery note, the invoice, and the region cancels all of it in one step. Same in a booking, the customer gives up, and flight, hotel and car are all in one region and all are cancelled together.

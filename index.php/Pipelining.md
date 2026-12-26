@@ -11,7 +11,6 @@ Sometimes the output of one [physical operator](Physical_Operators_%28databases%
 - results are computed as early as possible - and its as soon as enough data is available
 - no need to wait unit the previous operator finishes its work 
 - dramatically speeds up the execution process
- |
 ### Operators
 Operators that usually can be pipelined
 - projections

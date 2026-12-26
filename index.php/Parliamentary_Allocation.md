@@ -30,7 +30,6 @@ For example,
 - $S$ is the number of medical units 
 - $q_i$ the number of medical units sent to region $i$ 
 - $q_i = S \cdot \cfrac{P_i}{n}$ - again: it has to be an integer
- |
 ### Methods
 - [Hamilton's Method](Hamilton's_Method)
 - [Jefferson's Method](Jefferson's_Method)

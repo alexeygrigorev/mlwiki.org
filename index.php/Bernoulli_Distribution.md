@@ -47,6 +47,7 @@ It is the [Binomial Distribution](Binomial_Distribution) with $n = 1$: a single 
 | PMF | $P(X = 1) = p$, $P(X = 0) = 1 - p$ | $P_n(k) = C_n^k \, p^k q^{n - k}$, where $q = 1 - p$ |
 | Mean | $p$ | $np$ |
 | Variance | $p(1 - p)$ | $np(1 - p)$ |
+
 <div class="mlwiki-newsletter">
   <h2>DataTalks.Club Weekly</h2>
   <p>This page covers one concept. Our courses and events go deeper into it. Every Monday we send the week's free ML and AI courses, live workshops, new articles and podcast episodes to 155,000+ subscribers. Subscribe here, unsubscribe at any time.</p>

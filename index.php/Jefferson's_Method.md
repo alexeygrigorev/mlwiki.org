@@ -39,13 +39,27 @@ Meaning:
 ### Example 1
 $S = 10$
 
-|         |  $p_i$  |  $q_i$  |  $\lfloor q_i \rfloor$  |  $s_i$  |  $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$  |  $P_1$  |  6373  |  6.373  |  6  |  6  |  <u>910.42</u>  ||  $P_2$  |  2505  |  2.505  |  2  |  2  |  835 ||  $P_3$  |  602  |  0.602   |  0  |  0  |  602 ||  $P_4$  |  520  |  0.520   |  0  |  0  |  502  ||         |       |          |  8   |  8 |      |
+|  | $p_i$ | $q_i$ | $\lfloor q_i \rfloor$ | $s_i$ | $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$ |
+|---|---|---|---|---|---|
+| $P_1$ | 6373 | 6.373 | 6 | 6 | <u>910.42</u> |
+| $P_2$ | 2505 | 2.505 | 2 | 2 | 835 |
+| $P_3$ | 602 | 0.602 | 0 | 0 | 602 |
+| $P_4$ | 520 | 0.520 | 0 | 0 | 502 |
+|  |  | 8 | 8 |  |  |
+
 $P_1$ has the highest $\cfrac{p_1}{\lfloor s_1 \rfloor + 1}$ score
 - so allocating additional seat to them
 - note that we need to re-calculate the value $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$ for $P_1$ after we allocate the seat to them
 
 
-|         |  $p_i$  |  $q_i$  |  $\lfloor q_i \rfloor$  |  $s_i $ |  $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$  |  $P_1$  |  6373  |  6.373  |  6  |  <font color="red">7</font>  |  796 ||  $P_2$  |  2505  |  2.505  |  2  |  2  |  <u>835</u> ||  $P_3$  |  602  |  0.602   |  0  |  0  |  602 ||  $P_4$  |  520  |  0.520   |  0  |  0  |  502  ||         |       |          |  8   |  9  |      |
+|  | $p_i$ | $q_i$ | $\lfloor q_i \rfloor$ | $s_i $ | $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$ |
+|---|---|---|---|---|---|
+| $P_1$ | 6373 | 6.373 | 6 | <font color="red">7</font> | 796 |
+| $P_2$ | 2505 | 2.505 | 2 | 2 | <u>835</u> |
+| $P_3$ | 602 | 0.602 | 0 | 0 | 602 |
+| $P_4$ | 520 | 0.520 | 0 | 0 | 502 |
+|  |  | 8 | 9 |  |  |
+
 $P_2$ has the highest score now
 - so allocating the 10th seat to them
 
@@ -53,13 +67,34 @@ $P_2$ has the highest score now
 ### Example 2
 $S = 10$
 
-|         |  $p_i$  |  $q_i$  |  $\lfloor q_i \rfloor$  |  $s_i$  |  $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$  |  $P_1$  |  6373  |  6.4  |  6  |  6  |  <u>910.42</u> ||  $P_2$  |  2505  |  2.505  |  2  |  2  |  768.33 ||  $P_3$  |  702  |  0.602   |  0  |  0  |  702 ||  $P_4$  |  620  |  0.520   |  0  |  0  |  620  ||         |       |          |  8   |  8  |      |
+|  | $p_i$ | $q_i$ | $\lfloor q_i \rfloor$ | $s_i$ | $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$ |
+|---|---|---|---|---|---|
+| $P_1$ | 6373 | 6.4 | 6 | 6 | <u>910.42</u> |
+| $P_2$ | 2505 | 2.505 | 2 | 2 | 768.33 |
+| $P_3$ | 702 | 0.602 | 0 | 0 | 702 |
+| $P_4$ | 620 | 0.520 | 0 | 0 | 620 |
+|  |  | 8 | 8 |  |  |
+
 Give the seat to $P_1$, recalculate the score:
 
-|         |  $p_i$  |  $q_i$  |  $\lfloor q_i \rfloor$  |  $s_i$  |  $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$  |  $P_1$  |  6373  |  6.4  |  6  |  7  |  <u>796.6</u> ||  $P_2$  |  2505  |  2.505  |  2  |  2  |  768.33 ||  $P_3$  |  702  |  0.602   |  0  |  0  |  702 ||  $P_4$  |  620  |  0.520   |  0  |  0  |  620  ||         |       |          |  8   |  9  |      |
+|  | $p_i$ | $q_i$ | $\lfloor q_i \rfloor$ | $s_i$ | $\cfrac{p_i}{\lfloor s_i \rfloor + 1}$ |
+|---|---|---|---|---|---|
+| $P_1$ | 6373 | 6.4 | 6 | 7 | <u>796.6</u> |
+| $P_2$ | 2505 | 2.505 | 2 | 2 | 768.33 |
+| $P_3$ | 702 | 0.602 | 0 | 0 | 702 |
+| $P_4$ | 620 | 0.520 | 0 | 0 | 620 |
+|  |  | 8 | 9 |  |  |
+
 Again allocate the seat to $P_1$
 
-|         |  $p_i$  |  $q_i$  |  $\lfloor q_i \rfloor$  |  $s_i$  |  $P_1$  |  6373  |  6.4  |  6  |  7 ||  $P_2$  |  2505  |  2.505  |  2  |  2 ||  $P_3$  |  702  |  0.602   |  0  |  0 ||  $P_4$  |  620  |  0.520   |  0  |  0 ||         |       |          |  8   |  10 |
+|  | $p_i$ | $q_i$ | $\lfloor q_i \rfloor$ | $s_i$ |
+|---|---|---|---|---|
+| $P_1$ | 6373 | 6.4 | 6 | 7 |
+| $P_2$ | 2505 | 2.505 | 2 | 2 |
+| $P_3$ | 702 | 0.602 | 0 | 0 |
+| $P_4$ | 620 | 0.520 | 0 | 0 |
+|  |  | 8 | 10 |  |
+
 This shows that the method is still not perfect.
 
 

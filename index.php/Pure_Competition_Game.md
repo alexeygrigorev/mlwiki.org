@@ -28,7 +28,9 @@ Rules:
 
 Payoff [matrix](Matrix):
 
-|    |  Head  |  Tail  |   Head   |  (1, -1)  |  (-1, 1)  ||   Tail   |  (-1, 1)  |  (1, -1) |
+|  | Head | Tail | Head | (1, -1) | (-1, 1) |
+|---|---|---|---|---|---|
+| Tail | (-1, 1) | (1, -1) |  |  |  |
 
 Change the payoffs and check that there is still no pure-strategy equilibrium:
 
@@ -52,7 +54,11 @@ In this game there's no [Nash Equilibrium](Nash_Equilibrium):
 ### Rock Paper Scissors
 Is a generalization of [Matching Pennies](Matching_Pennies) to 3 alternatives
 
-|    |  Rock  |  Paper  |  Scissors  |   Rock       |  (0, 0)  |  (-1, 1)  |  (1, -1)  ||   Paper      |  (1, -1)  |  (0, 0)  |  (-1, 1)  ||   Scissors   |  (-1, 1)  |  (1, -1)  |  (0, 0)  |
+|  | Rock | Paper | Scissors |
+|---|---|---|---|
+| Rock | (0, 0) | (-1, 1) | (1, -1) |
+| Paper | (1, -1) | (0, 0) | (-1, 1) |
+| Scissors | (-1, 1) | (1, -1) | (0, 0) |
 
 ## See also
 - [Cooperation Game](Cooperation_Game)

@@ -11,13 +11,13 @@ A way to ensure [consistency](Consistency_(databases)) in a [distributed system]
 
 
 ## Two Phases
-; Phase 1
+**Phase 1**
 - coordinator sends "prepare to commit" message
 - subordinates make sure they can do that no matter what happens 
 - write the action to a [Database Transaction Log](Database_Transaction_Log) to tolerate failures
 - subordinates reply with "ready to commit" message
 
-; Phase 2
+**Phase 2**
 - if all ready, send "commit"
 - if anyone fails, send "abort"
 

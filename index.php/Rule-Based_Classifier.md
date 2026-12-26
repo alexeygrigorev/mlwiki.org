@@ -17,7 +17,23 @@ Rule-based classifiers
 ## 1-Rule
 ### Example
 Suppose we have the following dataset 
-| + Titanic dataset [link](http://www.kaggle.com/c/titanic-gettingStarted/data) ||   pclass  |  sex  |  age  |  sibsp  |  parch  |  fare  |  embarked  |  survived  |  3  |  male  |  22  |  1  |  0  |  7.25  |  S  |  0 ||  1  |  female  |  38  |  1  |  0  |  71.28  |  C  |  1 ||  3  |  female  |  26  |  0  |  0  |  7.93  |  S  |  1 ||  1  |  female  |  35  |  1  |  0  |  53.10  |  S  |  1 ||  3  |  male  |  35  |  0  |  0  |  8.05  |  S  |  0 ||  3  |  male  |    |  0  |  0  |  8.46  |  Q  |  0 ||  1  |  male  |  54  |  0  |  0  |  51.86  |  S  |  0 ||  3  |  male  |  2  |  3  |  1  |  21.08  |  S  |  0 ||  3  |  female  |  27  |  0  |  2  |  11.13  |  S  |  1 ||  2  |  female  |  14  |  1  |  0  |  30.07  |  C  |  1 ||  3  |  female  |  4  |  1  |  1  |  16.70  |  S  |  1 ||  1  |  female  |  58  |  0  |  0  |  26.55  |  S  |  1 |
+Titanic dataset [link](http://www.kaggle.com/c/titanic-gettingStarted/data)
+
+| pclass | sex | age | sibsp | parch | fare | embarked | survived |
+|---|---|---|---|---|---|---|---|
+| 3 | male | 22 | 1 | 0 | 7.25 | S | 0 |
+| 1 | female | 38 | 1 | 0 | 71.28 | C | 1 |
+| 3 | female | 26 | 0 | 0 | 7.93 | S | 1 |
+| 1 | female | 35 | 1 | 0 | 53.10 | S | 1 |
+| 3 | male | 35 | 0 | 0 | 8.05 | S | 0 |
+| 3 | male |  | 0 | 0 | 8.46 | Q | 0 |
+| 1 | male | 54 | 0 | 0 | 51.86 | S | 0 |
+| 3 | male | 2 | 3 | 1 | 21.08 | S | 0 |
+| 3 | female | 27 | 0 | 2 | 11.13 | S | 1 |
+| 2 | female | 14 | 1 | 0 | 30.07 | C | 1 |
+| 3 | female | 4 | 1 | 1 | 16.70 | S | 1 |
+| 1 | female | 58 | 0 | 0 | 26.55 | S | 1 |
+
 If we visualize the data by sex
 - color-coding survived with blue and not survived with red
 - <img src="/assets/images/wiki-figures/crs/ds/rules-tit-sex.png" alt="Image">
@@ -30,7 +46,6 @@ Rules
 - if most children under 4 survived, assume all children under 4 survived
 - if most people with 1 sibling survived, assume all people with 1 sibling survided 
 - calculate misclassification error (error rate) and take the best
- |
 Some variables have more than 2 values
 - <img src="/assets/images/wiki-figures/crs/ds/rules-tit-plcass.png" alt="Image">
 - if pclass = 1 then survived=yes

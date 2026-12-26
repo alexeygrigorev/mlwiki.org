@@ -110,7 +110,6 @@ For SVM, suppose our cost function is
 - so we get:
   $J(\theta) = \cfrac{1}{2} \sum_{j = 1}^{n} \theta_j^2 = \cfrac{1}{2} (\theta_1^2 + \theta_2^2) = \cfrac{1}{2} \left( \sqrt{\theta_1^2 + \theta_2^2} \right)^2 = \cfrac{1}{2} \|  \theta \|^2$
 - our optimization objective is to minimize the norm of $\theta$
- |
 Next, let's have a look at  $\theta^T \cdot x^{(i)}$
 - this is Inner Product as well
 - let $p^{(i)}$ be projection from $x^{(i)}$ to $\theta$
@@ -129,7 +128,6 @@ Suppose we have the following decision boundary
 But SVM will never give us such line
 - both $p^{(1)}$ and $p^{(2)}$ are small numbers (see the picture)
 - $\Rightarrow$ $\|  \theta \|$ has to be large
- |
 Let's now imagine that SVM chooses 
 - $OY$ axis as a decision boundary and 
 - vector $\theta$ is orthogonal - goes along $OX$

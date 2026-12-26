@@ -18,7 +18,20 @@ This is a better alternative to [DTD](DTD) for validating [XML](XML) documents
 There are a lot of predefined primitives
 
 
-|   Type  |   Example of Value  |  <code>string</code>  |  <code>any Unicode string </code> ||  <code>boolean</code>  |  <code>true, false, 1, 0 </code> ||  <code>decimal</code>  |  <code>3.1415 </code> ||  <code>float</code>  |  <code>6.02214199E23 </code> ||  <code>double</code>  |  <code>42E970 </code> ||  <code>dateTime</code>  |  <code>2004-09-26T16:29:00-05:00 </code> ||  <code>time</code>  |  <code>16:29:00-05:00 </code> ||  <code>date</code>  |  <code>2004-09-26 </code> ||  <code>hexBinary</code>  |  <code>48656c6c6f0a </code> ||  <code>base64Binary</code>  |  <code>SGVsbG8K </code> ||  <code>anyURI</code>  |  <code>http://0agr.ru/wiki/ </code> ||  <code>QName</code>  |  <code>rcp:recipe, recipe </code> |
+| Type | Example of Value |
+|---|---|
+| <code>string</code> | <code>any Unicode string </code> |
+| <code>boolean</code> | <code>true, false, 1, 0 </code> |
+| <code>decimal</code> | <code>3.1415 </code> |
+| <code>float</code> | <code>6.02214199E23 </code> |
+| <code>double</code> | <code>42E970 </code> |
+| <code>dateTime</code> | <code>2004-09-26T16:29:00-05:00 </code> |
+| <code>time</code> | <code>16:29:00-05:00 </code> |
+| <code>date</code> | <code>2004-09-26 </code> |
+| <code>hexBinary</code> | <code>48656c6c6f0a </code> |
+| <code>base64Binary</code> | <code>SGVsbG8K </code> |
+| <code>anyURI</code> | <code>http://0agr.ru/wiki/ </code> |
+| <code>QName</code> | <code>rcp:recipe, recipe </code> |
 
 
 ```xml
@@ -39,6 +52,7 @@ We also can add additional constraints with so-called facets
 - <code>whiteSpace</code>
 
 |  |
+
 - <code>maxInclusive </code>
 - <code>maxExclusive </code>
 - <code>minInclusive </code>
@@ -96,7 +110,14 @@ Elements:
 
 We can use Regular Expressions for restricting sequences of tags we can have:
 
-|  Concatenation   |  <code><sequence> ...</sequence> </code> ||  Union     |  <code><choice> ...</choice> </code> ||  All    |  <code><all> ...</all></code> ||  Element wildcard  |  <code><any /> </code> ||  ?  |  minOccurs="0" maxOccurs="1" ||  +  |  minOccurs="1" maxOccurs="unbounded" ||  *  |  minOccurs="0" maxOccurs="unbounded" |
+| Concatenation | <code><sequence> ...</sequence> </code> |
+|---|---|
+| Union | <code><choice> ...</choice> </code> |
+| All | <code><all> ...</all></code> |
+| Element wildcard | <code><any /> </code> |
+| ? | minOccurs="0" maxOccurs="1" |
+| + | minOccurs="1" maxOccurs="unbounded" |
+| * | minOccurs="0" maxOccurs="unbounded" |
 
 Attributes
 - also can refer to already defined attributes

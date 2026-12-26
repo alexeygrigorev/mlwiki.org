@@ -72,9 +72,11 @@ Suppose we run an election in Belgium
 - $N = 13$ for each region
 
 |    |  Region I  |  Region II   |
+|---|---|---|
 |  preferences  |  - 4: $a > b > c$ - 3: $b > a > c$ - 3: $c > a > b$ - 3: $c > b > a$  |  - 4: $a > b > c$ - 3: $c > a > b$ - 3: $b > a > c$ - 3: $b > a > c$  |
 |  Round 1  |  ${\color{blue}{a: 4}}, b: 3, {\color{blue}{c: 6}}$  |  ${\color{blue}{a: 4}}, {\color{blue}{b: 6}}, c: 3$  |
 |  Round 2  |  ${\color{blue}{a: 7}}, c: 6$  |  ${\color{blue}{a: 7}}, b: 6$  |
+
 In both regions $a$ wins.
 
 But if we consider the global region, we'll have different results:

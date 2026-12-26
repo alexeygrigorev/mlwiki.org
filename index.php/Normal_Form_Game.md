@@ -43,10 +43,20 @@ For example,
 - consider this 2-player game, with two players $p_1$ and $p_2$
 - each has two strategies: $A_1 = \{a, b\}, A_2 = \{x, y\}$
 - the payoffs are shown in the cells of the matrix
-|   $p_2 \to$ <br> $p_1 \downarrow$  |  $x$  |  $y$  |   $a$   |  $[u_1(a,x), u_2(a,x)]$  |  $[u_1(a,y), u_2(a,y)]$  ||   $b$   |  $[u_1(b,x), u_2(b,x)]$  |  $[u_1(a,y), u_2(a,y)]$ |
+
+| $p_2 \to$ <br> $p_1 \downarrow$ | $x$ | $y$ | $a$ | $[u_1(a,x), u_2(a,x)]$ | $[u_1(a,y), u_2(a,y)]$ |
+|---|---|---|---|---|---|
+| $b$ | $[u_1(b,x), u_2(b,x)]$ | $[u_1(a,y), u_2(a,y)]$ |  |  |  |
+
 Another example
 - 2 players, 3 strategies 
-|   $p_2 \to$ <br> $p_1 \downarrow$   |  $L$  |  $C$  |  $R$   |   $T$   |  (1,0)  |  (1,3)  |  (3,0) ||   $M$   |  (0,2)  |  (0,1)  |  (3,0) ||   $B$   |  (0,2)  |  (2,4)  |  (5,3) |
+
+| $p_2 \to$ <br> $p_1 \downarrow$ | $L$ | $C$ | $R$ |
+|---|---|---|---|
+| $T$ | (1,0) | (1,3) | (3,0) |
+| $M$ | (0,2) | (0,1) | (3,0) |
+| $B$ | (0,2) | (2,4) | (5,3) |
+
 - This game can be solved by [Iterative Removal](Iterative_Removal)
 - At the end the profile $(C, B)$ will be chosen
 

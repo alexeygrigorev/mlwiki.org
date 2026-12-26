@@ -35,7 +35,7 @@ In CS $p$-stable distributions are useful for Sketching
 - can be used to estimate $\|  \mathbf v \|_p$
 
 Papers:
-- Nolan, J. "Stable distributions." 2009. [[link](http://academic2.american.edu/~jpnolan/stable/chap1.pdf)(http://academic2.american.edu/~jpnolan/stable/stable.html])
+- Nolan, J. "Stable distributions." 2009. [link](http://academic2.american.edu/~jpnolan/stable/chap1.pdf) [link](http://academic2.american.edu/~jpnolan/stable/stable.html)
 - Indyk, Piotr. "Stable distributions, pseudorandom generators, embeddings, and data stream computation." 2006. [link](http://old-madalgo.au.dk/img/SumSchoo2007_Lecture%20slides/Bibliography/p3-Indyk_JACM_06.pdf)
 
 

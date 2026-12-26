@@ -10,7 +10,13 @@ title: Local Pattern Discovery
 ### Local Patterns
 Suppose that we have the following table:
 
-|    |  Wings  |  Beak  |  Webfoot  |  Fly  |  Swim  |   Owl  |  Yes  |  Yes  |  No  |  Yes  |  No ||   Parrot  |  Yes  |  Yes  |  No  |  Yes  |  No ||   Flamingo  |  Yes  |  Yes  |  Yes  |  Yes  |  Yes ||   Penguin  |  Yes  |  Yes  |  Yes  |  No  |  Yes |
+|  | Wings | Beak | Webfoot | Fly | Swim |
+|---|---|---|---|---|---|
+| Owl | Yes | Yes | No | Yes | No |
+| Parrot | Yes | Yes | No | Yes | No |
+| Flamingo | Yes | Yes | Yes | Yes | Yes |
+| Penguin | Yes | Yes | Yes | No | Yes |
+
 What we can learn from this data?
 - Global (mainstream) Patterns/Rules
   - All birds have wings and beaks

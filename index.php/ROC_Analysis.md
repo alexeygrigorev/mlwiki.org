@@ -64,7 +64,9 @@ In practice, we can never obtain a classifier below this line
 If you have a multi-class classifier, use [One-vs-All Classification](One-vs-All_Classification)
 - e.g. for 3 classes $C_1, C_2, C_3$ build 3 ROC spaces
 
-|   ROC Space  |  1  |  2  |  3  |   Positive   |  $C_1$   |  $C_2$  |  $C_3$  ||   Negative   |  $C_2 \cup C_3$  |  $C_1 \cup C_3$  |  $C_1 \cup C_2$  |
+| ROC Space | 1 | 2 | 3 | Positive | $C_1$ | $C_2$ | $C_3$ |
+|---|---|---|---|---|---|---|---|
+| Negative | $C_2 \cup C_3$ | $C_1 \cup C_3$ | $C_1 \cup C_2$ |  |  |  |  |
 
 ### ROC Convex Hull
 Suppose we have 5 classifiers $C_1, C_2, ..., C_5$
@@ -107,7 +109,11 @@ to calculate the corresponding accuracy
 - and the descending diagonal (blue)
 
 
-| + Examples ||   $\text{neg} / \text{pos}$  |  Accuracy Lines   |  $\text{neg} / \text{pos} = 1$  |  <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-50.png" alt="Image"> ||  $\text{neg} / \text{pos} = 0.5$  |  <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-25.png" alt="Image"> |
+Examples
+
+| $\text{neg} / \text{pos}$ | Accuracy Lines | $\text{neg} / \text{pos} = 1$ | <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-50.png" alt="Image"> |
+|---|---|---|---|
+| $\text{neg} / \text{pos} = 0.5$ | <img src="/assets/images/wiki-figures/ufrt/kddm/iso-lines-25.png" alt="Image"> |  |  |
 
 ### ISO Accuracy Lines vs Convex Hull
 Recall this picture:
@@ -138,7 +144,11 @@ First, we need to know the ratio $\text{neg} / \text{pos}$
 - given it, we can find the classifier that achieves the highest accuracy for this ratio
 - fix the ratio, keep increasing accuracy until reach the end of the hull
 
-|   Distribution  |  Best Classifier  |  Accuracy  |  ISO Accuracy Line  |  $\text{neg} / \text{pos} = 1/1$  |  $C_2$  |  $\approx$ 81%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-1.png" alt="Image"> ||  $\text{neg} / \text{pos} = 1/4$  |  $C_4$  |  $\approx$ 83%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-2.png" alt="Image"> ||  $\text{neg} / \text{pos} = 4/1$  |  $C_4$  |  $\approx$ 81%  |  <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-3.png" alt="Image"> |
+| Distribution | Best Classifier | Accuracy | ISO Accuracy Line |
+|---|---|---|---|
+| $\text{neg} / \text{pos} = 1/1$ | $C_2$ | $\approx$ 81% | <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-1.png" alt="Image"> |
+| $\text{neg} / \text{pos} = 1/4$ | $C_4$ | $\approx$ 83% | <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-2.png" alt="Image"> |
+| $\text{neg} / \text{pos} = 4/1$ | $C_4$ | $\approx$ 81% | <img src="/assets/images/wiki-figures/ufrt/kddm/roc-convex-hull-best-acc-3.png" alt="Image"> |
 
 
 ## ROC Curves
@@ -267,7 +277,6 @@ Consider the ROC curve above (auc=0.68).
 - draw random positive and negative examples 
 - then calculate the proportion of cases when positives have greater score than negatives
 - at the end, we obtain 0.67926 - quite close to 0.68
- |
 ```bash
 cls = c('P', 'P', 'N', 'P', 'P', 'P', 'N', 'N', 'P', 'N', 'P',
         'N', 'P', 'N', 'N', 'N', 'P', 'N', 'P', 'N')

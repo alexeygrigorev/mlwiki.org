@@ -16,7 +16,7 @@ Desirable Properties
 ### Theorem
 With two candidates ($A = \{a, b\}$) the only voting mechanism that satisfies all these three  properties is [Plurality Voting](Plurality_Voting)
 
-; Anonymity:
+**Anonymity:**
 - the only possible thing to do is to count the number of voters that prefer $a$ to $b$ and $b$ to $a$:
 - let $N(a > b)$ denote the number of people who prefer $a$ to $b$ and $N(b > a)$ - $b$ to $a$
 - by neutrality we can say without loss of generality that $N(a > b) > N(b > a)$

@@ -18,7 +18,12 @@ Objectives:
 - Maximize expected profits 
 - Maximize the number of employees 
 
-|   Projects $\to$  |  $P_1$  |  $P_2$  |   $P_3$  |  $P_4$  |   Investment, k-euro   |  200  |  300  |  400  |  500 ||   # of employees  |  2  |  3  |  5  |  6 ||   Exp. return, %  |  2.5  |  4.5  |  4  |  2.5 |
+| Projects $\to$ | $P_1$ | $P_2$ | $P_3$ | $P_4$ |
+|---|---|---|---|---|
+| Investment, k-euro | 200 | 300 | 400 | 500 |
+| # of employees | 2 | 3 | 5 | 6 |
+| Exp. return, % | 2.5 | 4.5 | 4 | 2.5 |
+
 For example
 - $P_3 + P_4 \leqslant 900$, can employ 11 people
 
@@ -33,7 +38,9 @@ We see that there are only two interesting solutions
 
 
 ## Worked Example
+
 | Project | Weight | $v_1$ | $v_2$ |
+|---|---|---|---|
 | $a$ | 4 | 10 | 3 |
 | $b$ | 5 | 8 | 9 |
 | $c$ | 3 | 5 | 6 |

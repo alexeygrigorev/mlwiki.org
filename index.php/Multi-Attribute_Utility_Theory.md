@@ -18,10 +18,23 @@ Suppose we have a global utility function $U(a)$ that aggregates all criteria in
 $U(a) = \sum_{j=1}^k u_j(g_j(a))$
 - behind this we can have the [Weighted Sum Model](Weighted_Sum_Model)
 
- |  The evaluation table: <br/> | 
-   |    |  Price  |  Comfort |    |  $a$  |  | 300  |  Medium |    |   $b$  |  | 350  |  Good  |    |   $c$  |  | 400  |  Good |    |   $d$  |  | 450  |  Very Good |  
- |  The utility functions: <br/> |
-   |   $u_1$  |  $u_2$ |    | 8.5  |  4 |    |  8  |  7  |    |  6  |  7 |    |  5  |  10 |  
+The evaluation table:
+
+|  | Price | Comfort |
+|---|---|---|
+| $a$ | 300 | Medium |
+| $b$ | 350 | Good |
+| $c$ | 400 | Good |
+| $d$ | 450 | Very Good |
+
+The utility functions:
+
+|  | $u_1$ | $u_2$ |
+|---|---|---|
+|  | 8.5 | 4 |
+|  | 8 | 7 |
+|  | 6 | 7 |
+|  | 5 | 10 |
 
 
 With weights $k_1 = 7$ and $k_2 = 3$ we establish the ranking based on the following values:
@@ -60,7 +73,17 @@ Suppose you want to buy a car
 ## Examples
 Consider an additive model and the following evaluation table
 
-|    |  $g_1$  |  $g_2$  |   $a_1$   |  1  |  1 ||   $a_2$   |  1  |  3 ||   $a_3$   |  1  |  5 ||   $a_4$   |  2  |  1 ||   $a_5$   |  2  |  3 ||   $a_6$   |  2  |  5 ||   $a_7$   |  3  |  1 ||   $a_8$   |  3  |  3 ||   $a_9$   |  3  |  5 |
+|  | $g_1$ | $g_2$ |
+|---|---|---|
+| $a_1$ | 1 | 1 |
+| $a_2$ | 1 | 3 |
+| $a_3$ | 1 | 5 |
+| $a_4$ | 2 | 1 |
+| $a_5$ | 2 | 3 |
+| $a_6$ | 2 | 5 |
+| $a_7$ | 3 | 1 |
+| $a_8$ | 3 | 3 |
+| $a_9$ | 3 | 5 |
 
 Based on this table a Decision Maker gives his preferences:
 - $a_9 \ P \ a_6 \ P \ a_8 \ P \ a_5 \ P \ a_3 \ I \ a_7 \ P \ a_2 \ I \ a_4 \ P \ a_1$

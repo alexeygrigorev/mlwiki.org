@@ -45,7 +45,10 @@ This needs to hold for all the players
 ## Examples
 ### [Prisoner's Dilemma](Prisoner's_Dilemma)
 
-|    |  $C$  |  $D$  |   $C$   |  (-1, -1)  |  (0, -4) ||   $D$   |  (-4, 0)  |  (-3, -3) |
+|  | $C$ | $D$ | $C$ | (-1, -1) | (0, -4) |
+|---|---|---|---|---|---|
+| $D$ | (-4, 0) | (-3, -3) |  |  |  |
+
 The same game with the payoffs from the [Prisoner's Dilemma](Prisoner's_Dilemma) article — years in prison as negative numbers. Change a payoff and the equilibrium is recomputed:
 
 <div class="payoff-explorer" data-payoff-explorer data-config='{"title":"Prisoner\u2019s Dilemma","rowPlayer":"Prisoner 1","colPlayer":"Prisoner 2","rowStrategies":["Silent","Confess"],"colStrategies":["Silent","Confess"],"cells":[[-1,-1],[-10,0],[0,-10],[-5,-5]]}'>
@@ -71,7 +74,9 @@ Consider the profile $(C, C)$
 
 ### [Matching Pennies](Matching_Pennies)
 
-|    |  Head  |  Tail  |   Head   |  (1, -1)  |  (-1, 1)  ||   Tail   |  (-1, 1)  |  (1, -1) |
+|  | Head | Tail | Head | (1, -1) | (-1, 1) |
+|---|---|---|---|---|---|
+| Tail | (-1, 1) | (1, -1) |  |  |  |
 
 In this game there's no [Nash Equilibrium](Nash_Equilibrium):
 - if $p_2$ knows that $p_1$ plays $H$ he will play $H$
@@ -82,7 +87,9 @@ In this game there's no [Nash Equilibrium](Nash_Equilibrium):
 ### The [Battle of the Sexes](Battle_of_the_Sexes)
 In this case there are two equilibrium: $(B, B)$ and $(F, F)$
 
-|   wife $\to$ <br> husband $\downarrow$  |  $B$  |  $F$  |   $B$   |  <font color="blue">(2, 1)</font>  |  <font color="grey">(0, 0)</font> ||   $F$   |  <font color="grey">(0, 0)</font>  |  <font color="blue">(1, 2)</font> |
+| wife $\to$ <br> husband $\downarrow$ | $B$ | $F$ | $B$ | <font color="blue">(2, 1)</font> | <font color="grey">(0, 0)</font> |
+|---|---|---|---|---|---|
+| $F$ | <font color="grey">(0, 0)</font> | <font color="blue">(1, 2)</font> |  |  |  |
 
 
 ## Correlated Equilibria

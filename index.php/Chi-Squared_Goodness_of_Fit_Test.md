@@ -79,7 +79,12 @@ Test [statistics](Statistics)
 - (source: [OpenIntro](OpenIntro_Statistics_%28book%29), table 6.5)
 
 
-|   Race  |  White  |  Black  |  Hispanic  |  Other  |  Total  |   County   |  205  |  26  |  25  |  19  ||   275  |   Ratio   |  0.75  |  0.09  |  0.09  |  0.07 ||   1.00  |   Population Ratio   |  0.72  |  0.07  |  0.12  |  0.09 | ||   1.00   | |
+| Race | White | Black | Hispanic | Other | Total |
+|---|---|---|---|---|---|
+| County | 205 | 26 | 25 | 19 | 275 |
+| Ratio | 0.75 | 0.09 | 0.09 | 0.07 | 1.00 |
+| Population Ratio | 0.72 | 0.07 | 0.12 | 0.09 | 1.00 |
+
 - It doesn't look like it's precisely representative 
 - might it be solely due to chance or there's some bias? 
 
@@ -89,7 +94,11 @@ Test [statistics](Statistics)
 - Expected numbers represent the values we expect to see if the sample set was entirely representative
 
 
-|   Race  |  White  |  Black  |  Hispanic  |  Other  |  Total  |   Observed   |  205  |  26  |  25  |  19  ||   275  |   Expected  |  198  |  19.25  |  33  |  24.75 ||   275 | |
+| Race | White | Black | Hispanic | Other | Total | Observed | 205 | 26 | 25 | 19 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 275 | Expected | 198 | 19.25 | 33 | 24.75 |  |  |  |  |  |
+| 275 |  |  |  |  |  |  |  |  |  |  |
+
 And now we calculate the squared difference between observed and expected values for each category:
 
 
@@ -140,7 +149,9 @@ Idea
 - How many days should we wait until seeing $U$?
 
 
-|   Days  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |  7+  |   Expected   |  540.5  |  270.25  |  135.13  |  67.56  |  33.78  |  16.89  |  8.45  |  7.39 ||   Actual |  |  450.0  |  298.00  |  150.00  |  85.00  |  53.00  |  22.00  |  13.00  |  10.00 |
+| Days | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7+ | Expected | 540.5 | 270.25 | 135.13 | 67.56 | 33.78 | 16.89 | 8.45 | 7.39 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Actual |  | 450.0 | 298.00 | 150.00 | 85.00 | 53.00 | 22.00 | 13.00 | 10.00 |  |  |  |  |  |  |  |  |
 
 <img src="/assets/images/habrastorage/6a97b6acefca4480a96660a7dd0ac6f4.png" alt="Image">
 

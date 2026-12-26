@@ -208,7 +208,7 @@ Event (d)
 #### Example 2
 <img src="/assets/images/wiki-figures/ulb/adb/ad-example-schema-2.png" alt="Image">
 
-; The age of employees must be greater than 18
+**The age of employees must be greater than 18**
 - this can be done with <code>CHECK</code> constraint
 
 ```
@@ -218,7 +218,7 @@ check (dateadd(year, 18, BDate) <= getdate())
 ```
 
 
-; The attribute <code>Department.NbrEmployees</code> is derived from <code>Employee.DNo</code>
+The attribute <code>Department.NbrEmployees</code> is derived from <code>Employee.DNo</code>
 - can recalculate everything
 - or update incrementally
 

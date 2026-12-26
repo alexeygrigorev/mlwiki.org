@@ -166,7 +166,12 @@ DM is represented by a $n \times k$ rectangular matrix $D$
 
 E.g. 
 
-|    |  Medicine  |  CS  |  HIV  |  1  |  0 ||  AIDS  |  1  |  0 ||  virus  |  0.5  |  0.5 ||  laptop  |  0  |  1 |
+|  | Medicine | CS |
+|---|---|---|
+| HIV | 1 | 0 |
+| AIDS | 1 | 0 |
+| virus | 0.5 | 0.5 |
+| laptop | 0 | 1 |
 
 Formally, 
 - let $\mathcal D = \{ D_1 , \ ... \ , D_k \}$ be a set of domains 

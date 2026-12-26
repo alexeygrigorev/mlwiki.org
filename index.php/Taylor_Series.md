@@ -78,7 +78,6 @@ $\cos^2 x = \cos x \cdot \cos x$
 - $... \ = 1\cdot 1 + 1\, \left(-\cfrac{1}{2!}\, x^2\right) + 1\, \left(\cfrac{1}{4!}\, x^4\right) + \ ... \ - \cfrac{1}{2}\, x^2 \cdot 1 - \cfrac{1}{2}\, x^2 \left(-\cfrac{1}{2!}\, x^2\right) - \cfrac{1}{2}\, x^2 \left(\cfrac{1}{4!}\, x^4\right) - \ ... \ = \ ...$
 - $... \ = 1- x^2 +\cfrac{1}{3}\, x^4 - \cfrac{2}{45}\, x^6 + \ ... $
 - since $\cos^2 x = 1 - \sin^2 x$, we also obtained the expansion of $\sin^2 x$
- |
 ## Higher Order Terms
 Instead of writing "..." can just say "HOT" meaning "Higher order terms":
 - $e^x = 1 + x + \cfrac{1}{2}\, x^2 + \cfrac{1}{3!}\, x^3 + \text{HOT}$
@@ -128,14 +127,12 @@ For example, $\ln (1 + x)$
 - $C = 0$ because $\ln 1 = 0$, so we have 
   - $\ln (1 + x) = \sum\limits_{k=1}^\infty (-1)^{k+1}\, \cfrac{x^k}{k} = x - \cfrac{1}{2}\, x^2 + \cfrac{1}{3}\, x^3 - \cfrac{1}{4}\, x^4 + \ ...$
 - no factorials involved
- |
 *Convergence domain*:
 - we used Geometric Series here, so we must be in the domain of convergence of this series 
 - which is $\vert x\vert < 1$
 - Taylor Series approximates well only on the domain of convergence 
 - <img src="/assets/images/wiki-figures/crs/calc/log-domain-of-conv.png" alt="Image">
 - outside of the domain, we don't get better approximation when we add more terms
- |
 Another example: $\arctan x$
 - $\arctan x = \int \cfrac{1}{1 + x^2}\, dx$
   - we also have a Geometric Series here, with $-x^2$, so 

@@ -78,7 +78,6 @@ This means:
 - we start from mean of $y$
 - and shift by how far we're from $\bar{x}$ multiplied by slope
 - $(\bar{x}, \bar{y})$ is always on the line
- |
 Let's manipulate it a bit the formula for the slope coefficient to get better understanding of what's going on
 - $b_1 = \cfrac{n \sum x_i y_i - \sum x_i \sum y_i }{n \sum x_i^2 - (\sum x_i)^2} $ (divide top and bottom by $1/n^2$)
 - $ = \cfrac{\frac{1}{n} \sum x_i y_i - \frac{1}{n} \sum x_i \cdot \frac{1}{n} \sum y_i}{\frac{1}{n} \sum x_i^2 - (\frac{1}{n} \sum x_i )^2 } $ 

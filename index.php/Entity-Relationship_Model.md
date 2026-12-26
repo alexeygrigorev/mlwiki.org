@@ -45,7 +45,7 @@ Types of attributes:
 - composite attributes consist of other attributes (that also in turn may be composite)
 
 
-; Keys
+**Keys**
 A *super key* of an entity set is a set of one or more attributes 
 - these attributes must uniquely identity each entity
 

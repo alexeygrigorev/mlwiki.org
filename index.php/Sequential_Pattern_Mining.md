@@ -76,7 +76,13 @@ Given:
 - Support threshold $\theta = 3$
 - Database $D$
 
-|   SID  |  Sequence   |  10  |  $\langle (a)(abc)(ac)(d)(af) \rangle$ ||  20  |  $\langle (ad)(c)(bc)(ae) \rangle$ ||  30  |  $\langle (ef)(ab)(df)(c)(b) \rangle$ ||  40  |  $\langle (ae)(af)(c)(b)(cf) \rangle$ ||  50  |  $\langle (abd)(af)(c)(b)(ad) \rangle$ |
+| SID | Sequence |
+|---|---|
+| 10 | $\langle (a)(abc)(ac)(d)(af) \rangle$ |
+| 20 | $\langle (ad)(c)(bc)(ae) \rangle$ |
+| 30 | $\langle (ef)(ab)(df)(c)(b) \rangle$ |
+| 40 | $\langle (ae)(af)(c)(b)(cf) \rangle$ |
+| 50 | $\langle (abd)(af)(c)(b)(ad) \rangle$ |
 
 Which of the following patterns are frequent?
 - $\langle (a) \rangle$
@@ -85,7 +91,12 @@ Which of the following patterns are frequent?
 - $\langle (a)(b)(c)(d) \rangle$
 
 
-|   Pattern  |  Frequency  |  Table  |  $\langle (a) \rangle$  |  5  |  $\langle (\colorbox{red}{a})(abc)(ac)(d)(af) \rangle$ <br/> $\langle (\colorbox{red}{a}d)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(\colorbox{red}{a}b)(df)(c)(b) \rangle$ <br/> $\langle (\colorbox{red}{a}e)(af)(c)(b)(cf) \rangle$ <br/> $\langle (\colorbox{red}{a}bd)(af)(c)(b)(ad) \rangle$ ||  $\langle (a)(bc) \rangle$  |  2  |  $\langle (\colorbox{red}{a})(\colorbox{red}{ab}c)(ac)(d)(af) \rangle$ <br/> $\langle (\colorbox{red}{a}d)(c)(\colorbox{red}{bc})(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (ae)(af)(c)(b)(cf) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ ||  $\langle (a)(b)(c) \rangle$  |  2  |  $\langle (\colorbox{red}{a})(a\colorbox{red}{b}c)(a\colorbox{red}{c})(d)(af) \rangle$ <br/> $\langle (ad)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (\colorbox{red}{a}e)(af)(c)(\colorbox{red}{b})(\colorbox{red}{c}f) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ ||  $\langle (a)(b)(c)(d) \rangle$  |  1  |  $\langle (\colorbox{red}{a})(a\colorbox{red}{b}c)(a\colorbox{red}{c})(\colorbox{red}{d})(af) \rangle$ <br/> $\langle (ad)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (ae)(af)(c)(b)(cf) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ |
+| Pattern | Frequency | Table |
+|---|---|---|
+| $\langle (a) \rangle$ | 5 | $\langle (\colorbox{red}{a})(abc)(ac)(d)(af) \rangle$ <br/> $\langle (\colorbox{red}{a}d)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(\colorbox{red}{a}b)(df)(c)(b) \rangle$ <br/> $\langle (\colorbox{red}{a}e)(af)(c)(b)(cf) \rangle$ <br/> $\langle (\colorbox{red}{a}bd)(af)(c)(b)(ad) \rangle$ |
+| $\langle (a)(bc) \rangle$ | 2 | $\langle (\colorbox{red}{a})(\colorbox{red}{ab}c)(ac)(d)(af) \rangle$ <br/> $\langle (\colorbox{red}{a}d)(c)(\colorbox{red}{bc})(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (ae)(af)(c)(b)(cf) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ |
+| $\langle (a)(b)(c) \rangle$ | 2 | $\langle (\colorbox{red}{a})(a\colorbox{red}{b}c)(a\colorbox{red}{c})(d)(af) \rangle$ <br/> $\langle (ad)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (\colorbox{red}{a}e)(af)(c)(\colorbox{red}{b})(\colorbox{red}{c}f) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ |
+| $\langle (a)(b)(c)(d) \rangle$ | 1 | $\langle (\colorbox{red}{a})(a\colorbox{red}{b}c)(a\colorbox{red}{c})(\colorbox{red}{d})(af) \rangle$ <br/> $\langle (ad)(c)(bc)(ae) \rangle$ <br/> $\langle (ef)(ab)(df)(c)(b) \rangle$ <br/> $\langle (ae)(af)(c)(b)(cf) \rangle$ <br/> $\langle (abd)(af)(c)(b)(ad) \rangle$ |
 
 ### Downwards Closure
 Frequency is an anti-monotonic property of a [Lattice](Lattice)
@@ -125,7 +136,13 @@ Given
 
 \langle (a) \rangle, \langle (b) \rangle, \langle (c) \rangle, \langle (d) \rangle, \langle (e) \rangle, \langle (f) \rangle, \langle (g) \rangle, \langle (h) \rangle
 
-|   SID  |  Sequence  |  10  |  $\langle (bd)(c)(b)(ac) \rangle$ ||  20  |  $\langle (bf)(ce)(b)(fg) \rangle$ ||  30  |  $\langle (ah)(bf)(a)(b)(f) \rangle$ ||  40  |  $\langle (be)(ce)(d) \rangle$ ||  50  |  $\langle (a)(bd)(b)(c)(b)(ade) \rangle$ |
+| SID | Sequence |
+|---|---|
+| 10 | $\langle (bd)(c)(b)(ac) \rangle$ |
+| 20 | $\langle (bf)(ce)(b)(fg) \rangle$ |
+| 30 | $\langle (ah)(bf)(a)(b)(f) \rangle$ |
+| 40 | $\langle (be)(ce)(d) \rangle$ |
+| 50 | $\langle (a)(bd)(b)(c)(b)(ade) \rangle$ |
 
 *Step 1:*
 - generate length-1 candidates 
