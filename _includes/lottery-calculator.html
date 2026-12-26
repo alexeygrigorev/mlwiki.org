@@ -1,0 +1,19 @@
+<section class="lottery-calculator" data-lottery-calculator data-config='{{ include.config }}'>
+  <style>
+    .lottery-calculator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .lottery-calculator table{border-collapse:collapse;margin:.5em 0}
+    .lottery-calculator th,.lottery-calculator td{border:1px solid #ddd;padding:.25em .5em;text-align:right}
+    .lottery-calculator input[type="number"]{width:5em}
+    .lottery-calculator button{margin:.2em .2em .2em 0}
+  </style>
+  <h2>{{ include.title | default: "Lottery Calculator" }}</h2>
+  <p>Change the probabilities, the outcomes and the utilities. The utility of an outcome starts as the outcome itself, so at first the calculator shows expected values; raise or lower the utilities to model risk aversion.</p>
+  <div class="lot-mount">
+    <p>The lotteries start from the worked example on this page.</p>
+  </div>
+  <div class="lot-out" aria-live="polite"></div>
+  <noscript>
+    <p>Enable JavaScript to change the lotteries. The worked example on this page is computed by hand from the same numbers.</p>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/lottery-calculator.js' | relative_url }}" defer></script>

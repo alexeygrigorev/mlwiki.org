@@ -1,0 +1,20 @@
+<section class="dominance-simulator" data-dominance-simulator data-config='{{ include.config }}'>
+  <style>
+    .dominance-simulator{border:1px solid #ddd;padding:1em;margin:1em 0}
+    .dominance-simulator table{border-collapse:collapse;margin:.5em 0}
+    .dominance-simulator th,.dominance-simulator td{border:1px solid #ddd;padding:.25em .5em;text-align:right}
+    .dominance-simulator input[type="number"]{width:5em}
+    .dominance-simulator input[type="text"]{width:6em}
+    .dominance-simulator button{margin:.2em .2em .2em 0}
+  </style>
+  <h2>{{ include.title | default: "Dominance Simulator" }}</h2>
+  <p>Step through the elimination of dominated alternatives. An alternative is dominated when another one is at least as good on every criterion and strictly better on at least one. The directions (max/min) and the values can be changed.</p>
+  <div class="dom-mount">
+    <p>The table starts from the car example on this page.</p>
+  </div>
+  <p class="dom-out" aria-live="polite"></p>
+  <noscript>
+    <p>Enable JavaScript to step through the elimination. The example above the simulator is worked by hand: Avg B. is always better than Avg. A, so A is dominated by B, and no other alternative can be eliminated this way.</p>
+  </noscript>
+</section>
+<script src="{{ '/assets/js/dominance-simulator.js' | relative_url }}" defer></script>
