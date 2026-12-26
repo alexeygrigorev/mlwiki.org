@@ -582,11 +582,879 @@ mjx-container[display="true"] {
     color: #0366d6 !important;
 }
 
+/* ------------------------------------------------------------------
+   Interactive widgets — one shared design system (26 Dec 2026).
+
+   Every calculator / explorer / stepper / simulator on the site uses
+   the tokens and rules in this section. A widget is a panel in the
+   page's own visual language: #f6f8fa surface, #e1e4e8 border, the
+   site's blue #0366d6 for actions, the site's mono stack for numbers.
+   New widgets must use these tokens and the shared rules below
+   instead of shipping their own <style> block or a JS-injected
+   stylesheet. See docs/widget-style.md for the builder's checklist.
+
+   --mw-panel-bg / --mw-panel-border: panel surface and border
+   --mw-field-border: input borders
+   --mw-accent / --mw-accent-hover / --mw-accent-soft: actions
+   --mw-text / --mw-muted: widget text
+   --mw-success / --mw-success-bg: positive state (Nash cells)
+   --mw-error: validation errors
+   --mw-highlight / --mw-highlight-strong: current step / cell
+   --mw-selected: computed result cell (matrix stepper)
+   --mw-radius: panel and button corner radius
+   --mw-mono: numeric output font stack
+   ------------------------------------------------------------------ */
+:root {
+    --mw-panel-bg: #f6f8fa;
+    --mw-panel-border: #e1e4e8;
+    --mw-field-border: #d1d5da;
+    --mw-accent: #0366d6;
+    --mw-accent-hover: #0256b9;
+    --mw-accent-soft: #f1f8ff;
+    --mw-selected: #eaf5ff;
+    --mw-text: #24292e;
+    --mw-muted: #586069;
+    --mw-success: #1a7f37;
+    --mw-success-bg: #dafbe1;
+    --mw-error: #b31d28;
+    --mw-highlight: #fff8c5;
+    --mw-highlight-strong: #ffdf5d;
+    --mw-radius: 6px;
+    --mw-mono: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+}
+
+/* Panel chrome: every widget root is the same panel. The two JS-built
+   steppers mount on .mlwiki-simplex-stepper / .mlwiki-lp-visualizer;
+   their legacy JS-injected stylesheets (.mlsx / .mllp) never matched
+   the roots, so the panel comes from here. */
+.bayes-calculator, .quorum-calculator, .combinatorics-calculator,
+.algorithm-explorer, .btree-simulator, .sampling-simulator,
+.ra-evaluator, .vector-clock-stepper, .metrics-explorer,
+.stat-test-calculator, .tfidf-explorer, .apriori-explorer,
+.model-playground, .payoff-explorer,
+.mlwiki-lp-visualizer, .mlwiki-simplex-stepper {
+    background-color: var(--mw-panel-bg);
+    border: 1px solid var(--mw-panel-border);
+    border-radius: var(--mw-radius);
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+    overflow-x: auto;
+}
+
+/* Headings inside a panel start flush with the panel top. */
+.bayes-calculator h2, .bayes-calculator h3,
+.quorum-calculator h2, .quorum-calculator h3,
+.combinatorics-calculator h2, .combinatorics-calculator h3,
+.algorithm-explorer h2, .algorithm-explorer h3,
+.btree-simulator h2, .btree-simulator h3,
+.sampling-simulator h2, .sampling-simulator h3,
+.ra-evaluator h2, .ra-evaluator h3,
+.vector-clock-stepper h2, .vector-clock-stepper h3,
+.metrics-explorer h2, .metrics-explorer h3,
+.stat-test-calculator h2, .stat-test-calculator h3,
+.tfidf-explorer h2, .tfidf-explorer h3,
+.apriori-explorer h2, .apriori-explorer h3,
+.model-playground h2, .model-playground h3,
+.payoff-explorer h2, .payoff-explorer h3 {
+    margin-top: 0;
+}
+
+/* Stacked-field widgets: label on its own row, control under the text
+   (the distribution calculator's field language). */
+.bayes-calculator label, .combinatorics-calculator label,
+.ra-evaluator label, .sampling-simulator label,
+.algorithm-explorer label {
+    display: block;
+    margin: 0.45rem 0;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+}
+
+.bayes-calculator label input[type="number"],
+.bayes-calculator label input[type="text"],
+.bayes-calculator label select, .bayes-calculator label textarea,
+.combinatorics-calculator label input[type="number"],
+.combinatorics-calculator label input[type="text"],
+.combinatorics-calculator label select,
+.ra-evaluator label input[type="text"],
+.ra-evaluator label select, .ra-evaluator label textarea,
+.sampling-simulator label input[type="number"],
+.sampling-simulator label select,
+.algorithm-explorer label input[type="text"],
+.algorithm-explorer label select {
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.bayes-calculator label input[type="number"],
+.combinatorics-calculator label input[type="number"],
+.sampling-simulator label input[type="number"] {
+    width: 100%;
+    max-width: 12rem;
+}
+
+/* Slider rows: label on its own row, slider and value inline. */
+.quorum-calculator label {
+    display: block;
+    margin: 0.45rem 0;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+}
+
+.quorum-calculator input[type="range"] {
+    vertical-align: middle;
+}
+
+/* Controls: one look for every widget. */
+.bayes-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.quorum-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.combinatorics-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.algorithm-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.btree-simulator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.sampling-simulator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.ra-evaluator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.vector-clock-stepper input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.metrics-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.stat-test-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.tfidf-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.apriori-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.model-playground input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.payoff-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.mlwiki-lp-visualizer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.mlwiki-simplex-stepper input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.bayes-calculator select, .quorum-calculator select,
+.combinatorics-calculator select, .algorithm-explorer select,
+.btree-simulator select, .sampling-simulator select,
+.ra-evaluator select, .vector-clock-stepper select,
+.metrics-explorer select, .stat-test-calculator select,
+.tfidf-explorer select, .apriori-explorer select,
+.model-playground select, .payoff-explorer select,
+.mlwiki-lp-visualizer select, .mlwiki-simplex-stepper select,
+.bayes-calculator textarea, .quorum-calculator textarea,
+.combinatorics-calculator textarea, .algorithm-explorer textarea,
+.btree-simulator textarea, .sampling-simulator textarea,
+.ra-evaluator textarea, .vector-clock-stepper textarea,
+.metrics-explorer textarea, .stat-test-calculator textarea,
+.tfidf-explorer textarea, .apriori-explorer textarea,
+.model-playground textarea, .payoff-explorer textarea,
+.mlwiki-lp-visualizer textarea, .mlwiki-simplex-stepper textarea {
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--mw-field-border);
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.bayes-calculator textarea, .quorum-calculator textarea,
+.combinatorics-calculator textarea, .algorithm-explorer textarea,
+.btree-simulator textarea, .sampling-simulator textarea,
+.ra-evaluator textarea, .vector-clock-stepper textarea,
+.metrics-explorer textarea, .stat-test-calculator textarea,
+.tfidf-explorer textarea, .apriori-explorer textarea,
+.model-playground textarea, .payoff-explorer textarea,
+.mlwiki-lp-visualizer textarea, .mlwiki-simplex-stepper textarea {
+    width: 100%;
+}
+
+.bayes-calculator input[type="range"], .quorum-calculator input[type="range"],
+.combinatorics-calculator input[type="range"], .algorithm-explorer input[type="range"],
+.btree-simulator input[type="range"], .sampling-simulator input[type="range"],
+.ra-evaluator input[type="range"], .vector-clock-stepper input[type="range"],
+.metrics-explorer input[type="range"], .stat-test-calculator input[type="range"],
+.tfidf-explorer input[type="range"], .apriori-explorer input[type="range"],
+.model-playground input[type="range"], .payoff-explorer input[type="range"],
+.mlwiki-lp-visualizer input[type="range"], .mlwiki-simplex-stepper input[type="range"],
+.bayes-calculator input[type="checkbox"], .bayes-calculator input[type="radio"],
+.quorum-calculator input[type="checkbox"], .quorum-calculator input[type="radio"],
+.combinatorics-calculator input[type="checkbox"], .combinatorics-calculator input[type="radio"],
+.algorithm-explorer input[type="checkbox"], .algorithm-explorer input[type="radio"],
+.btree-simulator input[type="checkbox"], .btree-simulator input[type="radio"],
+.sampling-simulator input[type="checkbox"], .sampling-simulator input[type="radio"],
+.ra-evaluator input[type="checkbox"], .ra-evaluator input[type="radio"],
+.vector-clock-stepper input[type="checkbox"], .vector-clock-stepper input[type="radio"],
+.metrics-explorer input[type="checkbox"], .metrics-explorer input[type="radio"],
+.stat-test-calculator input[type="checkbox"], .stat-test-calculator input[type="radio"],
+.tfidf-explorer input[type="checkbox"], .tfidf-explorer input[type="radio"],
+.apriori-explorer input[type="checkbox"], .apriori-explorer input[type="radio"],
+.model-playground input[type="checkbox"], .model-playground input[type="radio"],
+.payoff-explorer input[type="checkbox"], .payoff-explorer input[type="radio"],
+.mlwiki-lp-visualizer input[type="checkbox"], .mlwiki-lp-visualizer input[type="radio"],
+.mlwiki-simplex-stepper input[type="checkbox"], .mlwiki-simplex-stepper input[type="radio"] {
+    accent-color: var(--mw-accent);
+}
+
+.bayes-calculator input:focus, .bayes-calculator select:focus, .bayes-calculator textarea:focus,
+.quorum-calculator input:focus, .quorum-calculator select:focus, .quorum-calculator textarea:focus,
+.combinatorics-calculator input:focus, .combinatorics-calculator select:focus, .combinatorics-calculator textarea:focus,
+.algorithm-explorer input:focus, .algorithm-explorer select:focus, .algorithm-explorer textarea:focus,
+.btree-simulator input:focus, .btree-simulator select:focus, .btree-simulator textarea:focus,
+.sampling-simulator input:focus, .sampling-simulator select:focus, .sampling-simulator textarea:focus,
+.ra-evaluator input:focus, .ra-evaluator select:focus, .ra-evaluator textarea:focus,
+.vector-clock-stepper input:focus, .vector-clock-stepper select:focus, .vector-clock-stepper textarea:focus,
+.metrics-explorer input:focus, .metrics-explorer select:focus, .metrics-explorer textarea:focus,
+.stat-test-calculator input:focus, .stat-test-calculator select:focus, .stat-test-calculator textarea:focus,
+.tfidf-explorer input:focus, .tfidf-explorer select:focus, .tfidf-explorer textarea:focus,
+.apriori-explorer input:focus, .apriori-explorer select:focus, .apriori-explorer textarea:focus,
+.model-playground input:focus, .model-playground select:focus, .model-playground textarea:focus,
+.payoff-explorer input:focus, .payoff-explorer select:focus, .payoff-explorer textarea:focus,
+.mlwiki-lp-visualizer input:focus, .mlwiki-lp-visualizer select:focus, .mlwiki-lp-visualizer textarea:focus,
+.mlwiki-simplex-stepper input:focus, .mlwiki-simplex-stepper select:focus, .mlwiki-simplex-stepper textarea:focus {
+    outline: 2px solid var(--mw-accent);
+    outline-offset: 0;
+}
+
+/* Buttons: actions are white with a blue outline; the form's submit
+   (Calculate) is the one filled primary button. */
+.bayes-calculator button, .quorum-calculator button,
+.combinatorics-calculator button, .algorithm-explorer button,
+.btree-simulator button, .sampling-simulator button,
+.ra-evaluator button, .vector-clock-stepper button,
+.metrics-explorer button, .stat-test-calculator button,
+.tfidf-explorer button, .apriori-explorer button,
+.model-playground button, .payoff-explorer button,
+.mlwiki-lp-visualizer button, .mlwiki-simplex-stepper button {
+    font: inherit;
+    padding: 0.4rem 0.9rem;
+    margin: 0.15rem 0.5rem 0.15rem 0;
+    border: 1px solid var(--mw-accent);
+    border-radius: var(--mw-radius);
+    background-color: #fff;
+    color: var(--mw-accent);
+    cursor: pointer;
+}
+
+.bayes-calculator button:hover, .quorum-calculator button:hover,
+.combinatorics-calculator button:hover, .algorithm-explorer button:hover,
+.btree-simulator button:hover, .sampling-simulator button:hover,
+.ra-evaluator button:hover, .vector-clock-stepper button:hover,
+.metrics-explorer button:hover, .stat-test-calculator button:hover,
+.tfidf-explorer button:hover, .apriori-explorer button:hover,
+.model-playground button:hover, .payoff-explorer button:hover,
+.mlwiki-lp-visualizer button:hover, .mlwiki-simplex-stepper button:hover {
+    background-color: var(--mw-accent-soft);
+}
+
+.bayes-calculator button[type="submit"], .quorum-calculator button[type="submit"],
+.combinatorics-calculator button[type="submit"], .algorithm-explorer button[type="submit"],
+.btree-simulator button[type="submit"], .sampling-simulator button[type="submit"],
+.ra-evaluator button[type="submit"], .vector-clock-stepper button[type="submit"],
+.metrics-explorer button[type="submit"], .stat-test-calculator button[type="submit"],
+.tfidf-explorer button[type="submit"], .apriori-explorer button[type="submit"],
+.model-playground button[type="submit"], .payoff-explorer button[type="submit"],
+.mlwiki-lp-visualizer button[type="submit"], .mlwiki-simplex-stepper button[type="submit"] {
+    background-color: var(--mw-accent);
+    color: #fff;
+}
+
+.bayes-calculator button[type="submit"]:hover, .quorum-calculator button[type="submit"]:hover,
+.combinatorics-calculator button[type="submit"]:hover, .algorithm-explorer button[type="submit"]:hover,
+.btree-simulator button[type="submit"]:hover, .sampling-simulator button[type="submit"]:hover,
+.ra-evaluator button[type="submit"]:hover, .vector-clock-stepper button[type="submit"]:hover,
+.metrics-explorer button[type="submit"]:hover, .stat-test-calculator button[type="submit"]:hover,
+.tfidf-explorer button[type="submit"]:hover, .apriori-explorer button[type="submit"]:hover,
+.model-playground button[type="submit"]:hover, .payoff-explorer button[type="submit"]:hover,
+.mlwiki-lp-visualizer button[type="submit"]:hover, .mlwiki-simplex-stepper button[type="submit"]:hover {
+    background-color: var(--mw-accent-hover);
+    border-color: var(--mw-accent-hover);
+}
+
+.bayes-calculator button:disabled, .quorum-calculator button:disabled,
+.combinatorics-calculator button:disabled, .algorithm-explorer button:disabled,
+.btree-simulator button:disabled, .sampling-simulator button:disabled,
+.ra-evaluator button:disabled, .vector-clock-stepper button:disabled,
+.metrics-explorer button:disabled, .stat-test-calculator button:disabled,
+.tfidf-explorer button:disabled, .apriori-explorer button:disabled,
+.model-playground button:disabled, .payoff-explorer button:disabled,
+.mlwiki-lp-visualizer button:disabled, .mlwiki-simplex-stepper button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+/* Output regions sit under the controls with one rhythm. Text output
+   that is data (the algorithm explorer) uses the mono stack. */
+.bayes-calculator .bayes-out, .quorum-calculator .quorum-out,
+.combinatorics-calculator .comb-out, .sampling-simulator .samp-out,
+.btree-simulator .bt-out, .vector-clock-stepper .vc-verdict,
+.model-playground .mp-output, .stat-test-calculator .stat-test-output,
+.mlwiki-lp-visualizer .mllp-status,
+.mlwiki-simplex-stepper .mlsx-status {
+    margin-top: 0.75rem;
+}
+
+.bayes-calculator .bayes-out, .quorum-calculator .quorum-out,
+.combinatorics-calculator .comb-out, .sampling-simulator .samp-out,
+.btree-simulator .bt-out, .vector-clock-stepper .vc-verdict {
+    white-space: pre-wrap;
+}
+
+.algorithm-explorer .ae-output {
+    font-family: var(--mw-mono);
+    font-size: 0.92rem;
+    white-space: pre-wrap;
+    margin-top: 0.75rem;
+}
+
+.mlwiki-lp-visualizer .mllp-status,
+.mlwiki-simplex-stepper .mlsx-status {
+    font-weight: 600;
+}
+
+/* Errors: one red, and no reserved space while empty. */
+.bayes-calculator .bayes-err, .combinatorics-calculator .comb-err,
+.ra-evaluator .ra-error, .metrics-explorer .metrics-error,
+.stat-test-calculator .stat-test-error, .tfidf-explorer .tidx-error,
+.distribution-calculator .dist-calc-error {
+    color: var(--mw-error);
+    font-size: 0.92rem;
+}
+
+.bayes-calculator .bayes-err:empty, .combinatorics-calculator .comb-err:empty,
+.ra-evaluator .ra-error:empty, .metrics-explorer .metrics-error:empty,
+.stat-test-calculator .stat-test-error:empty,
+.tfidf-explorer .tidx-error:empty,
+.distribution-calculator .dist-calc-error:empty {
+    display: none;
+}
+
+/* Tables inside widgets are compact grids, not full-width content
+   tables; the panel scrolls sideways if a grid is wider than it. */
+.bayes-calculator table, .quorum-calculator table,
+.combinatorics-calculator table, .algorithm-explorer table,
+.btree-simulator table, .sampling-simulator table,
+.ra-evaluator table, .vector-clock-stepper table,
+.metrics-explorer table, .stat-test-calculator table,
+.tfidf-explorer table, .apriori-explorer table,
+.model-playground table, .payoff-explorer table,
+.mlwiki-lp-visualizer table, .mlwiki-simplex-stepper table {
+    display: table;
+    width: auto;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0;
+    background-color: #fff;
+    border: 1px solid var(--mw-panel-border);
+    font-size: 0.92rem;
+}
+
+.bayes-calculator th, .bayes-calculator td,
+.quorum-calculator th, .quorum-calculator td,
+.combinatorics-calculator th, .combinatorics-calculator td,
+.algorithm-explorer th, .algorithm-explorer td,
+.btree-simulator th, .btree-simulator td,
+.sampling-simulator th, .sampling-simulator td,
+.ra-evaluator th, .ra-evaluator td,
+.vector-clock-stepper th, .vector-clock-stepper td,
+.metrics-explorer th, .metrics-explorer td,
+.stat-test-calculator th, .stat-test-calculator td,
+.tfidf-explorer th, .tfidf-explorer td,
+.apriori-explorer th, .apriori-explorer td,
+.model-playground th, .model-playground td,
+.payoff-explorer th, .payoff-explorer td,
+.mlwiki-lp-visualizer th, .mlwiki-lp-visualizer td,
+.mlwiki-simplex-stepper th, .mlwiki-simplex-stepper td {
+    border: 1px solid var(--mw-panel-border);
+    padding: 0.35rem 0.6rem;
+    text-align: left;
+}
+
+.bayes-calculator th, .quorum-calculator th,
+.combinatorics-calculator th, .algorithm-explorer th,
+.btree-simulator th, .sampling-simulator th,
+.ra-evaluator th, .vector-clock-stepper th,
+.metrics-explorer th, .stat-test-calculator th,
+.tfidf-explorer th, .apriori-explorer th,
+.model-playground th, .payoff-explorer th,
+.mlwiki-lp-visualizer th, .mlwiki-simplex-stepper th {
+    background-color: var(--mw-panel-bg);
+    font-weight: 600;
+    color: var(--mw-text);
+}
+
+/* Canvases and plots: white plot area on the panel surface. */
+.bayes-calculator canvas, .bayes-calculator svg,
+.quorum-calculator canvas, .quorum-calculator svg,
+.combinatorics-calculator canvas, .combinatorics-calculator svg,
+.algorithm-explorer canvas, .algorithm-explorer svg,
+.btree-simulator canvas, .btree-simulator svg,
+.sampling-simulator canvas, .sampling-simulator svg,
+.ra-evaluator canvas, .ra-evaluator svg,
+.vector-clock-stepper canvas, .vector-clock-stepper svg,
+.metrics-explorer canvas, .metrics-explorer svg,
+.stat-test-calculator canvas, .stat-test-calculator svg,
+.tfidf-explorer canvas, .tfidf-explorer svg,
+.apriori-explorer canvas, .apriori-explorer svg,
+.model-playground canvas, .model-playground svg,
+.payoff-explorer canvas, .payoff-explorer svg,
+.mlwiki-lp-visualizer canvas, .mlwiki-lp-visualizer svg,
+.mlwiki-simplex-stepper canvas, .mlwiki-simplex-stepper svg {
+    max-width: 100%;
+    height: auto;
+    background-color: #fff;
+    border: 1px solid var(--mw-panel-border);
+    border-radius: 4px;
+}
+
+/* Algorithm explorer */
+.algorithm-explorer button {
+    margin: 0.2rem 0.2rem 0.2rem 0;
+}
+
+/* Apriori explorer */
+.apriori-explorer .ap-transactions {
+    width: 100%;
+    font-family: var(--mw-mono);
+    font-size: 0.92rem;
+}
+
+.apriori-explorer .ap-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    margin: 0.5rem 0;
+}
+
+.apriori-explorer .ap-controls input[type="range"] {
+    width: 130px;
+    vertical-align: middle;
+}
+
+/* B-tree simulator */
+.btree-simulator label {
+    margin-right: 0.6rem;
+}
+
+.btree-simulator .bt-row {
+    margin: 0.4rem 0;
+}
+
+.btree-simulator .bt-node {
+    display: inline-block;
+    border: 1px solid var(--mw-field-border);
+    border-radius: 4px;
+    background-color: #fff;
+    padding: 0.1rem 0.5rem;
+    margin-right: 0.5rem;
+    white-space: nowrap;
+    font-family: var(--mw-mono);
+    font-size: 0.92rem;
+}
+
+.btree-simulator .bt-hl {
+    background-color: var(--mw-highlight-strong);
+}
+
+/* Metrics explorer */
+.metrics-explorer .metrics-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    margin: 0.5rem 0;
+}
+
+.metrics-explorer label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+    color: var(--mw-text);
+}
+
+.metrics-explorer input {
+    max-width: 10rem;
+}
+
+.metrics-explorer input[name="grades"] {
+    max-width: 24rem;
+}
+
+.metrics-explorer .metrics-results {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0.15rem 1rem;
+    max-width: 26rem;
+    margin-top: 0.75rem;
+}
+
+.metrics-explorer .metrics-results dt {
+    font-weight: 600;
+    color: var(--mw-text);
+}
+
+.metrics-explorer .metrics-results dd {
+    margin: 0;
+    text-align: right;
+    font-family: var(--mw-mono);
+    font-size: 0.92rem;
+}
+
+/* Model playground */
+.model-playground .mp-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.model-playground .mp-field {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.model-playground .mp-field input[type="range"] {
+    width: 130px;
+}
+
+.model-playground .mp-output {
+    font-size: 0.95rem;
+}
+
+.model-playground .mp-fallback {
+    border: none;
+    padding: 0;
+}
+
+/* Relational algebra evaluator */
+.ra-evaluator .ra-cols {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.ra-evaluator .ra-cols > div {
+    flex: 1 1 16rem;
+}
+
+.ra-evaluator .ra-out-expr {
+    font-weight: 700;
+}
+
+/* Stat test calculator */
+.stat-test-calculator .stat-test-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 34rem;
+}
+
+.stat-test-calculator .stat-test-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+}
+
+.stat-test-calculator .stat-test-results {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.2rem 1rem;
+    margin-top: 1rem;
+}
+
+.stat-test-calculator .stat-test-results dt {
+    font-weight: 600;
+    color: var(--mw-text);
+}
+
+.stat-test-calculator .stat-test-results dd {
+    margin: 0;
+    font-family: var(--mw-mono);
+    font-size: 0.92rem;
+}
+
+/* TF-IDF explorer */
+.tfidf-explorer .tidx-field {
+    display: block;
+    margin: 0.45rem 0;
+}
+
+.tfidf-explorer .tidx-field span {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.tfidf-explorer .tidx-doc, .tfidf-explorer .tidx-query {
+    width: 100%;
+    max-width: 34rem;
+}
+
+.tfidf-explorer .tidx-counts {
+    width: 100%;
+    max-width: 20rem;
+}
+
+.tfidf-explorer .tidx-table th, .tfidf-explorer .tidx-table td {
+    text-align: right;
+}
+
+.tfidf-explorer .tidx-table th:first-child,
+.tfidf-explorer .tidx-table td:first-child {
+    text-align: left;
+}
+
+.tfidf-explorer .tidx-alpha {
+    vertical-align: middle;
+}
+
+/* Vector clock stepper */
+.vector-clock-stepper .vc-lanes {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 0.5rem 0;
+}
+
+.vector-clock-stepper .vc-lane {
+    border: 1px solid var(--mw-panel-border);
+    border-radius: 4px;
+    background-color: #fff;
+    padding: 0.5rem 0.75rem;
+}
+
+.vector-clock-stepper label {
+    display: inline-block;
+    margin: 0.4rem 0.4rem 0.4rem 0;
+}
+
+/* Simplex stepper (mount: .mlwiki-simplex-stepper) */
+.mlwiki-simplex-stepper input[type="number"] {
+    width: 4.5rem;
+}
+
+.mlwiki-simplex-stepper label {
+    margin-right: 0.4rem;
+}
+
+.mlwiki-simplex-stepper th, .mlwiki-simplex-stepper td {
+    text-align: right;
+}
+
+.mlwiki-simplex-stepper td.pivot {
+    background-color: var(--mw-highlight-strong);
+    font-weight: 700;
+}
+
+.mlwiki-simplex-stepper tr.objrow td {
+    border-top: 2px solid var(--mw-muted);
+}
+
+/* LP visualizer (mount: .mlwiki-lp-visualizer) */
+.mlwiki-lp-visualizer input[type="number"] {
+    width: 4.5rem;
+}
+
+/* Payoff matrix explorer (JS-built; its injected stylesheet carries
+   the same token values, these rules are the shared source). */
+.payoff-explorer td.pmx-nash {
+    background-color: var(--mw-success-bg);
+    box-shadow: inset 0 0 0 2px var(--mw-success);
+}
+
+.payoff-explorer .pmx-nash-tag {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--mw-success);
+    font-weight: 700;
+}
+
+.payoff-explorer input.pmx-br {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.payoff-explorer .pmx-strat {
+    width: 90px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.payoff-explorer .pmx-player {
+    width: 130px;
+    font-weight: 600;
+}
+
+.payoff-explorer .pmx-caption {
+    font-size: 0.85rem;
+    color: var(--mw-muted);
+    margin: 0.25rem 0;
+}
+
+.payoff-explorer .pmx-results {
+    margin-top: 0.75rem;
+}
+
+.payoff-explorer .pmx-results ul {
+    margin: 0.25rem 0 0.25rem 1.1rem;
+    padding: 0;
+}
+
+/* Decision category widgets (decision table explorer, dominance
+   simulator, lottery calculator — added 26 Dec 2026 by the category
+   session, folded into the same system). Their tables are numeric:
+   right-aligned, with compact inputs. */
+.decision-table-explorer, .dominance-simulator, .lottery-calculator {
+    background-color: var(--mw-panel-bg);
+    border: 1px solid var(--mw-panel-border);
+    border-radius: var(--mw-radius);
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+    overflow-x: auto;
+}
+
+.decision-table-explorer h2, .dominance-simulator h2,
+.lottery-calculator h2 {
+    margin-top: 0;
+}
+
+.decision-table-explorer label {
+    display: block;
+    margin: 0.45rem 0;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+}
+
+.decision-table-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.dominance-simulator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.lottery-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.decision-table-explorer select, .dominance-simulator select,
+.lottery-calculator select,
+.decision-table-explorer textarea, .dominance-simulator textarea,
+.lottery-calculator textarea {
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--mw-text);
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--mw-field-border);
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.decision-table-explorer input[type="range"],
+.dominance-simulator input[type="range"],
+.lottery-calculator input[type="range"],
+.decision-table-explorer input[type="checkbox"],
+.dominance-simulator input[type="checkbox"],
+.lottery-calculator input[type="checkbox"] {
+    accent-color: var(--mw-accent);
+}
+
+.decision-table-explorer input:focus, .dominance-simulator input:focus,
+.lottery-calculator input:focus,
+.decision-table-explorer select:focus, .dominance-simulator select:focus,
+.lottery-calculator select:focus {
+    outline: 2px solid var(--mw-accent);
+    outline-offset: 0;
+}
+
+.decision-table-explorer button, .dominance-simulator button,
+.lottery-calculator button {
+    font: inherit;
+    padding: 0.4rem 0.9rem;
+    margin: 0.15rem 0.5rem 0.15rem 0;
+    border: 1px solid var(--mw-accent);
+    border-radius: var(--mw-radius);
+    background-color: #fff;
+    color: var(--mw-accent);
+    cursor: pointer;
+}
+
+.decision-table-explorer button:hover, .dominance-simulator button:hover,
+.lottery-calculator button:hover {
+    background-color: var(--mw-accent-soft);
+}
+
+.decision-table-explorer table, .dominance-simulator table,
+.lottery-calculator table {
+    display: table;
+    width: auto;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0;
+    background-color: #fff;
+    border: 1px solid var(--mw-panel-border);
+    font-size: 0.92rem;
+}
+
+.decision-table-explorer th, .decision-table-explorer td,
+.dominance-simulator th, .dominance-simulator td,
+.lottery-calculator th, .lottery-calculator td {
+    border: 1px solid var(--mw-panel-border);
+    padding: 0.35rem 0.6rem;
+    text-align: right;
+}
+
+.decision-table-explorer th, .dominance-simulator th,
+.lottery-calculator th {
+    background-color: var(--mw-panel-bg);
+    font-weight: 600;
+    color: var(--mw-text);
+}
+
+.decision-table-explorer input[type="number"],
+.dominance-simulator input[type="number"],
+.lottery-calculator input[type="number"] {
+    width: 5rem;
+}
+
+.decision-table-explorer input[type="text"] {
+    width: 4rem;
+}
+
+.dominance-simulator input[type="text"] {
+    width: 6rem;
+}
+
+.decision-table-explorer .dt-best {
+    font-weight: 700;
+    background-color: var(--mw-selected);
+}
+
+.decision-table-explorer .dt-out, .dominance-simulator .dom-out,
+.lottery-calculator .lot-out {
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 480px) {
+    .decision-table-explorer, .dominance-simulator, .lottery-calculator {
+        padding: 1rem;
+    }
+}
+
+/* Narrow screens: panels tighten; grids scroll inside the panel. */
+@media (max-width: 480px) {
+    .bayes-calculator, .quorum-calculator, .combinatorics-calculator,
+    .algorithm-explorer, .btree-simulator, .sampling-simulator,
+    .ra-evaluator, .vector-clock-stepper, .metrics-explorer,
+    .stat-test-calculator, .tfidf-explorer, .apriori-explorer,
+    .model-playground, .payoff-explorer,
+    .mlwiki-lp-visualizer, .mlwiki-simplex-stepper {
+        padding: 1rem;
+    }
+
+    .content .payoff-explorer .pmx-player {
+        width: 96px;
+    }
+
+    .content .payoff-explorer .pmx-strat {
+        width: 72px;
+    }
+
+    .content .payoff-explorer input[type="number"] {
+        width: 52px;
+    }
+}
+
 /* Distribution calculators */
 .distribution-calculator {
-    background-color: #f6f8fa;
-    border: 1px solid #e1e4e8;
-    border-radius: 6px;
+    background-color: var(--mw-panel-bg);
+    border: 1px solid var(--mw-panel-border);
+    border-radius: var(--mw-radius);
     padding: 1.25rem 1.5rem;
     margin: 1.25rem 0;
 }
@@ -607,7 +1475,7 @@ mjx-container[display="true"] {
     flex-direction: column;
     gap: 0.25rem;
     font-size: 0.9rem;
-    color: #24292e;
+    color: var(--mw-text);
 }
 
 .dist-calc-field input,
@@ -615,7 +1483,7 @@ mjx-container[display="true"] {
     font: inherit;
     font-size: 0.95rem;
     padding: 0.4rem 0.5rem;
-    border: 1px solid #d1d5da;
+    border: 1px solid var(--mw-field-border);
     border-radius: 4px;
     background-color: #fff;
     width: 100%;
@@ -629,19 +1497,19 @@ mjx-container[display="true"] {
 .dist-calc-button {
     font: inherit;
     padding: 0.45rem 1.1rem;
-    border: 1px solid #0366d6;
-    border-radius: 6px;
-    background-color: #0366d6;
+    border: 1px solid var(--mw-accent);
+    border-radius: var(--mw-radius);
+    background-color: var(--mw-accent);
     color: #fff;
     cursor: pointer;
 }
 
 .dist-calc-button:hover {
-    background-color: #0256b9;
+    background-color: var(--mw-accent-hover);
 }
 
 .dist-calc-error {
-    color: #b31d28;
+    color: var(--mw-error);
     margin-top: 0.5rem;
 }
 
@@ -654,11 +1522,11 @@ mjx-container[display="true"] {
 
 .dist-calc-results dt {
     font-weight: 600;
-    color: #24292e;
+    color: var(--mw-text);
 }
 
 .dist-calc-results dd {
-    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-family: var(--mw-mono);
     font-size: 0.92rem;
 }
 
@@ -674,9 +1542,9 @@ mjx-container[display="true"] {
 
 /* Matrix multiplication stepper */
 .matrix-multiplication {
-    background-color: #f6f8fa;
-    border: 1px solid #e1e4e8;
-    border-radius: 6px;
+    background-color: var(--mw-panel-bg);
+    border: 1px solid var(--mw-panel-border);
+    border-radius: var(--mw-radius);
     padding: 1.25rem 1.5rem;
     margin: 1.25rem 0;
 }
@@ -691,14 +1559,14 @@ mjx-container[display="true"] {
 
 .matrix-mult-size {
     font-size: 0.9rem;
-    color: #24292e;
+    color: var(--mw-text);
 }
 
 .matrix-mult-size select {
     font: inherit;
     font-size: 0.95rem;
     padding: 0.3rem 0.4rem;
-    border: 1px solid #d1d5da;
+    border: 1px solid var(--mw-field-border);
     border-radius: 4px;
     background-color: #fff;
 }
@@ -713,8 +1581,8 @@ mjx-container[display="true"] {
 .matrix-mult-button {
     font: inherit;
     padding: 0.4rem 0.9rem;
-    border: 1px solid #0366d6;
-    border-radius: 6px;
+    border: 1px solid var(--mw-accent);
+    border-radius: var(--mw-radius);
     background-color: #fff;
     color: #0366d6;
     cursor: pointer;
@@ -722,7 +1590,7 @@ mjx-container[display="true"] {
 
 .matrix-mult-preset:hover,
 .matrix-mult-button:hover {
-    background-color: #f1f8ff;
+    background-color: var(--mw-accent-soft);
 }
 
 .matrix-mult-button:disabled {
@@ -740,7 +1608,7 @@ mjx-container[display="true"] {
 
 .matrix-mult-op {
     font-size: 1.3rem;
-    color: #24292e;
+    color: var(--mw-text);
 }
 
 .matrix-mult-matrix {
@@ -749,13 +1617,13 @@ mjx-container[display="true"] {
 }
 
 .matrix-mult-matrix td {
-    border: 1px solid #d1d5da;
+    border: 1px solid var(--mw-field-border);
     border-radius: 4px;
     background-color: #fff;
     text-align: center;
     padding: 0.2rem;
     min-width: 3.4rem;
-    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-family: var(--mw-mono);
     font-size: 0.92rem;
 }
 
@@ -769,16 +1637,16 @@ mjx-container[display="true"] {
 }
 
 .matrix-mult-matrix input:focus {
-    outline: 2px solid #0366d6;
+    outline: 2px solid var(--mw-accent);
     border-radius: 2px;
 }
 
 .matrix-mult-matrix td.mm-cell-line {
-    background-color: #fff8c5;
+    background-color: var(--mw-highlight);
 }
 
 .matrix-mult-matrix td.mm-cell-current {
-    background-color: #ffdf5d;
+    background-color: var(--mw-highlight-strong);
     font-weight: 600;
 }
 
@@ -788,20 +1656,20 @@ mjx-container[display="true"] {
 }
 
 .matrix-mult-result td.mm-cell-target {
-    outline: 2px solid #0366d6;
-    color: #24292e;
+    outline: 2px solid var(--mw-accent);
+    color: var(--mw-text);
 }
 
 .matrix-mult-result td.mm-cell-done {
-    color: #24292e;
+    color: var(--mw-text);
     font-weight: 600;
-    background-color: #eaf5ff;
+    background-color: var(--mw-selected);
 }
 
 .matrix-mult-explain {
-    font-family: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Consolas', monospace;
+    font-family: var(--mw-mono);
     font-size: 0.92rem;
-    color: #24292e;
+    color: var(--mw-text);
     margin: 0.9rem 0 0.6rem;
     min-height: 1.4em;
 }

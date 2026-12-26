@@ -1,14 +1,4 @@
 <section class="decision-table-explorer" data-decision-table data-config='{{ include.config }}'>
-  <style>
-    .decision-table-explorer{border:1px solid #ddd;padding:1em;margin:1em 0}
-    .decision-table-explorer table{border-collapse:collapse;margin:.5em 0}
-    .decision-table-explorer th,.decision-table-explorer td{border:1px solid #ddd;padding:.25em .5em;text-align:right}
-    .decision-table-explorer input[type="number"]{width:5em}
-    .decision-table-explorer input[type="text"]{width:4em}
-    .decision-table-explorer .dt-best{font-weight:bold;background:#eef4fb}
-    .decision-table-explorer button{margin:.2em .2em .2em 0}
-    .decision-table-explorer label{display:block;margin:.4em 0}
-  </style>
   <h2>{{ include.title | default: "Decision Table Explorer" }}</h2>
   <p>Change the consequences in the decision table and the criteria are recomputed: Max Min, Max Max, Laplace, Hurwicz (with &alpha;, the coefficient of pessimism) and Min Max Regret.</p>
   <div class="dt-mount">

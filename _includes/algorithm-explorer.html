@@ -1,10 +1,4 @@
 <section class="algorithm-explorer" data-algorithm-explorer data-config='{"mode":"{{ include.mode }}"{% if include.algorithm %}, "algorithm": "{{ include.algorithm }}"{% endif %} }'>
-  <style>
-    .algorithm-explorer { border: 1px solid #ddd; padding: 1em; margin: 1em 0; }
-    .algorithm-explorer label { display: block; margin: 0.4em 0; }
-    .algorithm-explorer .ae-output { font-family: monospace; white-space: pre-wrap; margin-top: 0.6em; }
-    .algorithm-explorer button { margin: 0.2em 0.2em 0.2em 0; }
-  </style>
   {% case include.mode %}
   {% when "sort" %}
     <label>Array (comma-separated)

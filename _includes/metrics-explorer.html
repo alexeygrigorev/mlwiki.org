@@ -1,16 +1,4 @@
 <section class="metrics-explorer" data-metrics-explorer data-config='{"mode":"{{ include.mode }}"{% if include.cost %}, "cost": true{% endif %} }'>
-  <style>
-    .metrics-explorer { margin: 1.5em 0; }
-    .metrics-explorer .metrics-fields { display: flex; flex-wrap: wrap; gap: 0.75em 1em; margin: 0.5em 0; }
-    .metrics-explorer label { display: flex; flex-direction: column; font-size: 0.9em; }
-    .metrics-explorer input { max-width: 10em; }
-    .metrics-explorer input[name="grades"] { max-width: 24em; }
-    .metrics-explorer .metrics-results { display: grid; grid-template-columns: auto auto; gap: 0.15em 1em; max-width: 26em; }
-    .metrics-explorer .metrics-results dt { font-weight: normal; }
-    .metrics-explorer .metrics-results dd { margin: 0; text-align: right; }
-    .metrics-explorer .metrics-error { color: #b91c1c; }
-    .metrics-explorer .metrics-roc-svg { background: #fff; border: 1px solid #ccc; max-width: 100%; }
-  </style>
   <h2>{{ include.title | default: "Calculator" }}</h2>
   {% if include.mode == "confusion" %}
   <form class="metrics-form" novalidate>

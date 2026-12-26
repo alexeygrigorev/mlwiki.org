@@ -1,12 +1,4 @@
 <section class="vector-clock-stepper" data-vector-clock data-config='{"processes":3}'>
-  <style>
-    .vector-clock-stepper{border:1px solid #ddd;padding:1em;margin:1em 0}
-    .vector-clock-stepper .vc-lanes{display:flex;gap:1em;flex-wrap:wrap}
-    .vector-clock-stepper .vc-lane{border:1px solid #eee;padding:.5em}
-    .vector-clock-stepper button{margin:.2em}
-    .vector-clock-stepper label{display:inline-block;margin:.4em .4em .4em 0}
-    .vector-clock-stepper .vc-verdict{white-space:pre-wrap}
-  </style>
   <p>Three processes P1, P2, P3, each with a clock $(t_1, t_2, t_3)$. An internal event or a send increments the process's own entry. A receive first takes the elementwise maximum with the message clock, then increments the receiver's own entry.</p>
   <div class="vc-lanes"></div>
   <h3>Pending messages</h3>

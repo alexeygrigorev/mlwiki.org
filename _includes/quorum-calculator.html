@@ -1,9 +1,4 @@
 <section class="quorum-calculator" data-quorum-calculator data-config='{"mode":"{{ include.mode }}"}'>
-  <style>
-    .quorum-calculator{border:1px solid #ddd;padding:1em;margin:1em 0}
-    .quorum-calculator label{display:block;margin:.4em 0}
-    .quorum-calculator .quorum-out{white-space:pre-wrap}
-  </style>
   <h2>{{ include.title | default: "Calculator" }}</h2>
   {% if include.mode == "hashing" %}
   <p>Set the number of nodes, keys and virtual nodes per node. Keys are placed on the ring with the FNV-1a hash of "key-i" and "node-j-v".</p>

@@ -217,20 +217,21 @@
 
   var STYLE_ID = "payoff-explorer-style";
   var CSS = [
-    ".payoff-explorer{border:1px solid #ddd;border-radius:8px;padding:12px 14px;margin:16px 0;background:#fafafa}",
-    ".payoff-explorer table{border-collapse:collapse;margin:8px 0}",
-    ".payoff-explorer th,.payoff-explorer td{border:1px solid #ccc;padding:6px 8px;text-align:center}",
-    ".payoff-explorer input[type=number]{width:64px;padding:3px 4px}",
-    ".payoff-explorer input[type=text]{padding:3px 4px}",
+    ".payoff-explorer{border:1px solid var(--mw-panel-border,#e1e4e8);border-radius:var(--mw-radius,6px);padding:1.25rem 1.5rem;margin:1.25rem 0;background:var(--mw-panel-bg,#f6f8fa);overflow-x:auto}",
+    ".payoff-explorer table{display:table;width:auto;max-width:100%;border-collapse:collapse;margin:8px 0;background:#fff;font-size:0.92rem}",
+    ".payoff-explorer th,.payoff-explorer td{border:1px solid var(--mw-panel-border,#e1e4e8);padding:0.35rem 0.6rem;text-align:center}",
+    ".payoff-explorer th{background:var(--mw-panel-bg,#f6f8fa);font-weight:600;color:var(--mw-text,#24292e)}",
+    ".payoff-explorer input[type=number]{width:64px}",
     ".payoff-explorer .pmx-strat{width:90px;font-weight:600;text-align:center}",
     ".payoff-explorer .pmx-player{width:130px;font-weight:600}",
-    ".payoff-explorer td.pmx-nash{background:#e2f2e4;box-shadow:inset 0 0 0 2px #4c9a5f}",
+    ".payoff-explorer td.pmx-nash{background:var(--mw-success-bg,#dafbe1);box-shadow:inset 0 0 0 2px var(--mw-success,#1a7f37)}",
     ".payoff-explorer input.pmx-br{font-weight:700;text-decoration:underline}",
-    ".payoff-explorer .pmx-nash-tag{display:block;font-size:11px;color:#2e7d32;font-weight:700}",
-    ".payoff-explorer .pmx-results{margin-top:10px}",
-    ".payoff-explorer .pmx-results ul{margin:4px 0 4px 18px;padding:0}",
-    ".payoff-explorer .pmx-caption{font-size:13px;color:#555;margin:4px 0}",
-    ".payoff-explorer select{margin:4px 0;padding:3px 4px}"
+    ".payoff-explorer .pmx-nash-tag{display:block;font-size:0.72rem;color:var(--mw-success,#1a7f37);font-weight:700}",
+    ".payoff-explorer .pmx-results{margin-top:0.75rem}",
+    ".payoff-explorer .pmx-results ul{margin:0.25rem 0 0.25rem 1.1rem;padding:0}",
+    ".payoff-explorer .pmx-caption{font-size:0.85rem;color:var(--mw-muted,#586069);margin:0.25rem 0}",
+    ".payoff-explorer select{margin:4px 0}",
+    "@media (max-width:480px){.payoff-explorer .pmx-player{width:96px}.payoff-explorer .pmx-strat{width:72px}.payoff-explorer input[type=number]{width:52px}}"
   ].join("\n");
 
   function injectStyle(doc) {

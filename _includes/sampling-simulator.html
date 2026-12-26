@@ -1,10 +1,4 @@
 <section class="sampling-simulator" data-sampling-simulator data-config='{"mode":"{{ include.mode }}"}'>
-  <style>
-    .sampling-simulator{border:1px solid #ddd;padding:1em;margin:1em 0}
-    .sampling-simulator label{display:block;margin:.4em 0}
-    .sampling-simulator canvas{max-width:100%;background:#fafafa;border:1px solid #eee}
-    .sampling-simulator .samp-out{white-space:pre-wrap}
-  </style>
   <h2>{{ include.title | default: "Sampling Simulator" }}</h2>
   {% if include.mode == "clt" %}
   <p>Pick a distribution and a sample size n. The simulator draws many samples, takes the mean of each, and compares the means with the normal approximation.</p>
