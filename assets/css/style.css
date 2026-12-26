@@ -431,11 +431,23 @@ footer a:hover {
    with overflow-x:auto on inline containers, MathJax's rendered
    content (often a few px wider than the shrink-to-fit box) painted
    a horizontal scrollbar under nearly every formula, which read as
-   a grey underline (26 Dec 2026). Display equations keep
-   display:block via MathJax's own [display="true"] rule. */
+   a grey underline (26 Dec 2026). The scroll box is therefore kept
+   on all containers but its scrollbar is hidden: no visible
+   underline, and a genuinely wide inline formula scrolls inside its
+   container instead of stretching the page (the widget design
+   pass's 360px crawl found page overflow on 12 pages without it,
+   26 Dec 2026). Display equations keep display:block via MathJax's
+   own [display="true"] rule. */
 mjx-container {
     display: inline-block;
     max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+mjx-container::-webkit-scrollbar {
+    display: none;
 }
 
 mjx-container[display="true"] {
