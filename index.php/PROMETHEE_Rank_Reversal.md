@@ -90,6 +90,13 @@ In other words
 ## Links
 - Paper: Verly, De Smet, Some considerations about rank reversal occurrences in the PROMETHEE method. 
 
+
+## See also
+- [PROMETHEE](PROMETHEE)
+- [Rank Reversal](Rank_Reversal)
+- [Non-Discriminating Criteria](Non-Discriminating_Criteria)
+- [Dominated](Dominance)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - An Introduction to Multicriteria Decision Aid: The PROMETHEE and GAIA Methods, Yves De Smet, Karim Lidouh, 2013

@@ -100,7 +100,7 @@ This is the [allocation problem](Allocation_Problem):
 - this is the reason why sometimes big grocery stores are located close to each other 
 
 
-## See Also
+## See also
 
 - [Condorcet's Rule](Condorcet's_Rule)
 - [Voting Theory](Voting_Theory)

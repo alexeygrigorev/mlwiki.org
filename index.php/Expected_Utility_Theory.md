@@ -135,5 +135,13 @@ This principle is also used in Multi-Criteria Decision Aiding:
 - The theorem: http://en.wikipedia.org/wiki/Von_Neumann%E2%80%93Morgenstern_utility_theorem
 
 
+
+## See also
+- [Expected Values for Lotteries](Expected_Values_for_Lotteries)
+- [Decision Trees](Decision_Tree_%28Decision_Theory%29)
+- [Weighted Sum Model](Weighted_Sum_Model)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+- [Multi-Attribute Utility Theory](Multi-Attribute_Utility_Theory)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

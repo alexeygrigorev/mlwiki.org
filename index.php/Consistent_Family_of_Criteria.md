@@ -43,5 +43,10 @@ $G$ is not redundant if removal of any $g_i \in G$ leads to violation of exhaust
 ## Links
 - http://www.lamsade.dauphine.fr/~bouyssou/TranspaOrbel16.pdf
 
+
+## See also
+- [MCDA](MCDA)
+- [Dominance](Dominance)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

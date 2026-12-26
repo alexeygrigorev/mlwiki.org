@@ -135,7 +135,7 @@ Thus, Separability is respected.
 ## Links
 - http://www.ctl.ua.edu/math103/voting/methodpc.htm
 
-## See Also
+## See also
 
 - [Median Voter Theorem](Median_Voter_Theorem)
 - [Borda's Rule](Borda's_Rule)

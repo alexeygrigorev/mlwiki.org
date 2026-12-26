@@ -225,5 +225,12 @@ Now we can calculate the expected value when hiring a consultant
 - this value is what you'll earn on average when hiring a consultant 
 
 
+
+## See also
+- [Decision Tree](Decision_Tree_%28Decision_Theory%29)
+- [Decision Under Uncertainty](Decision_Under_Uncertainty)
+- [Decision Under Risk](Decision_Under_Risk)
+- [Expected Values for Lotteries](Expected_Values_for_Lotteries)
+
 ## Sources
 - Decision Engineering (ULB)

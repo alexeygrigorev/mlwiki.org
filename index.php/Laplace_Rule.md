@@ -28,6 +28,9 @@ Consider this [matrix](Matrix):
 So we choose $a_2$ because it gives the best result on average
 
 
+
+{% include decision-table-explorer.html title="Decision Table Explorer" config='{"rows":["a1","a2","a3"],"cols":["e1","e2","e3"],"cells":[[40,70,-20],[-10,40,100],[20,40,-5]],"focus":"laplace"}' %}
+
 ### Remarks
 - it must be meaningful to make a linear combination of the consequences 
   - i.e. the scale should be numerical
@@ -51,7 +54,15 @@ Suppose we have two scenarios:
 
 
 
-## See Also
+## Variants
+Other criteria for [Decision Under Uncertainty](Decision_Under_Uncertainty), same decision table:
+
+- [Max Min Strategy](Max_Min_Strategy) - extreme pessimism
+- [Max Max Strategy](Max_Max_Strategy) - extreme optimism
+- [Hurwitz's Index](Hurwitz's_Index) - between the extreme pessimism and the extreme optimism
+- [Min Max Regret Strategy](Min_Max_Regret_Strategy) - when we want to minimize the regret of a missed opportunity
+
+## See also
 - [Laplace Distribution](Laplace_Distribution)
 - [Max Min Strategy](Max_Min_Strategy)
 - [Max Max Strategy](Max_Max_Strategy)

@@ -66,7 +66,7 @@ To be able to decide on the decision nodes, a decision maker needs to be able to
 ## Applications
 - decision analysis: choosing between actions under uncertainty, e.g. take a marketing campaign or not (see [Decision Tree Exercises](Decision_Tree_Exercises))
 
-## See Also
+## See also
 - [Decision Tree Exercises](Decision_Tree_Exercises)
 
 ## Sources

@@ -31,6 +31,9 @@ But a risk averse decision maker may take $B$ anyway:
 - no uncertainty in $B$
 - $A$ pays only 20 with probability 0.7
 
+
+{% include lottery-calculator.html title="Lottery Calculator" config='{"lotteries":[{"name":"A","outcomes":[[0.3,100],[0.7,20]]},{"name":"B","outcomes":[[1,40]]},{"name":"C","outcomes":[[0.1,200],[0.9,0]]}]}' %}
+
 ## See also
 - [Decision Under Uncertainty](Decision_Under_Uncertainty)
 - [Expected Values for Lotteries](Expected_Values_for_Lotteries)

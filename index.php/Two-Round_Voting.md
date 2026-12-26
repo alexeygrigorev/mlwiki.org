@@ -94,5 +94,14 @@ Is not satisfied
 ## Links
 - http://www.ctl.ua.edu/math103/voting/methodof.htm
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Plurality Voting](Plurality_Voting)
+- [Monotonicity](Monotonicity)
+- [Separability](Separability)
+- [Condorcet Fairness](Condorcet's_Rule)
+- [Voting Theory Examples#Example 1: Two-Round Voting](Voting_Theory_Examples)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

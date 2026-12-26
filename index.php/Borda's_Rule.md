@@ -155,6 +155,14 @@ Slightly different approach
 ## Links
 - http://www.ctl.ua.edu/math103/voting/borda.htm
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Monotonicity](Monotonicity)
+- [Separability](Separability)
+- [Independence to Third Alternatives](Independence_to_Third_Alternatives)
+- [Condorcet's Rule](Condorcet's_Rule)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - Voting Fairness Criteria [link](http://www.math.unl.edu/~bharbourne1/M203JSpr09/VotingFairnessHandout.pdf)

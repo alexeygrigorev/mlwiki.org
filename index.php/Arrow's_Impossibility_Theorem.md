@@ -272,6 +272,16 @@ How to overcome this limitation?
 - Relax 1-st condition: don't need to always return the entire rankings, it's enough to return just one candidate 
 
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Voting Theory Relations](Voting_Theory_Relations)
+- [Monotonicity](Monotonicity)
+- [Independence to Third Alternatives](Independence_to_Third_Alternatives)
+- [Condorcet's Rule](Condorcet's_Rule)
+- [Unanimity](Unanimity)
+- [May's Theorem](May's_Theorem)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - EC228 Voting Theory Lecture Notes [link](http://www2.warwick.ac.uk/fac/soc/economics/current/modules/ec228/details/lecturenotes/lecturenotesbook.pdf)

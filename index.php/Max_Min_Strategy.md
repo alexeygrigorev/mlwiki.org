@@ -35,6 +35,9 @@ In the "min" column shows the worst cases for all alternatives
 - and base our decision on it
 
 
+
+{% include decision-table-explorer.html title="Decision Table Explorer" config='{"rows":["a1","a2","a3"],"cols":["e1","e2","e3"],"cells":[[40,70,-20],[-10,40,100],[20,40,-5]],"focus":"maxmin"}' %}
+
 ### Advantages and Disadvantages
 Downsides
 - bad use of information

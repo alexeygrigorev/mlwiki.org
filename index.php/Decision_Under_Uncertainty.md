@@ -83,6 +83,9 @@ In this case the consequences are real numbers:
 
 |   $c$  |  $e_1$  |  $e_2$  |  $e_3$   |   $a_1$   |  40  |  70  |  -20 ||   $a_2$   |  -10  |  40  |  100 ||   $a_3$   |  20  |  40  |  -5 |
 
+
+{% include decision-table-explorer.html title="Decision Table Explorer" config='{"rows":["a1","a2","a3"],"cols":["e1","e2","e3"],"cells":[[40,70,-20],[-10,40,100],[20,40,-5]]}' %}
+
 ## Methods
 How to make a choice?
 - [Max Min Strategy](Max_Min_Strategy) - extreme pessimism 

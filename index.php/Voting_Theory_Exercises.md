@@ -80,5 +80,11 @@ And there can be no cycles: too few voters for this
 
 
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Voting Theory Relations](Voting_Theory_Relations)
+- [Condorcet's Rule](Condorcet's_Rule)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)

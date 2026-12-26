@@ -60,7 +60,7 @@ Now we calculate which solutions are closest to $D$:
 - for $L_2$: the middle between $A$ and $B$
 
 
-## See Also
+## See also
 
 - [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)
 - [PROMETHEE](PROMETHEE)

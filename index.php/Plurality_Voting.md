@@ -112,6 +112,15 @@ This property is not satisfied
 - http://www.ctl.ua.edu/math103/voting/pluralit.htm
 
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Monotonicity](Monotonicity)
+- [Separability](Separability)
+- [Independence to Third Alternatives](Independence_to_Third_Alternatives)
+- [Condorcet Fairness Criterion](Condorcet's_Rule)
+- [Voting Theory Examples#Example 1: Plurality Voting](Voting_Theory_Examples)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - Social Choice Theory and Multicriteria Decision Aiding [link](http://www-desir.lip6.fr/publications/pub_1389_1_BouyssouMarchantPerny_soc_choice.pdf)

@@ -56,6 +56,9 @@ We see that *Avg B* is always better than *Avg. A*
 No other alternative can be eliminated this way
 
 
+
+{% include dominance-simulator.html title="Dominance Simulator" config='{"criteria":[{"name":"Price","dir":"min"},{"name":"Power","dir":"max"},{"name":"Consumption","dir":"min"},{"name":"Comfort","dir":"max"}],"alternatives":[{"name":"Avg A.","values":[18,75,8,3]},{"name":"Sport","values":[18.5,110,9,2]},{"name":"Avg B.","values":[17.5,85,7,3]},{"name":"Lux 1","values":[24,90,8.5,5]},{"name":"Exonomic","values":[12.5,50,7.5,1]},{"name":"Lux 2","values":[22.5,85,9,4]}]}' %}
+
 ## [Game Theory](Game_Theory)
 This principle is as well applied in the [Game Theory](Game_Theory)
 

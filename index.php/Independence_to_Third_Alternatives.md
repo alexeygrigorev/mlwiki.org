@@ -95,6 +95,16 @@ Methods that suffer from the manipulation:
 
 
 
+
+## See also
+- [Voting Theory](Voting_Theory)
+- [Arrow's Impossibility Theorem](Arrow's_Impossibility_Theorem)
+- [Rank Reversal](Rank_Reversal)
+- [Plurality Voting](Plurality_Voting)
+- [Two-Round Voting](Two-Round_Voting)
+- [Condorcet's Rule](Condorcet's_Rule)
+- [Borda's Rule](Borda's_Rule)
+
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
 - EC228 Voting Theory Lecture Notes [link](http://www2.warwick.ac.uk/fac/soc/economics/current/modules/ec228/details/lecturenotes/lecturenotesbook.pdf)

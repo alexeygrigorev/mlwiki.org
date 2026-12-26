@@ -298,7 +298,7 @@ Cannot say anything about $a$ and $c$
 
 
 
-## See Also
+## See also
 
 - [ELECTRE](ELECTRE)
 - [Multi-Criteria Decision Aid](Multi-Criteria_Decision_Aid)

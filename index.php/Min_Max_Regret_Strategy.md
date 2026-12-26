@@ -61,6 +61,9 @@ So this way we compute a regret matrix:
 In this case the alternative $a_2$ minimizes the maximal possible regret, so we choose it 
 
 
+
+{% include decision-table-explorer.html title="Decision Table Explorer" config='{"rows":["a1","a2","a3"],"cols":["e1","e2","e3"],"cells":[[40,70,-20],[-10,40,100],[20,40,-5]],"focus":"regret"}' %}
+
 ## Manipulation
 This method does not satisfy the principle of [Independence to Third Alternatives](Independence_to_Third_Alternatives) from the [Voting Theory](Voting_Theory)
 - adding or removing alternatives may alter the choice in unpredicted ways
@@ -81,7 +84,15 @@ Similar idea:
 - we calculate the [expected value](Expected_Value) on the regret table
 
 
-## See Also
+## Variants
+Other criteria for [Decision Under Uncertainty](Decision_Under_Uncertainty), same decision table:
+
+- [Max Min Strategy](Max_Min_Strategy) - extreme pessimism
+- [Max Max Strategy](Max_Max_Strategy) - extreme optimism
+- [Hurwitz's Index](Hurwitz's_Index) - between the extreme pessimism and the extreme optimism
+- [Laplace Rule](Laplace_Rule) - the principle of insufficient reasoning
+
+## See also
 
 - [Max Min Strategy](Max_Min_Strategy)
 - [Max Max Strategy](Max_Max_Strategy)

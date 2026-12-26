@@ -5,7 +5,7 @@ tags:
 - multi-criteria-decision-aid
 title: Luce's Coffee Cups
 ---
-== Luce's Coffee Cups == 
+## Luce's Coffee Cups
 This is a thought experiment that shows that the Indifference relation is not transitive
 
 Suppose we have 402 cups of coffee:
@@ -31,6 +31,9 @@ The reason for it is that there's a sensitivity threshold that is not taken into
 
 ## Links
 - On Indifference: http://econweb.umd.edu/~ozbay/indifference.pdf
+
+## See also
+- [SemiOrder Preference Structure](SemiOrder_Preference_Structure)
 
 ## Sources
 - [Decision Engineering (ULB)](Decision_Engineering_%28ULB%29)
