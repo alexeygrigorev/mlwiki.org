@@ -76,6 +76,9 @@ Column at a time
 - $1 \begin{bmatrix} 2 \\\\ 1 \end{bmatrix} + 2 \begin{bmatrix} 5 \\\\ 3 \end{bmatrix} = \begin{bmatrix} 12 \\\\ 7 \end{bmatrix}$
 
 
+
+{% include linear-algebra-explorer.html title="Matrix–Vector Product Explorer" example="A = [2,5; 1,3] multiplying (1,2)" %}
+
 ## Applications
 - A system of linear equations is written as one matrix equation $A \mathbf x = \mathbf b$: see [System of Linear Equations](System_of_Linear_Equations)
 - A matrix is a linear transformation: $A \mathbf x$ maps a vector from $\mathbb R^n$ to a vector in $\mathbb R^m$

@@ -30,6 +30,9 @@ Three observations: $x = (1, 2, 3)$, $y = (2, 4, 5)$.
 - var$(y) = (25/9 + 1/9 + 16/9)/2 = 7/3$
 - $C = \begin{pmatrix} 1 & 3/2 \\\\ 3/2 & 7/3 \end{pmatrix}$
 
+
+{% include linear-algebra-explorer.html title="Sample Covariance Explorer" example="the three observations x = (1,2,3) and y = (2,4,5)" %}
+
 ## Applications
 - [PCA](Singular_Value_Decomposition): eigenvectors of $C$ are the directions of largest variance
 - portfolio risk: variance of a portfolio is $\mathbf w^T C \mathbf w$ for weights $\mathbf w$

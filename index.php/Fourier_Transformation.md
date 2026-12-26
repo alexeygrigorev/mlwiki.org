@@ -159,6 +159,9 @@ P_{32}$$
 This way we reduce computation from $O(n^2)$ to $\cfrac{n}{2} \, \log_2 n$
 
 
+
+{% include linear-algebra-explorer.html title="Fourier Basis Explorer" example="the four-point Fourier matrix F₄" %}
+
 ## Applications
 - DFT on a sampled signal: coefficient of a frequency shows how much of this frequency is in the signal
 - FFT: same coefficients, $O(n \log n)$ instead of $O(n^2)$

@@ -14,6 +14,9 @@ Example: $\mathbf u = (1, 2, 3)$ and $\mathbf v = (4, 5)$ give $A = \mathbf u \m
 
 An outer product always has rank 1 — every row is a multiple of $\mathbf v$ and every column is a multiple of $\mathbf u$ — so outer products are the building blocks of rank-1 matrices.
 
+
+{% include linear-algebra-explorer.html title="Outer Product Explorer" example="u = (1,2,3) and v = (4,5)" %}
+
 ## Rank One Matrices
 Suppose we have two vectors $\mathbf u \in \mathbb R^m$ and $\mathbf v \in \mathbb R^n$. Then multiplication $\mathbf u \times \mathbf v^T$ gives us a [matrix](Matrix) $A = \mathbf u \cdot \mathbf v^T$, $A \in \mathbb R^{m \times n}$
 - This multiplication produces rank-1 matrices

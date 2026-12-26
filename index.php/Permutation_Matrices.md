@@ -75,6 +75,9 @@ d & c
 - $P^{-1} = P^T$
 - thus $P^T P = P P^T = I$
 
+
+{% include linear-algebra-explorer.html title="Row and Column Exchange Explorer" example="the symbolic 2 × 2 exchange P = [0,1; 1,0]" %}
+
 ## See Also
 - [LU Decomposition](LU_Decomposition)
 - [Orthogonal Matrices](Orthogonal_Matrices)

@@ -95,6 +95,9 @@ def null(A, eps=1e-15):
 
 From [link](http://stackoverflow.com/questions/1835246/how-to-solve-homogeneous-linear-equations-with-numpy)
 
+
+{% include linear-algebra-explorer.html title="Nullspace Membership Explorer" example="the matrix with rows (1,1,2) through (4,1,5) and vector (1,1,−1)" %}
+
 ## Applications
 - general solution of $A \mathbf x = \mathbf b$: one particular solution $+$ all of $N(A)$
 - design matrix with a nontrivial nullspace: some parameter combinations are not determined by the data

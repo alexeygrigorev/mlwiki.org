@@ -46,6 +46,9 @@ $A = $ diag$(2, 5)$, shift $k = 4$.
 - smallest in absolute value is now $1$: inverse iteration on $A - kI$ finds the eigenvector for $5$ first
 - eigenvalue of $A$: $1 + 4 = 5$
 
+
+{% include linear-algebra-explorer.html title="Eigenvalue Shift Explorer" example="A = diag(2,5) with shift 4" %}
+
 ## Applications
 - shifts + deflation are what makes the [QR Algorithm](QR_Algorithm) usable in practice (LAPACK)
 - Rayleigh quotient shift in [Inverse Iteration](Inverse_Iteration): eigenvector from an already accurate eigenvalue

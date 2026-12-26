@@ -127,6 +127,9 @@ Identity and square diagonal matrices are symmetric
 ## Links
 - https://inst.eecs.berkeley.edu/~ee127a/book/login/l_sym_psd.html
 
+
+{% include linear-algebra-explorer.html title="Symmetry of Gram Products" example="the examples AᵀA and AAᵀ" %}
+
 ## Applications
 - covariance and Gram matrices are symmetric: their eigendecomposition is behind [PCA](Singular_Value_Decomposition)
 - quadratic forms: Hessian of a function is symmetric, signs of its eigenvalues decide minimum / maximum / saddle

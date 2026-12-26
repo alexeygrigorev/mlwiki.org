@@ -59,6 +59,9 @@ Coefficients of an expansion:
 - in general, for a basis function $e$: coefficient $= \langle f, e \rangle / \langle e, e \rangle$
 
 
+
+{% include linear-algebra-explorer.html title="Function Inner Product Explorer" example="the sine and cosine inner products on [0, 2π]" %}
+
 ## Applications
 - [Fourier series](Fourier_Transformation): expand a periodic function in the trig basis $1, \cos x, \sin x, \cos 2x, \sin 2x, \ ...$
 - approximation: replace $f$ by a combination of a few basis functions; the least-squares choice of coefficients minimizes the integral of the squared error over the interval

@@ -40,6 +40,9 @@ $A = \begin{pmatrix} 2 & 1 \\\\ 1 & 2 \end{pmatrix}$.
 - $Q$ from $(1, 1)/\sqrt 2$ and $(1, -1)/\sqrt 2$, $D = $ diag$(3, 1)$: $A = Q D Q^T$
 - $T = D$ here: symmetric $A$ has a diagonal Schur form
 
+
+{% include linear-algebra-explorer.html title="Schur Form Explorer" example="the symmetric example A = [2,1; 1,2]" %}
+
 ## Applications
 - [QR Algorithm](QR_Algorithm) computes the Schur form: this is the standard way to get eigenvalues numerically
 - matrix functions, e.g. $e^A$: compute the function of $T$, then transform back

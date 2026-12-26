@@ -70,6 +70,9 @@ Back substitution:
 
 So $\mathbf{x} = (1, 2, 3)$.
 
+
+{% include linear-algebra-explorer.html title="Tridiagonal Solve Stepper" example="the 3 × 3 tridiagonal system with diagonal 2, adjacent entries 1 and b = (4,8,8)" %}
+
 ## Applications
 - cubic spline coefficients: one tridiagonal system
 - 1D heat / Poisson equations on a grid

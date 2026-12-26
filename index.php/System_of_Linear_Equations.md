@@ -213,6 +213,9 @@ for which $\mathbf b$ we can solve $A \mathbf x = \mathbf b$?
 
 Zero or $\infty$ solutions
 
+
+{% include linear-algebra-explorer.html title="Linear System Residual Explorer" example="the system [2,−1; −1,2]x = (0,3)" %}
+
 ## Applications
 - circuits: Kirchhoff's laws for currents and voltages give a linear system
 - trusses: force equilibrium at each joint is one equation

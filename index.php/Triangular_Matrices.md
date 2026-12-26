@@ -27,6 +27,9 @@ Properties
 - Inverse of unit upper (lower) is also unit upper (lower)
 - Product of two unit upper (lower) matrices is also unit upper (lower)
 
+
+{% include linear-algebra-explorer.html title="Back Substitution Stepper" example="the triangular system [2,1; 0,3]x = (5,6)" %}
+
 ## See Also
 
 - [Tridiagonal Matrix](Tridiagonal_Matrix)

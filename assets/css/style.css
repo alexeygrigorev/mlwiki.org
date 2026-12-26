@@ -639,6 +639,7 @@ mjx-container[display="true"] {
    steppers mount on .mlwiki-simplex-stepper / .mlwiki-lp-visualizer;
    their legacy JS-injected stylesheets (.mlsx / .mllp) never matched
    the roots, so the panel comes from here. */
+.linear-algebra-explorer,
 .bayes-calculator, .quorum-calculator, .combinatorics-calculator,
 .algorithm-explorer, .btree-simulator, .sampling-simulator,
 .ra-evaluator, .vector-clock-stepper, .metrics-explorer,
@@ -654,6 +655,7 @@ mjx-container[display="true"] {
 }
 
 /* Headings inside a panel start flush with the panel top. */
+.linear-algebra-explorer h2,
 .bayes-calculator h2, .bayes-calculator h3,
 .quorum-calculator h2, .quorum-calculator h3,
 .combinatorics-calculator h2, .combinatorics-calculator h3,
@@ -673,6 +675,7 @@ mjx-container[display="true"] {
 
 /* Stacked-field widgets: label on its own row, control under the text
    (the distribution calculator's field language). */
+.linear-algebra-explorer label,
 .bayes-calculator label, .combinatorics-calculator label,
 .ra-evaluator label, .sampling-simulator label,
 .algorithm-explorer label {
@@ -718,6 +721,7 @@ mjx-container[display="true"] {
 }
 
 /* Controls: one look for every widget. */
+.linear-algebra-explorer input:not([type="range"]),
 .bayes-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
 .quorum-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
 .combinatorics-calculator input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
@@ -734,6 +738,7 @@ mjx-container[display="true"] {
 .payoff-explorer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
 .mlwiki-lp-visualizer input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
 .mlwiki-simplex-stepper input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.linear-algebra-explorer select,
 .bayes-calculator select, .quorum-calculator select,
 .combinatorics-calculator select, .algorithm-explorer select,
 .btree-simulator select, .sampling-simulator select,
@@ -770,6 +775,7 @@ mjx-container[display="true"] {
     width: 100%;
 }
 
+.linear-algebra-explorer input[type="range"],
 .bayes-calculator input[type="range"], .quorum-calculator input[type="range"],
 .combinatorics-calculator input[type="range"], .algorithm-explorer input[type="range"],
 .btree-simulator input[type="range"], .sampling-simulator input[type="range"],
@@ -797,6 +803,7 @@ mjx-container[display="true"] {
     accent-color: var(--mw-accent);
 }
 
+.linear-algebra-explorer :is(input, select, button):focus,
 .bayes-calculator input:focus, .bayes-calculator select:focus, .bayes-calculator textarea:focus,
 .quorum-calculator input:focus, .quorum-calculator select:focus, .quorum-calculator textarea:focus,
 .combinatorics-calculator input:focus, .combinatorics-calculator select:focus, .combinatorics-calculator textarea:focus,
@@ -819,6 +826,7 @@ mjx-container[display="true"] {
 
 /* Buttons: actions are white with a blue outline; the form's submit
    (Calculate) is the one filled primary button. */
+.linear-algebra-explorer button,
 .bayes-calculator button, .quorum-calculator button,
 .combinatorics-calculator button, .algorithm-explorer button,
 .btree-simulator button, .sampling-simulator button,
@@ -837,6 +845,7 @@ mjx-container[display="true"] {
     cursor: pointer;
 }
 
+.linear-algebra-explorer button:hover,
 .bayes-calculator button:hover, .quorum-calculator button:hover,
 .combinatorics-calculator button:hover, .algorithm-explorer button:hover,
 .btree-simulator button:hover, .sampling-simulator button:hover,
@@ -873,6 +882,7 @@ mjx-container[display="true"] {
 }
 
 .bayes-calculator button:disabled, .quorum-calculator button:disabled,
+.linear-algebra-explorer button:disabled,
 .combinatorics-calculator button:disabled, .algorithm-explorer button:disabled,
 .btree-simulator button:disabled, .sampling-simulator button:disabled,
 .ra-evaluator button:disabled, .vector-clock-stepper button:disabled,
@@ -886,6 +896,7 @@ mjx-container[display="true"] {
 
 /* Output regions sit under the controls with one rhythm. Text output
    that is data (the algorithm explorer) uses the mono stack. */
+.linear-algebra-explorer .la-result,
 .bayes-calculator .bayes-out, .quorum-calculator .quorum-out,
 .combinatorics-calculator .comb-out, .sampling-simulator .samp-out,
 .btree-simulator .bt-out, .vector-clock-stepper .vc-verdict,
@@ -914,6 +925,7 @@ mjx-container[display="true"] {
 }
 
 /* Errors: one red, and no reserved space while empty. */
+.linear-algebra-explorer .la-error,
 .bayes-calculator .bayes-err, .combinatorics-calculator .comb-err,
 .ra-evaluator .ra-error, .metrics-explorer .metrics-error,
 .stat-test-calculator .stat-test-error, .tfidf-explorer .tidx-error,
@@ -922,6 +934,7 @@ mjx-container[display="true"] {
     font-size: 0.92rem;
 }
 
+.linear-algebra-explorer .la-error:empty,
 .bayes-calculator .bayes-err:empty, .combinatorics-calculator .comb-err:empty,
 .ra-evaluator .ra-error:empty, .metrics-explorer .metrics-error:empty,
 .stat-test-calculator .stat-test-error:empty,
@@ -932,6 +945,7 @@ mjx-container[display="true"] {
 
 /* Tables inside widgets are compact grids, not full-width content
    tables; the panel scrolls sideways if a grid is wider than it. */
+.linear-algebra-explorer table,
 .bayes-calculator table, .quorum-calculator table,
 .combinatorics-calculator table, .algorithm-explorer table,
 .btree-simulator table, .sampling-simulator table,
@@ -950,6 +964,7 @@ mjx-container[display="true"] {
     font-size: 0.92rem;
 }
 
+.linear-algebra-explorer td,
 .bayes-calculator th, .bayes-calculator td,
 .quorum-calculator th, .quorum-calculator td,
 .combinatorics-calculator th, .combinatorics-calculator td,
@@ -985,6 +1000,7 @@ mjx-container[display="true"] {
 }
 
 /* Canvases and plots: white plot area on the panel surface. */
+.linear-algebra-explorer canvas,
 .bayes-calculator canvas, .bayes-calculator svg,
 .quorum-calculator canvas, .quorum-calculator svg,
 .combinatorics-calculator canvas, .combinatorics-calculator svg,
@@ -1440,6 +1456,7 @@ mjx-container[display="true"] {
 
 /* Narrow screens: panels tighten; grids scroll inside the panel. */
 @media (max-width: 480px) {
+    .linear-algebra-explorer,
     .bayes-calculator, .quorum-calculator, .combinatorics-calculator,
     .algorithm-explorer, .btree-simulator, .sampling-simulator,
     .ra-evaluator, .vector-clock-stepper, .metrics-explorer,
@@ -1920,4 +1937,89 @@ mjx-container[display="true"] {
 
 .mlwiki-newsletter-status.is-error {
     color: #cf222e;
+}
+
+.linear-algebra-explorer .la-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.25rem 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.linear-algebra-explorer fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0.45rem 0 0;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.linear-algebra-explorer legend,
+.linear-algebra-explorer .la-table-heading {
+    color: var(--mw-text);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.linear-algebra-explorer fieldset table {
+    margin: 0.25rem 0;
+}
+
+.linear-algebra-explorer .la-table-heading {
+    margin-bottom: 0;
+}
+
+.linear-algebra-explorer .la-result table {
+    margin-top: 0.25rem;
+}
+
+.linear-algebra-explorer fieldset td {
+    padding: 0.15rem;
+}
+
+.linear-algebra-explorer input[type="number"] {
+    box-sizing: border-box;
+    width: 3.8rem;
+    font-family: var(--mw-mono);
+}
+
+.linear-algebra-explorer label :is(select, input:not([type="range"])) {
+    display: block;
+    margin-top: 0.25rem;
+    max-width: 100%;
+}
+
+.linear-algebra-explorer input[type="range"] {
+    vertical-align: middle;
+    margin: 0 0.5rem;
+    max-width: 100%;
+}
+
+.linear-algebra-explorer :is(output, .la-result td) {
+    font-family: var(--mw-mono);
+}
+
+.linear-algebra-explorer .la-highlight {
+    background-color: var(--mw-highlight-strong);
+}
+
+.image-svd .la-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.image-svd figure {
+    margin: 0;
+}
+
+.image-svd canvas {
+    display: block;
+    width: 100%;
+    object-fit: contain;
+    max-height: 22rem;
 }

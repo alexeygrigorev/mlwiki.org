@@ -217,6 +217,9 @@ Which makes sense: because we already computed the vectors for last $n - k$ eige
 ## Double-Shift Strategy
 Maybe later
 
+
+{% include linear-algebra-explorer.html title="QR Iteration Stepper" example="the symbolic update Tₖ = QR, Tₖ₊₁ = RQ" %}
+
 ## Applications
 - eigenvalues of a general matrix: this is what numerical software (e.g. LAPACK) runs
 - [Schur Decomposition](Schur_Decomposition) is the output of the algorithm, eigenvectors come afterwards

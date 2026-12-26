@@ -48,6 +48,9 @@ For symmetric $A$:
 - $A = Q \Lambda Q^T$, and $Q^{-1} = Q^T$ (columns of $Q$ are orthonormal)
 
 
+
+{% include linear-algebra-explorer.html title="Spectral Components Explorer" example="A = [2,1; 1,2] with eigenvalues 3 and 1" %}
+
 ## Applications
 [Principal Component Analysis](Principal_Component_Analysis)
 - The Spectral Theorem guarantees that we will find an orthogonal basis in PCA

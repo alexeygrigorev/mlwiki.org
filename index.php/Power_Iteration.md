@@ -96,6 +96,9 @@ $A = \begin{bmatrix} 2 & 1 \\\\ 1 & 2 \end{bmatrix}$, $\mathbf x_0 = \begin{bmat
 - limit: $\lambda_1 = 3$, $\mathbf q_1 = \cfrac{1}{\sqrt 2} \begin{bmatrix} 1 \\\\ 1 \end{bmatrix} \approx \begin{bmatrix} 0.707 \\\\ 0.707 \end{bmatrix}$
 
 
+
+{% include linear-algebra-explorer.html title="Power Iteration Stepper" example="A = [2,1; 1,2] and x₀ = (1,0)" %}
+
 ## Applications
 - [Principal Component Analysis](Principal_Component_Analysis)
 - [Stochastic Matrices](Stochastic_Matrices) and PageRank

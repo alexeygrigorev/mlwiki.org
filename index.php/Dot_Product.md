@@ -90,6 +90,9 @@ Take u = (1, 2, 3) and v = (4, -5, 6).
 - Add them: 4 - 10 + 18 = 12.
 - So the dot product of u and v is 12.
 
+
+{% include linear-algebra-explorer.html title="Dot Product Terms Explorer" example="u = (1,2,3) and v = (4,−5,6)" %}
+
 ## Applications
 - $\vert\vert\mathbf u\vert\vert^2 = \mathbf u \cdot \mathbf u$
 - $\mathbf u \cdot \mathbf v = 0$: orthogonality test

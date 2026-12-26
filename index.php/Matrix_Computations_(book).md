@@ -40,6 +40,9 @@ Orthogonalization and [Least Squares](Ordinary_Least_Squares)
 - [QR Algorithm](QR_Algorithm)
 - Tridiagonalization and Tridiagonal Matrices
 
+
+{% include linear-algebra-explorer.html title="Matrix Computations Method Explorer" example="the table of contents topics on triangular systems, least squares and power iteration" %}
+
 ## See Also
 
 - [Matrix Multiplication](Matrix_Multiplication)

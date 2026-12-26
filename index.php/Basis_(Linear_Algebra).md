@@ -55,6 +55,9 @@ Also,
 ## Dimension
 Every space has some basis, and each basis of this space has the same number of vectors. The number of vectors in the basis is the *dimension* of this space.
 
+
+{% include linear-algebra-explorer.html title="Basis and Dimension Explorer" example="the three vectors (1,1,2), (2,2,5), (3,1,8)" %}
+
 ## Applications
 - Coordinates: once a basis is fixed, each vector is recorded by its coordinates in that basis, and calculations with vectors become calculations with their coordinate vectors
 - [Gaussian Elimination](Gaussian_Elimination) produces bases for the [Column Space](Column_Space), the [Row Space](Row_Space) and the [Nullspace](Nullspace) of a matrix

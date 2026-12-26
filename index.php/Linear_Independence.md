@@ -17,6 +17,9 @@ Example: $\mathbf v_1 = (1, 0)$ and $\mathbf v_2 = (0, 1)$ are independent — $
 Taken as columns of a [matrix](Matrix) $A$, vectors are independent exactly when $A \mathbf x = \mathbf 0$ has only the zero solution, i.e. when $\text{rank } A = n$ (see Matrices below).
 
 
+
+{% include linear-algebra-explorer.html title="Linear Independence Tester" example="the vectors (1,0), (0,1), and the optional (1,1)" %}
+
 ### Examples
 Example 1
 - suppose we have a vector $v_1$ and a vector $v_2 = c \cdot v_1$

@@ -61,6 +61,9 @@ These functions are more complex:
 Functions, like Vectors, can form [Vector Spaces](Vector_Spaces)
 - they are called [Function Spaces](Function_Spaces) for functions
 
+
+{% include linear-algebra-explorer.html title="Function Composition Explorer" example="g(x) = x² and f(t) = √(1 − t)" %}
+
 ## Applications
 - a model is a function: inputs $\mathbf x$ in, prediction $f(\mathbf x)$ out
 - loss function: parameters in, one number out, this number is minimized in training

@@ -28,6 +28,9 @@ Take $f(x) = \sin x$ and $h(x) = \sin 2x$ on the same interval
 - $\langle f, h \rangle = \int\limits_0^{2\pi} \sin x \, \sin 2x \, dx = 0$
 - so $\sin x$ and $\sin 2x$ are orthogonal as well
 
+
+{% include linear-algebra-explorer.html title="Function Orthogonality Explorer" example="the sine and cosine inner products on [0, 2π]" %}
+
 ## Applications
 Goal: to expand a function $f(x)$
 - i.e. write it as a linear combination

@@ -56,6 +56,9 @@ Suppose we have an $m \times n$ matrix of rank $r$
 - Left nullspace of $A$ is orthogonal to the column space: $N(A^T) \; \bot \; C(A)$
 
 
+
+{% include linear-algebra-explorer.html title="Rank and Subspace Dimensions" example="the page’s m × n, rank-r formulation and Strang diagram" %}
+
 ## See Also
 - [Four Fundamental Subspaces](Four_Fundamental_Subspaces)
 - [Column Space](Column_Space)

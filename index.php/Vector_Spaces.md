@@ -94,6 +94,9 @@ In a function space, the "vectors" are functions:
 - we can define an Inner Product as $\langle f, g \rangle = \int\limits_{-\infty}^{\infty} f(x) \, g(x) \, dx$ with Integral instead of sum
 - and we define [orthogonality](Orthogonal_Functions) as $\langle f, g \rangle = 0$ 
 
+
+{% include linear-algebra-explorer.html title="Vector Space Operations Explorer" example="the coordinate-space vectors (3,2) and (π,e)" %}
+
 ## Applications
 - $\{\mathbf x : A \mathbf x = \mathbf 0\}$ is a vector space for every $A$
 - polynomials of degree $\leq n$, functions on an interval: vector spaces without coordinates

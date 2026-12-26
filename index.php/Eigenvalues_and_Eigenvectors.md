@@ -173,6 +173,9 @@ This matrix is used for Matrix Diagonalization
 - Markov Chains and PageRank 
 - many many others
 
+
+{% include linear-algebra-explorer.html title="Eigenvector Action Explorer" example="the matrix [3,1; 1,3] and eigenvectors (1,1), (−1,1)" %}
+
 ## See Also
 - [Eigendecomposition](Eigendecomposition)
 - [Power Iteration](Power_Iteration)

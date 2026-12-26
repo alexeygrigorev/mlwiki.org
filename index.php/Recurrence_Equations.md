@@ -23,6 +23,9 @@ Links:
 $F_{n} = F_{n-1} + F_{n-2}$, $F_0 = 0$, $F_1 = 1$:
 $F_2 = 1$, $F_3 = 2$, $F_4 = 3$, $F_5 = 5$, i.e. $0, 1, 1, 2, 3, 5, ...$
 
+
+{% include linear-algebra-explorer.html title="Fibonacci Recurrence Stepper" example="F₀ = 0, F₁ = 1 and Fₙ = Fₙ₋₁ + Fₙ₋₂" %}
+
 ## Applications
 - running times of recursive algorithms are recurrences: $T(n) = 2 T(n/2) + n$ and similar
 - population models: next period size from the previous periods

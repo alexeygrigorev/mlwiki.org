@@ -1,0 +1,14 @@
+<section class="linear-algebra-explorer image-svd">
+  <h2>Image SVD Explorer</h2>
+  <p>The default image shows the six entries of the Python example [1, 2; 3, 4; 5, 6] as grayscale blocks. Try rank 1, then rank 2. Choose an image to compare ranks. Images stay in this browser and are never uploaded. Larger images are scaled to 128 pixels on the longest side.</p>
+  <label>Choose an image <input type="file" accept="image/*" disabled></label>
+  <button type="button" disabled>Reset to worked pattern</button>
+  <label>Rank (components per color channel) <input type="range" min="0" max="1" value="0" step="1" disabled></label>
+  <div class="la-result" role="status"></div>
+  <div class="la-images">
+    <figure><figcaption>Original at working size</figcaption><canvas aria-label="Original at working size" role="img"></canvas></figure>
+    <figure><figcaption>Low-rank approximation</figcaption><canvas aria-label="Low-rank approximation" role="img"></canvas></figure>
+  </div>
+  <noscript><p>The Python example has two nonzero singular values. Its rank-one approximation has a Frobenius error of about 0.514, and rank two reconstructs the matrix exactly. Enable JavaScript to compare image reconstructions.</p></noscript>
+</section>
+<script src="{{ '/assets/js/image-svd.js' | relative_url }}" type="module"></script>

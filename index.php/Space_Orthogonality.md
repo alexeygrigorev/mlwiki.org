@@ -67,6 +67,9 @@ $N(A) \; \bot \; C(A^T)$ and $\text{dim} N(A) + \text{dim} C(A^T) = n$
 - they add up to the whole space 
 - so they are *orthogonal compliments* in $\mathbb R^n$
 
+
+{% include linear-algebra-explorer.html title="Wall and Floor Orthogonality Explorer" example="the wall and floor example with their shared edge" %}
+
 ## Applications
 - Normal Equation in Linear Least Squares
 - Fourier Transformation

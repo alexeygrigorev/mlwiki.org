@@ -77,6 +77,9 @@ The free variable can take any value, for example, we can assign $x_3 = 1$, so t
 
 So the nullspace of $A$ is a line.
 
+
+{% include linear-algebra-explorer.html title="Four Subspaces Explorer" example="the worked system with rows (1,1,1), (1,2,3), (2,3,4)" %}
+
 ## Applications
 The *general* solution to the system is $\mathbf x = \mathbf x_p + \mathbf x_n$, where $\mathbf x_p$ is some solution to the system, and $\mathbf x_n$ is the *homogenous* (nullspace) solution to $A \mathbf x = \mathbf 0$. It works because $A \mathbf x = A (\mathbf x_p + \mathbf x_n) = A \mathbf x_p + A \mathbf x_n = \mathbf b + \mathbf 0 = \mathbf b$.
 

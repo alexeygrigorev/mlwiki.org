@@ -95,6 +95,9 @@ Instead of using it for reducting the matrix to Triangular, we can use Household
 
 
 
+
+{% include linear-algebra-explorer.html title="Householder Reflection Explorer" example="the symbolic vector x mapped to αe₁" %}
+
 ## See Also
 
 - [QR Decomposition](QR_Decomposition)

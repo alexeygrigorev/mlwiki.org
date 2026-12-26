@@ -123,6 +123,9 @@ $Q$ preserves the angle between $\mathbf x$ and $\mathbf y$
 - $\langle Q \mathbf x, Q \mathbf y \rangle = \langle \mathbf x, \mathbf y \rangle$
 - proof: $(Q \mathbf x)^T (Q \mathbf y) = \mathbf x^T Q^T Q \mathbf y = \mathbf x^T \mathbf y$
 
+
+{% include linear-algebra-explorer.html title="Orthonormal Columns Explorer" example="the columns of S = [1,1; 1,−1] and their normalization" %}
+
 ## See Also
 - [Orthogonality](Orthogonality)
 - [Householder Transformation](Householder_Transformation)

@@ -18,6 +18,9 @@ The fundamental problem of Linear Algebra is solving a [System of Linear Equatio
   - each (sub)space have a [basis](Basis_%28Linear_Algebra%29)
 - by knowing the Rank we can know the dimensionality of these subspaces
 
+
+{% include linear-algebra-explorer.html title="Homogeneous System and Rank Explorer" example="the overview’s symbolic homogeneous system A x = 0" %}
+
 ## Applications
 - graphics: $3 \times 3$ and $4 \times 4$ matrices rotate / scale / project objects
 - ML: $X \mathbf w$ for predictions, SVD of $X$ for PCA

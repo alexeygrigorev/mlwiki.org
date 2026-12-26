@@ -63,6 +63,9 @@ How do we define the [inner product](Dot_Product)?
 - Element-wise: $\langle A, B \rangle = \sum_{ij} a_{ij} b_{ij}$
 - then the norm based on this product is $\|  A \|_F = \langle A, A \rangle$, it's called the [Frobenius Norm](Frobenius_Norm).
 
+
+{% include linear-algebra-explorer.html title="Matrix Space Coordinates" example="the 3 × 3 full, symmetric and upper triangular matrix spaces" %}
+
 ## Applications
 - dim of symmetric $n \times n$ matrices: $n(n+1)/2$ free entries
 - $AX = 0$ for matrix unknowns $X$: solutions are a subspace

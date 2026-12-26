@@ -136,6 +136,9 @@ Suppose you are given a vector $\mathbf u_0$ and a recurrent formula $\mathbf u_
 - thus $\lambda_1$ controls everything
 - and we can approximate $F_{100} \approx c_1 \lambda_1^{100}$
 
+
+{% include linear-algebra-explorer.html title="Eigendecomposition Explorer" example="the symmetric matrix [3,1; 1,3]" %}
+
 ## See Also
 - [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)
 - [Schur Decomposition](Schur_Decomposition)

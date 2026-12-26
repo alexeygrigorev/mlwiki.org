@@ -131,6 +131,9 @@ RRA with SVD
 - but here we find the best basis ourselves with SVD
 - so we can see SVD as adaptive generalization of DFT
 
+
+{% include linear-algebra-explorer.html title="Rank-k Error Explorer" example="the page’s decomposition A = Sₖ + Eₖ into kept and discarded terms" %}
+
 ## Applications
 - compression: store $U_k \Sigma_k$ and $V_k^T$ instead of $A$
 - images: top singular values keep most of the picture

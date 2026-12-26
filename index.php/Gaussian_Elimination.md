@@ -125,6 +125,9 @@ What if we need to exchange rows?
 - in this case the correct solution is $E (PA) = U$
 
 
+
+{% include linear-algebra-explorer.html title="Gaussian Elimination Stepper" example="the worked system with b = (2,12,2)" %}
+
 ## Applications
 - concrete systems from circuits, trusses, equilibrium problems
 - [LU Decomposition](LU_Decomposition): multipliers from elimination are the entries of $L$

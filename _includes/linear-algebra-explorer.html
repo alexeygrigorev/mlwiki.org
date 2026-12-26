@@ -1,0 +1,8 @@
+<section class="linear-algebra-explorer" data-linear-algebra="{{ page.permalink | split: '/' | last | escape }}">
+  <h2>{{ include.title | escape }}</h2>
+  <div data-la-controls></div>
+  <div class="la-error" role="status"></div>
+  <div class="la-result" aria-live="polite"></div>
+  <noscript><p>Enable JavaScript to explore {{ include.example | escape }}.</p></noscript>
+</section>
+<script src="{{ '/assets/js/linear-algebra-explorer.js' | relative_url }}" type="module"></script>

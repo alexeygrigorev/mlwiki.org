@@ -305,6 +305,9 @@ pinv(X' * X) * X' * y
 
 
 
+
+{% include linear-algebra-explorer.html title="Least Squares Normal Equation Explorer" example="the points (1,1), (2,2), (3,2)" %}
+
 ## See Also
 - Multivariate Linear Regression
 - Gradient Descent

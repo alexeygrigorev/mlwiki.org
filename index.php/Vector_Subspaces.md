@@ -90,6 +90,9 @@ $S \cap T$ is a subspace:
 - if $v, w \in T$ then $v + w \in T$ (and all linear combinations)
 - then if $v, w \in S \cap T$ then  $v + w \in S \cap T$
 
+
+{% include linear-algebra-explorer.html title="Subspace Closure Explorer" example="the positive quadrant and a line through the origin" %}
+
 ## Applications
 - $C(A)$, $C(A^T)$, $N(A)$, $N(A^T)$ are subspaces: questions about $A \mathbf x = \mathbf b$ are questions about them
 - solutions of $A \mathbf x = \mathbf 0$ form a subspace: one basis lists everything

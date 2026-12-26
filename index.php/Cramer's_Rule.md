@@ -78,6 +78,9 @@ This is known as the **Cramer's Rule**
 This is known as not very practical method for computing the inverse or for solving the system
 - some more computationally efficient methods are [Gaussian Elimination](Gaussian_Elimination) (= [LU Decomposition](LU_Decomposition))
 
+
+{% include linear-algebra-explorer.html title="Cramer’s Rule Calculator" example="the symbolic 2 × 2 system and column replacement" %}
+
 ## Applications
 - $2 \times 2$ and $3 \times 3$ systems by hand
 - symbolic answers: solution as a formula in the parameters

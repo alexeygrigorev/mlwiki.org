@@ -65,6 +65,9 @@ Why does it work?
 - $(A^{-1})^T = (A^T)^{-1}$
 
 
+
+{% include linear-algebra-explorer.html title="Inverse by Columns Explorer" example="the symbolic systems A x₁ = e₁ and A x₂ = e₂" %}
+
 ## See Also
 
 - [Gaussian Elimination](Gaussian_Elimination)

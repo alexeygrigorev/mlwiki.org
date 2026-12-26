@@ -70,6 +70,9 @@ Steady state:
 
 
 
+
+{% include linear-algebra-explorer.html title="Markov State Stepper" example="the transition matrix [0.8,0.3; 0.2,0.7] and initial state (1,0)" %}
+
 ## See Also
 
 - [Power Iteration](Power_Iteration)

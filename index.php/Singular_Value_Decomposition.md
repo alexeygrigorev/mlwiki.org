@@ -322,6 +322,9 @@ $A = \begin{bmatrix} 3 & 4 \\\\ 0 & 0 \end{bmatrix}$
 - $\sigma_1 \mathbf u_1 \mathbf v_1^T = 5 \begin{bmatrix} 1 \\\\ 0 \end{bmatrix} \begin{bmatrix} 3/5 & 4/5 \end{bmatrix} = \begin{bmatrix} 3 & 4 \\\\ 0 & 0 \end{bmatrix} = A$
 
 
+
+{% include image-svd.html %}
+
 ## Applications
 ### [Dimensionality Reduction](Dimensionality_Reduction)
 [Principal Component Analysis](Principal_Component_Analysis)

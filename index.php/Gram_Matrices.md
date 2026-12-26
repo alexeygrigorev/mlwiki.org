@@ -117,6 +117,9 @@ Take $\mathbf a_1 = \begin{bmatrix} 1 \\\\ 2 \end{bmatrix}$ and $\mathbf a_2 = \
 - check with $A = \begin{bmatrix} 1 & 3 \\\\ 2 & 0 \end{bmatrix}$ (the vectors as columns): $A^T A = \begin{bmatrix} 1 & 2 \\\\ 3 & 0 \end{bmatrix} \begin{bmatrix} 1 & 3 \\\\ 2 & 0 \end{bmatrix} = \begin{bmatrix} 5 & 3 \\\\ 3 & 9 \end{bmatrix} = G$
 
 
+
+{% include linear-algebra-explorer.html title="Gram Matrix Explorer" example="a₁ = (1,2) and a₂ = (3,0)" %}
+
 ## Applications
 [Kernels](Kernel_Methods):
 - given a dataset, apply $k$ to each pair and get a Kernel [Matrix](Matrix) (also called [Gram Matrix](Gram_Matrix))

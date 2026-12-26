@@ -28,6 +28,9 @@ $c = 3/5$, $s = 4/5$, vector $(3, 4)$:
 - $-3 \cdot \frac{4}{5} + 4 \cdot \frac{3}{5} = \frac{-12 + 12}{5} = 0$
 - result $(5, 0)$
 
+
+{% include linear-algebra-explorer.html title="Givens Rotation Explorer" example="the vector (3,4) and the rotation with c = 3/5 and s = 4/5" %}
+
 ## Applications
 - QR decomposition: zero out entries below the diagonal one at a time
 - [QR Algorithm](QR_Algorithm): reduction to Hessenberg / tridiagonal form

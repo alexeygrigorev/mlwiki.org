@@ -29,6 +29,9 @@ $A = \begin{pmatrix} 2 & 5 \\\\ 1 & 3 \end{pmatrix}$.
 - diagonal entries: $2$ and $3$
 - tr$(A) = 2 + 3 = 5$
 
+
+{% include linear-algebra-explorer.html title="Trace and Diagonal Explorer" example="A = [2,5; 1,3]" %}
+
 ## Applications
 - check for eigenvalues: tr$(A)$ = sum of all eigenvalues of $A$
 - Frobenius norm: $\vert\vert A\vert\vert_F^2 = $ tr$(A^T A)$

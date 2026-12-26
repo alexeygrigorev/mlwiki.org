@@ -88,6 +88,8 @@ Nice property:
 - this is why it's very useful in $QR$ steps of the [QR Algorithm](QR_Algorithm)
 - this way we can perform $QR$ iterations a lot faster: with $O(n^2)$ per iteration instead of $O(n^3)$
 
+{% include linear-algebra-explorer.html title="Hessenberg Reflection Stepper" example="the page’s two embedded reflections P₁ and P₂ in four dimensions" %}
+
 ## Implementation
 Implementation:
 - Householder Reflection

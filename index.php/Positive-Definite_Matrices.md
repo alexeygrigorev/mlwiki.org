@@ -154,6 +154,9 @@ They are always semi-positive definite
 
 
 
+
+{% include linear-algebra-explorer.html title="Quadratic Form Explorer" example="the motivating matrix [2,6; 6,18] and its zero direction" %}
+
 ## See Also
 
 - [Symmetric Matrices](Symmetric_Matrices)

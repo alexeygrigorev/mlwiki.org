@@ -68,6 +68,9 @@ So we have the following update rule:
 
 
 
+
+{% include linear-algebra-explorer.html title="Non-Negative Topic Mixture Explorer" example="the document-term matrix example with non-negative topic mixtures" %}
+
 ## Applications
 ### [Latent Semantic Analysis](Latent_Semantic_Analysis)
 Why SVD is bad for LSA?

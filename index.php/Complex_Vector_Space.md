@@ -53,6 +53,9 @@ Can a complex matrix be [orthogonal](Orthogonal_Matrices)?
 - vectors $\mathbf q_1, \ ... \ , \mathbf q_n$ are orthonormal when $\mathbf q_i^H \mathbf q_j = \begin{cases} 1 & \text{ if } i = j \\\\ 0 & \text{ if } i \ne j \end{cases}$
 - but here instead of "orthogonal" they are usually called "unitary" matrices
 
+
+{% include linear-algebra-explorer.html title="Complex Norm Explorer" example="the vector (1, i)" %}
+
 ## Applications
 - Fourier analysis: signals are complex vectors, frequencies are the components
 - quantum mechanics: states are vectors in a complex space with Hermitian inner product

@@ -245,6 +245,9 @@ We can take co-factors along any row or column
 
 
 
+
+{% include linear-algebra-explorer.html title="Determinant Terms Explorer" example="the symbolic 2 × 2 determinant formula a₁₁a₂₂ − a₂₁a₁₂" %}
+
 ## Applications
 What can we do with determinants?
 

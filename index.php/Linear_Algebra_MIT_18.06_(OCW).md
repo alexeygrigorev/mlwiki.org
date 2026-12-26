@@ -1,6 +1,6 @@
 ---
 layout: default
-permalink: /Linear_Algebra_MIT_18.06_(OCW)
+permalink: /Linear_Algebra_MIT_18.06_(OCW)/
 tags:
 - linear-algebra
 - mathematics
@@ -51,6 +51,9 @@ Lectures by G. Strang, 2005
 1. General Inverses: Left and Right Inverses; Pseudoinverse [link](http://www.youtube.com/watch?v=Go2aLo7ZOlU)
 1. Final Course Review [link](http://www.youtube.com/watch?v=RWvi4Vx4CDc)
 
+
+
+{% include linear-algebra-explorer.html title="Pivot and Special Solutions Explorer" example="the lecture topics on solving Ax = 0 and finding the row-reduced form R" %}
 
 ### Links
 - Youtube list: [link](https://www.youtube.com/watch?v=ZK3O402wf1c&list=PL49CF3715CB9EF31D)

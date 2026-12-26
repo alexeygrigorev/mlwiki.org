@@ -245,6 +245,9 @@ $\mathbf b = \begin{bmatrix} 2 \\\\ 3 \end{bmatrix}$, project on the line throug
 - check: $\mathbf a^T \mathbf e = -1/2 + 1/2 = 0$, i.e. $\mathbf e \; \bot \; \mathbf a$
 
 
+
+{% include linear-algebra-explorer.html title="Line Projection Explorer" example="b = (2,3) projected onto the line through a = (1,1)" %}
+
 ## Applications
 - Normal Equation in Linear Least Squares
 - Fourier Transformation

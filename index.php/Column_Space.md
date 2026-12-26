@@ -73,6 +73,9 @@ What's the dimension of $C(A)$?
 - the easiest way to determine it - is calculate the number of pivot columns during [Gaussian Elimination](Gaussian_Elimination)
 - in this case, $\text{dim } C(A) = 2$ because the rank is 2 (the 3rd column is a linear combination of 1st and 2nd)
 
+
+{% include linear-algebra-explorer.html title="Column Combination Explorer" example="the columns (1,2,4) and (3,3,1)" %}
+
 ## Applications
 - $A \mathbf x = \mathbf b$ solvable iff $\mathbf b \in C(A)$: the column space tells which $\mathbf b$ are reachable
 - least squares: fitted values $A \hat{\mathbf x}$ are the projection of $\mathbf b$ onto $C(A)$

@@ -21,6 +21,9 @@ $A = $ diag$(2, 3)$, $m = 2.9$, $\mathbf x_0 = (1, 1)$.
 - solve diag$(-0.9, 0.1) \, \mathbf x_1 = (1, 1)$: $\mathbf x_1 = (-1.11, \ 10)$
 - direction of $\mathbf x_1$: almost $(0, 1)$, the eigenvector for $\lambda = 3$
 
+
+{% include linear-algebra-explorer.html title="Shifted Inverse Iteration Explorer" example="A = diag(2,3), shift 2.9 and x₀ = (1,1)" %}
+
 ## See Also
 - [Power Iteration](Power_Iteration)
 - [QR Algorithm](QR_Algorithm)

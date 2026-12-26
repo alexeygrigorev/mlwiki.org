@@ -47,6 +47,9 @@ The matrix is now in the upper-triangular form $U$
 - check: $LU = \begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 1 & 0 \\\\ 0 & 2 & 1 \end{bmatrix} \begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 2 & -2 \\\\ 0 & 0 & 5 \end{bmatrix} = \begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 8 & 1 \\\\ 0 & 4 & 1 \end{bmatrix} = A$
 
 
+
+{% include linear-algebra-explorer.html title="LU Multiplier Explorer" example="the worked matrix with elimination multipliers 3 and 2" %}
+
 ## See Also
 - [Gaussian Elimination](Gaussian_Elimination)
 - [Permutation Matrices](Permutation_Matrices)
