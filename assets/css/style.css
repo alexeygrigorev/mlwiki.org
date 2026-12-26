@@ -426,12 +426,19 @@ footer a:hover {
 
 /* MathJax containers are inline boxes: max-width/overflow do not apply
    to them, so a wide formula stretched the whole page on mobile.
-   inline-block lets the container cap at the column width and scroll
-   internally instead (25 Dec 2026). Display equations keep
+   inline-block lets the container cap at the column width instead
+   (25 Dec 2026). Only display equations get an internal scroll box:
+   with overflow-x:auto on inline containers, MathJax's rendered
+   content (often a few px wider than the shrink-to-fit box) painted
+   a horizontal scrollbar under nearly every formula, which read as
+   a grey underline (26 Dec 2026). Display equations keep
    display:block via MathJax's own [display="true"] rule. */
 mjx-container {
     display: inline-block;
     max-width: 100%;
+}
+
+mjx-container[display="true"] {
     overflow-x: auto;
     overflow-y: hidden;
 }
