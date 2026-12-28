@@ -645,7 +645,8 @@ mjx-container[display="true"] {
 .ra-evaluator, .vector-clock-stepper, .metrics-explorer,
 .stat-test-calculator, .tfidf-explorer, .apriori-explorer,
 .model-playground, .payoff-explorer,
-.mlwiki-lp-visualizer, .mlwiki-simplex-stepper {
+.mlwiki-lp-visualizer, .mlwiki-simplex-stepper,
+.matrix-calculator {
     background-color: var(--mw-panel-bg);
     border: 1px solid var(--mw-panel-border);
     border-radius: var(--mw-radius);
@@ -669,7 +670,8 @@ mjx-container[display="true"] {
 .tfidf-explorer h2, .tfidf-explorer h3,
 .apriori-explorer h2, .apriori-explorer h3,
 .model-playground h2, .model-playground h3,
-.payoff-explorer h2, .payoff-explorer h3 {
+.payoff-explorer h2, .payoff-explorer h3,
+.matrix-calculator h2 {
     margin-top: 0;
 }
 
@@ -678,7 +680,8 @@ mjx-container[display="true"] {
 .linear-algebra-explorer label,
 .bayes-calculator label, .combinatorics-calculator label,
 .ra-evaluator label, .sampling-simulator label,
-.algorithm-explorer label {
+.algorithm-explorer label,
+.matrix-calculator label {
     display: block;
     margin: 0.45rem 0;
     font-size: 0.95rem;
@@ -754,7 +757,9 @@ mjx-container[display="true"] {
 .metrics-explorer textarea, .stat-test-calculator textarea,
 .tfidf-explorer textarea, .apriori-explorer textarea,
 .model-playground textarea, .payoff-explorer textarea,
-.mlwiki-lp-visualizer textarea, .mlwiki-simplex-stepper textarea {
+.mlwiki-lp-visualizer textarea, .mlwiki-simplex-stepper textarea,
+.matrix-calculator input:not([type="range"]),
+.matrix-calculator select {
     font: inherit;
     font-size: 0.95rem;
     color: var(--mw-text);
@@ -799,7 +804,8 @@ mjx-container[display="true"] {
 .model-playground input[type="checkbox"], .model-playground input[type="radio"],
 .payoff-explorer input[type="checkbox"], .payoff-explorer input[type="radio"],
 .mlwiki-lp-visualizer input[type="checkbox"], .mlwiki-lp-visualizer input[type="radio"],
-.mlwiki-simplex-stepper input[type="checkbox"], .mlwiki-simplex-stepper input[type="radio"] {
+.mlwiki-simplex-stepper input[type="checkbox"], .mlwiki-simplex-stepper input[type="radio"],
+.matrix-calculator input[type="range"] {
     accent-color: var(--mw-accent);
 }
 
@@ -819,7 +825,8 @@ mjx-container[display="true"] {
 .model-playground input:focus, .model-playground select:focus, .model-playground textarea:focus,
 .payoff-explorer input:focus, .payoff-explorer select:focus, .payoff-explorer textarea:focus,
 .mlwiki-lp-visualizer input:focus, .mlwiki-lp-visualizer select:focus, .mlwiki-lp-visualizer textarea:focus,
-.mlwiki-simplex-stepper input:focus, .mlwiki-simplex-stepper select:focus, .mlwiki-simplex-stepper textarea:focus {
+.mlwiki-simplex-stepper input:focus, .mlwiki-simplex-stepper select:focus, .mlwiki-simplex-stepper textarea:focus,
+.matrix-calculator :is(input, select, button):focus {
     outline: 2px solid var(--mw-accent);
     outline-offset: 0;
 }
@@ -834,7 +841,8 @@ mjx-container[display="true"] {
 .metrics-explorer button, .stat-test-calculator button,
 .tfidf-explorer button, .apriori-explorer button,
 .model-playground button, .payoff-explorer button,
-.mlwiki-lp-visualizer button, .mlwiki-simplex-stepper button {
+.mlwiki-lp-visualizer button, .mlwiki-simplex-stepper button,
+.matrix-calculator button {
     font: inherit;
     padding: 0.4rem 0.9rem;
     margin: 0.15rem 0.5rem 0.15rem 0;
@@ -853,7 +861,8 @@ mjx-container[display="true"] {
 .metrics-explorer button:hover, .stat-test-calculator button:hover,
 .tfidf-explorer button:hover, .apriori-explorer button:hover,
 .model-playground button:hover, .payoff-explorer button:hover,
-.mlwiki-lp-visualizer button:hover, .mlwiki-simplex-stepper button:hover {
+.mlwiki-lp-visualizer button:hover, .mlwiki-simplex-stepper button:hover,
+.matrix-calculator button:hover {
     background-color: var(--mw-accent-soft);
 }
 
@@ -889,7 +898,8 @@ mjx-container[display="true"] {
 .metrics-explorer button:disabled, .stat-test-calculator button:disabled,
 .tfidf-explorer button:disabled, .apriori-explorer button:disabled,
 .model-playground button:disabled, .payoff-explorer button:disabled,
-.mlwiki-lp-visualizer button:disabled, .mlwiki-simplex-stepper button:disabled {
+.mlwiki-lp-visualizer button:disabled, .mlwiki-simplex-stepper button:disabled,
+.matrix-calculator button:disabled {
     opacity: 0.5;
     cursor: default;
 }
@@ -902,7 +912,8 @@ mjx-container[display="true"] {
 .btree-simulator .bt-out, .vector-clock-stepper .vc-verdict,
 .model-playground .mp-output, .stat-test-calculator .stat-test-output,
 .mlwiki-lp-visualizer .mllp-status,
-.mlwiki-simplex-stepper .mlsx-status {
+.mlwiki-simplex-stepper .mlsx-status,
+.matrix-calculator .la-result {
     margin-top: 0.75rem;
 }
 
@@ -929,7 +940,8 @@ mjx-container[display="true"] {
 .bayes-calculator .bayes-err, .combinatorics-calculator .comb-err,
 .ra-evaluator .ra-error, .metrics-explorer .metrics-error,
 .stat-test-calculator .stat-test-error, .tfidf-explorer .tidx-error,
-.distribution-calculator .dist-calc-error {
+.distribution-calculator .dist-calc-error,
+.matrix-calculator .la-error {
     color: var(--mw-error);
     font-size: 0.92rem;
 }
@@ -939,7 +951,8 @@ mjx-container[display="true"] {
 .ra-evaluator .ra-error:empty, .metrics-explorer .metrics-error:empty,
 .stat-test-calculator .stat-test-error:empty,
 .tfidf-explorer .tidx-error:empty,
-.distribution-calculator .dist-calc-error:empty {
+.distribution-calculator .dist-calc-error:empty,
+.matrix-calculator .la-error:empty {
     display: none;
 }
 
@@ -953,7 +966,8 @@ mjx-container[display="true"] {
 .metrics-explorer table, .stat-test-calculator table,
 .tfidf-explorer table, .apriori-explorer table,
 .model-playground table, .payoff-explorer table,
-.mlwiki-lp-visualizer table, .mlwiki-simplex-stepper table {
+.mlwiki-lp-visualizer table, .mlwiki-simplex-stepper table,
+.matrix-calculator table {
     display: table;
     width: auto;
     max-width: 100%;
@@ -980,7 +994,8 @@ mjx-container[display="true"] {
 .model-playground th, .model-playground td,
 .payoff-explorer th, .payoff-explorer td,
 .mlwiki-lp-visualizer th, .mlwiki-lp-visualizer td,
-.mlwiki-simplex-stepper th, .mlwiki-simplex-stepper td {
+.mlwiki-simplex-stepper th, .mlwiki-simplex-stepper td,
+.matrix-calculator td {
     border: 1px solid var(--mw-panel-border);
     padding: 0.35rem 0.6rem;
     text-align: left;
@@ -1016,7 +1031,8 @@ mjx-container[display="true"] {
 .model-playground canvas, .model-playground svg,
 .payoff-explorer canvas, .payoff-explorer svg,
 .mlwiki-lp-visualizer canvas, .mlwiki-lp-visualizer svg,
-.mlwiki-simplex-stepper canvas, .mlwiki-simplex-stepper svg {
+.mlwiki-simplex-stepper canvas, .mlwiki-simplex-stepper svg,
+.matrix-calculator canvas {
     max-width: 100%;
     height: auto;
     background-color: #fff;
@@ -1939,7 +1955,8 @@ mjx-container[display="true"] {
     color: #cf222e;
 }
 
-.linear-algebra-explorer .la-controls {
+.linear-algebra-explorer .la-controls,
+.matrix-calculator .la-controls {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
@@ -1947,7 +1964,8 @@ mjx-container[display="true"] {
     margin-bottom: 0.5rem;
 }
 
-.linear-algebra-explorer fieldset {
+.linear-algebra-explorer fieldset,
+.matrix-calculator fieldset {
     border: 0;
     padding: 0;
     margin: 0.45rem 0 0;
@@ -1957,53 +1975,81 @@ mjx-container[display="true"] {
 }
 
 .linear-algebra-explorer legend,
-.linear-algebra-explorer .la-table-heading {
+.linear-algebra-explorer .la-table-heading,
+.matrix-calculator legend,
+.matrix-calculator .la-table-heading {
     color: var(--mw-text);
     font-size: 0.95rem;
     font-weight: 600;
     text-align: left;
 }
 
-.linear-algebra-explorer fieldset table {
+.linear-algebra-explorer fieldset table,
+.matrix-calculator fieldset table {
     margin: 0.25rem 0;
 }
 
-.linear-algebra-explorer .la-table-heading {
+.linear-algebra-explorer .la-table-heading,
+.matrix-calculator .la-table-heading {
     margin-bottom: 0;
 }
 
-.linear-algebra-explorer .la-result table {
+.linear-algebra-explorer .la-result table,
+.matrix-calculator .la-result table {
     margin-top: 0.25rem;
 }
 
-.linear-algebra-explorer fieldset td {
+.linear-algebra-explorer fieldset td,
+.matrix-calculator fieldset td {
     padding: 0.15rem;
 }
 
-.linear-algebra-explorer input[type="number"] {
+.linear-algebra-explorer input[type="number"],
+.matrix-calculator input[type="number"] {
     box-sizing: border-box;
     width: 3.8rem;
     font-family: var(--mw-mono);
 }
 
-.linear-algebra-explorer label :is(select, input:not([type="range"])) {
+.linear-algebra-explorer label :is(select, input:not([type="range"])),
+.matrix-calculator label :is(select, input:not([type="range"])) {
     display: block;
     margin-top: 0.25rem;
     max-width: 100%;
 }
 
-.linear-algebra-explorer input[type="range"] {
+.linear-algebra-explorer input[type="range"],
+.matrix-calculator input[type="range"] {
     vertical-align: middle;
     margin: 0 0.5rem;
     max-width: 100%;
 }
 
-.linear-algebra-explorer :is(output, .la-result td) {
+.linear-algebra-explorer :is(output, .la-result td),
+.matrix-calculator :is(output, .la-result td) {
     font-family: var(--mw-mono);
 }
 
-.linear-algebra-explorer .la-highlight {
+.linear-algebra-explorer .la-highlight,
+.matrix-calculator .la-highlight {
     background-color: var(--mw-highlight-strong);
+}
+
+/* Matrix calculator: numbered computation steps under the controls. */
+.matrix-calculator .mc-steps {
+    margin: 0.75rem 0;
+    padding-left: 1.5rem;
+    color: var(--mw-text);
+    font-size: 0.95rem;
+}
+
+.matrix-calculator .mc-steps li {
+    margin: 0.35rem 0;
+    font-family: var(--mw-mono);
+}
+
+.matrix-calculator .mc-steps table {
+    margin-top: 0.35rem;
 }
 
 .image-svd .la-images {

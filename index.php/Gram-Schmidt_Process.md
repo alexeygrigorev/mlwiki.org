@@ -143,7 +143,7 @@ np.abs((A - Q.dot(R)).sum()) < 1e-6
 Classical Gram-Schmidt computes all projections with the original vectors. Modified Gram-Schmidt subtracts one projection at a time and continues with the vector that comes out. Mathematically the same, numerically not, the modified version loses less precision and is the one that is implemented. A zero vector during the process means the vectors were linearly dependent.
 
 
-{% include linear-algebra-explorer.html title="Gram–Schmidt Projection Explorer" example="the page’s two-vector construction v₁ = a, v₂ = b − projₐb" %}
+{% include matrix-calculator.html mode="gramschmidt" title="Gram-Schmidt Calculator" intro="Put in up to three vectors, one per row. You get each subtraction step, the orthogonal vectors, and the normalized vectors back." defaults='{"V":[[1,1,0],[1,2,0],[1,0,1]]}' fallback="Worked example: a = (1, 1) and b = (1, 2) give v1 = (1, 1) and v2 = b - (3/2) v1 = (-0.5, 0.5)." %}
 
 ## Sources
 - [Linear Algebra MIT 18.06 (OCW)](Linear_Algebra_MIT_18.06_%28OCW%29)

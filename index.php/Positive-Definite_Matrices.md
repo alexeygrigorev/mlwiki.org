@@ -155,7 +155,7 @@ They are always semi-positive definite
 
 
 
-{% include linear-algebra-explorer.html title="Quadratic Form Explorer" example="the motivating matrix [2,6; 6,18] and its zero direction" %}
+{% include matrix-calculator.html mode="definite" title="Definiteness Calculator" intro="Put in a symmetric matrix and a test vector. You get the leading principal minors, the eigenvalues, and the value of x^T A x back, with the verdict." defaults='{"size":0,"A":[[2,6],[6,18]],"x":[-3,1]}' fallback="Worked example: A = [2, 6; 6, 18] has leading minors 2 and 0 and eigenvalues 20 and 0, so it is positive semidefinite: x = (-3, 1) gives x^T A x = 0." %}
 
 ## See Also
 

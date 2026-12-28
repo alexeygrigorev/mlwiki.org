@@ -76,7 +76,7 @@ d & c
 - thus $P^T P = P P^T = I$
 
 
-{% include linear-algebra-explorer.html title="Row and Column Exchange Explorer" example="the symbolic 2 × 2 exchange P = [0,1; 1,0]" %}
+{% include matrix-calculator.html mode="permutation" title="Permutation Matrix Calculator" intro="Put in a matrix and pick a permutation. You get the permutation matrix and the permuted matrix back, with the swaps it makes." defaults='{"A":[[1,2,3],[4,5,6],[7,8,9]],"perm":1,"side":0}' fallback="Worked example: with P = [0, 1; 1, 0], PA swaps the rows of A and AP swaps its columns." %}
 
 ## See Also
 - [LU Decomposition](LU_Decomposition)

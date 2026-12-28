@@ -28,7 +28,7 @@ Properties
 - Product of two unit upper (lower) matrices is also unit upper (lower)
 
 
-{% include linear-algebra-explorer.html title="Back Substitution Stepper" example="the triangular system [2,1; 0,3]x = (5,6)" %}
+{% include matrix-calculator.html mode="triangular" title="Triangular System Solver" intro="Put in a triangular matrix and a right-hand side. You get every substitution step and the solution back." defaults='{"kind":0,"size":0,"A":[[2,1],[0,3]],"b":[5,6]}' fallback="Worked example: [2, 1; 0, 3] x = (5, 6). The last row gives y = 6 / 3 = 2, then x = (5 - 2) / 2 = 1.5." %}
 
 ## See Also
 

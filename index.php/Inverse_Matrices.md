@@ -66,7 +66,7 @@ Why does it work?
 
 
 
-{% include linear-algebra-explorer.html title="Inverse by Columns Explorer" example="the symbolic systems A x₁ = e₁ and A x₂ = e₂" %}
+{% include matrix-calculator.html mode="inverse" title="Inverse Calculator (Gauss-Jordan)" intro="Put in a matrix. You get the row operations on [A | I] step by step and the inverse back." defaults='{"size":0,"A":[[2,1],[1,3]]}' fallback="Worked example: A = [2, 1; 1, 3] has inverse [0.6, -0.2; -0.2, 0.4]." %}
 
 ## See Also
 

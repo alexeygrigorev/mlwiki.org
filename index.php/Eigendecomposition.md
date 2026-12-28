@@ -137,7 +137,7 @@ Suppose you are given a vector $\mathbf u_0$ and a recurrent formula $\mathbf u_
 - and we can approximate $F_{100} \approx c_1 \lambda_1^{100}$
 
 
-{% include linear-algebra-explorer.html title="Eigendecomposition Explorer" example="the symmetric matrix [3,1; 1,3]" %}
+{% include matrix-calculator.html mode="eigen" title="Eigendecomposition Calculator" intro="Put in a 2 x 2 matrix. You get the characteristic polynomial, the eigenvalues and eigenvectors, and the check S L S^-1 = A back." defaults='{"A":[[3,1],[1,3]]}' fallback="Worked example: A = [3, 1; 1, 3] has eigenvalue 4 with eigenvector (1, 1) and eigenvalue 2 with eigenvector (-1, 1), and S L S^-1 = A." %}
 
 ## See Also
 - [Eigenvalues and Eigenvectors](Eigenvalues_and_Eigenvectors)

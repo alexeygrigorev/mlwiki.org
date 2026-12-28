@@ -246,7 +246,7 @@ $\mathbf b = \begin{bmatrix} 2 \\\\ 3 \end{bmatrix}$, project on the line throug
 
 
 
-{% include linear-algebra-explorer.html title="Line Projection Explorer" example="b = (2,3) projected onto the line through a = (1,1)" %}
+{% include matrix-calculator.html mode="projection" title="Projection Calculator" intro="Put in a vector b and a line direction, or two orthonormal basis vectors. You get the projection and the residual back." defaults='{"target":0,"a":[1,1,0],"b":[2,3,0]}' fallback="Worked example: b = (2, 3) projected onto the line through a = (1, 1) gives p = (2.5, 2.5) and residual (-0.5, 0.5)." %}
 
 ## Applications
 - Normal Equation in Linear Least Squares

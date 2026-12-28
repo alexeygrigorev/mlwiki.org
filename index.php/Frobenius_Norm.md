@@ -90,7 +90,7 @@ Example: $A = \begin{bmatrix} 1 & 2 \\\\ 3 & 4 \end{bmatrix}$
 
 
 
-{% include linear-algebra-explorer.html title="Frobenius Norm Explorer" example="A = [1,2; 3,4]" %}
+{% include matrix-calculator.html mode="norms" title="Matrix Norms Calculator" intro="Put in a matrix. You get the Frobenius norm, the 1-norm, the infinity norm, and the spectral norm back." defaults='{"size":0,"A":[[1,2],[3,4]]}' fallback="Worked example: A = [1, 2; 3, 4] has sum of squared entries 30 and Frobenius norm sqrt(30), about 5.4772." %}
 
 ## Application
 This is used for [Reduced Rank Approximation](Reduced_Rank_Approximation) to show that SVD gives the best approximation in terms of Total Least Squares

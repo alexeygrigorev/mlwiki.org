@@ -1,0 +1,9 @@
+<section class="matrix-calculator" data-matrix-calculator="{{ include.mode }}" data-defaults='{% if include.defaults %}{{ include.defaults }}{% else %}{}{% endif %}'>
+  <h2>{{ include.title | escape }}</h2>
+  <p>{{ include.intro | escape }}</p>
+  <div data-mc-controls></div>
+  <div class="la-error" role="status"></div>
+  <div class="la-result" aria-live="polite"></div>
+  <noscript><p>{{ include.fallback | escape }}</p></noscript>
+</section>
+<script src="{{ '/assets/js/matrix-calculator.js' | relative_url }}" type="module"></script>

@@ -71,7 +71,7 @@ Steady state:
 
 
 
-{% include linear-algebra-explorer.html title="Markov State Stepper" example="the transition matrix [0.8,0.3; 0.2,0.7] and initial state (1,0)" %}
+{% include matrix-calculator.html mode="markov" title="Markov Chain Calculator" intro="Put in a transition matrix P and a starting state. You get the state after n steps, the matrix power P^n, and the stationary distribution back." defaults='{"P":[[0.8,0.3],[0.2,0.7]],"u0":[1,0],"n":10}' fallback="Worked example: P = [0.8, 0.3; 0.2, 0.7] and u0 = (1, 0) give u1 = (0.8, 0.2), and the stationary distribution is (0.6, 0.4)." %}
 
 ## See Also
 
