@@ -464,3 +464,10 @@ You put in the threshold. You get the point (fpr, tpr) on the ROC curve of the 2
   <p class="mlwiki-newsletter-status" data-mlwiki-newsletter-status role="status" hidden></p>
 </div>
 <script src="{{ '/assets/js/newsletter-signup.js' | relative_url }}" defer></script>
+
+
+<h2 id="cite-this-page">Cite this page</h2>
+
+You can use this page in a course or a reading list. Please link back to MLWiki.
+
+Citation: ROC Analysis. MLWiki. https://mlwiki.org/ROC_Analysis (last updated 2026-12-24)

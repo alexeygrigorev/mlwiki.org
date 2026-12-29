@@ -318,3 +318,10 @@ pinv(X' * X) * X' * y
 - [Machine Learning (coursera)](Machine_Learning_%28coursera%29)
 - http://en.wikipedia.org/wiki/Linear_least_squares_%28mathematics%29
 - http://www.seas.ucla.edu/~vandenbe/103/lectures/qr.pdf
+
+
+<h2 id="cite-this-page">Cite this page</h2>
+
+You can use this page in a course or a reading list. Please link back to MLWiki.
+
+Citation: Normal Equation. MLWiki. https://mlwiki.org/Normal_Equation
