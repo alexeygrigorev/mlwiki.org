@@ -35,7 +35,7 @@ In supervised learning each training example includes the answer: a class for cl
 - [Decision Tree (Data Mining)](Decision_Tree_(Data_Mining)) - predicts a class or a value by a sequence of simple tests on the attributes. It's learned by recursive splitting on the highest information gain and is pruned against overfitting.
 - [Logistic Regression](Logistic_Regression) - a binary classification problem, $y \in \{0, 1\}$, approached from the linear regression model that has to be adapted to it.
 - [Support Vector Machines](Support_Vector_Machines) - a large-margin classifier: it separates the two classes with the hyperplane that has the widest margin from the closest samples, the support vectors.
-- [KNN](KNN) - $K$ nearest neighbors: a simple and popular method that decides from the $k$ closest neighbors of a point.
+- [K-Nearest Neighbors](KNN) - a simple and popular method that decides from the $k$ closest neighbors of a point.
 - [Linear Regression](Linear_Regression) - models the relationship between a dependent variable $Y$ and an independent variable $X$ with the line that minimizes the sum of squared residuals, the method of least squares.
 - [Multivariate Linear Regression](Multivariate_Linear_Regression) - linear regression with several features used together, for example predicting a house price from the number of bedrooms and floors.
 - [Normal Equation](Normal_Equation) - computes the coefficients of multivariate linear regression analytically, in one step, as opposed to the iterative gradient descent.
@@ -47,7 +47,7 @@ Without labels there's nothing to predict, so the task changes. The work is to f
 - [Cluster Analysis](Cluster_Analysis) - finding groups of similar objects in the data, with similarity measured by a similarity or distance function. Applications include customer segmentation.
 - [K-Means](K-Means) - the most popular clustering algorithm. It partitions points into $k$ clusters, and the Lloyd algorithm is the standard implementation.
 - [Hierarchical Clustering](Hierarchical_Clustering) - builds a hierarchy of clusters: agglomerative clustering merges clusters bottom up, divisive clustering splits them top down, so the number of clusters doesn't have to be fixed in advance.
-- [DBSCAN](DBSCAN) - density-based clustering: points with enough neighbors within a radius $\epsilon$ are core points, clusters form around them, and noise points are discarded.
+- [DBSCAN (density-based clustering)](DBSCAN) - points with enough neighbors within a radius $\epsilon$ are core points, clusters form around them, and noise points are discarded.
 - [Dimensionality Reduction](Dimensionality_Reduction) - techniques for reducing the dimensionality of a data set, treated together with overfitting and with feature selection.
 - [Principal Component Analysis](Principal_Component_Analysis) - the most popular dimensionality reduction technique. It projects the data onto the line that minimizes the squared distance between each point and its projection.
 - [Association Rule Mining](Association_Rule_Mining) - finding all rules $X \to Y$ that pass minimum support and minimum confidence thresholds. The rules are predictive patterns in the data.
